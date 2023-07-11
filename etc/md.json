@@ -1,0 +1,23 @@
+{
+    "authors": [
+        "Author 1",
+        "Author 2",
+        {
+            "name": "Author 3",
+            "affiliation": "University 1"
+        },
+        {
+            "name": "Author 4",
+            "primary": false
+        }
+    ],
+    "language": {
+        "name": "Juchitán Zapotec"
+    },
+    "properties": {
+        "labels": {
+        },
+        "custom_fields": []
+    }
+}
+
