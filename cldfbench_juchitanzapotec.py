@@ -193,7 +193,7 @@ class Dataset(BaseDataset):
                 'Language_ID': juchitan_zapotec_id,
                 'Headword': headwords[0],
                 'Part_Of_Speech': pos_tags[pos_id],
-                'Alfabet_Popular': alfabetos_populares[0],
+                'Alfabeto_Popular': alfabetos_populares[0],
                 'Toolbox_UUID': uuid_toolbox,
             })
 
