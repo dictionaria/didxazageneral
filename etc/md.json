@@ -17,6 +17,9 @@
     "properties": {
         "labels": {
         },
+        "metalanguages": {
+            "gxx": "Spanish"
+        },
         "custom_fields": []
     }
 }
