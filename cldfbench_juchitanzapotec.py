@@ -83,6 +83,21 @@ pseudo_participle = partial(translated_field, 'Pseudo_Participle')
 subordinator = partial(simple_field, 'Subordinator', 'jz_pdlma')
 
 
+class EntryIDMaker:
+    def __init__(self):
+        self._previous = set()
+
+    def make_id(self, original_id):
+        normalised = slug(original_id)
+        new_id = normalised
+        no = 1
+        while new_id in self._previous:
+            no += 1
+            new_id = '{}-{}'.format(normalised, no)
+        self._previous.add(new_id)
+        return new_id
+
+
 class Dataset(BaseDataset):
     dir = pathlib.Path(__file__).parent
     id = "juchitanzapotec"
@@ -124,8 +139,7 @@ class Dataset(BaseDataset):
         juchitan_zapotec_name = md['language']['name']
         juchitan_zapotec_id = 'jzd'
         # isocode = md['language']['isocode']
-        # juchitan_zapotec_id = md['language']['isocode']
-        # glottocode = md['language']['glottocode']
+        glottocode = md['language']['glottocode']
 
         if (self.raw_dir / 'sources.bib').exists():
             sources = parse_string(self.raw_dir.read('sources.bib'), 'bibtex')
@@ -162,16 +176,13 @@ class Dataset(BaseDataset):
 
         entries = []
         entry_id_map = {}
+        id_maker = EntryIDMaker()
         sql = (
             'SELECT entry_id, headword_text_id, pos_id, HEX(uuid_toolbox)'
             ' FROM entry')
         for entry_id, headword_text_id, pos_id, uuid_toolbox in self.query(sql):
-            new_id = slug(entry_id)
-            # XXX: this might become relevant when more data is added
-            assert new_id not in entry_id_map
+            new_id = id_maker.make_id(entry_id)
             entry_id_map[entry_id] = new_id
-            # TODO: add uuid_toolbox
-            #  -> SELECT HEX(uuid_toolbox) FROM entry
             entries.append({
                 'ID': new_id,
                 'Language_ID': juchitan_zapotec_id,
@@ -264,10 +275,10 @@ class Dataset(BaseDataset):
             md.get('authors') or ())
 
         language = {
-            'ID': language_id,
+            'ID': juchitan_zapotec_id,
             'Name': juchitan_zapotec_name,
             # 'ISO639P3code': isocode,
-            # 'Glottocode': glottocode,
+            'Glottocode': glottocode,
         }
         args.writer.objects['LanguageTable'] = [language]
 

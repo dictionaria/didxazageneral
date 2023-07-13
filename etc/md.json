@@ -1,18 +1,11 @@
 {
     "authors": [
-        "Author 1",
-        "Author 2",
-        {
-            "name": "Author 3",
-            "affiliation": "University 1"
-        },
-        {
-            "name": "Author 4",
-            "primary": false
-        }
+        "Gabriela Pérez Báez",
+        "Chris Brendel"
     ],
     "language": {
-        "name": "Juchitán Zapotec"
+        "name": "Juchitán Zapotec",
+        "glottocode": "isth1244"
     },
     "properties": {
         "labels": {
@@ -20,7 +13,6 @@
         "metalanguages": {
             "gxx": "Spanish"
         },
-        "custom_fields": []
+        "custom_fields": ["Alfabet Popular", "Spanish"]
     }
 }
-
