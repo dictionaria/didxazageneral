@@ -162,8 +162,10 @@ class Dataset(BaseDataset):
 
         entries = []
         entry_id_map = {}
-        sql = 'SELECT entry_id, headword_text_id, pos_id FROM entry'
-        for entry_id, headword_text_id, pos_id in self.query(sql):
+        sql = (
+            'SELECT entry_id, headword_text_id, pos_id, HEX(uuid_toolbox)'
+            ' FROM entry')
+        for entry_id, headword_text_id, pos_id, uuid_toolbox in self.query(sql):
             new_id = slug(entry_id)
             # XXX: this might become relevant when more data is added
             assert new_id not in entry_id_map
@@ -176,6 +178,7 @@ class Dataset(BaseDataset):
                 'Headword': text[headword_text_id]['jz_pdlma'],
                 'Part_Of_Speech': pos_tags[pos_id],
                 'Alfabet_Popular': text[headword_text_id]['jz_ap'],
+                'Toolbox_UUID': uuid_toolbox,
             })
 
         # no values in current sample:
