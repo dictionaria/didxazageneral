@@ -163,7 +163,8 @@ class Dataset(BaseDataset):
         def _get_pos_text(pos_id, text_id):
             pos = text.get(text_id, {}).get('en')
             if pos:
-                return pos
+                assert len(pos) == 1
+                return pos[0]
             else:
                 args.log.warn(
                     'pos_id {}: no English PoS tag found'.format(pos_id))
@@ -183,12 +184,16 @@ class Dataset(BaseDataset):
         for entry_id, headword_text_id, pos_id, uuid_toolbox in self.query(sql):
             new_id = id_maker.make_id(entry_id)
             entry_id_map[entry_id] = new_id
+            headwords = text[headword_text_id]['jz_pdlma']
+            assert len(headwords) == 1
+            alfabetos_populares = text[headword_text_id]['jz_ap']
+            assert len(alfabetos_populares) == 1
             entries.append({
                 'ID': new_id,
                 'Language_ID': juchitan_zapotec_id,
-                'Headword': text[headword_text_id]['jz_pdlma'],
+                'Headword': headwords[0],
                 'Part_Of_Speech': pos_tags[pos_id],
-                'Alfabet_Popular': text[headword_text_id]['jz_ap'],
+                'Alfabet_Popular': alfabetos_populares[0],
                 'Toolbox_UUID': uuid_toolbox,
             })
 
