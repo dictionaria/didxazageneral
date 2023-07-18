@@ -1,1 +1,429 @@
-ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID,Comment
+ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID,Comment,Sense_IDs,Surface_Form_PDLMA,alt_translation1
+1,jzd,g.a* +ni*,,,let it ripen,,,1,g.a* +ni*,que se madure
+2,jzd,r.a kwana=naxi,,,the fruit ripens,,,1,r.a kwana=naxi,se madura la fruta
+3,jzd,ka-ya! ma*ngu,,,the mangoes are ripening nicely,,,1,ka-ya! ma*ngu,se esta* dando mucho mango / ya esta* madurando el mango
+4,jzd,nuu* ya +ni*,,,it is ripening,,,1,nuu* ya^ +ni*,se esta* madurando
+5,jzd,ma! b.y.a ye*lu,,,the ice has melted,,,1,,ya se deshizo
+6,jzd,gu.ga!7,,,I got stuck,,,2,gu.ga!7,me atore*
+7,jzd,nya!7ga,,,it would have gotten stuck,,,2,nya!7ga,se atorara / se atorari*a / se atascara / se atascari*a / se encajara / se encajari*a
+8,jzd,z.a7ga,,,it will get stuck,,,2,z.a7ga,se atorara*
+9,jzd,zaa* g.a^ga!7,,,let it get stuck,,,2,zaa* g.a^ga!7,que se atore
+10,jzd,ny.a!7ga +ni* yanni +be*,,,it would have gotten stuck in his throat,,,2,ny.a!7ga +ni* ya^nni +be*,se atorara en su pescuezo
+11,jzd,gu.7ga # yanni +be*,,,it got stuck in his throat,,,2,gu.7ga # yanni +be*,se atraganto* / se le atoro*
+12,jzd,gu.7ga +ni* yanni +be*,,,it got stuck in his throat,,,2,gu.7ga +ni* ya^nni +be*,se le  atraganto* / se le atoro*
+13,jzd,gu.7ga geta yann+e!7,,,the tortilla got stuck in my throat,,,2,gu.7ga geta yann.e!7,se me atoro* la tortilla en el pescuezo
+14,jzd,bi-g.a7ga +be* ka7+ tra*ste wiini x.ti*7 +be* lade* ka*ma,,,he jammed his little toys against the bed,,,2,,atoro* sus juguetitos contra la cama
+15,jzd,n.aga!7 ti+ ka*rru ndaani benye,,,a car is stuck in the mud,,,2,,esta* atascado el carro en el lodo
+16,jzd,bi-g.a7ga +be* ka'+ tra*ste wiini x.ti*' +be* lade* ka*ma,,,he jammed his little toys against the bed,,,2,,atoro* sus juguetitos contra la cama
+17,jzd,r.a7sa (nite),,,he chews on a sugar cane,,,3,r.a7sa (nite),muele/masca (can*a)
+18,jzd,mo!n na!+ be!+ r.a7sa yaalla*,,,Mon chews gum a lot,,,3,mo!n na!+ be!+ r.a7sa yaalla*,Mon mastica mucho chicle
+19,jzd,ny.a7!sa,,,he would have chewed,,,3,ny.a7!sa,(e*l/ella) masticara / (e*l/ella) masticari*a
+20,jzd,r.a7sa +be* +ni*,,,he chews it,,,3,r.a7sa +be* +ni*,lo mastica
+21,jzd,r.a7s+u7 nite,,,you chew on a sugar cane,,,3,r.a7s.u7 nite,mascas can*a 
+22,jzd,r.a7sa +be* ni^te,,,he chews on a sugar cane,,,3,r.a7sa +be* ni^te,masca e*l can*a
+23,jzd,gu.7sa,,,she chewed,,,3,gu.7sa,mastico*
+24,jzd,r.a7sa +be* yaalla*,,,he chews gum,,,3,r.a7sa +be* ya^alla*,masca chicle e*l
+25,jzd,r.a7s+u7 yaalla*,,,he chews gum,,,3,r.a7s.u7 yaalla*,mascas chicle 
+26,jzd,ma!' gu.7sa +ka' +be*,,,they have chewed it already,,,3,,ya lo masticaron
+27,jzd,r.a7sa lari yooxo rwaa yoo zinya ti* ka! +di chu!7 xaata bi ndaani,,,cloths are jammed in between the wall and the thatch so that wind doesn't blow in,,,,r.a7sa lari yooxo rwaa yoo zinya ti* ka! +di chu!7 xaata bi ndaani,se encaja ropa vieja en el entretecho de las chozas de palma para que no les penetre mucho el aire
+28,jzd,ny.a!7sa ti+ ka*rru ndaani benye,,,,,,,ny.a!7sa ti+ ka*rru ndaani benye,"se atorara / se atascara / se encajara (la persona, el animal, la cosa) / se atasca el carro en el lodo"
+29,jzd,ma!' gu.7sa +be* lade* ya^ga,,,it got stuck in between the wood,,,,ma!' gu.7sa +be* lade* ya^ga,se atoro* entre los palos
+30,jzd,n.asa!7 ti+ ndaa* beela* la^de* la^ya!7,,,a piece of meat is stuck in between my teeth,,,,n.asa!7 ti+ ndaa* beela* la^de* la^ya!7,esta* atorado un pedazo de carne entre mis dientes
+31,jzd,(yaga) n.asa!7 (ti+ yaga) ra+ pwerta!7,,,a piece of wood is stuck in the door,,,,,esta* metido un palo en la puerta
+32,jzd,gu.7sa bo*la lade* ya^ga,,,the ball is stuck in between the tree branches,,,,gu.7sa bo*la lade* ya^ga,se atoro* la pelota entre las ramas del a*rbol
+33,jzd,r.a7ta fa!n wa-dxi,,,John lies down (to go to sleep) late,,,5,r.a7ta fa!n wa-dxi,se acuesta Juan tarde
+34,jzd,ma! gu.7ta ma-rya!,,,Mary lied down already (in order to fall asleep),,,5,ma! gu.7ta ma-rya!,Mari*a ya se acosto* (para dormir)
+35,jzd,chi! g.ata!7 +be*,,,he ought to go lie down (in order to go to sleep),,,5,chi! g.ata!7 +be* RLC11],que se vaya a acostar
+36,jzd,ri! g.ata!7 ~ re! g.ata!7,,,he is going to lie down (to go to sleep),,,5,ri! g.ata!7 ~ re! g.ata!7,va a acostarse
+37,jzd,z.a7ta,,,she will lie down (to go to sleep),,,5,z.a7ta,se acostara*
+38,jzd,ny.a!7ta,,,he would have lied down,,,5,ny.a!7ta,se acostara / se acostari*a / se hubiera acostado
+39,jzd,ka-ya!7ta,,,she is lying down,,,5,ka-ya!7ta,"esta* acosta*ndose, ponie*ndose"
+40,jzd,r.a7t+u7,,,you lie down,,,5,r.a7t.u7,te acuestas 
+41,jzd,r.a7t+u7 gixe,,,you lie down in the hammock,,,5,r.a7t.u7 gixe,te acuestas en la hamaca 
+42,jzd,r.a7ta +be* gixe,,,he lies down in the hammock,,,5,r.a7ta +be* gi^xe,se acuesta e*l en la hamaca
+43,jzd,g.atu!7,,,you will lie down,,,5,g.atu!7,te vas a acostar
+44,jzd,g.u7ta,,,he lied down / lie down (IMP),,,5,g.u7ta,se acosto* / acue*state
+45,jzd,zaa* g.a^ta!7,,,let him lie down,,,5,zaa* g.a^ta!7,"que se acueste, de*jalo"
+46,jzd,bi-g.a7ta ma-rya! zhiinyi ndaani gixe,,,Mari*a laid her son in the hammock,,,5,,acosto* Mari*a a su hijo en la hamaca
+47,jzd,ma!7 n.exe!7,,,he is already lying down,,,5,,ya esta* acostado
+48,jzd,r.aan+a!7,,,I clean (my parcel),,,6,r.aan.a!7,"desmonto, limpio el terreno, barbecho"
+49,jzd,naa r.aan+a!7 la=yu x.tinn+e!7,,,I clean my parcel,,,6,naa r.aan.a!7 la=yu x.tinn.e!7,Yo barbecho mi terreno.
+50,jzd,ti*nu r.aana la=yu x.ti*7,,,Tino deweeds his parcel ,,,6,ti*nu r.aana la=yu x.ti*7,Tino limpia su terreno
+51,jzd,r.aana fa!n la=yu x.ti*7,,,Juan deweeds his parcel ,,,6,r.aana fa!n la=yu x.ti*7,limpia Juan su terreno
+52,jzd,z.aana,,,he will deweed (his parcel),,,6,z.aana,desmontara* / barbechara*
+53,jzd,z.aana ta! be*tu lo!u la=yu bi-ni x.ti*7,,,Mr. Beto Lou will deweed his parcel,,,6,z.aana ta! be*tu lo!u la=yu bi-ni x.ti*7,el sen*or Beto Lou barbechara* su terreno de cultivo
+54,jzd,z.aan+a!7,,,I will deweed (the land),,,6,z.aan.a!7,desmontare* / barbechare*
+55,jzd,naa z.aan+a!7 la=yu bi-ni x.tinn+e!7,,,I will deweed my piece of arable land,,,6,naa z.aan.a!7 la=yu bi-ni x.tinn.e!7,yo barbechare* mi terreno de cultivo
+56,jzd,ma!7 gu.una,,,she already deweeded (her land),,,6,ma!' gu.una,ya limpio*
+57,jzd,zaa* g.a!7na,,,let him deweed (the plot),,,6,zaa* g.a!7na,deja que lo barbeche
+58,jzd,ka-y.a!ana Ri*lu la=yu x.ti*7,,,Rilo is clearing his parcel,,,6,ka-y.a!ana Ri*lu la=yu x.ti*7,"Rilo esta* desmontando, barbechando su terreno"
+59,jzd,ka-y.a!an+a!7,,,I am deweeding (the land),,,6,ka-y.a!an.a!7,"estoy desmontando, barbechando"
+60,jzd,r.aande (vi),,,corn: to get cooked so it starts to fall apart,,,7,,se cuece el nixtamal
+61,jzd,ma*' gu^che x.ki7 +ni*,,,,,,8,ma*' gu^che x.ki7 +ni*,ya se revento* (un grano o un nacido)
+62,jzd,ni-ya!che bere wiini,,,the chick would have hatched,,,8,ni-ya!che bere wiini,se hubieran reventado los pollitos
+63,jzd,gu.che kwe*te,,,the firecracker burst,,,8,gu.che kwe*te,trono* el cohete
+64,jzd,"gu.che zidi [RGL03,DEN RLC07]",,,the salt burst,,,8,"gu.che zidi [RGL03,DEN RLC07]",se revento* la sal
+65,jzd,gu.che +be* sara-mpyo!n,,,he broke out with measles,,,8,gu.che +be* sa^ra-mpyo!n,le dio* sarampio*n / le broto* el sarampio*n
+66,jzd,ma! gu.che +me*,,,the chicken hatched,,,8,ma! gu.che +me*,ya se abrio* (i.e. el pollito)
+67,jzd,r.ache bere wiini,,,the chicks are hatching,,,8,r.ache bere wiini,se esta*n reventando los pollitos
+68,jzd,gu.che +ka' +me*,,,they are hatching (ex. the bird chicks),,,8,gu.che +ka' +me*,reventaron (los pajaritos)
+69,jzd,gu.che nyee jwa!n,,,John broke his foot,,,8,gu.che nyee jwa!n,se rompio* el pie Juan
+70,jzd,gu.che na*7 jwa!n,,,John broke his arm,,,8,gu.che na*' jwa!n,se rompio* su brazo
+71,jzd,ma! gu-d.iche!7 bo*la,,,I burst the zit,,,8,,ya revente* la bola (ej. un grano que logre* reventar para que se saliera la pus)
+72,jzd,ka-ya!che ra+ laga jwa!n,,,John has eye discharge,,,9,ka-ya!che ra+ laga jwa!n,le esta* saliendo lagan*a a Juan
+73,jzd,g.uche ra+ laga Juan,,,John had eye discharge,,,9,g.uche ra+ laga Juan,"le salio* lagan*a a Juan / 
+NO: *se rompio* su pa*rpado de Juan"
+74,jzd,zaa* g.a^che!7 ra+ laga Juan,,,let John get eye discharge (I don't care),,,9,zaa* g.a^che!7 ra+ laga Juan,que le salga lagan*a a Juan
+75,jzd,"Q: ka-ya!che +ru7 laga ba7du la! / 
+A: ka-ya!che +ru7 +ni*",,,,,,9,"Q: ka-ya!che +ru7 laga ba7du la! / 
+A: ka-ya!che +ru7 +ni*","P: ?todavi*a le esta* supurando el ojo al nin*o? / 
+A: todavi*a le esta* supurando"
+76,jzd,gu.che lu,,,he had eye discharge,,,10,gu.che lu,lagan*a / conjuntivitis
+77,jzd,ka-ya!che lu fa!n,,,John is having eye discharge,,,10,ka-ya!che lu fa!n,le esta* saliendo lagan*a a Juan
+78,jzd,zaa* g.ache!7 lu,,,let him get an eye infection,,,10,zaa* g.a^che!' lu,pues que se le pudra el ojo
+79,jzd,ka-ya!che lu +be*,,,,,,10,ka-ya!che lu +be*,"esta* saliendo moco en el ojo / 
+NO: *se rompio* su ojo"
+80,jzd,"Q: ka-ya!che +ru7 lu ba7du la! / 
+A: ka-ya!che +ru7 +ni*",,,,,,10,"Q: ka-ya!che +ru7 lu ba7du la! / 
+A: ka-ya!che +ru7 +ni*","P: ?todavi*a le esta* supurando el ojo al nin*o? / 
+A: todavi*a le esta* supurando"
+81,jzd,z.ache=ndu,,,it will sprout,,,11,z.ache=ndu,brotara* / germinara* / se va a reventar
+82,jzd,na!+ be! r.ache=ndu +ni*,,,it sprouts abundantly,,,11,na!+ be! r.ache=ndu +ni*,siempre brota
+83,jzd,r.ache=ndu zhuba!7 pa-ra g.aka!' gela,,,"the corn grain is sprouting, giving way to maize offshoots",,,11,r.ache=ndu zhuba!7 pa-ra g.aka!7 gela,va a brotar milpita de mai*z
+84,jzd,gu.che=ndu zhuba!7 x.ti fa!n,,,,,,11,gu.che=ndu zhuba!7 x.ti fa!n,se revento* el mai*z de Juan
+85,jzd,gu.che=x.ki7 bi-chooxe*,,,the tomatoes got squashed,,,12,gu.che=x.ki7 bi-chooxe*,se destripo* el tomate / se aplasto* el tomate
+86,jzd,gu.che=x.ki7 x.ku-la*7,,,"he was so angry, his bile rose to his throat",,,12,gu.che=x.ki7 x.ku-la*7,se revento* su bilis de coraje
+87,jzd,gu-d.iche=x.ki7 fa!n bi-chooxe*,,,John smashed the tomato,,,12,,Juan destripo* el tomate
+88,jzd,r.aka=bata-ya!r +be*,,,,,,13,r.aka=bata-ya!r +be*,batalle ella / que anda haciendo cosas y no acaba
+89,jzd,ke! r.aka +di!7 bata-ya!r,,,,,,13,,no se hace el esfuerzo
+90,jzd,gu.ka ma-rya! bi*bu fa*na [] CK,,,,,,13,gu.ka ma-rya! bi*bu fa*na [] CK,
+91,jzd,gu.ka bi*bu,,,get ready!,,,14,gu.ka bi*bu,"ponte abusado, listo"
+92,jzd,r.aka bi*bu Juan,,,John is smart,,,14,r.aka bi*bu Juan,se pone abusado Juan
+93,jzd,r.aka Juan bi*bu ne* gu.naa,,,John is successful with women,,,14,r.aka Juan bi*bu ne* gu^.naa,se pone abusado Juan con las mujeres
+94,jzd,gu.ka zhiiny+e!7 mora*du,,,my child turns people (when he has a tantrum),,,15,u.ka zhiiny.e!7 mora*du,se pone morado (de berrinche) mi hijo
+95,jzd,gi-za!7 gu.ka niza x.tinne!7,,,the maize crop was abundant,,,16,i-za!7 u.ka niza x.tinne!7,este an*o se me dio* buen mai*z
+96,jzd,ke! ny.a*ka +di!7 niza iza +di!7,,,the maize crop was not abundant this year,,,16,,este an*o no se me dio buen mai*z
+97,jzd,ki! ny.a*ka +di!7 niza,,,the maize crop was not abundant this year,,,16,,no se me dio buen mai*z
+98,jzd,z.yaba nisa gye z.aka ti+ p*osa lu pa*tyu,,,it's going to rain and the patio is going to get flooded,,,17,z.yaba nisa gye z.aka ti+ p*osa lu pa*tyu,cuando llueva se va a hacer una poza
+99,jzd,gu.ka pu-ra!,,,hurry up!; do it fast!,,,18,(g)u.ka pu-ra!,!apu*rate! / !apu*rese! / ra*pido
+100,jzd,gu.ka Fa!n pu-ra! ~ gu.ka pu-ra! Fa!n,,,John hurried,,,18,gu.ka Fa!n pu-ra! ~ gu.ka pu-ra! Fa!n,se apuro* Juan
+101,jzd,ka-y.a!ka pu-ra!,,,she is hurrying,,,18,ka-y.a!ka pu-ra!,"se esta* apurando, tiene prisa"
+102,jzd,ka! +di g.aka!7 pu-ra! dyo!+wu7,,,don't rush!,,,18,ka! +di (g).aka!7 pu-ra! dyo!.wu7,!no tengas prisa! / no te apures
+103,jzd,ka! +di g.aka!7 pu-ra! di!7 Re!yna,,,Reyna need not rush,,,18,ka! +di (g).aka!7 pu-ra! di!7 Re!yna,que no se apure Reyna
+104,jzd,gu.ka fa!n rra*ya,,,John collected his wages,,,19,gu.ka fa!n rra*ya,cobro* Juan su sueldo
+105,jzd,r.aka ti-ra! gu*.ni +be* dxiinya,,,he tries hard to do his work (ex. eventhough he is feeling sick),,,20,r.aka ti-ra! gu*.ni +be* dxi^inya,se esfuerza para hacer su trabajo (ej. aunque esta* enfermo)
+106,jzd,ke! r.aka +di!7 ti-ra!,,,,,,20,r.aka ti-ra! gu.ni +be* dxi^inya,no se hace el esfuerzo / aunque esta* enfermito e*l quiere trabajar y se esfuerza
+107,jzd,ka-y.u!ni=ti-ra! Jwa!n g.yu!ba gi-lu!zhe,,,he is working hard to finish quickly,,,20,,se esta* esforzando para terminar ra*pido
+108,jzd,pa*+ raa r.aka a-ya!rr +be*,,,where is he?,,,21,pa*+ ra^a r.aka a-ya!rr +be*,"?do*nde esta*, do*nde se encuentra?"
+109,jzd,ke! r.aka a-ya!rr +di!7 fa!n ra+ liidxi,,,,,,21,,no se encuentra Juan en casa
+110,jzd,r.aka=fe!w ladxi=dw+a!7,,,I am nauseous,,,22,r.aka=fe!w ladxi=dw.a!7,me da nauseas
+111,jzd,r.aka=fe!w genda+ r.o,,,the food turned bad,,,22,r.aka=fe!w enda+ r.o,se echo* a perder la comida
+112,jzd,r.uni=fe!w +ni* ladxi=dw+a!7,,,that makes me nauseous,,,22,,me da asco eso
+113,jzd,i-za!7 u.ka gela x.ti+nne!7,,,the entire maize field has grown abundantly,,,23,i-za!7 u.ka gela x.ti.nne!7,este an*o se me dio buen mai*z
+114,jzd,"gu.ka gela x.ti!+wu7 la!
+gu.ka x.ti+nne!7",,,"did your maize grow abundantly?
+mine did",,,23,"u.ka gela x.ti!.wu7 la!
+u.ka x.ti.nne!7","se te dio buen mai*z?
+si*, se me dio bien"
+115,jzd,gu.ka=jubi-la!r +ka7 +be*,,,they retired,,,24,gu.ka=jubi-la!r +ka' +be*,ya se jubilaron*
+116,jzd,r.aka=jubi-la!r binni* o*ra ma! byo7xo,,,people retire once they are old,,,24,r.aka=jubi-la!r binni* o*ra ma! byo7xo,se jubila la gente cuando ya son grandes
+117,jzd,gu.ka jubi-la!r +ka' +be*,,,,,,24,gu.ka jubi-la!r +ka' +be* / gu.ka=jubi-la!r +ka' +be*,ya se jubilo* / ya se jubilaron*
+118,jzd,ka-y.a!ka=ke-ja!r,,,"he is complaining (ex. from body aches, from a tooth ache)",,,25,ka-y.a!ka=ke-ja!r,"se esta* quejando (ej. que tiene dolor de cuerpo, que le duela la muela)"
+119,jzd,ma!+ gu.ka=ke-ja!r +be* ,,,he complained (ex. about you),,,25,ma!+ u.ka=ke-ja!r +be* ,se quejo* (ej. de ti*)
+120,jzd,ma!+ gu.ka=ke-ja!r +be* ,,,he complained (ex. about you),,,25,ma!+ u.ka=ke-ja!r +be* ,me vino a echar queja (ej. de ti*)
+121,jzd,ma!+ r.aka=ko-nfya!r,,,she is now trusting (of someone),,,26,ma!+ r.aka=ko-nfya!r,ya tiene confianza (de alguna persona)
+122,jzd,ma!+ r.aka!7=ko-nfya!r de laa +be*,,,I am now trusting of her,,,26,ma!+ r.aka!'=ko-nfya!r de laa +be*,ya tengo confianza con ella
+123,jzd,r.aka=ku-ra!r ma*ngu,,,the mango is cured,,,27,r.aka=ku-ra!r ma*ngu,se cura el mango
+124,jzd,r.aka=ku-ra!r ma*ngu,,,the mango is cured,,,27,r.aka=ku-ra!r ma*ngu,hace curado de mango
+125,jzd,gu.ka=kwa-ja!r rini,,,the blood congealed,,,28,gu.ka=kwa-ja!r rini,se cuajo* la sangre
+126,jzd,gu.ka=lugu!7 fa!n,,,John is agitated,,,29,gu.ka=lugu!7 fa!n,se alebresto* Juan
+127,jzd,r.uni=lugu!7 fa!n fa*na,,,,,,29,r.uni=lugu!7 fa!n fa*na,
+128,jzd,r.aka=lugu!7 x.kwi!di wiini o*ra ka-laa* pi^nya*ta,,,the kid goes nuts when the pin*ata breaks,,,29,r.aka=lugu!7 x.kwi!di wiini o*ra ka-laa* pi^nya*ta,se aloca el nin*ito cuando se rompe la pin*ata
+129,jzd,ka-y.a!ka=lugu!7 +be*,,,she is rushing  like crazy (as if to try to get the best of something),,,29,ka-y.a!ka=lugu!7 +be*,tiene prisa / esta* desesperado (por escoger lo mejor) / esta* apurado
+130,jzd,ka! +di!7 ka-y.a!ka=lugu!7 +di!7 +be*,,,,,,29,,no se esta* desesperando Juan (i.e.esta* tranquilo)
+131,jzd,r.uni=lugu!7 fa!n fa*na,,,"John made Jane rush around (ex. because he wanted her to quickly make cheese, and because he rushed he, the cheese did not come out right)",,,29,,Juan acelero* a Juana (ej. para que hiciera ra*pido el queso y por eso le salio* mal)
+132,jzd,r.aka=ma-ncha!r lari ,,,the clothes get stained,,,30,r.aka=ma-ncha!r lari ,se mancha la ropa
+133,jzd,ke! r.aka pa-sa!r +di!7 +be* de li*stu,,,,,,31,,no se pasa de listo
+134,jzd,gu.ka pa-sa!r +be* de li*stu,,,he went too far (and was totally inappropriate),,,31,u.ka pa-sa!r +be* de^ li*stu,se paso* de listo
+135,jzd,gu.ka pa-sa!r laa +be*,,,something (terrible) happened to her,,,31,u.ka pa-sa!r laa +be*,le paso* algo horrible
+136,jzd,r.aka probe-cha!r +tu* de+ naa,,,they take advantage of me,,,32,r.aka probe-cha!r +tu* de^+ naa,se aprovechan de mi nobleza (como dice el Chavo del Ocho)
+137,jzd,gu.ka probe-cha!r fa!n gendar+ r.o,,,John took advantage of the food available,,,32,gu.ka probe-cha!r fa!n endar+ r.o,se aprovechaba Juan y se comi*a toda la comida
+138,jzd,gu.ka probe-cha!r fa!n de+ gendar+ r.o,,,John took advantage of the food available,,,32,gu.ka probe-cha!r fa!n de+ endar+ r.o,se aprovecho* Juan de la comida
+139,jzd,gu.ka rreti-ra!r +ka7 +be* ,,,they retired,,,33,gu.ka rreti-ra!r +ka' +be* ,ya se jubilaron
+140,jzd,gu.ka=sigu-ra! fa!n de+ pe*dru,,,John took advantage of Peter,,,34,gu.ka=sigu-ra! fa!n de+ pe*dru,(se) aprovecho* Juan (de Pedro
+141,jzd,ma! u.ka=sigu-ra!,,,he took advantage (of someone or something),,,34,ma! u.ka=sigu-ra!,se previno / se aprovecho*
+142,jzd,ma!+ u.ka!'=sigu-ra!,,,I took advantage (of the opportunity),,,34,ma!+ u.ka!'=sigu-ra!,ya aproveche*
+143,jzd,gu.ka=sigu-ra! laa +be* (imp),,,take advantage of him,,,34,gu.ka=sigu-ra! laa +be* (imp),aprove*chate de el/ella / aprovec*hate de e*l
+144,jzd,gu.ka=sigu-ra! +be* laa,,,he took advantage (ex. because he was the first one to throw a blow during a fight),,,34,gu.ka=sigu-ra! +be* la^a,se aprovecho* de e*l (ej. fue el que en una pelea avento* el primer pun*ete)
+145,jzd,gu.ka=sigu-ra! gu-bidxa (IMP),,,take advantage of the sunshine (ex. so that clothes can air dry),,,34,gu.ka=sigu-ra! gu-bidxa (IMP) / ma! u.ka=sigu-ra!,aprovecha que hay sol (ej. para que se seque la ropa) / ya me asegure* - de una cosa; se previno / se aprovecho* /   CK person
+146,jzd,r.aka=tra-sa!r x.kiiba +be* ,,,her computer got sluggish,,,35,r.aka=tra-sa!r x.kiiba +be* ,se hizo lenta su computadora
+147,jzd,r.aka=tra-sa!r +ni* ,,,it became slow,,,35,r.aka=tra-sa!r +ni* ,se hizo lenta
+148,jzd,r.alla kwana=naxi ka* lu^ yaga,,,that fruit ripens on the tree,,,36,r.alla kwana=naxi ka* lu^ yaga,esa fruta se sazona en el a*rbol / se madura la fruta en el palo
+149,jzd,zaa* g.a*lla +ni* lu^ yaga,,,let it ripen on the tree,,,36,zaa* g.a*lla +ni* lu^ yaga,deja que se madure la fruta del palo
+150,jzd,ma!+ gu.lla,,,it has already ripen,,,36,ma!+ gu.lla,ya se maduro*
+151,jzd,ma! ka-ya!lla bi-dwaa,,,the bananas are still hard (but in the process of ripening),,,36,ma! ka-ya!lla bi-dwaa,se esta* poniendo sazo*n el pla*tano
+152,jzd,ma!+ ka-ya!lla ke*su,,,the cheese is already curdling,,,36,ma!+ ka-ya!lla ke*su,ya se esta* cuajando el queso (como la leche que esta* en la tina para hacer queso que esta* cuajando)
+153,jzd,ka-ya!lla ye*lu,,,the ice is congealing,,,36,ka-ya!lla ye*lu,ya se esta* congelando el hielo (ej. cuando pones agua en una bolsa de na*ilo y en el congelador)
+154,jzd,ma!+ ka-ya!lla ka7+ genda+ zhu!nu n.apa!7 ra+ lidx+e!7,,,the mameys I have at home are  hard (but in the process of ripening),,,36,ma!+ ka-ya!lla ka'+ enda+ zhu!nu n.apa!7 ra+ lidx.e!7,ya esta*n sazonando las frutas de mamey que tengo en mi casa
+155,jzd,ny.a*lla,,,it would have congealed,,,36,ny.a*lla,se sazonara / se sazonari*a / hubiera sazonado / se cuajara
+156,jzd,z.alla,,,it will congeal,,,36,z.alla,sazonara* / se va a cuajar
+157,jzd,z.alla kwana=naxi ka* lu^ yaga,,,this fruit will harden for ripening on the tree,,,36,z.alla kwana=naxi ka* lu^ yaga,esa fruta sazonara* en el a*rbol
+158,jzd,<r.alla giiba ka lu dxiinya>,,,,,,36,,ese metal se templa con el trabajo
+159,jzd,<z.ala>,,,,,,36,,se templara*
+160,jzd,<z.alla giiba ka lu gi>,,,,,,36,,ese metal se templara* en el fuego
+161,jzd,<ka-yala>,,,,,,36,,se esta* templando
+162,jzd,<ma7 ka-yala ka yuze-do7 x.tinne7 lu dxiinya>,,,,,,36,,mis bueyes ya se esta*n templando en el trabajo
+163,jzd,g.a*lla +si* beewu*,,,,,,36,g.a!lla +si* beewu*,luna creciente - ya se puede cortar palo / se madura el mes/la luna / !que se madure el mes!
+164,jzd,k.u-zi!-g.alla,,,to play with pecker to make it hard,,,36,,lo endurece (su pito para que se le pare)
+165,jzd,ke! ny.a*lla=zee +di!7 kwaana=naxi,,,,,,37,,no se sazono*
+166,jzd,(g)u-ye! ga^si* / ~ ye! ga^si*,,,go to sleep!,,,38,(g)u-ye! ga^si* / ~ ye! ga^si*,!ve*te a dormir!
+167,jzd,ni r.asi (agt),,,the one sleeping / sleepyhead,,,38,ni r.asi (agt),dormilo*n
+168,jzd,r.asi,,,he sleeps,,,38,r.asi,se duerme 
+169,jzd,gu.se!7 zha,,,I slept,,,38,gu.se!7 zha,me dormi*
+170,jzd,ny.a!si,,,had she slept (it would have been good if she had slept),,,38,ny.a!si,durmiera (como lamento porque la nin*a chiquita no quiso dormirse y hubiera estado bien que se durmiera)
+171,jzd,gu.si ba7du wiini,,,the child slept,,,38,gu.si ba7du wiini,se durmio* el nin*o
+172,jzd,gu.si j.neza,,,sleep tight,,,38,gu.si j.neza,que duermas bien
+173,jzd,g.asi!7,,,let her sleep,,,38,g.asi!7,que se duerma
+174,jzd,r.u-su-s.yaasi ma-rya! zhiinyi na-gee*nda*,,,Mary gets her child to fall asleep quickly,,,38,,duerme* ra*pido Mari*a a su nin*o
+175,jzd,ma! ni-s.y.a!asi ba7du,,,the child is already asleep,,,38,,ya esta* dormido el nin*o
+176,jzd,gu.si=ne* x.xe^el.a!7 x.to!bi,,,mi husband slept with someone else,,,39,gu.si=ne* x.xe^el.a!7 x.to!bi,mi marido se acosto* con otra
+177,jzd,ma*' chi! g.ati!' be*,,,,,,40,ma*' chi! g.ati!' be*,se va a morir (esta* agonizando)
+178,jzd,ni gu.ti!7,,,the one who died,,,40,ni gu.ti!7,el que se murio*
+179,jzd,ka-ya!ti,,,he is dying,,,40,ka-ya!ti,esta* muriendo / esta* agonizando
+180,jzd,zi! y.ati lu m.yati!7,,,the sun is going down,,,40,zi! y.ati lu m.yati!7,va muriendo el sol / se va ocultando el sol
+181,jzd,zi! g.ati!7 lu myati!7,,,the sun is going down,,,40,zi! g.ati!7 lu myati!7,ya se va a ocultar el sol
+182,jzd,r.ati binni* ra+ ri-dinde gidxi,,,people die in towns where people fight,,,40,r.ati binni* ra^+ ri-dinde gidxi,"donde hay enfrentamiento entre pueblos, mueren gentes"
+183,jzd,to*nyo r.ati r.uni tu* tii kasi* gu^-naa gu!7ya=dxi laa,,,Ton*o dies for any woman who looks at him,,,40,to*nyo r.ati r.uni tu* ti^i ka^si* gu^-naa gu!7ya=dxi laa,Ton*o Ul muere de amor por cualquier mujer que lo esculque con la mirada
+184,jzd,z.ati,,,he will die,,,40,z.ati,morira* / fallecera* / fenecera*
+185,jzd,gu.ti na*7+ya!7,,,my hand went numb,,,40,gu.ti na*'+ya!7,se durmio* mi mano
+186,jzd,r.ati binni*,,,people die,,,40,r.ati binni*,se muere la gente 
+187,jzd,g.ate!7 dya-mo!rr/de a-mo!rr,,,I am loverlorn,,,40,g.ate!7 dya-mo!rr/de a-mo!rr,me voy a morir de amor
+188,jzd,zaa* g.ati!7,,,let him die,,,40,zaa* g.ati!7,que se muera
+189,jzd,ka-y.a!ti pur+ gu-naa ni ze*7,,,he is dying for the woman who left him,,,40,ka-y.a!ti pur+ gu-naa ni ze*7,esta* sufriendo por la mujer que se fue
+190,jzd,ni r.uuti* bi^nni*,,,killer,,,40,,asesino / mato*n
+191,jzd,nuu* ti+ ge7.tu,,,there's a dead body,,,40,,hay un muerto
+192,jzd,r.ati x.xaga,,,"your cheek dies (gets numb) / 
+PCP was gu7ti with no source code / 
+-y.ati / was DEN:RLC11 plus there was no entry in M2 for -y.ati so I think this may have been an incorrect analysis of a PRG form / 
+POT g.ati!7 (I)",,,40,,se muere el cachete
+193,jzd,r.awi* +be* bi^-zuudi,,,she wears her skirt,,,41,r.awi* +be* bi^-zuudi,se pone su nagua
+194,jzd,ka-y.a*wi* fa!n x.kamizha!7,,,Juan is putting on his shirt,,,41,ka-y.a*wi* fa!n x.kamizha!7,se esta* poniendo Juan su camisa
+195,jzd,k.u-g.a*wi* ma-rya! zhiinyi bi-zuudi,,,Mari*a is putting a skirt on her daughter,,,41,,Mari*a le esta* poniendo a su hija la nagua
+196,jzd,n.awi* fa*na bi-zuudi,,,Juana is wearing a skirt,,,41,,Juana tiene puesta la nagua
+197,jzd,ra+ r.awi* ni^sa,,,,,,42,ra+ r.awi* ni^sa,"donde sale el agua, como manantial"
+198,jzd,ma-rya! bi-gawi* +be* nisa lu fa!n,,,,,,42,,Mari*a le echo* agua a Juan
+199,jzd,ka! +di g.ax.u7 dyo!.wu7 +ni* naa,,,don't take it away from me,,,43,ka! +di g.ax.u' dyo!.wu' +ni* na^a,!no me lo quites!
+200,jzd,ka-ya*xa,,,he is pulling it out / he is pulling it up,,,43,ka-ya*xa,"esta* quitando, restando / esta* arrancando"
+201,jzd,ny.a*xa,,,he would have pulled it out,,,43,ny.a*xa,arrancara / arrancari*a / hubiera arrancado / arrebatara / arrebatari*a / hubiera arrebatado / restara / restari*a / hubiera restado
+202,jzd,r.axa +be* +ni*,,,he pulls it out / he pulls it up,,,43,r.axa +be* +ni*,lo arranca
+203,jzd,gu.xa mo*lde,,,he removed the mold off,,,43,gu.xa mo*lde,quito* el molde
+204,jzd,naa gu.xa!7 te*la,,,I pulled out her hymen,,,43,naa gu.xa!7 te*la,yo saque* la tela (yo le quite* la virginidad)
+205,jzd,r.axa +be* mo*lde,,,he removes out the mold,,,43,r.axa +be* mo*lde,saca el molde
+206,jzd,gu.xa +be*,,,,,,43,gu.xa +be*,gano*
+207,jzd,gu.xa!7 laa bi-dxichi x.ti*7,,,I took his money (ex. at a bingo game),,,43,gu.xa!7 laa bi-dxichi x.ti*7,le quite* su dinero (ej. en el juego de loteri*a)
+208,jzd,r.a7x+u7,,,you take it away,,,43,r.a7x.u7,quitas; algo que regalaste; le quitas
+209,jzd,gu.xa +ni*,,,pull it out / pull it up,,,43,gu.xa +ni*,arra*ncalo
+210,jzd,z.a7x+u7,,,you will pull (it) out / you will pull (it) up,,,43,z.a7x.u7,vas a quitar
+211,jzd,ka-y.a!xa belle ka* ba^-tee*,,,Sparks are flying over the fire,,,43,ka-y.a!xa belle ka* ba^-tee*,esta* sacando chispa la lumbre
+212,jzd,ka-y.a!xa fa!n ba-tee*,,,John is so angry he is fuming,,,43,ka-y.a!xa fa!n ba-tee*,esta* sacando chispas Juan (de enojo)
+213,jzd,de+ ba-tee* r.axa,,,sparks fly (over the bonfire),,,43,de+ ba-tee* r.a^xa,saca chispa (de coraje) / lumbre saca
+214,jzd,z.ax+a!7 nye+e!7,,,I'm leaving,,,43,z.ax.a!7 nye.e!7,voy a quitar el pie / me voy de aqui*
+215,jzd,z.a7x.u7 +ni* na*7 +ka7,,,you will take it from their hands,,,43,z.a7x.u7 +ni* na*' +ka7,se les vas a quitar de la mano
+216,jzd,r.y.aaxa* kla*bu,,,the nail is pulled out,,,43,,se arranca el clavo / quitaron el clavo
+217,jzd,r.axa fa!n de+ x.ku ka7+ bi-zaa +ke*,,,Juan pulls out the bean plants along with their roots,,,44,r.axa fa!n de+ x.ku ka'+ bi-zaa +ke*,quita Juan hasta la rai*z su frijol
+218,jzd,de+ x.ku ka7+ bi-zaa +ke* gu^.xa fa!n,,,Juan pulls out the bean plants along with their roots,,,44,de+ x.ku ka'+ bi-zaa +ke* gu^.xa fa!n,quita Juan hasta la rai*z su frijol
+219,jzd,gu.xa fa!n de+ x.ku ka'+ bi-zaa +ke*,,,Juan pulls out the bean plants along with their roots,,,44,gu.xa fa!n de+ x.ku ka'+ bi-zaa +ke*,arranco* Juan las plantitas de frijol de la rai*z
+220,jzd,r.aze!7,,,I bathe,,,45,r.aze!7,me ban*o
+221,jzd,r.a7z+u7 / r.aze +lu7,,,you bathe,,,45,r.a7z.u7 / r.aze +lu7,te ban*as
+222,jzd,ny.a!ze,,,he would have bathed,,,45,ny.a!ze,se ban*ara / se ban*ari*a / se hubiera ban*ado / se esparciera / se esparceri*a / se hubiera esparcido
+223,jzd,ma!' r.aze,,,he now bathes,,,45,ma!' r.aze,ya se ban*a 
+224,jzd,ki! r.aze,,,she doesn't bathe,,,45,ki! r.aze,no se ban*a
+225,jzd,g.a!7z+u7,,,bathe (IMP),,,45,g.a!7z.u7,te ban*as (IMP)
+226,jzd,zaa* g.a*ze,,,let her bathe,,,45,zaa* g.a*ze,que se ban*e
+227,jzd,zi! g.aze* ,,,he went to bath,,,45,zi! g.aze* ,fue a ban*arse
+228,jzd,g.a*ze +be* nisa ba-ndaga,,,let her/him take a bath prepared with medicinal plants,,,45,g.a*ze +be* ni^sa ba-ndaga,que tome un ban*o de hojas curativas
+229,jzd,bi-gaze ma-rya! zhiinyi,,,Mari*a bathed her child,,,45,,ban*o mari*a a su hijo
+230,jzd,ma!7 gu.ze,,,he bathed,,,45,,ya se ban*o
+231,jzd,r.aze fa*na bi-ga7,,,Juana is covered in jewelry,,,46,r.aze fa*na bi-ga7,se cuelga mucho collar Juana
+232,jzd,n.aze* bi^-ga7,,,,,,46,n.aze* bi^-ga7,trae collar de oro
+233,jzd,gu.ze +be* de^+ bi^-ga7,,,,,,46,gu.ze +be* de^+ bi^-ga7,trae collar de oro
+234,jzd,"(g)u-l.a7ki la de laa jeli!pe  (x, name, of, 3s, x)",,,,,,47,,le pusieron el nombre Felipe
+235,jzd,"gu-l.a7ki ri lu (+ni*)  (x, lip of a glass, x)",,,,,,47,,!embro*calo! / ponlo boca abajo
+236,jzd,ra ka* (g)u^-la7ki,,,,,,47,,lo puso (ahi!)
+237,jzd,pa* ga*lla k.w.aki!7 +lu7,,,,,,47,,?cua*nto va a apostar?
+238,jzd,<ka-ba7ki>,,,,,,47,ka-ba!7ki,esta* poniendo / esta* colocando
+239,jzd,<ka-ba7k +u7> / <ka-ba7ki +lu7>,,,,,,47,ka-ba!7k.u7 / ka-ba!7ki +lu7,te esta*s poniendo / te esta*s vistiendo / esta*s acostando / esta*s colocando / esta*s acomodando
+240,jzd,<Cibeles ri-b.a7ki paancha=yaa x.ti7 ndaani gixe>,,,,,,47,sibe*les ri-b.a7ki paa*ncha* ya^ga x.ti*' ndaani gixe,Cibeles acuesta a su mun*eca de madera en la hamaca
+241,jzd,<Ale ri-b.a7ki ti ga-mizha7 na-ki=chi-be>,,,,,,47,a*le ri-b.a7ki ti+ ga-mizha!7 na-kichi!7 be (GPB: [be:] intensifyies the modifier - ANALYZE),Ale se pone una camisa blanqui*sima
+242,jzd,<k.w.aki7>,,,,,,47,kwa.aki!7 +be* +ni*,que acomode / que acueste / que coloque / que ponga
+243,jzd,na-b.aki!' bi-zuudi,,,,,,47,na-b.aki!' bi-zuudi,trae nagua
+244,jzd,na-b.aki!7 yaga,,,,,,47,na-b.aki!7 yaga,palo (que) esta* puesto en la mesa/en el suelo
+245,jzd,ri-b.a7ki,,,,,,47,ri-b.a7ki,pone
+246,jzd,ri-b.a7ki +be* lari,,,,,,47,ri-b.a7ki +be* lari,se pone ropa
+247,jzd,ri-b.a7ki bere dxita,,,,,,47,ri-b.a7ki bere dxita,la gallina pone huevos
+248,jzd,ti+ yaga na-b.aki!7,,,,,,47,,un palo puesto en la mesa
+249,jzd,ka^-ban+a!7 PRG,,,,,,48,ka^-ban+a!7 PRG,estoy robando/hurtando
+250,jzd,gu-l.a7na be(*) la^a,,,,,,48,,"lo secuestro*, lo asalto*"
+251,jzd,gu-la7na,,,,,,48,gu-la7na,robo*
+252,jzd,gu-la7na,,,,,,48,gu-la7na,ro*balo
+253,jzd,ni gu-la7na (rel),,,,,,48,ni gu-la7na (rel),cosa robada
+254,jzd,<za-bana7>,,,,,,48,za-bana!7,robare* / secuestrare* / raptare*
+255,jzd,<pa ke gusi-genda +lu7 ne naa za-bana7 lii>,,,,,,48,pa* ke! gusi!7 genda +lu7 ne* na^a za-bana!7 lii,"si tu* no me aceptas, te raptare*"
+256,jzd,<za-ba7na>,,,,,,48,z.a-ba7na,robara* / secuestrara* / raptara*
+257,jzd,<ka-ba7na>,,,,,,48,ka-ba!7na,"esta* robando, hurtando"
+258,jzd,<ka-ba7na +lu7>,,,,,,48,ka-ba!7na +lu7,"esta*s robando, hurtando"
+259,jzd,<k.w.ana7>,,,,,,48,zaa* kw.ana!7,que robe / que hurte
+260,jzd,gu-la7na fa!n bwe*ltu,,,,,,48,gu-la7na fa!n bwe*ltu,Juan se robo* el dinero
+261,jzd,gu-la7na +ka7 +be* bwe*ltu,,,,,,48,gu-la7na +ka7 +be* bwe*ltu,se robaron el dinero
+262,jzd,gu-la7na fa!n ma-rya!,,,,,,48,gu-la7na fa!n ma-rya!,Juan secuestro* a Mari*a
+263,jzd,"ra kulo*nya la!, pu*ru ko*chi ni (g)u.la!7na ka+ +be*",,,,,,48,"ra kulo*nya la!, pu*ru ko*chi ni (g)u.la!7na ka+ +be*",en esa colonia los coches son robados
+264,jzd,ni (g)u.la!7na,,,,,,48,ni (g)u.la!7na,el que robo*
+265,jzd,yuze (g)u-ba7na,,,,,,48,,reses robadas
+266,jzd,ri-bagu rro*sa ra nyaa x.ti*' bi-xoze,,,,,,49,ri-bagu rro*sa ra nyaa x.ti*' bi-xoze,va Rosa a pepenar a la milpa de su papa*
+267,jzd,ri-bagu rro*sa niza,,,,,,49,ri-bagu rro*sa niza,pepena Rosa mazorca
+268,jzd,u-l.agu rro*sa ra nyaa x.ti*' bi-xoze,,,,,,49,u-l.agu rro*sa ra nyaa x.ti*' bi-xoze,va Rosa a pepenar a la milpa de su papa*
+269,jzd,zaa* kwa*.gu rro*sa ra nyaa x.ti*' bi-xoze,,,,,,49,zaa* kwa*.gu rro*sa ra nyaa x.ti*' bi-xoze,va Rosa a pepenar a la milpa de su papa*
+270,jzd,kwa*gu nu* (HORT),,,,,,49,kwa*gu nu* (HORT),
+271,jzd,ri-bee* fa!n biidxi gitu,,,,,,50,ri-bee* fa!n biidxi gitu,le saca la semilla a la calabaza
+272,jzd,gu-l.ee* fa!n gela,,,,,,51,gu-l.ee* fa!n gela,levanto* Juan buena cosecha
+273,jzd,ke! ni-b.ee* +di!7 +be* gela,,,,,,,ke! ni-b.ee* +di!7 +be* ge^la,no enderezo* las milpas que tiro el arado
+274,jzd,ri-bee*=bii^tu* gye^7,,,,,,54,ri-bee*=bii^tu* gye^7,saco* hojita la flor
+275,jzd,ma! (g)u-lee*=ya^ fa!n kwaana=naxi / RLC07: fixed word order,,,,,,55,ma! (g)u-lee*=ya^ fa!n kwaana=naxi / RLC07: fixed word order,ya saco* su fruta que metio* a madurar
+276,jzd,ka-b.e!za!' lii ra+ yoo,,,,,,56,,te invito a mi casa / te estoy esperando en mi casa
+277,jzd,ka b.e*za* ka+ +be* na^a pa-ra gi-zhi*7,,,,,,56,,me invitan para man*ana
+278,jzd,ka-b.e*za* tu* k.w.e*za* ne* la^a,,,,,,56,,esta* esperando quien viva con el
+279,jzd,na chi! ti* chi! ndeza* bi^-dxinya* ,,,,,,56,na chi! ti* chi! ndeza* bi^-dxinya* ,dice que se va a sentar para esperar venado
+280,jzd,ti+ kwa*rtu na-b.eza*,,,,,,56,ti+ kwa*rtu na-b.eza*,un cuarto alquilado
+281,jzd,kw.e*za* +be* dxi^ ne* ge^ela,,,,,,56,kw.e*za* +be* dxi^ ne* ge^ela,que espere di*a y noche
+282,jzd,na-b.eza* sika7,,,,,,56,,viven sin compromiso en unio*n libre / noma*s viven juntos sin estar casados
+283,jzd,ri-baa*,,,,,,57,ri-baa*,se orea (la tierra)
+284,jzd,gu-leza gi-baa* +si* +ni*,,,,,,57,gu-leza gi-baa* +si* +ni*,"esperate a que se oree (ej. un piso recie*n hecho, camaro*n que no se ha secado)"
+285,jzd,<ka-baba>,,,,,,58,ka-ba!ba,esta* dando (causando) comezo*n
+286,jzd,bi-baba nyee +be*,,,,,,58,bi-baba nyee +be*,le dio comezo*n su pie
+287,jzd,zaa* i-ba!ba,,,,,,58,zaa* i-ba!ba,que le de comezo*n
+288,jzd,k.u-su-baba nisa luna lade!7,,,,,,58,,me da comezo*n el sudor en el cuerpo
+289,jzd,na-bana!7 ka y-uuna,,,,,,59,,tristemente esta* llorando
+290,jzd,<ri-bana7 To-mas xeela>,,,,,,59,ri-bana!7 to-ma!s x.xeela,Toma*s extran*a a su esposa
+291,jzd,<ri-bana7>,,,,,,59,ri-bana!7,yo extran*o / el extran*a
+292,jzd,<ri-bana7 ka dxi bi-laaya=+lu7 naa>,,,,,,59,ri-bana!7 ka dxi bi-labi +lu7 naa,extran*o los di*as cuando me acariciaste
+293,jzd,<za-bana7>,,,,,,59,za-bana!7,extran*ara* / an*orara* / extran*are* / an*orare*
+294,jzd,<za-bana7 jwan gu-naa x.ti7>,,,,,,59,za-bana!7 jwa!n gu-naa x.ti*7,Juan extran*ara* a su mujer
+295,jzd,<za-bana7 gu-naa x.tinne7 pa chaa x.ti gidxi>,,,,,,59,za-bana!7 gu-naa x.tinne!7 pa* cha*7 x.ti*' gi^dxi,extran*are* a mi mujer si voy a otro pueblo
+296,jzd,<ka-bana7>,,,,,,59,ka-bana!7,"esta* extran*ando, an*orando / estoy extran*ando (an*orando)"
+297,jzd,<Tinu ka-bana7 jn*aa>,,,,,,59,Ti*nu ka-bana!7 j.nyaa,Tino esta* extran*ando (an*orando) a su madre
+298,jzd,a*rrno ka-bana!7 j.nyaa,,,,,,59,a*rrno ka-bana!7 j.nyaa,Arno esta* extran*ando (an*orando) a su madre
+299,jzd,ka-bana!7 a*rrno j.nyaa,,,,,,59,ka-bana!7 a*rrno j.nyaa,Arno esta* extran*ando (an*orando) a su madre
+300,jzd,<naa ka-bana7 jn*aa>,,,,,,59,naa ka-bana!7 j.nya*7,yo estoy extran*ando a mi madre
+301,jzd,<ka-bana +lu7>,,,,,,59,ka-banu!7; ka-bana!7 lu7,esta*s extran*ando
+302,jzd,ka-bana!7 ja-bye!r rro*sa,,,,,,59,ka-bana!7 ja-bye!r rro*sa,esta*s extran*ando Javier a Rosa
+303,jzd,bi-bana!7 ja-bye!r rro*sa,,,,,,59,bi-bana!7 ja-bye!r rro*sa,extran*o* Javier a Rosa
+304,jzd,na-bana!7 r.uunda fa*na,,,,,,59,,Juana canta de la forma de un canto
+305,jzd,<ta Chiku ri-bani tela-yu>,,,,,,60,ta* chi*ku ri-bani te*lla=yu,el sen*or Chico despierta en la madrugada
+306,jzd,<ri-bane7>,,,,,,60,ri-bane!7,me despierto
+307,jzd,"<ka-bane7> [ND, DEN RLC07]",,,,,,60,u-kwaa*ne!7,despierto / estoy despertando / vivo / estoy viviendo
+308,jzd,<ka-bane7> [DEN RLC07],,,,,,60,ka-bane!7,esta* despertando
+309,jzd,<ka dxi di7 ka-bane7 syado7 gye7 ru7>,,,,,,60,ka+ dxi di!7 ka-bane!7 sya-do7-gye7 ru7,en estos di*as estoy despertando muy temprano
+310,jzd,<ka-bani>,,,,,,60,ka-ba!ni,esta* despertando / esta* viviendo
+311,jzd,ma! bi-bani,,,,,,60,ma! bi-bani,se desperto*
+312,jzd,zaa* i-ba!ni,,,,,,60,zaa* i-ba!ni,que se despierte
+313,jzd,bi-bani bi-gwaa* +ni*,,,,,,60,bi-bani bi-gwaa* +ni*,despier*rtate que ya te lo meti*
+314,jzd,bi-kw.aani +ka7 +be* naa,,,they woke me up,,,60,,me despertaron
+315,jzd,ri-bani* se^-nyo!r,,,,,,61,ri-bani* se^-nyo!r,resucita el Sen*or
+316,jzd,bi-bani* se^-nyo!r,,,,,,61,bi-bani* se^-nyo!r,resucita el Sen*or
+317,jzd,<ra-ri7 ka-bane7 xkaadxi na-zaaka>,,,,,,61,ra ri*7 ka^-bane!7 x.kaa*dxi* na^-zaaka,aqui* estoy viviendo con mejor salud
+318,jzd,ka-ban.e!7 ,,,,,,61,ka-ban.e!7 ,estoy viviendo
+319,jzd,ri-bane!7,,,,,,61,ri-bane!7,vivo [yo]
+320,jzd,na-bani* pe*dru,,,,,,61,,Pedro esta* vivo
+321,jzd,bi-bi7xu kwaana=naxi,,,,,,62,,fruta que no se maduro* bien
+322,jzd,ri-cheza fa!n la=yu,,,,,,63,ri-cheza fa!n la=yu,barbecha Juan el surco
+323,jzd,ki! ka-che!za +di!7 la=yu,,,,,,63,ki! ka-che!za +di!7 la=yu,no esta* barbechando el surco
+324,jzd,ri-di7di ya kwaana=naxi,,,,,,64,ri-di7di ya kwaana=naxi,pasa la cosecha de las frutas
+325,jzd,ke! ni-dxaa*ga* +di!7 niza,,,,,,65,,no se compro* mazorca por cooperacio*n
+326,jzd,ka-dxaa*ga* niza,,,,,,65,ka-dxaa*ga* niza,cooperacio*n de varias personas para comprar una carga de mai*z
+327,jzd,ri-g.i7ba biidxi ma*ngu,,,mango pits can be sown,,,66,,se siembra la semilla de mango / se puede sembrar la semilla de mango
+328,jzd,ri-g.iche=xki7 fa!n bi-chooxe*,,,,,,67,ri-g.iche=xki7 fa!n bi-chooxe*,
+329,jzd,gu-d.iche=x.ki7 fa!n bi-chooxe*,,,John smashed the tomato,,,67,gu-d.iche=x.ki7 fa!n bi-chooxe*,Juan destripo* el tomate
+330,jzd,gu.che=x.ki7 bi-chooxe*,,,the tomatoes got squashed,,,67,,se destripo* el tomate / se aplasto* el tomate
+331,jzd,ma! u-diibi zhuba!7,,,,,,68,ma! u-diibi zhuba!7,ya lavo* el mai*z
+332,jzd,ma! (g)u-diibi ma-rya! zhuba!7,,,,,,68,ma! (g)u-diibi ma-rya! zhuba!7,ya lavo* Mari*a el mai*z
+333,jzd,gu-luu fa!n zhuba!' bi-ni,,,,,,69,gu-luu fa!n zhuba!' bi-ni,sembro* mai*z Juan
+334,jzd,ka-gu!u fa!n bi-ni,,,,,,69,ka-gu!u fa!n bi-ni,esta* sembrando mai*z Juan
+335,jzd,zaa* ku!7 bi-ni,,,,,,69,zaa* ku!7 bi-ni,que siembre
+336,jzd,ma! gu-luu lu bi-ni la!,,,,,,69,ma! gu-luu lu bi-ni la!,ya sembro*?
+337,jzd,ri-ga7 yaga,,,,,,70,,se pone verde el a*rbol
+338,jzd,bi-guundu gye7,,,,,,71,bi-guundu gye7,se marchito* la flor
+339,jzd,<na-be na-guundu ka-yuuya lii>,,,,,,71,<na-be na-guundu ka-yuuya lii>,te estoy viendo muy desganado
+340,jzd,ti+ yaga (na-)guundu,,,a withered tree,,,71,ti+ yaga (na-)guundu,un a*rbol marchito
+341,jzd,<ma7 na-guundu nuu ka gye7 bi-ruugu nu-mba7 sya-do7>,,,,,,71,,ya esta*n marchitas las flores que fueron cortadas hoy en la man*ana
+342,jzd,u-kwa bi7xu zha-ndye! / u-kwa zha-ndye! ka* bi*7xu ,,,,,,72,u-kwa bi7xu zha-ndye! / u-kwa zha-ndye! ka* bi*7xu ,se le hicieron granos a la sandi*a / se le hicieron granos a esa sandi*a
+343,jzd,ka-ka! te / ka-ka! ba-ndwi*7,,,,,,73,,ya tiene moho
+344,jzd,ke! ni-ka!=be +di!7 lu +be*,,,,,,73,,no se le hicieron cataratas
+345,jzd,u-kwa be xaba fa!n na-dxe7 nuu* / u-kwa xaba +be* be^,,,,,,73,u-kwa be xaba fa!n na-dxe7 nuu* / u-kwa xaba +be* be^,se enmohecio* la ropa de Juan por estar mojada / se enmohecio* la ropa de Juan
+346,jzd,ri-ka gye7 tiiki*,,,,,,74,ri-ka gye7 tiiki*,florece el gye7 tiiki*
+347,jzd,ka* gye^7 lu yaga,,,,,,74,ka* gye^7 lu yaga,florecio* el a*rbol
+348,jzd,naze* gye^7 lu yaga,,,,,,74,naze* gye^7 lu yaga,se lleno* de flores el a*rbol
+349,jzd,ira*' ize ri-ka gye7 lu yaga,,,,,,74,ira*' ize ri-ka gye7 lu yaga,cada an*o florea el a*rbol
+350,jzd,ri-ka yu +ni*,,,,,,75,ri-ka yu +ni*,que le echan tierra a la milpa para que este* bien derecha
+351,jzd,ri-ka yu nyee gela ka*,,,,,,75,ri-ka yu nyee gela ka*,que le echan tierra a la milpa para que este* bien derecha
+352,jzd,gu-luu +be* ma*kina lu la=yu x.ti* +be* pa-ra i-ndaa* ti^+ u-kaa +be* bi^-ni,,,,,,76,gu-luu +be* ma*kina lu la=yu x.ti* +be* pa-ra i-ndaa* ti^+ u-kaa +be* bi^-ni,metio* maquina en su terreno para poder sembrar
+353,jzd,ri-ndadi! fa!n niza,,,,,,77,,va a pizcar
+354,jzd,ze za!ndani (vt),,,,,,78,,"brotar - mai*z, frijol, etc. / viene brotando"
+355,jzd,za-ndani,,,,,,78,,va a brotar
+356,jzd,ri-ndani gi7xi,,,,,,78,,le crece monte - tierra en descanso
+357,jzd,bi-reeche* kwaana=naxi,,,,,,79,bi-reeche* kwa^ana=naxi,regaron la fruta
+358,jzd,ki! ni-ree*che* +di!7 kwaana=naxi,,,,,,79,,no regaron la fruta
+359,jzd,bi-chuxi* ni^za,,,,,,80,bi-chuxi* ni^za,deshoja el mai*z (imperative)
+360,jzd,ki! n.u-chu*xi* +di!7 +be* niza,,,,,,80,,no deshojo* el mai*z
+361,jzd,i-ra*' dxi ru-chuxi* rro*sa ni^za,,,,,,80,i-ra*' dxi ru-chuxi* rro*sa ni^za,todos los di*as Rosa deshoja el mai*z
+362,jzd,u-chu*xi* rro*sa niza ,,,,,,80,u-chu*xi* rro*sa niza ,que deshoje el mai*z Rosa
+363,jzd,r.u-dxiiba bi-ni,,,,,,81,r.u-dxiiba bi-ni,hace siembra
+364,jzd,ki! n.u-dxi!iba +di!7 +be* bi-ni,,,,,,81,ki! n.u-dxi!iba +di!7 +be* bi-ni,hace siembra
+365,jzd,r.u-dxiiba fa!n bi-ni,,,,,,81,r.u-dxiiba fa!n bi-ni,hace siembra Juan
+366,jzd,r.u-kaa fa!n bi-ni / RECLASS,,,,,,81,r.u-kaa fa!n bi-ni / RECLASS,siembra Juan
+367,jzd,r.u-g.u7ba fa!n geza,,,,,,82,r.u-g.u7ba fa!n geza,fuma Juan
+368,jzd,i-zhi* ma*rte la! zu-gwaa!7 gu7xu ndaani yoo,,,,,,83,i-zhi* ma*rte la! zu-gwaa!7 gu7xu ndaani yoo,man*ana es martes voy a echar humo en la casa
+369,jzd,r.u-guu fa!n gu7xu ra lidxi ,,,,,,83,r.u-guu fa!n gu7xu ra lidxi ,echa humo Juan en la casa
+370,jzd,neege bi7ni ka+ +be* gu^xu giinya ne* guxu bi-do7 pa-ra kwee* ka+ +be* ma!l ni nuu* nda^ani yoo,,,,,,83,neege bi7ni ka+ +be* gu^xu giinya ne* guxu bi-do7 pa-ra kwee* ka+ +be* ma!l ni nuu* nda^ani yoo,ayer vinieron a quemar chile y sahumerio para sacar el mal que esta* adentro de la casa
+371,jzd,r.u-g.uu=ya fa!n ma*ngu,,,,,,84,r.u-g.uu=ya fa!n ma*ngu,pone a madurar Juan el mango
+372,jzd,r.u-k.iiba,,,,,,85,r.u-k.iiba,siembra e*l
+373,jzd,zaa* (g).u-k.i!iba,,,,,,85,zaa* (g).u-k.i!iba,que siembre
+374,jzd,bi-k.iiba fa!n lu bi-zaa,,,,,,85,bi-k.iiba fa!n lu bi-zaa,le subio* Juan al precio del frijol
+375,jzd,bi-kaa to*ba gizhi,,,,,,86,bi-kaa to*ba gizhi,fumo* Toba marihuana
+376,jzd,r.u-kwi fa!n gizhi,,,,,,87,r.u-kwi fa!n gizhi,fuma Juan marihuana
+377,jzd,ra-ka* bi-s.yu7dxu be ni* ~ ra-ka* bi!-ni-u7dxu be ni*,,,,,,88,,ahi* lo dejo* jodido
+378,jzd,bi-s.y.u7dxu nisa gye zhuba!7,,,,,,88,,el agua pudrio* el mai*z
+379,jzd,r.u-si-ga!7 +be* ya^ga wiini / CV7# remains,,,,,,89,r.u-si-ga!7 +be* ya^ga wiini / CV7# remains,revive a la plantita
+380,jzd,r.u-su-guundu (g)u-bidxa yaga wiini,,,,,,90,r.u-su-guundu (g)u-bidxa yaga wiini,la sequi*a marchita las plantitas
+381,jzd,bi-su-teede* fa!n kwana=naxi,,,,,,91,bi-su-teede* fa!n kwana=naxi,magullo* Juan la fruta (por apretarla cuando esta* sazo*n)
+382,jzd,r.u-topa* fa!n yaga sya=do7,,,,,,92,r.u-topa* fa!n yaga sya=do7,Juan recoge len*a en la man*ana
+383,jzd,r.u-zaande fa*na zhuba!' ni-yaa*,,,,,,93,r.u-zaande fa*na zhuba! ni-yaa*,cuece Juana mai*z para nixtamal
+384,jzd,r.u-zaande =ka' +be* zhu^ba!' ni-yaa*,,,,,,93,r.u-zaande =ka' +be* zhu^ba!' ni-yaa*,cuencen mai*z para hacer nixtamal
+385,jzd,ma! bi-zaande nye* ya^a para nis=yaaba,,,,,,94,ma! bi-zaande nye* ya^a para nis=yaaba,ya cocio* el mai*z para el atol
+386,jzd,k.u-za!ande rro*sa  zhuba!' zhu-ba!ande,,,,,,95,k.u-za!ande rro*sa  zhuba!' zhu-ba!ande,cuece Rosa el mai*z para pozol
+387,jzd,ka-yu!ni fa!n zhuba!7 pa-ra u-too +ka' +be*,,,,,,96,desgrana maiz Juan para vender,
+388,jzd,r.uutu +ne* li^kwado*ra,,,,,,97,r.uutu +ne* li^kwado*ra,mezcla hecha en licuadora para comida horneada / muele en la licuadora
+389,jzd,r.uutu +be* +ni* nda^ani likwado*ra,,,,,,97,r.uutu +be* +ni* nda^ani likwado*ra,lo muele en la licuadora
+390,jzd,ka-yu!utu nite,,,,,,97,ka-yu!utu nite,esta* moliendo can*a
+391,jzd,bi.itu na*7,,,,,,97,bi.itu na*7,lo apachurro* con la mano
+392,jzd,giinya byuutu,,,,,,97,ginya biu!utu,salsa de chile / chile molido
+393,jzd,byuutu giinya,,,,,,97,biuutu giinya,salsa de chile / se molio* el chile
+394,jzd,bi.itu kaadxi* zhu^-baande ti*gee!7 kuba,,,,,,97,,muele un poco de mai*z cocido para que yo tome pozol
+395,jzd,ne*la bi.itu kaadxi* zhuba!'=nyaa ne* bi7.ni geta,,,,,,97,,Nela molio* un poco de nixtamal e hizo tortillas
+396,jzd,z.uutu,,,,,,97,,molera* / licuara*
+397,jzd,ni r.uutu,,,,,,97,ni r.uutu,el que muele
+398,jzd,k.itu!7 / CK root,,,,,,97,k.itu!7 / CK root,me engan*aste
+399,jzd,<bi-xii la-yu xti7 Mente>,,,,,,98,bi-xii la-yu xti*7 me*nte,se enmonto* el terreno de Mente
+400,jzd,<ka-xii>,,,,,,98,ka-xi!i,esta* cubrie*ndose de monte
+401,jzd,<za-xii>,,,,,,98,sa-xii,se cubrira* de maleza
+402,jzd,bi.y.a7xa ni yanni,,,,,,99,b.yaaxa* +ni* ya^nni,"""salio* lo que habi*a tomado"" / vomito*"
+403,jzd,b.y.aaxa* ni^sa yanni fa!n,,,,,,99,b.y.aaxa* ni^sa yanni fa!n,vomito* el agua Juan
+404,jzd,b.y.aaxa* +ni* yanni fa!n,,,,,,99,b.y.aaxa* +ni* yanni fa!n,vomito* Juan
+405,jzd,r.y.aaxa* ni^sa yanni fa!n,,,,,,99,r.y.aaxa* ni^sa yanni fa!n,vomita agua Juan
+406,jzd,ki! n.y.a*axa* +di!7 nisa yanni fa!n,,,,,,99,ki! n.y.a*axa* +di!7 nisa yanni fa!n,no vomita agua Juan
+407,jzd,b.y.aaxa* bupu yanni a*rrno,,,,,,99,b.y.aaxa* bu^pu yanni a*rrno,le salio* la espuma por la boca a Arno
+408,jzd,b.y.aaxa*=ya^nni fa!n,,,,,,,b.y.aaxa*=ya^nni fa!n,se desnuco* Juan
+409,jzd,ki! n.y.aa*xa* +di!7 yanni fa!n,,,,,,,,no se desnuco* Juan
+410,jzd,b.y.aaxa*=ya^nni bere,,,,,,,b.y.aaxa*=ya^nni bere,le arrancaron el pexcuezo
+411,jzd,b.y.aba=beenda lu+ gela,,,,,,101,b.y.aba=beenda lu+ gela,cayo* la plaga en la milpa
+412,jzd,b.y.aba bi7xu lu bi-chooxe*,,,,,,102,b.y.aba bi7xu lu bi-chooxe*,le cayo* una plaga al tomate
+413,jzd,ma! b.yacha zhuba!7,,,,,,103,ma! b.yacha zhuba!7,ya se cocio* el maiz
