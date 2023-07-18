@@ -98,6 +98,34 @@ class EntryIDMaker:
         return new_id
 
 
+def make_example(example_id, textvalues, senses):
+    # XXX: multiple values for the same language might mean different things...
+    #  * example_id 3 has two alternative phrasings for the same Spanish
+    #    translation.
+    #  * example_id 75 has a Q–A dialogue, where the dialogue bits are split
+    #    across different text values.
+    pdlma = ' / '.join(textvalues.get('jz_pdlma', ()))
+    surface_form = ' / '.join(textvalues.get('jz_pdlma_sur', ()))
+    primary = pdlma or surface_form
+    translation = ' / '.join(textvalues.get('en', ()))
+    spanish = ' / '.join(textvalues.get('sp', ()))
+    alfabeto_popular = ' / '.join(textvalues.get('jz_ap', ()))
+
+    example = [
+        ('ID', example_id),
+        ('Language_ID', 'jzd'),
+        ('Primary_Text', primary),
+        ('Surface_Form_PDLMA', surface_form),
+        ('Translated_Text', translation),
+        ('alt_translation1', spanish),
+        ('Sense_IDs', sorted(senses)),
+        # XXX: At the time of writing there aren't any alfabeto popular
+        # transcriptions yet.
+        ('Alfabeto_Popular', alfabeto_popular),
+    ]
+    return {k: v for k, v in example if v}
+
+
 class Dataset(BaseDataset):
     dir = pathlib.Path(__file__).parent
     id = "juchitanzapotec"
@@ -249,7 +277,26 @@ class Dataset(BaseDataset):
                 sense_fields.get(sense_id) or {})
             for sense_id, entry_id in self.query(sql)]
 
-        examples = []
+        example_senses = {}
+        sql = 'SELECT sense_id, example_id FROM sense_example'
+        for sense_id, example_id in self.query(sql):
+            if example_id not in example_senses:
+                example_senses[example_id] = set()
+            example_senses[example_id].add(sense_id)
+        # XXX: This table lets you tie the examples directly to sense fields.
+        # This is more granular than what we support, so I'm just attaching
+        # these directly to the sense itself.
+        sql = 'SELECT sense_id, example_id FROM sense_field_example'
+        for sense_id, example_id in self.query(sql):
+            if example_id not in example_senses:
+                example_senses[example_id] = set()
+            example_senses[example_id].add(sense_id)
+
+        sql = 'SELECT example_id, text_id FROM example'
+        examples = [
+            make_example(example_id, text[text_id], example_senses[example_id])
+            for example_id, text_id in self.query(sql)]
+
         media = []
 
         # cldf schema
@@ -271,6 +318,12 @@ class Dataset(BaseDataset):
 
         entries = sfm2cldf.remove_senseless_entries(
             senses, entries, args.log)
+
+        # Drop references to senses that have been tossed out.
+        sense_ids = {s['ID'] for s in senses}
+        for example in examples:
+            example['Sense_IDs'] = [
+                sid for sid in example['Sense_IDs'] if sid in sense_ids]
 
         # output
 
