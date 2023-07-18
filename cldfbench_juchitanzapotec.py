@@ -1,5 +1,6 @@
 from collections import ChainMap
 from functools import partial
+from itertools import groupby
 import pathlib
 import sqlite3
 
@@ -277,20 +278,16 @@ class Dataset(BaseDataset):
                 sense_fields.get(sense_id) or {})
             for sense_id, entry_id in self.query(sql)]
 
-        example_senses = {}
-        sql = 'SELECT sense_id, example_id FROM sense_example'
-        for sense_id, example_id in self.query(sql):
-            if example_id not in example_senses:
-                example_senses[example_id] = set()
-            example_senses[example_id].add(sense_id)
-        # XXX: This table lets you tie the examples directly to sense fields.
-        # This is more granular than what we support, so I'm just attaching
-        # these directly to the sense itself.
-        sql = 'SELECT sense_id, example_id FROM sense_field_example'
-        for sense_id, example_id in self.query(sql):
-            if example_id not in example_senses:
-                example_senses[example_id] = set()
-            example_senses[example_id].add(sense_id)
+        # XXX: The `sense_field_example` table lets you tie the examples
+        # directly to sense fields.  This is more granular than what we
+        # support, so I'm just attaching these directly to the sense itself.
+        sql = (
+            'SELECT example_id, sense_id FROM sense_example'
+            ' UNION SELECT example_id, sense_id FROM sense_field_example'
+            ' ORDER BY example_id')
+        example_senses = {
+            example_id: {sid for _, sid in rows}
+            for example_id, rows in groupby(self.query(sql), lambda r: r[0])}
 
         sql = 'SELECT example_id, text_id FROM example'
         examples = [
