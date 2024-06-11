@@ -1,4 +1,4 @@
-from collections import ChainMap
+from collections import ChainMap, defaultdict
 from functools import partial
 from itertools import groupby
 import pathlib
@@ -39,7 +39,7 @@ def etymology(log, text, text_id):
                 text[text_id]['sp']))
     else:
         val = '; '.join(
-            '{} ‘{}’'.format(old_form, description)
+            f'{old_form} ‘{description}’'
             for old_form, description in zip(
                 text[text_id]['jz_pdlma'],
                 text[text_id]['sp']))
@@ -56,9 +56,9 @@ def translated_field(column_name, text, text_id):
     en = '; '.join(text[text_id].get('en', ()))
     sp = '; '.join(text[text_id].get('sp', ()))
     if en and sp:
-        val = '{} ‘{}’ / ‘{}’'.format(jz_pdlma, en, sp)
+        val = f'{jz_pdlma} ‘{en}’ / ‘{sp}’'
     elif en or sp:
-        val = '{} ‘{}’'.format(jz_pdlma, en or sp)
+        val = f'{jz_pdlma} ‘{en or sp}’'
     else:
         val = jz_pdlma
     yield column_name, val
@@ -94,7 +94,7 @@ class EntryIDMaker:
         no = 1
         while new_id in self._previous:
             no += 1
-            new_id = '{}-{}'.format(normalised, no)
+            new_id = f'{normalised}-{no}'
         self._previous.add(new_id)
         return new_id
 
@@ -149,8 +149,7 @@ class Dataset(BaseDataset):
         db = sqlite3.connect(self.raw_dir / 'jzd.dictionaria.20240608.sqlite')
         try:
             cu = db.cursor()
-            for record in cu.execute(sql):
-                yield record
+            yield from cu.execute(sql)
         finally:
             db.close()
 
@@ -180,13 +179,9 @@ class Dataset(BaseDataset):
         else:
             media_catalog = {}
 
-        text = {}
+        text = defaultdict(lambda: defaultdict(list))
         sql = 'SELECT text_id, language_id, content FROM textvalue'
         for text_id, language_id, content in self.query(sql):
-            if text_id not in text:
-                text[text_id] = {}
-            if language_id not in text[text_id]:
-                text[text_id][language_id] = []
             text[text_id][language_id].append(content)
 
         def _get_pos_text(pos_id, text_id):
@@ -195,8 +190,7 @@ class Dataset(BaseDataset):
                 assert len(pos) == 1
                 return pos[0]
             else:
-                args.log.warn(
-                    'pos_id {}: no English PoS tag found'.format(pos_id))
+                args.log.warn(f'pos_id {pos_id}: no English PoS tag found')
                 return pos_id
 
         sql = 'SELECT pos_id, pos_text_id FROM pos'
@@ -257,17 +251,13 @@ class Dataset(BaseDataset):
             'SBDXX': subordinator,
         }
 
-        sense_fields = {}
+        sense_fields = defaultdict(dict)
         sql = 'SELECT sense_id, field_id, text_id FROM sense_field'
         for sense_id, field_id, text_id in self.query(sql):
             converter = field_converters.get(field_id, field_noop)
             for column, value in converter(text, text_id):
-                if sense_id not in sense_fields:
-                    sense_fields[sense_id] = {}
                 if column in sense_fields[sense_id]:
-                    args.log.warn(
-                        'sense_id {}: {}: duplicate sense field'.format(
-                            sense_id, field_id))
+                    args.log.warn(f'sense_id {sense_id}: {field_id}: duplicate sense field')
                 else:
                     sense_fields[sense_id][column] = value
 
