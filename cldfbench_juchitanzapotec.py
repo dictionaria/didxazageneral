@@ -207,17 +207,16 @@ class Dataset(BaseDataset):
         for entry_id, headword_text_id, pos_id, uuid_toolbox in self.query(sql):
             new_id = id_maker.make_id(entry_id)
             entry_id_map[entry_id] = new_id
-            headwords = text[headword_text_id]['jz_pdlma']
-            assert len(headwords) == 1
+            pdlmas = text[headword_text_id]['jz_pdlma']
+            assert len(pdlmas) == 1
             alfabetos_populares = text[headword_text_id]['jz_ap']
             assert len(alfabetos_populares) == 1
             entries.append({
                 'ID': new_id,
                 'Language_ID': juchitan_zapotec_id,
-                'Headword': headwords[0],
+                'Headword': alfabetos_populares[0],
                 'Part_Of_Speech': pos_tags[pos_id],
-                'Alfabeto_Popular': alfabetos_populares[0],
-                'Toolbox_UUID': uuid_toolbox,
+                'PDLMA': pdlmas[0],
             })
 
         # no values in current sample:
