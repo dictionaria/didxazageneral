@@ -15,20 +15,20 @@
         {
             "rdf:about": "https://github.com/dictionaria/juchitanzapotec",
             "rdf:type": "prov:Entity",
-            "dc:created": "8434aa6",
+            "dc:created": "696ca97",
             "dc:title": "Repository"
         },
         {
             "rdf:about": "https://github.com/glottolog/glottolog",
             "rdf:type": "prov:Entity",
-            "dc:created": "v4.8",
+            "dc:created": "v5.0",
             "dc:title": "Glottolog"
         }
     ],
     "prov:wasGeneratedBy": [
         {
             "dc:title": "python",
-            "dc:description": "3.8.10"
+            "dc:description": "3.8.19"
         },
         {
             "dc:title": "python-packages",
@@ -74,11 +74,7 @@
                     },
                     {
                         "datatype": "string",
-                        "name": "Alfabeto_Popular"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Toolbox_UUID"
+                        "name": "PDLMA"
                     }
                 ],
                 "foreignKeys": [
@@ -280,6 +276,17 @@
                         "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#metaLanguageReference",
                         "required": false,
                         "name": "Meta_Language_ID"
+                    },
+                    {
+                        "dc:description": "The level of conformance of the example with the Leipzig Glossing Rules",
+                        "dc:extent": "singlevalued",
+                        "datatype": {
+                            "base": "string",
+                            "format": "WORD_ALIGNED|MORPHEME_ALIGNED"
+                        },
+                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#lgrConformance",
+                        "required": false,
+                        "name": "LGR_Conformance"
                     },
                     {
                         "datatype": "string",
