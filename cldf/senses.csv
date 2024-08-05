@@ -1,105 +1,1111 @@
-ID,Description,Entry_ID,Andative,Completive,Counterfactual,Etymology,Future,Habitual,Less_Active,More_Active,Phonetic,Potential,Progressive,Pseudo_Participle,SPR,Semantic_Domain,Similative,Subordinator,Variant,alt_translation1
-1,for fruit to ripen,a,,bi.ya,,,z.a,r.a,"-y.a ‘to fall apart, to break apart, to crumble; to shrivel; to melt, to disolve, to dilute’ / ‘deshacerse’",,,g.a*,ka-y.a,,,PLSTA,,,,madurarse un fruta
-2,To get stuck.,a7ga,,gu.7ga,ny.a!7ga,,,r.a7ga,,,,g.aga!7 (I),ka-y.a!7ga,gu.7ga (pcp: deriv) ‘stuck’ / ‘atorado; ’,,,na-,-a7ga yanni,,"Atorarse, atascarse."
-3,"To chew.; To be stuck, to be jammed, to be wedged in.",a7sa,,gu.7sa,ny.a!7sa,,,r.a7sa,,,,g.asa!7,,gu.7sa ‘chewed’ / ‘masticado’,,,na-,-y.a7sa,,"Mascar, masticar.; Atorarse, encajarse."
-5,To lie down in order to fall asleep.,a7ta,ri! g.ata!7 ~ re! g.ata!7,gu.7ta,ny.a!7ta,,z.a7ta,r.a7ta,,,,g.ata!7,ka-y.a!7ta,,,,,-a7ta=gu-daa*,,Acostarse para dormir.
-6,"to plow; to clear a plot of land of wild vegetation, especially prior to plowing",aana,,gu.una,,,z.aana,r.aana,-y.aana,,,g.a!7na (I),ka-y.a!ana,,,,na-,,,"barbechar, limpiar un terreno de siembra"
-7,"Nixtamalization, the process through which corn kernels are cooked in water and lime prior to grinding into dough for tortilla baking.",aande,,,,,,r.aande,,,,gya!ande,,,,,,,,Cocerse el mai*z para nixtamal.
-8,"to burst, to burst open, to explode; to hatch, to exude, to fester, to ejaculate",ache,,gu.che,ni-ya!che,,z.ache,r.ache,,"-g.iche ‘to burst something open, to crack something open’ / ‘reventar’",,g.ache!7 (I),,gu-che ‘burst open’ / ‘reventado’,-g.iche,medicina,CK,-ache=lu,,"reventarse, explotar; romperse el cascaro*n, exudar, supurar, eyacular"
-9,to have eye discharge,acheralaga,,gu.che (ra+) laga,,,,r.ache (ra+) laga,,,,g.ache!7 (ra+) laga,,,,,,,,supurarle el ojo
-10,to have eye discharge,achelu,,gu.che # lu,,,z.ache # lu,r.ache # lu,,,,g.ache!7 # lu,,,,"body part term, medicina",na-,,,supurarle el ojo
-11,to sprout,achendu,,gu.che=ndu,,,z.ache=ndu,r.ache=ndu,,,,g.ache!7=ndu  (I),,,,PLSTA,na-,,,"brotar, germinar"
-12,for fruit to become bruised or burst open; for entrails or contents to burst out as a result of squeezing pressure.,achexki7,,gu.che=x.ki7,,,z.ache x.ki7,r.ache=x.ki7,,"-g.iche=x.ki7 ‘to squash, to squoosh, to crush open, to smash open’ / ‘mallugar; destripar’",,g.ache!7=x.ki7,,,-ache,PLSTA,na-,-g.iche=x.ki7,r.a7che x.ki7,"mallugarse, despanzurrarse"
-13,To struggle in terms of having to make an effort to overcome a challenge.,akabatayar,,gu.ka bata-ya!r,,<batallar> ‘batallar’,,r.aka bata-ya!r,,,,g.aka!7 bata-ya!r,,,,,,,,Batallar en cuanto a tener que hacer un esfuerzo para vencer un reto.
-14,"To be smart about something, to be ready in order to benefit from something, to be careful.",akabibu,,gu.ka # bi*bu,,"<vivo> ‘vivo, abusado, listo’",,r.aka # bi*bu,,,,g.aka!7 # bi*bu,,,,,,,,"Ponerse vivo, abusado, o listo."
-15,To turn purple as when children cry intensely.,akamoradu,,gu.ka # mora*du,,<morado> ‘morado’,,r.aka # mora*du,,,,g.aka!7 # mora*du,,,-aka; mora*du,,na-,,,Ponerse morado como cuando los nin*os lloran.
-16,for the corn harvest to be abundant,akaniza,,gu.ka # niza,,,,r.aka # niza,,,,g.aka!7 # niza,,,-aka,PLAGR,,,,lograrse una buena cosecha de mazorcas de mai*z
-17,"To fill up with water, to become flooded.",akaposa,,gu.ka # po*sa,,<pozo> ‘charco’,,r.aka # po*sa ,,,,g.aka!7 # po*sa,,,,,na-,,,"Llenarse de agua, encharcarse, inundarse."
-18,"To hurry, to rush.",akapura,,gu.ka # pu-ra!,,<apurar> ‘apurar’,,r.aka # pu-ra!,,,,g.aka!7 # pu-ra!,,,-aka,,na-,,,"Apurarse, apresurarse."
-19,To collect one's wages.,akaraya,,gu.ka # ra*ya,,<raya> ‘raya’,,r.aka # ra*ya ,,,,g.aka!7 # ra*ya,,,-aka,,na-,,,"Cobrar el sueldo, o anteriormente, recibir la raya."
-20,"To make an effort, to try hard.",akatira,,gu.ka ti-ra!,,"<
-> ‘tirar’",,r.aka ti-ra!,,,,g.aka!7 ti-ra!,,,,,na-,,,"Afanarse, esforzarse."
-21,"To be located, to be at.",akaayar,,gu.ka=a-ya!r,,<hallar> ‘hallar’,,r.aka=a-ya!r,,,,g.aka!7=a-ya!r,,,,,,,,"Encontrarse, en referencia a la ubicacio*n de alguien o de algo."
-22,To be nauseous.,akafew,,,,<feo> ‘feo’,,,,,,,,,,,,,,Tener nauseas.
-23,for the corn harvest to be abundant,akagela,,gu.ka=gela,,,z.aka=gela,r.aka=gela,,,,g.aka!7=gela,,,-aka,PLAGR,,,,lograrse una buena cosecha de mazorcas de mai*z
-24,To retire from lifelong work.,akajubilar,,gu.ka=jubi-la!r,,<jubilar> ‘jubilarse’,,r.aka=jubi-la!r,,,,g.aka!7=jubi-la!r,,,,,,,,Jubilarse.
-25,To complain.,akakejar,,gu.ka=ke-ja!r,,<quejar> ‘quejar’,,r.aka=ke-ja!r [],,,,g.aka!7=ke-ja!r [],ka-y.a!ka=ke-ja!r,,,,,,,Quejarse.
-26,To trust.,akakonfyar,,gu.ka=ko-nfya!r,,<confiar> ‘confiar’,,r.aka=ko-nfya!r,,,,g.aka!7=ko-nfya!r,,,,,,,,Tener confianza.
-27,To ferment.,akakurar,,gu.ka=ku-ra!r,,<curar> ‘curar’,,r.aka=ku-ra!r,,,,g.aka!7=ku-ra!r,,,-aka,PLSTA,na-,,,Fermentarse.
-28,"To curdle, to congeal",akakwajar,,gu.ka=kwa-ja!r,,<cuajar> ‘cuajarse’,,r.aka=kwa-ja!r,,,,g.aka!7=kwa-ja!r (I),,,,,,,,Cuajarse.
-29,"To go crazy, to rush excessively, to become agitated.",akalugu7,,gu.ka=lugu!7,,,,r.aka=lugu!7,,,,g.aka!7=lugu!7,ka-y.a!ka=lugu!7,,-aka,,,ka-y.a^ka=lugu!7,,"Alocarse, acelerarse, agitarse."
-30,To get stained.,akamanchar,,gu.ka=man-cha!r,,<manchar> ‘manchar’,,r.aka=man-cha!r,,,,g.aka!7=man-cha!r,,,,,na-,,,Mancharse.
-31,1) To happen. 2) To go too far.,akapasar,,gu.ka=pa-sa!r,,<pasar> ‘pasar’,,r.aka=pa-sa!r ,,,,g.aka!7=pa-sa!r,,,,,,,,"1) Pasar. 2) Pasarse, excederse."
-32,"To take advantage of, whether positively in terms of deriving a benefit, or negatively in terms of taking advantage of abusing someone or an opportunity.",akaprobechar,,gu.ka=probe-cha!r,,<aprovechar> ‘aprovecharse’,,r.aka=probe-cha!r ,,,,g.aka!7=probe-cha!r,,,,,,,,1) Aprovechar. 2) Aprovecharse.
-33,To retire from lifelong work.,akarretirar,,gu.ka=rreti-ra!r,,<retirar> ‘retirarse’,,r.aka=rreti-ra!r,,,,g.aka!7=rreti-ra!r,,,,,,,,Jubilarse.
-34,To make sure of something.,akasigura,,gu.ka=sigu-ra!,,<asegurarse> ‘asegurarse’,,r.aka=sigu-ra!,,,,g.aka!7=sigu-ra!,,,,,na-,,,Asegurarse de algo.
-35,1) To fall behind. 2) To slow down.,akatrasar,,gu.ka=tra-sa!r,,<atrasar> ‘atrasar’,,r.aka=tra-sa!r,,,,g.aka!7=tra-sa!r,,,,,,,,1) Atrasarse. 2) Hacerse lento.
-36,For a fruit or for corn to harden prior to ripening.,alla,,gu.lla,ny.a*lla,,z.alla,r.alla,,,,g.a*lla (I),ka-y.a!lla,"gu.lla ‘hard and ready for ripening’ / ‘duro, etc.; sazo*n’",-alla,,na-,g.a*lla si* beewu*,,"Sazonarse, en relacio*n a una fruta o al mai*z antes de madurar."
-37,For corn to harden prior to ripening,allazee,,gu.lla=zee,,,,r.alla=zee,,,,g.a*lla=zee,,,-alla,,,,r.alla ri-zee,"Sazonarse, en relacio*n al mai*z antes de madurar."
-38,To sleep.,asi,,gu.si,,,z.asi,r.asi,,,,g.asi!7,ka-y.a!si,,,,na-,-asi ne* x.to^bi,,Dormirse.
-39,"To sleep around, to have extramarital sex or sex with multiple partners.",asinextobi,,gu.si=ne* # x.to!bi,,,,r.asi=ne* # x.to!bi,,,,g.asi!7=ne* # x.to!bi,,,-asi,,,,,Acostarse con otros en el contexto de tener sexo extramarital o con parejas mu*ltiples.
-40,To die.,ati,,gu.ti,,,,r.ati,-y.ati,,,g.ati!7,,,-ati,medicina,na-,genda+ r.ati,,"Morir, morirse."
-41,To wear.,awi,,gu.wi*,,,z.awi*,r.awi*,,,,g.a*wi*,ka-y.a^wi*,,,,na-,-awi* bi-zuudi,,"Portar, ponerse ropa."
-42,To spray water over someone or something.,awinisa,,bi-gawi* # nisa,,,,,,,,g.a*wi* # nisa,,,-awi*,,,,,"Rociar con agua, cubrir de agua."
-43,"To extract, to take out, to pull out.",axa,,gu.xa,ny.a!xa,,z.axa,r.axa,-y.aaxa* ‘to slip/get out of joint; to be pulled out / off / up’ / ‘arrancarse; quitarse’,,,g.axa!7,ka-y.a!xa,,,,na-,-axa de+ x.ku,,"Quitar, sacar, extraer, arrancar, restar."
-44,"to uproot, to pull a plant with its roots",axadexku,,gu.xa  # de+ x.ku,,,,r.axa  # de+ x.ku,,,,g.axa!7 # de+ x.ku,,,-axa,,na-,,,arrancar desde la rai*z
-45,To bathe oneself.,aze,,gu.ze,ny.a!ze,,z.aze,r.aze,,,,g.a*ze,,gu.ze (ps-pcp) ‘bathed’ / ‘ban*ado’,,,na-,(ge)nda+ r.aze; -aze bi-ga7,,Ban*arse.
-46,To drape oneself lavishly in jewelry.,azebiga7,,gu.ze # bi-ga7,,,z.aze # bi-ga7,r.aze # bi-ga7,,,,g.aze!7 # bi-ga7,,,-aze,,na-,,,Cubrirse de alhajas.
-47,"To put on, to put down, to lay down, to place.",ba7ki,,gu-l.a7ki,,,,ri-b.a7ki,,,,kw.aki!7 (I),ka-b.a!7ki,,,,,"-b.a7ki ike, -b.a7ki lari, -b.a7ki kwe7, -b.a7ki gi, -b.a7ki dxi, -b.a7ki lu, -b.a7ki ri+ lu, -b.a7ki na, -b.a7ki sa, -b.a7ki ta7, -b.a7ki x.ti; 
--b.a7ki (lari), -b.a7ki # (ti) le7, -b.a7ki neza, -b.a7ki=j.neza, -b.a7ki'=bya7, -b.a'ki=chaawi, -b.a7ki # mezha!7, -b.a7ki # didxa za, ri-ndaki!' sti!7",,"Ponerlo, acostarlo, colocarlo."
-48,"To steal, to abduct. It refers to the act by a young man to take his girlfriend to his house to become a couple.",ba7na,,gu-l.a7na,,,za-b.a7na,ri-b.a7na,,,,kw.ana!7 (I),ka-b.a!7na,gu-ba7na,-b.a7na,,,"-ba7na na^; -b.a7na be(*) la^a, genda+ ri-b.a7na",,"Robar, raptar. Se usa en referencia a la accio*n de un chico cuando se lleva a su novia a su casa para establecerse como pareja."
-49,"to glean, especially as it relates to the collection of corn husks left behind after the harvest; to rap someone on the head",bagu,,gu-l.agu,,,,ri-b.agu,,,,kw.a*gu,ka-b.a!gu,,,,,"-bagu ike; bagu giiche*; (ge)nda+ ri-b.agu, gu-b.agu, x.k.wa*gu*",,"espigar, pizcar o pepenar, en particular cuando se trata de recolectar la mazorca que se quedo* en la milpa despue*s de la cosecha; dar coscorrones"
-50,to pit,beebiidxi,,gu-l.ee* # biidxi,,,,ri-b.ee* # biidxi,,,,kw.ee* # biidxi,,,biidxi,,na-,,,despepitar
-51,for the corn harvest to be abundant,beegela,,gu-l.ee* # gela,,,,ri-b.ee* # gela,,,,kw.ee* # gela,,,-b.ee*,,na-,,,obtener buena cosecha de la milpa
-53,"To sprout, in reference to corn.",beendu,,gu-l.ee* ndu,,,,ri-b.ee* ndu,,,,kw.ee* ndu,,,,plantas,,,,"Echar espiga (inflorescencia masculina), en el maíz."
-54,"to bloom, to sprout",beebiitu,,gu-l.ee*=bii^tu*,,,,ri-b.ee*=bii^tu*,,,[gu-l.ee* bi:^tu*],kw.ee*=bii^tu*,,,,,na-,,,"florecer, reton*ar, sacar hoja tierna"
-55,to bring out fruit that was placed in a ripening environment,beeya,,gu-l.ee*=ya^,,,,ri-b.ee*=ya^,,,,kw.ee*=ya^,,,-b.ee*,,,,,sacar una fruta despue*s de ponerla a madurar
-56,To wait.,beza,,gu-l.eza*,,,,ri-b.eza*,,,,kw.e*za* (I),,,,,,"-beza yuze; -beza dxi* -- -beza* geela, -beza* la7, -beza -- -beza* ga!, -beza* +ne^ si*, -beza* yu^ze*; 
--b.eza # yu*ze*, ba-ch.eeza, ni ki! ri-b.e*za*",,Esperar.
-57,To air dry.,baa,,bi-baa*,,,,ri-baa*,,,,gi-baa*,,,,,,,,"Orear, secar al aire."
-58,To itch.,baba,,bi-baba,,,,ri-baba,,,,gi-ba!ba,ka-ba!ba,,,,,,,"Dar comezo*n, picar."
-59,To miss someone or something.,bana7,,bi-bana!7,,,za-bana!7,ri-bana!7,,,,gi-bana!7 (I),ka^-bana!7,,,,,"genda+ ri-bana*7, na-bana!7 na-da*, de na-ba na!7",,Extran*ar.
-60,To wake up.,bani,,bi-bani,,,,ri-bani,,,,gi-ba!ni,ka-ba!ni,,,,,,,Despertarse.
-61,"To revive, to come back to life.",bani-2,,bi-bani*,,,,ri-bani*,,,,gi-ba*ni*; ~ gi-ba*ni,ka-ba*ni*,,,,,"-bani kaanda, -bani lu, -bani x.pi, -bani* la7dxi",,"Revivir, resucitar."
-62,"for a plant, flower or fruit to atrophy in such a way as to present a grainy or bumpy texture",bi7xu,,bi-bi7xu,,,,ri-bi7xu,,,,gi-bi!7xu,,bi-bi7xu ‘que no se maduro* bien (como una fruta)’,,,,,,"atrofiarse una planta, flor o fruto desarollando una apariencia granulosa"
-63,to plow,chezalayu,,gu-cheza # la=yu,,,,ri-cheza # la=yu,,,,gi-che!za # la=yu,,,-cheza,,,,,"arar, barbechar"
-64,for the optimal time for harvest or ripening of a fruit to pass,di7diya,,gu-di7di=ya,,,,ri-di7di=ya,,,,t.idi!7=ya,,,,,,,,pasarse el momento de maduracio*n de una fruta o de una cosecha
-65,for a group of people to make an organized purchase of corn,dxaaganiza,,,,,,,,,,,ka-dxaa*ga* # niza,,,,,,,comprar la mazorca de manera grupal y organizada
-66,for seed to be sown,gi7babiidxi,,gu-dx.i7ba=biidxi,,,,ri-g.i7ba=biidxi,,,,k.iba!7=biidxi,,,-gi7ba,,,,,sembrarse
-67,to squash to the point of bursting the contents out of a soft container as with a fruit,gichexki7,,gu-d.iche=x.ki7,,,,ri-g.iche=x.ki7,"-ache=x.ki7 ‘to squash, to squoosh, to crush open, to smash open’ / ‘mallugarse; destripar; reventarse destripa*ndose’",,,k.iche!7 (I),,,-g.iche; -ache; -giche,,,,,despanzurrarlo
-68,to rinse dry corn kernels with water and lime,giibizhuba7,,gu-d.iibi # zhuba!7,,,,ri-g.iibi # zhuba!7,,,,k.i!7bi # zhuba!7,,,-g.iibi,,,,,lavar el mai*z con agua de cal
-69,to sow corn from seed,guubini,,gu-l.uu # bi-ni,,,za-g.uu # bi-ni,ri-g.uu # bi-ni,,,,k.u!7 # bi-ni,ka-g.u!u # bi-ni,,-g.uu; bi-ni,,,(ge)nda+ r.i/u-g.uu bi-ni,,sembrar mai*z
-70,for a plant to turn green again or sprout,ga7,,bi-ga7,,,,ri-ga7,,,,gi-ga!7,,,,,,,,"reverdecer, reton*ar"
-71,to wither,guundu,,bi-guundu,,,,ri-guundu,,,,gu-gu!undu (),,,-yuundu,,,,,marchitarse
-72,"For a plant, flower or fruit to atrophy in such a way as to present a grainy or bumpy texture.",kabi7xu,,gu-kwa # bi7xu,,,,ri-ka # bi7xu,,,,gi-ka! # bi7xu,,,,,,,,"Atrofiarse una planta, flor o fruto desarollando una apariencia granulosa."
-73,to become moldy,kabe,,gu-kwa=be,,,za-ka=be,ri-ka=be,,,,gi-ka!=be,,,"-ka, -y.aba=be; te; ",,,,,enmohecerse
-74,to bloom,kagye7,,gu-kwa=gye7,,,,ri-ka=gye7,,,,gi-ka!=gye7,,,-ka,,,,,florecer
-75,To form mounds of soil at the foot of corn plants as a means to provide them with support,kayu,,gu-kwa=yu,,,,ri-ka=yu,,,,gi-ka!=yu,,,-ka,,,,,Crear monti*culos de tierra al pie de las plantas de mai*z para darles soste*n
-76,"To plow, especially when it is done with machinery",ndaalayu,,gu-nd.aa* # la=yu,,,,ri-ndaa* # la=yu,,,,gi-nd.aa* # la=yu,,,-ndaa*,,na-,,,"arar, barbechar, especialmente cuando se hace con maquinaria"
-77,to harvest corn,ndadi7niza,,gu-ndadi!7 # niza,,,,ri-ndadi!7 # niza,,,,gi-ndadi!7 # niza,,,-ndadi!; -ndadi!7,,,,,pizcar o cosechar mai*z
-78,"to be born, to sprout, to send out shoots",ndani,,gu-ndani,,,,ri-ndani,,,,gi-nda!ni (),,gu-ndani ‘nacido; crecido’,,,,"-ndani nisa, -ndani gi7dxu, -ndani ti; ra+ ri-ndani nisa, -ndani gu-bidxa, ra+ ri-ndani laya",,"nacer, germinar, brotar, reton*ar"
-79,"During the velas celebration, a floats parade takes place. Those on the floats traditionally throw fruit as gifts for spectators. This verb refers to this action. Nowadays, fruit has been replaced by gifts of everyday use such as soap, plastic utensils, etc.",reechekwaananaxi,,bi-reeche* # kwaana=naxi,ni-ree*che* # kwaana=naxi,,,,,,[bi-reeche* kwa^ana=naxi],,,,-reeche*,,,,,La regada de frutas durante las velas.
-80,To peel off the corn husks.,uchuxiniza,,bi-chuxi* niza,,,,r.u-chuxi* niza,,,[uchuxi* ni^za],g.u-chu*xi* niza,,"ma! bi-ruxi* ni^za; 
-ya esta* deshojado el mai*z",,,,,,Deshojar mai*z.
-81,To sow.,udxiibabini,,bi-dx.iiba # bi-ni,,,,r.u-dx.iiba # bi-ni,,,,g.u-dx.i!iba # bi-ni,,,dx.i7ba,,na-,,,Sembrar.
-82,To smoke (ex. a cigarette).,ugu7bageza,,,,,,r.u-g.u7ba # geza,,,,,,,-du7ba,,,,,Fumar.
-83,"To smoke. This may be in reference to filling a house with smoke in order to cleanse it. For this purpose, dry chilly peppers are roasted to produce smoke. This practice is done on a Tuesday or a Friday.",uguugu7xu,,,,,,,,,,,,,,medicina,,,,Sahumar. Puede ser en referencia a la pra*ctica de llenar una casa con humo de chile de a*rbol para limpiarla. Se considera que esta pra*ctica se hace en martes o en viernes.
-84,To harvest fruit when it is still green.,uguuya,,,,,,r.u-g.uu=ya,,,,,,,,,,,,Cortar fruta cuando au*n esta* verde.
-85,To sow.,ukiiba,,bi-k.iiba,,,,r.u-k.iiba,,,,(g)u-k.i!iba,,,,,na-,,,Sembrar.
-86,To smoke marihuana.,ukaagizhi,,bi-kaa # gizhi,,,,r.u-kaa # gizhi,,,,,,,,,,,,Fumar marihuana.
-87,To smoke marihuana.,ukwigizhi,,,,,,r.u-kw.i gizhi,,,,,,,-u-k.w.i,,na-,,,Fumar marihuana.
-88,To make something rot.,usyu7dxu,,bi-s.yu7dxu,,,,r.u-s.y.u7dxu,-yu7dxu,,,g.u-s.yu!7dxu,,,,,,,,Hacerlo podrir.
-89,"To make something green, as when a plant is transplanted or when it is cared for after it began to wilt.",usiga7,,bi.ni ga!7; ~ bi-si-ga!7,,,,r.uni ga!7,,,POT (g)u-si!-ga!7,g.u-si!-ga!7,,,,,na-,,-u-su-ga!7,"Hacer reverdecer, como cuando una planta se transplanta o cuando una planta que se esta* marchitando se cuida."
-90,To make a plant wilt.,usiguundu,,bi-si-guundu,,,,r.u-si-guundu,-guundu,,POT (g)u-si!-guundu,g.u-si!-guundu,,,,,,,-u-su-guundu,Hacerlo marchitar.
-91,To bruise fruit.,usiteede,,bi-si-teede*,,,,r.u-su-teede*,,,POT (g)u-si!-teede*,g.u-si!-teede*,,,,,,,-u-su-teede*,Mayugar la fruta.
-92,To gather firewood.,utopayaga,retopa ya!ga,,,,,r.u-topa* # yaga,,,,,,,-u-topa*,,,,,Recoger len*a.
-93,For corn kernels to be cooked in water and lime prior to grounding for the purposes of making dough for tortilla baking.,uzaandezhuba7niyaa,,,,,,r.u-z.aande # zhuba^ nyaa*,,,,,,,,,,,,Cocer el mai*z para nixtamal.
-94,To lightly cook forn for a drink that resembles porridge but is lighter and smoother.,uzaandenyeyaa,,,,,,r.u-z.aande nee ya!a; ~ r.u-z.aande nye* ya^a,,,,,,,,,,,,Cocer ligeramente el mai*z para hacer atole.
-95,To cook corn until kernes break open. The corn is then made into a drink.,uzaandezhubaande,,,,,,r.u-z.aande zhub=a!ande ; ~ r.u-z.aande zhuba!' zhub=a!ande ,,,[zhuba!ande7],,,,,,,,,Cocer el mai*z hasta que se reviente para hacer pozol.
-96,To sow corn. To break up dried corn kernels.,unizhuba7,,,,,,r.uni # zhuba!7,,,,,ka-y.u!ni # zhuba!7,,-uni,,,,,Sembrar mai*z. Desgranar mai*z.
-97,To grind.,uutu,,bi.itu; ~ bi.itu7; ~ bi.itu,,,z.uutu,r.uutu,-y.uutu,,,g.u!7tu,ka-y.u!utu,b.y.utu ‘molido’,,,,"-utu na*7, -uutu (giinya), -uutu (zhuba!7); -uutu de, -uutu na*7, -uutu nyee",,Molerlo.
-98,For land to become covered with brush.,xii,,bi-xii,,,za-xii,ri-xii,,,,gi-xi!i,ka-xi!i,,,,na-,,,Llenarse de maleza.
-99,to vomit,yaaxayanni,,b.ya7xa # yanni,,,,r.y.aaxa* # yanni,,,,,,,,,na-,,,
-101,For corn and other harvested plants to be stricken by disease.,yababeenda,,b.y.aba=beenda,,,,r.y.aba be7nda,,,,,,,,,na-,,-y.aba be7nda,Caerle una plaga a la milpa y a otras cosechas.
-102,For plants to be stricken by disease causing atrophy and a grainy or bumpy texture.,yababi7xu,,b.y.aba bi7xu,,,,r.yaba bi7xu,,,,,,,,,,,,Caerle una plaga a las plantas de manera que se atrofian y desarollan una apariencia granulosa.
-103,For corn kernels to soften as it is cooked.,yachazhuba7,,b.yacha zhuba!7,,,,r.yacha zhuba!7,,,,,,,-yacha,,,,,Reblandecerse el mai*z al cocerse.
+ID,Description,Entry_ID,Andative,Causative,Completive,Conversive,Counterfactual,Cultural_Notes,Etymology,Future,Habitual,Less_Active,More_Active,Participle,Perfect,Phonetic,Potential,Progressive,Pseudo_Participle,Semantic_Domain,Similative,Versive,alt_translation1
+1,Fish known in Spanish as 'cuatrojo' which means 'four-eyes'.,bendalutapa7,,,,,,,,,,,,,,,,,,animals -- fishes - no se comen,na-,,Pez conocido como cuatrojo.
+3,Drunkedness.,gendabinnigwe7,,,,,,,,,,,,,,,,,,,,,"Estado de ebriedad, borrachera."
+4,Fatness.,gendagorrda,,,,,,,<gorda> ‘gorda’,,,,,,,,,,,,,,Gordura.
+5,Personality that gets into everything and anything even without a full understanding of what they are getting into.,gendakeryabayu,,,,,,,,,,,,,,,,,,,,,Personalidad que a todo le entra aún sin saber en qué se mete.
+6,Knowledge.,gendananna,,,,,,,,,,,,,,,,,,,,,Sabiduría.
+7,Slimness.,gendanalase7,,,,,,,,,,,,,,,,,,,,,Delgadez.
+8,Fatness.,gendanaro7,,,,,,,,,,,,,,,,,,,,,Gordura.
+9,"Largeness in size, grandeur.",gendanaro7ba,,,,,,,,,,,,,,,,,,,,,"Grandeza de tamaño, lo grandioso."
+11,"Joke, humor.",gendanayaawi,,,,,,,,,,,,,,,,,,,,,"Chiste, gracia, humor."
+12,A matter driven by love or affection.,gendanazhii,,,,,,,,,,,,,,,,,,,,,Cuestión de amor o cariño.
+13,Nowhere.,gabati7,,,,,,,,,,,,,,[ga!-ba!ti!7]; [abatti!7]; [abatti!7],,,,,,,En ningún lugar.
+14,"Needy mood in toddlers, especially when they are weaned abruptly or when they are jealous of a newborn sibling.",gendachipi,,,,,,,,,,,,,,,,,,,,,Estado de un niño chipilón.
+15,Heat.,gendananda7,,,,,,,,,,,,,,,,,,,,,Calor.
+16,"Weakened condition because the item in question is rotten, worn out, eaten up inside (as in the case of plants), or saggy.",gendanayaabi,,,,,,,,,,,,,,,,,,,,,"Condición debilitada, ya sea por estar podrido, desgastado, carcomido, bofo, o desvencijado."
+17,"Zapotec city known as Santo Domingo Tehuantepec, Oaxaca, Mexico.",gizii,,,,,,,,,,,,,,,,,,,na-,,"Ciudad zapoteca de Santo Domingo Tehuantepec, Oaxaca, México."
+18,Eyebrow.,gichalaga,,,,,,,,,,,,,,,,,,,,,Ceja.
+19,"A cold, the flu.",gidxaga,,,,,,"
+@tempX caliente
+@cntgX
+@porqX
+@progX
+@curaX no se debe tomar carne de animal del monte porque es fresca la carne
+@mediX",,,,,,,,[idxa: ga:],,,,medicina,,,"Catarro, resfriado, gripe."
+20,Demonym that refers to the inhabitants of the town of Unión Hidalgo.,gubinya,,,,,,,,,,,,,,,,,,,na-,,Gentilicio referente a los habitantes de Unión Hidalgo.
+21,Brotherhood.,gendabi7chi,,,,,,,,,,,,,,,,,,,,,Hermandad.
+22,The seductive ability and disposition of a skirt chaser.,gendacha7ka,,,,,,,,,,,,,,,,,,,na-,,Habilidad y disposición seductora de quien es mujeriego.
+23,"Community elder and knowledge bearer who leads in certain social functions such as asking for a young woman's hand in marriage, delivering the li-banà at a wedding, or facilitating conciliation of a married couple in conflict.",gendachago7la,,,,,,,,,,,,,,,,,,,,,"Persona mayor y conocedora que intercede en actos sociales para pedir la mano de una muchacha, administrar el li-banà en una boda, o reconciliar un matrimonio en conflicto."
+24,"Fingering, pawing.",gendaga7na,,,,,,,,,,,,,,,,,,,,,"Toqueteo, manoseo."
+25,Disease that spreads among animals such as chickens and pigs.,gendagidxa,,,,,,,,,,,,,,,,,,,,,"Enfermedad que se transmite entre los animales como los pollos, gallinas y cerdos."
+26,Falsehood.,gendala7sisi,,,,,,,,,,,,,,,,,,,,,Falsedad.
+27,"Cold, in relation to temperature.",gendanananda,,,,,,,,,,,,,,,,,,,na-,,Frío.
+28,Health.,gendanazaaka,,,,,,,,,,,,,,,,,,,,,Salud.
+29,"Astonishment, astonishment.",gendaridxagayaa,,,,,,,,,,,,,,,,,,,,,"Asombro, sorpresa."
+30,Complete.,giza7,,,,,,,,,,,,,,[(g)i-za!7#C]; [i-za!7],"(gi-)za!7; , ,  ka-za!7",,,,na-,,Completo.
+31,Eyebrow.,gichaikelaga,,,,,,,,,,,,,,,,,,body part term,,,Ceja.
+32,"Kind, respectful, mild mannered, well behaved.",nacha7wi,,,,,,,,,,,,,,,,,,medicina,,,"Bueno, bondadoso, respetuoso, tranquilo, que se comporta bien."
+33,"Fine, broken up. By extension and in relation to money, it also refers to coins or change.",nabyuzhe,,,,"-u-si-b.yu*zhe* (x, r.u-si-b.yu*zhe*, x)  (caus)",,,,,,,,,,,,,,,,"-b.yu*zhe* (gi-b.yu*zhe*, ri-b.yu*zhe*, bi-b.yu*zhe*)  (vers)","Menudo, finito, fragmentado. Por extensión y en relación al dinero, cambio o sencillo."
+34,Bone-like.,nabaala,,,,,,,,,,,,,,,,,,,,,Como de hueso.
+35,"Thin, slim.",nabaaza,,,,,,,,,,,,,,,,,,,,,Delgado.
+36,"About a flavor that is between sweet and sour, or about one that cannot be easily defined.",naballi7,,,,,,,,,,-balli!7,,,,,,,,,,,"De sabor entre dulce y amargo, o que no se puede determinar facilmente."
+37,About a flavor that is not too sweet.,nabapa,,,,-u-si-bapa (caus),,,,,,,,na-bapa,,[bappa],,,,,,-bapa ‘ponerse dulce’,De sabor que no está muy dulce.
+38,"Wide, flat and rectangular like a wooden plank.",nabata,,,,-u-si-bata,,,,,,,,,,,,,,,,"gi-ba!ta, ri-bata, bi-bata","Ancho, amplio, rectangular y plano como un tablón."
+39,Narrow.,nabe7,,,,-u-si-be*7 ‘hacerles angosto; angostar’,,,,,,,,,,,,,,,,"-be*7 (gi-, ri-, bi-) (vers) (viI) ‘angostarse’","Angosto, estrecho."
+40,"Curly, frizzy.",nabi7chu,,,,,,,,,,,,,,,,,,,,,"Chino, crespo."
+41,Small.,nabiru,,,,-u-si-bi*ru*   (caus) ‘hacerlo empequen*ecer’,,,,,,,,,,,,,,,na-,-bii*ru*  (vi) (vers A) ‘empequen*ecerse’,Pequeño.
+42,"Dry, dried.",nabidxi,,,,,,,,,,,,,,,,,,,,,Seco.
+43,Chubby.,nabo7nyo,,,,-usi-bo!7nyo  (caus),,,,,,,,,,,,,,,na-,-bo!7nyo ‘ponerse gordo’,Gordito.
+44,"Swollen, puffed up.",nabumbu,,-u-si-bumbu*,,,,,,,,,,,,,,,,,,"-bumbu* (gi-bu*mbu*, ri-bumbu*, bi-) (vers)","Hinchado, abombado."
+45,"Extended, spread out.",nabyaa,,,,,,,,,,,,,,,,,,,,,Extendido.
+46,Skirt chaser.,nacha7ka,,,,,,,,,,,,,,,,,,,na-,,Mujeriego.
+47,"Cheerful, sociable, charismatic. Describes a person of either sex who, even if they have a formal partner, will flirt with others.",nachacha7,,,,,,,,,,,,,,,,,,,,,"Alegre, sociable, carismático. Se utiliza en relación a ambos sexos para describir a una persona que aún si tiene pareja formal, le coquetea a otros."
+48,Ticklish.,nachi7,,,,,,,,,,,,,,,,,,,na-,,Cosquilluda o cosquilludo.
+50,Hunched over.,nagudaa,,,,,,,,,,,,,,,,,,,na-,,Agachado.
+51,Someone who talks with a nasal sound.,nakaanga,,,,"-u-zi-kaanga (x, r.u-zi-kaanga, x) (-si- = -zi-)  (caus)",,,,,,,,,,,,,,,,"-kaanga (gi-ka!anga, ri-kaanga, bi-kaanga)  (versA) ‘hablar por la nariz’",Gangoso.
+52,Fat and with sagging skin.,nakaawa,,,,,,,,,,,,,,,,,,,na-,,Gordo o gorda y con flacidez.
+53,"Hollow and about to collapse, as would be the case of a tree or a house in poor condition.",nakeebe,,,,"-u-zi-keebe (x, r.u-zi-keebe, x)  (caus)",,,,,,,,,,,,,,,,"-keebe (gi-ke!ebe, ri-keebe, bi-keebe)  (versA) ‘pudrirse; perder peso a*rbol por agua; hacerse hueco por dentro
+’","Bofo, carcomido y a punto de caerse, como un palo o árbol, o como una casa en malas condiciones."
+54,New,nakubi,,,,"-u-si-ku*bi (x, r.u-si-ku*bi, x)  (caus)",,,,,,,,,,,,,,,,"-ku*bi (gi-ku*bi (I), ri-ku*bi, bi-ku*bi)  (viA) ‘hacerse nuevo’",Nuevo.
+55,"Glutton, big eater.",nala,,,,,,,,,,,,,,,,,,,,,"Glotón, tragón."
+56,Wide.,nalagalu,,,,,,,,,,,,,,,,,,,,,Ancho.
+58,"Wild, uneducated.",nama7,,,,,,,,,,,,,,,,,,,,,"Salvaje, cimarrón, mal educado."
+59,Describes a tortilla eaten on its own and not as part of a meal.,nanazha,,-u-si-nazha*,,,,,,,,,,"na-nazha* (stat) ‘so*lo, sin comida’",,,,,,,nazha*,,Describe una tortilla que se come sin comida.
+60,"Thin, light. With regards to money, it refers to small coins especially as opposed to bills.",nandase,,,,,,,,,,,,,,,,,,,,,"Menudito, suave, ligero. En relación al dinero, se usa para referirse a las monedas en comparación con los billetes."
+61,Twisted or tangled up.,narenda,,,,,,,,,,,,,,,,,,,,,Torcido o enredado.
+62,"Describes someone's limb or part of a limb that has been amputated or mutilated, and by extension may describe the person.",natunku,,,,,,,<tunco> ‘tunco’,,,,,,,,,,,medicina,,,"Tunco, manco, mocho."
+63,"Weakened because the item in question is rotten, worn out, eaten up inside (as in the case of plants), or saggy.",nayaabi,,,,,,,,,,,,,,,,,,,,,"Debilitado, ya sea por estar podrido, desgastado, carcomido, bofo, o desvencijado."
+64,Bound third person singular pronoun which may may serve as subject as well as object and refers specifically to humans.,be,,,,,,,,,,,,,,,,,,,na-,,Pronombre dependiente de tercera persona del singular que puede cumplir la función de sujeto y de objeto y que hace referencia específicamente a humanos.
+65,Proximal demonstrative that cliticizes to a noun. Equivalent to 'this'.,di7,,,,,,,,,,,,,,,,,,,na-,,"Demostrativo que sigue a un sustantivo referente a algo que está cerca. Equivalente a 'este', 'esta', y 'esto'."
+66,Bound first person plural exclusive pronoun which may may serve as subject as well as object.,du,,,,,,,,,,,,,,,,,,,na-,,Pronombre dependiente de primera persona plural exclusivo que puede cumplir la función de sujeto y de objeto.
+68,Medial demonstrative that cliticizes to a noun. Equivalent to 'that'.,ka,,,,,,,,,,,,,,,,,,,na-,,"Demostrativo que señala algo que no está ni cerca ni lejos. Equivalente a 'ese', 'esa', 'eso', 'aquel', 'aquella', 'aquello'."
+69,Distal demonstrative. Equivalent to 'that'.,ke,,,,,,,,,,,,,,,,,,,na-,,"Demostrativo que señala algo que está lejos. Equivalente a 'aquel', 'aquella', y 'aquello'."
+70,Distal demonstrative. Equivalent to 'that'.,keka,,,,,,,,,,,,,,,,,,,na-,,"Demostrativo que señala algo que está lejos. Equivalente a 'aquel', 'aquella', y 'aquello'."
+71,Interrogative particle that marks yes/no questions or requests for agreement. This particle may also mark the end of a clause in which case it may be followed by a brief pause and does not necessarily elicit a reaction from the interlocutor.,la,,,,,,,,,,,,,,,,,,,,,"Partícula interrogativa que marca preguntas cuya respuesta sería un sí o un no, o que pide ratificación. Esta partícula también marca el final de una cláusula en cuyo caso puede ser seguida de una breve pausa y no necesariamente provoca una intervención del interlocutor."
+72,Bound second person singular subject pronoun.,lu7,,,,,,,,,,,,,,,,,,,na-,,Pronombre dependiente de segunda persona del singular que cumple la función de sujeto.
+73,Bound third person singular pronoun which may may serve as subject as well as object and refers specifically to non-human or non-rational animals.,me,,,,,,,,,,,,,,,,,,,na-,,Pronombre dependiente de tercera persona del singular que puede cumplir la función de sujeto y de objeto y que hace referencia específicamente a animales no humanos o no racionales.
+74,Bound third person singular pronoun which may may serve as subject as well as object and refers specifically to inanimate objects.,ni,,,,,,,,,,,,,,,,,,,na-,,Pronombre dependiente de tercera persona del singular que puede cumplir la función de sujeto y de objeto y que hace referencia específicamente a objetos inanimados.
+75,Bound third person singular pronoun which may serve as subject as well as object and refers to someone being pitied.,ni7,,,,,,,,,,,,,,,,,,,na-,,Pronombre dependiente de tercera persona del singular que puede cumplir la función de sujeto y de objeto y que hace referencia específicamente a alguien a quien se le tiene lástima.
+76,Bound first person plural inclusive pronoun which may may serve as subject as well as object.,nu,,,,,,,,,,,,,,,,,,,na-,,Pronombre dependiente de primera persona plural inclusivo que puede cumplir la función de sujeto y de objeto.
+77,Bound second person plural pronoun which may may serve as subject as well as object.,tu,,,,,,,,,,,,,,,,,,,na-,,Pronombre dependiente de segunda persona plural que puede cumplir la función de sujeto y de objeto.
+78,Bound first person singular subject pronoun.,ya7,,,,,,,,,,,,,,,,,,,na-,,Pronombre dependiente de primera persona del singular que cumple la función de sujeto.
+79,Bound third person singular pronoun that refers specifically to men.,zha,,,,,,,,,,,,,,,,,,,na-,,Pronombre dependiente de tercera persona del singular que hace referencia específicamente a hombres.
+80,Bound third person singular pronoun that refers specifically to children. This pronoun has fallen out of use in daily speech but is documented in the libanà or ceremonial speeches.,zhe,,,,,,,,,,,,,,,,,,,na-,,Pronombre dependiente de tercera persona del singular que hace referencia específicamente a niños. Este pronombre está en desuso en el habla del diario pero se ha documentado en los discursos ceremoniales conocidos como libanà.
+81,To carry.,ywa7,,-u-g.wa7,gu-ywa7; ~ b.ywa7,,n.wa*7,,,,r.wa7; ~ r.ywa7,,,"n.wa*7 (pcp:deriv/irr)  //n-uwa*7// ‘cargando; cargado; lo lleva cargado; carga (e*l,ella)’",,CMP //uyu:wa7//,g.wa*7,,,,,,Cargar.
+82,For fruit to ripen.,a,,,bi.ya,,,,,z.a,r.a,"-y.a ‘to fall apart, to break apart, to crumble; to shrivel; to melt, to disolve, to dilute’ / ‘deshacerse’",,,,,g.a*,ka-y.a,,PLSTA,,,Madurarse un fruta.
+83,To get stuck.,a7ga,,-u-g.a7ga ‘to jam’ / ‘atorarlo’,gu.7ga,,ny.a!7ga,,,,r.a7ga,,,"n.aga!7 ‘stuck’ / ‘atorado, atascado’",,,g.aga!7 (I),ka-y.a!7ga,gu.7ga (pcp: deriv) ‘stuck’ / ‘atorado’,,na-,,"Atorarse, atascarse."
+84,To chew.,a7sa1,,,gu.7sa,,ny.a!7sa,,,,r.a7sa,,,,,,g.asa!7,,gu.7sa ‘chewed’ / ‘masticado’,,na-,,"Mascar, masticar."
+85,"To be stuck, to be jammed, to be wedged in.",a7sa2,,-u-g.aasa ‘atorarlo; meter algo con presio*n; encajar’,gu.7sa,,,,,,r.a7sa,,,n.asa!7 (pcp:deriv) ‘stuck’ / ‘(esta*) metido/atorado’,,,g.asa!7,,,,na-,,"Atorarse, encajarse."
+86,To lie down in order to fall asleep.,a7ta,ri! g.ata!7 ~ re! g.ata!7,-u-g.a7ta ‘to lay down’ / ‘acostarlo’,gu.7ta,,ny.a!7ta,,,z.a7ta,r.a7ta,,,n.exe!7 ‘lying down’ / ‘acostado’,,,g.ata!7,ka-y.a!7ta,,,,,Acostarse para dormir.
+87,"To plow; to clear the vegetation in a plot of land, especially prior to plowing.",aana,,-u-g.aana ‘surcarlo; barbecharlo’,gu.una,,,,,z.aana,r.aana,-y.aana,,b.ya*,,,g.a!7na (I),ka-y.a!ana,,,na-,,"Barbechar, limpiar un terreno de siembra."
+88,"Nixtamalization, the process through which corn kernels are cooked in water and lime prior to grinding into dough for tortilla baking.",aande,,,,,,,,,r.aande,,,,,,gya!ande,,,,,,Cocerse el maíz para nixtamal.
+89,"To say, tell, or communicate to someone.",abi,,-u-g.abi DEN:RLC10 ‘mandarlo a decir con alguien’,gu.dxi,,,,,,r.abi,,,,,,g.a*bi,,,,na-,,"Decirle, contarle, comunicarle, avisarle, notificarle."
+90,"To insult someone, to offend someone.",abidiidxagidxa,,,gu.dxi # diidxa gi*dxa,,,,,,r.abi # diidxa gi*dxa,,,,,,g.a*bi # diidxa gi*dxa,,,,na-,,"Insultarle, ofenderle."
+91,"To swallow, to ingest, to gulp down.",abi-2,,-u-g.abi* ‘make someone ingest something’ / ‘hacerle tragar algo a alguien; hacerle tragarlo’,gu.bi*,,,,,,r.abi*,,,,,,g.a*bi* (I),,gu.bi*,,na-,,"Tragar, engullir, deglutir."
+92,To gulp down without chewing,abiabisi,,,gu.bi* gu^.bi* +si*,,,,,,r.abi* r.a^bi* +si*,,,,,-abi* -a^bi* +si*,g.a*bi* g.a*bi* +si*,,,,,,Tragar sin masticar.
+94,"For the eye to have discharge. This is considered an ailment associated with heat, that is not contagious, that affects children who have tonsilitis and causes their eyelids to shut closed. It can be treated by rinsing the eye with chamomille tea. It is also considered to resolve as the tonsilitis subsides.",achelu,,,gu.che # lu,,,"
+@quien a los nin*os
+@tempX caliente
+@cntgX no
+@porqX como no hablan y no dicen do*nde esta* doliendo, cuando tienen anginas les sale moco en el ojo
+@progX se pega el ojo; cuando sana la angina, sana el ojo
+@curaX se lava con agua de manzanilla
+@mediX no",,z.ache # lu,r.ache # lu,,,,,,g.ache!7 # lu,,,"body part term, medicina",na-,,"Supurarle el ojo. Se considera que es una enfermedad caliente, no contagiosa, que afecta a los niños cuando tienen anginas y hace que se les peguen los párpados. Para curarlo se lava el ojo con té de manzanilla. También se considera que se resuelve cuando se curan las anginas."
+95,To split open upon bursting.,achereza,,,gu.che gu-reza,,,,,,r.ache ri-reza,,,,,,g.ache!7 gi-re!za,,gu.che gu-reza ‘partido’ / ‘split open’,,na-,,Partirse al reventarse.
+96,For one's mouth to water.,achenisarwaa,,,gu.che=nisa # rwaa,,,,,z.ache=nisa # rwaa,r.ache=nisa # rwaa,,-g.iche # nisa rwaa ‘for something to make one's mouth water’ / ‘hacer agua en la boca’,,,,g.ache!7=nisa # rwaa,,,,,,Hacersele agua la boca.
+97,"To break, to split. It may be used in relation to wooden objects, ex. a stick, a table, a pencil, or other hard objects such as a computer.",ache-2,,,gu.che*,,,,,z.ache*,r.ache*,,-g.iche* ‘to break something’ / ‘quebrar(lo); tronchar; partirlo’,,,,g.a*che*,,,medicina,na-y.ache*; ~ na-yache; (stat:irr) ‘broken’ / ‘quebrado; doblado’,,"Quebrarse, romperse, partirse, troncharse. Se puede usar en referencia a objetos de madera, ej. un palo, una mesa, un lápiz, o un objeto duro como una computadora."
+98,To acquiesce.,achextiidxa,,,gu.che*=x.tiidxa,,,,,,r.ache*=x.tiidxa,,,,,-ache*=x.ti^idxa,g.a*che*=x.tiidxa,,,,na-,,Ceder.
+99,"To desire, to covet, to be after something.",achelu-2,,,gu.che=lu,,,,,z.ache=lu,r.ache=lu,,,,,,g.ache!7=lu,,,body part term,na-,,"Desear, codiciar, andar tras algo."
+100,To sprout.,achendu,,,gu.che=ndu,,,,,z.ache=ndu,r.ache=ndu,,,,,,g.ache!7=ndu  (I),,,plants,na-,,"Germinar, brotar."
+101,"To burst open under pressure, as when fruit is squashed and breaks open.",achexki7,,,gu.che=x.ki7,,,,,z.ache=x.ki7,r.ache=x.ki7,,"-g.iche=x.ki7 ‘to squash, to squoosh, to crush open, to smash open’ / ‘mallugar; destripar’",,,,g.ache!7=x.ki7,,,plants,na-,,"Tronarse, como la fruta que se aplasta."
+102,"This is an ailment associated with heat that can happen after experiencing significant anger. The person turns red or purple, then yellow, throws up bitter and yellow vomit, can faint and even die. This requires medical treatment and pharmaceutical medication.",achexki7xkula7,,,,,,"
+@quien a las personas que se enojan demasiado
+@tempX caliente
+@cntgX no
+@porqX por hacer corajes
+@progX de tanto coraje que tienen, a veces se desmayan, o se quedan colorados o morados, luego se ponen amarillos, vomitan amargo y amarillo,
+hay gente que hasta se muere de coraje
+@curaX van al doctor
+@mediX de farmacia",,,,,,,,,,,,medicina,,,"Derramarse la bilis. Esto le ocurre a las personas que se enojan demasiado. La persona se pone colorada o morada, luego amarilla, vomitan amargo y amarillo, se puede desmayar o hasta morirse. Se considera una enfermedad caliente, no contagiosa. Para su cura hay que acudir al doctor y tomar medicamento de farmacia."
+103,For bones to crack or for the body to be achy.,acheyuuba,,,gu.che=yuuba ,,,,,,r.ache=yuuba,,,,,,g.ache!7=yuuba,,,,na- CK,,Tronar los huesos o doler el cuerpo.
+104,"For lactation to suddenly stop on an infant, as when the mother becomes pregnant. This expression can also be used to refer to the malnourished aspect that the child might develop as a result.",achezhniidxi,,,gu.che=zh.nii*dxi*,,,,,z.ache=zh.nii*dxi*,r.ache=zh.nii*dxi*,,,,,,g.ache!7=zh.nii*dxi*,,,,,,"Interrumpírsele la lactación a un infante, como cuando la madre está embarazada. Por lo mismo, este compuesto puede usarse para describir el aspecto de malnutrido que pudiera desarrollar el infante."
+105,To become.,aka,,,gu.ka,,ny.a!ka,,,z.aka,r.aka,"-y.aka ‘to become, to turn into, to be made into; to satisfy oneself’ / ‘hacerse; fabricarse; elaborarse; manufacturarse; en sentido figurado significa: satisfacerse, cumplir su deseo’",,,,,g.aka!7,ka-y.a!ka,,,n.aka* (deriv); ka* ‘to carry out a certain function or responsibility’ / ‘tiene algun/un puesto/trabajo/compromiso/poder - como velador; alguien impuesto; desempen*a; (si*) es; esta* hecho; esta* culpable; esta* culpable’,,Hacerse.
+106,To struggle in terms of having to make an effort to overcome a challenge.,akabatayar,,,gu.ka bata-ya!r,,,,<batallar> ‘batallar’,,r.aka bata-ya!r,,,,,,g.aka!7 bata-ya!r,,,,,,Batallar en cuanto a tener que hacer un esfuerzo para vencer un reto.
+107,"To be smart about something, to be ready in order to benefit from something, to be careful.",akabibu,,,gu.ka # bi*bu,,,,"<vivo> ‘vivo, abusado, listo’",,r.aka # bi*bu,,,,,,g.aka!7 # bi*bu,,,,,,"Ponerse vivo, abusado, o listo."
+108,To turn purple as when children cry intensely.,akamoradu,,,gu.ka # mora*du,,,,<morado> ‘morado’,,r.aka # mora*du,,,,,,g.aka!7 # mora*du,,,,na-,,Ponerse morado como cuando los niños lloran.
+109,For the corn harvest to be abundant.,akaniza,,,gu.ka # niza,,,,,,r.aka # niza,,,,,,g.aka!7 # niza,,,PLAGR,,,Lograrse una buena cosecha de mazorcas de maíz.
+110,"To fill up with water, to become flooded.",akaposa,,,gu.ka # po*sa,,,,<pozo> ‘charco’,,r.aka # po*sa ,,,,,,g.aka!7 # po*sa,,,,na-,,"Llenarse de agua, encharcarse, inundarse."
+111,"To hurry, to rush.",akapura,,,gu.ka # pu-ra!,,,,<apurar> ‘apurar’,,r.aka # pu-ra!,,,,,,g.aka!7 # pu-ra!,,,,na-,,"Apurarse, apresurarse."
+112,To collect one's wages.,akaraya,,,gu.ka # ra*ya,,,,<raya> ‘raya’,,r.aka # ra*ya ,,,,,,g.aka!7 # ra*ya,,,,na-,,"Cobrar el sueldo, o anteriormente, recibir la raya."
+113,"To make an effort, to try hard.",akatira,,"-uni=ti-ra! ‘to put effort into something’ / ‘esforzarse en algo; gente que esta* forzando, como cuando se muele, para hacer ra*pido’",gu.ka ti-ra!,,,,"<
+> ‘tirar’",,r.aka ti-ra!,,,,,,g.aka!7 ti-ra!,,,,na-,,"Afanarse, esforzarse."
+114,"To be located, to be at.",akaayar,,,gu.ka=a-ya!r,,,,<hallar> ‘hallar’,,r.aka=a-ya!r,,,,,,g.aka!7=a-ya!r,,,,,,"Encontrarse, en referencia a la ubicación de alguien o de algo."
+115,To be in a romantic relationship with someone.,akabya7,,"-uni=bya7 ‘to know someone, to recognize someone’ / ‘conocer, reconocer’",gu.ka=bya7,,,,,,,,,,,,g.aka!7=bya7,,,,,,"Tener compromiso amoroso con alguien, ser novio de alguien."
+116,"To get fixed, to get repaired, to get better.",akachaawi,,"-uni=chaawi ‘to fix, to repair, to get something ready, to dress someone up’ / ‘arreglar; componer, reparar; corregir; enderezar; remendar; alistar; asegurarse’",gu.ka=chaawi,,,,,z.aka=chaawi,r.aka=chaawi,,,,,,g.aka!7=chaawi,,,,na-,,"Arreglarse, componerse, repararse."
+117,To be nauseous.,akafew,,"-uni=fe!w ‘to cause to be nauseous, to ruin’ / ‘tener o dar asco; dan*arlo’",,,,,<feo> ‘feo’,,,,,,,,,,,,,,Tener nauseas.
+118,For the corn harvest to be abundant.,akagela,,,gu.ka=gela,,,,,z.aka=gela,r.aka=gela,,,,,,g.aka!7=gela,,,PLAGR,,,Lograrse una buena cosecha de mazorcas de maíz.
+119,To retire from lifelong work.,akajubilar,,,gu.ka=jubi-la!r,,,,<jubilar> ‘jubilarse’,,r.aka=jubi-la!r,,,,,,g.aka!7=jubi-la!r,,,,,,Jubilarse.
+120,To complain.,akakejar,,,gu.ka=ke-ja!r,,,,<quejar> ‘quejar’,,r.aka=ke-ja!r [],,,,,,g.aka!7=ke-ja!r [],ka-y.a!ka=ke-ja!r,,,,,Quejarse.
+121,To trust.,akakonfyar,,,gu.ka=ko-nfya!r,,,,<confiar> ‘confiar’,,r.aka=ko-nfya!r,,,,,,g.aka!7=ko-nfya!r,,,,,,Tener confianza.
+122,To ferment.,akakurar,,,gu.ka=ku-ra!r,,,,<curar> ‘curar’,,r.aka=ku-ra!r,,,,,,g.aka!7=ku-ra!r,,,PLSTA,na-,,Fermentarse.
+123,"To curdle, to congeal",akakwajar,,,gu.ka=kwa-ja!r,,,,<cuajar> ‘cuajarse’,,r.aka=kwa-ja!r,,,,,,g.aka!7=kwa-ja!r (I),,,,,,Cuajarse.
+124,To want.,akala7dxi,,,gu.ka=la7dxi,,,,,,r.aka=la7dxi,,,,,,g.aka!7=la7dxi,,,,na-,,"Querer, desear."
+125,"To go crazy, to rush excessively, to become agitated.",akalugu7,,"-uni=lugu!7 ‘to rush, to agitate’ / ‘acelerar, alebrestar, agitar’",gu.ka=lugu!7,,,,,,r.aka=lugu!7,,,,,,g.aka!7=lugu!7,ka-y.a!ka=lugu!7,,,,,"Alocarse, acelerarse, agitarse."
+126,To get stained.,akamanchar,,-uni ma-ncha!r DEN:RLC09,gu.ka=man-cha!r,,,,<manchar> ‘manchar’,,r.aka=man-cha!r,,,,,,g.aka!7=man-cha!r,,,,na-,,Mancharse.
+128,"To take advantage of, whether positively in terms of deriving a benefit, or negatively in terms of taking advantage of abusing someone or an opportunity.",akaprobechar,,,gu.ka=probe-cha!r,,,,<aprovechar> ‘aprovecharse’,,r.aka=probe-cha!r ,,,,,,g.aka!7=probe-cha!r,,,,,,Aprovechar.
+129,To retire from lifelong work.,akarretirar,,,gu.ka=rreti-ra!r,,,,<retirar> ‘retirarse’,,r.aka=rreti-ra!r,,,,,,g.aka!7=rreti-ra!r,,,,,,Jubilarse.
+130,To make sure of something.,akasigura,,,gu.ka=sigu-ra!,,,,<asegurarse> ‘asegurarse’,,r.aka=sigu-ra!,,,,,,g.aka!7=sigu-ra!,,,,na-,,Asegurarse de algo.
+132,For a fruit or for corn to harden prior to ripening.,alla,,-u-g.alla; -u-zi-g.alla ~ -u-si-g.alla ~ -u-su-g.alla ‘x []; to harden’ / ‘madurarlo; endurecerlo’,gu.lla,,ny.a*lla,,,z.alla,r.alla,,,na-gu.lla ‘sazonado’,,,g.a*lla (I),ka-y.a!lla,"gu.lla ‘hard and ready for ripening’ / ‘duro, etc.; sazo*n’",,na-,,"Sazonarse, en relación a una fruta o al maíz antes de madurar."
+133,For corn to harden prior to ripening,allazee,,,gu.lla=zee,,,,,,r.alla=zee,,,,,,g.a*lla=zee,,,,,,"Sazonarse, en relación al maíz antes de madurar."
+134,To hang.,anda1,,-u-g.aanda* (irr) ‘to hang’ / ‘colgar; colgarlo; provocarlo; alcanzar; provocar’,gu.nda*,,,,,z.anda*,r.anda*,,,,,,g.a*nda* (I),,,,n.anda* ‘to hang’ / ‘esta* colgado; colgado; que sigue’,,Colgarse.
+135,To be possible.,anda2,,,gu.nda*,,,,,,r.anda*,,,,,,g.a*nda*,,,,,,Ser posible.
+136,To catch something that is up in the air.,anda3,,,gu.nda*,,,,,z.anda*,r.anda*,,,,,,g.a*nda* (I),,,,na-,,Atrapar o cachar algo que está en el aire.
+137,To hear or find out about something.,andadyaga,,,gu.nda*=dyaga,,,,,,r.anda*=dyaga,,,,,[-anda* dya^ga],,,,,,,Oir o enterarse de algo.
+138,"To look after, to watch over, to guard, to protect.",apa,ri!+ g.apa* ~ re!+ g.apa*,-u-zu-g.apa ~ -u-si-g.apa ‘to put someone/something in someone's care’ / ‘hacerles guardar; encargar; encomendar; poner una cosa al cuidado de alguien’,gu.pa,,,,,z.apa,r.apa,"-y.aapa ‘to be cared for, to be looked after’ / ‘cuidarse; velar como velador; guardarse; custodiarse’",,,,,g.apa!7 (I),ka-y.a!pa,,,na-,,"Cuidar, guardar, custodiar, proteger."
+139,To have a wake.,apabyaani,,,gu.pa # b.yaani,,,,,,r.apa # b.yaani,,,,,,g.apa!7 # b.yaani (I),,,,,,"Velar. En San Blas Atempa, esto se refiere a una ceremonia en la que se lleva luz a una boda."
+140,To celebrate Christmas Eve with a fish meal.,apapaskwa,,,gu.pa # pa*skwa,,,,,,r.apa # pa*skwa,,,,,,g.apa!7 # pa*skwa (I),,,,,,Celebrar comiendo pescado el 24 de diciembre.
+141,To have.,apa-2,,-u-g.apa* / -u-zu-g.apa* ‘to greet ’ / ‘hacerlo saludar; saludando; respetar’,gu.pa*,,,,,z.apa*,r.apa*,,,n.apa* ‘having something’ / ‘(que) tiene’,,,g.a*pa*,ka-ya*pa*,,,n.apa* ‘tiene’,,Tener.
+142,To have common sense.,apagendabyaani,,,gu.pa* # genda+ b.yaani ,,,,,,r.apa* # genda+ b.yaani ,,,,,,g.a*pa* # genda+ b.yaani ,,,,,,Tener juicio o sentido común.
+143,To make a profit.,apalu,,,gu.pa* lu,,,,,,r.apa* lu^,,,,,[-apa*=lu^],g.a*pa* lu,ka-ya*pa* lu,,body part term,,,Obtener ganancia o utilidad.
+144,To sleep.,asi,,-u-si-s.y.aasi ~ -u-su-s.y.aasi ‘to make someone fall asleep’ / ‘dormirlos; dormir; hacer dormir’,gu.si,,,,,z.asi,r.asi,,,ni-s.y.a!asi ‘asleep’ / ‘dormido’,,,g.asi!7,ka-y.a!si,,,na-,,Dormirse.
+145,"To sleep around, to have extramarital sex or sex with multiple partners.",asinextobi,,,gu.si=ne* # x.to!bi,,,,,,r.asi=ne* # x.to!bi,,,,,,g.asi!7=ne* # x.to!bi,,,,,,Acostarse con otros en el contexto de tener sexo extramarital o con parejas mu*ltiples.
+146,To die.,ati,,"-uuti* ‘to kill, to murder’ / ‘matarlo; asesinar’",gu.ti,,,,,,r.ati,-y.ati,,ge7.tu ‘dead’ / ‘muerto’,,,g.ati!7,,,medicina,na-,,"Morir, morirse."
+147,To wear.,awi,,"-u-g.awi* ‘to cover with clothing, water or dust’ / ‘vestir; echar agua; ban*arlo con/de agua; echar; aventar/se aplica especialmente agua y polvo; vestir a la mujer con enagua’",gu.wi*,,,,,z.awi*,r.awi*,,,n.awi* (stat) ‘wearing’ / ‘que tiene vestido; tiene puesto’,,,g.a*wi*,ka-y.a^wi*,,,na-,,"Portar, ponerse ropa."
+148,To spray water over someone or something.,awinisa,,,bi-gawi* # nisa,,,,,,,,,,,,g.a*wi* # nisa,,,,,,"Rociar con agua, cubrir de agua."
+149,"To extract, to take out, to pull out.",axa,,,gu.xa,,ny.a!xa,,,z.axa,r.axa,-y.aaxa* ‘to slip/get out of joint; to be pulled out / off / up’ / ‘arrancarse; quitarse’,,,,,g.axa!7,ka-y.a!xa,,,na-,,"Quitar, sacar, extraer, arrancar, restar."
+150,To stop caring for someone (lit. to rip someone out of one's heart).,axadela7dxido7,,,gu.xa # de+ la7dxi=do7,,,,,,r.axa # de+ la7dxi=do7,,,,,,g.axa!7 # de+ la7dxi=do7,,,,,,Desentenderse de alguien (lit. arrancarse a alguien del corazón).
+151,"To uproot, to pull a plant with its roots.",axadexku,,,gu.xa  # de+ x.ku,,,,,,r.axa  # de+ x.ku,,,,,,g.axa!7 # de+ x.ku,,,,na-,,Arrancar desde la raíz.
+152,To generate sparks.,axabelle,,,gu.xa=belle,,,,,,r.axa=belle,,,,,,g.axa!7=belle,,,,,,Sacar chispas.
+153,"To back out, to pull out. To do something without thinking it through.",axaike,,,gu.xa=ike,,,,,,r.axa=ike,,,,,,g.axa!7=ike,,,body part term,na-,,"Rajarse, dejar algo. Hacer algo sin pensarlo bien."
+154,To do something without thinking it through.,axalu,,,gu.xa=lu,,,,,,r.axa=lu,,,,,,g.axa!7=lu,,,body part term,,,Hacer algo sin pensarlo bien.
+155,To pull out with a tool.,axane,,,gu.xa=ne*,,,,,,r.axa=ne*,,,,,,g.axa!7=ne* (I),,,,,,Arrancar con un herramienta.
+156,"To leave, to uproot onself, to pull out.",axanyee,,,gu.xa nyee,,,,,,r.axa nyee,,,,,,g.axa!7 nyee,,,body part term,na-,,"Partir, desarraigarse, rajarse."
+157,"To emerge intensely (lit. to pull out one's sharp edge). Metaphor to describe an energy that is so intense, it becomes bothersome, as when the sun comes out very strong.",axaxtuxu,,,gu.xa=x.tuxu,,,,,,r.axa=x.tuxu,,,,,,g.axa!7=x.tuxu,,,,,,"Salir bravo (lit. sacar su filo). Metáfora para describir una energía que molesta, como cuando sale el sol muy fuerte."
+158,To bathe oneself.,aze,,-u-g.aze ‘to bathe’ / ‘ban*ar(lo) [+VP]; azotar(lo) [+VP]; pegar (con un objeto)’,gu.ze,,ny.a!ze,,,z.aze,r.aze,,,,,,g.a*ze,,gu.ze (ps-pcp) ‘bathed’ / ‘ban*ado’,,na-,,Bañarse.
+159,To drape oneself lavishly in jewelry.,azebiga7,,,gu.ze # bi-ga7,,,,,z.aze # bi-ga7,r.aze # bi-ga7,,,,,,g.aze!7 # bi-ga7,,,,na-,,Cubrirse de alhajas.
+160,"To put on, to put down, to lay down, to place.",ba7ki,,,gu-l.a7ki,,,,,,ri-b.a7ki,,,"na-b.aki!7 (pcp:deriv) ‘(tiene) puesto (ropa, algo en la mesa, algo en el suelo); trae/lleva puesto ropa’",,,kw.aki!7 (I),ka-b.a!7ki,,,,,"Ponerlo, acostarlo, colocarlo."
+161,"To steal, to abduct. It refers to the act by a young man to take his girlfriend to his house to become a couple.",ba7na,,,gu-l.a7na,,,,,za-b.a7na,ri-b.a7na,,,,,,kw.ana!7 (I),ka-b.a!7na,gu-ba7na,,,,"Robar, raptar. Se usa en referencia a la acción de un chico cuando se lleva a su novia a su casa para establecerse como pareja."
+163,To pit.,beebiidxi,,,gu-l.ee* # biidxi,,,,,,ri-b.ee* # biidxi,,,,,,kw.ee* # biidxi,,,,na-,,Despepitar.
+164,To obtain an abundant corn harvest.,beegela1,,,gu-l.ee* # gela,,,,,,ri-b.ee* # gela,,,,,,kw.ee* # gela,,,,na-,,Obtener buena cosecha de la milpa.
+165,"To sprout, in reference to corn.",beendu,,,gu-l.ee* ndu,,,,,,ri-b.ee* ndu,,,,,,kw.ee* ndu,,,plantas,,,"Echar espiga (inflorescencia masculina), en el maíz."
+166,"To bloom, to sprout.",beebiitu,,,gu-l.ee*=bii^tu*,,,,,,ri-b.ee*=bii^tu*,,,,,[gu-l.ee* bi:^tu*],kw.ee*=bii^tu*,,,,na-,,"Florecer, retoñar, sacar hoja tierna."
+167,To bring out fruit that was placed in a ripening environment.,beeya,,,gu-l.ee*=ya^,,,,,,ri-b.ee*=ya^,,,,,,kw.ee*=ya^,,,,,,Sacar una fruta después de ponerla a madurar.
+168,To wait.,beza,,-u-kw.eeza*; -u-si-b.eza* ‘detenerlo; impedir; hacerlo esperar noma*s’,gu-l.eza*,,,,,,ri-b.eza*,,,na-b.eza* (stat) ‘sleep together without being married’ / ‘que vive - en un lugar/una casa; que renta; vive alli*; alquila; tiene un compromiso sin casarse’,,,kw.e*za* (I),,,,,,Esperar.
+169,To air dry.,baa,,,bi-baa*,,,,,,ri-baa*,,,,,,gi-baa*,,,,,,"Orear, secar al aire."
+170,To itch.,baba,,-u-si-baba; -u-su-baba ‘hacer sentir comezo*n; producir comezo*n’,bi-baba,,,,,,ri-baba,,,,,,gi-ba!ba,ka-ba!ba,,,,,"Dar comezón, picar."
+171,To miss someone or something.,bana7,,-u-si-bana!7 ‘hacer estran*ar’,bi-bana!7,,,,,za-bana!7,ri-bana!7,,,"na-bana!7  (stat) ‘chant of worship or praise’ / ‘algo estran*o; triste; un canto un poco triste - como algo estran*o; sitio silencioso; nosta*lgico; canto de alabanza
+; canto bien arreglado hasta que se pone triste la gente; como cuando lloran los perros o los gatos’",,,gi-bana!7 (I),ka^-bana!7,,,,,Extrañar.
+172,To wake up.,bani,,-u-kw.aani ‘despertarlo’,bi-bani,,,,,,ri-bani,,,"n.exe!7 na*7 ‘esta* despierto, es vivo/listo’",,,gi-ba!ni,ka-ba!ni,,,,,Despertarse.
+173,"To revive, to come back to life.",bani-2,,-u-si-bani* ~ -u-su-bani* ‘resucitarlo’,bi-bani*,,,,,,ri-bani*,,,na-bani* ‘esta* vivo’,,,gi-ba*ni*; ~ gi-ba*ni,ka-ba*ni*,,,,,"Revivir, resucitar."
+174,"For a plant, flower or fruit to atrophy in such a way as to develop a grainy or bumpy texture.",bi7xu,,,bi-bi7xu,,,,,,ri-bi7xu,,,na-bi7xu,,,gi-bi!7xu,,bi-bi7xu ‘que no se maduro* bien (como una fruta)’,,,,"Atrofiarse una planta, flor o fruto desarollando una apariencia granulosa."
+175,To plow.,chezalayu,,,gu-cheza # la=yu,,,,,,ri-cheza # la=yu,,,,,,gi-che!za # la=yu,,,,,,"Arar, barbechar."
+176,To be dragged.,du7bayu,,,bi-d.u7ba=yu,,,,,,ri-d.u7ba=yu,,-g.u7ba=yu,,,,gi-d.u!7ba=yu,,bi-du7ba=yu ‘jalado’,,,,Arrastrarse.
+177,For the optimal time for harvest or ripening of a fruit to pass.,di7diya,,,gu-di7di=ya,,,,,,ri-di7di=ya,,,,,,t.idi!7=ya,,,,,,Pasarse el momento de maduración de una fruta o de una cosecha.
+179,For a group of people to make a collective and organized purchase of corn.,dxaaganiza,,,,,,,,,,,,,,,,ka-dxaa*ga* # niza,,,,,Comprar la mazorca de manera grupal y organizada.
+180,To throw up.,dxi7ba,,-u-si-dxi7ba,bi-dxi7ba,,,,,,ri-dxi7ba,,,,,,gi-dxi!7ba (),ka-dxi!7ba,,medicina,,,Vomitar.
+181,"To touch, to feel with the hands, to palpate, to paw, to finger.",ga7na,,,gu-d.a7na,,,,,za-g.a7na,ri-g.a7na,,,,,,k.ana!7 (I),ka-g.a!7na,,,,,"Tocar, tentar, palpar, manosear."
+182,"To slap or smack. This refers to various types of hitting actions of the hand as in spanking, flattening and shaping tortilla dough, hitting palm leaves when installing a thatched roof, or to certain actions of the hand when weaving.",gapa,,,gu-d.apa*,,,,,za-g.apa*,ri-g.apa*,-d.aapa*,,,,,k.a*pa* (I),ka-g.a^pa*,,,,,"Golpear con la mano o dar manotazos. Se refiere a la acción de golpear con la mano, nalgear o cachetear, pero también se refiere a cuando se tortea la masa para formar la tortilla, cuando se golpea la palma al instalar un techo, o a la acción de las manos al realizar ciertos tejidos."
+183,"To flap the wings, to flutter.",gapaxxyaa,,,gu-d.apa*=x.xyaa*,,,,,,ri-g.apa*=x.xyaa*,,,,,,k.a*pa*=x.xyaa*,,,,na-,,"Aletear, revolotear."
+184,To do a cleansing on a person who has suffered a traumatic experience.,gapayu,,,gu-d.apa*=yu,,,,,za-g.apa*=yu ,ri-g.apa*=yu,-d.aapa*=yu,,,,,k.a*pa*=yu,ka-g.a*pa*=yu,,,,,"Curar de espanto, hacer una limpia, santiguar."
+186,To clap.,gapana7,,,gu-d.apa=na*7,,,,,,ri-g.apa=na*7,,,,,,k.apa!=na*7,ka-g.a!pa=na*7,,body part term,na-,,Aplaudir.
+187,For seed to be sown.,gi7babiidxi,,,gu-dx.i7ba=biidxi,,,,,,ri-g.i7ba=biidxi,,,,,,k.iba!7=biidxi,,,,,,Sembrarse.
+188,To sift.,gibi,,-u-dx.iibi; -u-si-dx.iibi; ~ -u-si-dx.iibi,gu-dx.ibi,,,,,,ri-g.ibi,-b.iibi* ‘shake cloth’ / ‘colarse [+VP]; colar arena; sacudirse [+VP]; cernir’,,(na-)g.ibi,,,k.i*bi (I); ~ k.i!bi,,,,,,"Cernir, tamizar."
+189,To flap the wings.,gibixxyaa,,,gu-dx.ibi # x.xyaa*,,,,,,ri-g.ibi # x.xyaa*,,,,,,k.i!bi # x.xyaa*,,,,,,Aletear.
+190,To blink.,gibilaga,,,gu-dx.ibi=laga,,,,,,ri-g.ibi=laga,,,,,,k.i!bi=laga,,,,,,Parpadear.
+191,To squash to the point of bursting the contents out of a soft container such as a fruit.,gichexki7,,,gu-d.iche=x.ki7,,,,,,ri-g.iche=x.ki7,"-ache=x.ki7 ‘to squash, to squoosh, to crush open, to smash open’ / ‘mallugarse; destripar; reventarse destripa*ndose’",,,,,k.iche!7 (I),,,,,,"Despanzurrarlo, destriparlo."
+192,To rinse dry corn kernels with water and lime.,giibizhuba7,,,gu-d.iibi # zhuba!7,,,,,,ri-g.iibi # zhuba!7,,,,,,k.i!7bi # zhuba!7,,,,,,Lavar el maíz con agua de cal.
+193,"To pull, to attract, to suck in.",gu7ba,,,gu-d.u7ba,,,,,za-g.u7ba,ri-g.u7ba,-d.u7ba,,,,,k.uba!7 (I),,,,,,"Jalar, atraer, chupar."
+194,"To breath, to inhale, to pull in air, to vacuum air out.",gu7babi,,,gu-d.u7ba # bi,,,,,za-g.u7ba # bi,ri-g.u7ba # bi,,,,,,k.uba!7 # bi,,,,,,"Respirar, inhalar, jalar aire, aspirar."
+196,To pull on the horse by the reins.,gu7barwaa,,,gu-d.u7ba # rwaa,,,,,,ri-g.u7ba # rwaa,,,,,,k.uba!7 # rwaa,,,,na-,,Jalar al caballo de las riendas.
+197,To urge the cattle on.,gu7bayuze,,,gu-d.u7ba # yu*ze*,,,,,,ri-g.u7ba,,,,,,k.uba!7 # yu*ze*,,,,na-,,Arrear al ganado.
+198,"Lit. 'to pull in the hand' to say that financial support is pulled away from someone, or that money is being pulled in to save it.",gu7bana7,,,gu-d.u7ba=na*7,,,,,za-g.u7ba=na*7,ri-g.u7ba=na*7,,,,,,k.uba!7=na*7,,,body part term,,,"Lit. 'retirar la mano', a manera de expresar que se retira un apoyo económico o que se retrae un dinero para ahorrarlo."
+199,To suck one's belly in.,gu7bandaani,,,,,ni-g.u!7ba=ndaani,,,,ri-g.u7ba=ndaani,ba-daa*,,na-guu* baa*da*; na-guu* ba*za* ‘to have the belly sucked in’ / ‘esta* estrayendo su panza; tener la panza extraida’,,,,,,body part term,,,Meter la panza.
+200,"To step back after making a decision, a promise, or a misstep (lit. to pull one's foot back).",gu7banyee,,,gu-d.u7ba=nyee,,,,,za-g.u7ba=nyee,ri-g.u7ba=nyee,,,,,,k.uba!7=nyee,,,body part term,,,"Retroceder después de haber tomado una decisión, haber hecho una promesa, o haber dado un mal paso (lit. retirar el pie)."
+201,Lit. 'to suck one's mouth in' to say that a person thinks things through before saying them.,gu7barwaa-2,,,gu-d.u7ba=rwaa,,,,,,ri-g.u7ba=rwaa,,,,,,k.uba!7=rwaa,,,,na-,,Lit. 'jalar la boca (para adentro)' a manera de decir que una persona se piensa las cosas antes de decirlas.
+202,To drag on the floor.,gu7bayu,,,gu-d.u7ba=yu,,,,,,ri-g.u7ba=yu,,,,,,k.u!7ba=yu,ka-g.u!7ba yu,bi-duba yu ‘jalado’,,,,Jalar por el piso.
+203,Lit. 'to pull in one's nose' to describe sniffing.,gu7bazhii,,,gu-d.u7ba zhii,,,,,,ri-g.u7ba=zhii,,,,,[k.uba!=zhii]; [ri-g.uba zhii],k.uba!7=zhii,ka-g.u!7ba zhii,,,na-,,"Lit. 'retraer la nariz, para describir que se olfatea o se husmea."
+204,To sow corn from seed.,guubini,,,gu-l.uu # bi-ni,,,,,za-g.uu # bi-ni,ri-g.uu # bi-ni,,,,,,k.u!7 # bi-ni,ka-g.u!u # bi-ni,,,,,Sembrar maíz.
+205,For a plant to sprout or to turn green again after dormancy.,ga7,,,bi-ga7,,,,,,ri-ga7,,,"na-ga!7, ga!7",,,gi-ga!7,,,,,,"Reverdecer, retoñar."
+206,"To smoke, ex. cigarrettes.",gu7bageza,,,gu-d.u7ba # geza,,,,,za-g.u7ba # geza,ri-g.u7ba # geza,,,,,,k.uba!7 # geza,,,,,,Fumar.
+207,To wither.,guundu,,-u-si-guundu,bi-guundu,,,,,,ri-guundu,,,(na-)guundu  (stat) ‘withered’ / ‘(esta*) marchito; marchitado - flor; manso; tranquilo; de poco aliento; desganado; lento; triste’,,,gu-gu!undu (),,,,,,Marchitarse.
+208,"To stick, to adhere, to be affixed to a surface. By analogy, this can be used to describe that a plant is thriving, and that something is written down.",ka-2,,-u-ka ~ -u-zi-ka*,gu-kwa,,,,,za-ka,ri-ka,,,ka* (adj:deriv) ‘pegado; escrito’,,,gi-ka!,ka-ka!,,,,,"Pegarse, adherirse, fijarse en alguna superficie. Por analogía, se usa para decir que una planta fructifera, y también que algo se escribe o se plasma gráficamente sobre una superficie."
+209,To become moldy.,kabe,,,gu-kwa=be,,,,,za-ka=be,ri-ka=be,,,,,,gi-ka!=be,,,,,,Enmohecerse.
+210,"To become coiled, to become entangled.",kabixiidi,,,gu-kwa # bi-xiidi,,,,,,ri-ka # bi-xiidi,,,,,,gi-ka! # bi-xiidi (),,,,,,"Enredarse, enmarañarse."
+211,"For a plant, flower or fruit to atrophy in such a way as to present a grainy or bumpy texture.",kabi7xu,,,gu-kwa # bi7xu,,,,,,ri-ka # bi7xu,,,,,,gi-ka! # bi7xu,,,,,,"Atrofiarse una planta, flor o fruto desarollando una apariencia granulosa."
+212,For one to develop indigestion or a stomach upset from eating too much.,kala7dxido7,,,gu-kwa # la7dxi=do7,,,,,,ri-ka # la7dxi=do7,,,,,[ri-ka # ladxi=do7],gi-ka! # la7dxi=do7,,,,,,Empacharse.
+213,To announce on the loudspeaker.,kalugiiba,,-u-kaa # lu giiba,gu-kwa # lu giiba,,,,,,ri-ka lu giiba,,,,,,gi-ka! # lu giiba,,,body part term,,,Anunciar por altavoz.
+214,This verb phrase describes the feeling of the contents of the stomach fluids rushing up.,kanezaike,,,gu-kwa# neza ike,,,,,,ri-ka # neza ike,,,,,,gi-ka! # neza ike,,,body part term,na-,,Esta frase verbal describe la sensación de que el contenido del estómago se sube repentinamente.
+215,To set up a,kapuntal,,,,,,,,,ri-ka punta!l,,,,,,gi-ka! punta!l,,,,,,Instalar una orqueta para colgar algo.
+216,"This expression describes mastitis. It is considered an ailment associated with heat that is not contagious. It occurs when a woman who has recently given birth is denied something, is scolded or is shuned. When this happens, the flow of milk is interrupted, the breast becomes hardened and painful, and the woman can develop a fever. It is considered preferable to consult with a healer who can massage the woman, put her affected breast in a particular type of gourd, and speak to her so that she can process her feelings. This is done three days in a row. It is considered that even when the ailment resolves, it is possible that the milk flow will not come back and even for a future child, the milk might become salty. If only one breast is used for nursing, then the breasts may become uneven. It is also possible to see a medical doctor to extract the milk with a breast pump and bandage the breast.",kaxtwi,,,gu-kwa # x.twi,,,"
+@quien les da a las mujeres que esta*n dando pecho
+@tempX caliente
+@cntgX no
+@porqX porque alguien le nego* algo, la desprecio* o la regan*o*
+@progX primero se le va la leche de una teta, la teta se pone dura dura, y
+duele mucho. Da fiebre
+@curaX Va a una curandera, la soba, le habla que se salga la verguenza, y
+mete la teta en zhiga bi-dxa*dxa* 'ji*cara de pichanchi', la deja
+ahi* metida un buen rato. Esto se hace tres di*as y ya no puede
+mamar de esa teta y la leche se queda salada aunque tenga otro
+nin*o. Por eso como los nin*os so*lo maman de un lado, las tetas
+quedan disparejas.
+@mediX se puede ir al doctor para que saquen la leche podrida con el
+quita leche y vendan la teta pero los doctores no saben de eso y
+es mejor ir con la curandera.",,,ri-ka # x.twi,,,,,,gi-ka! # x.twi,,,medicina,,,"Se usa esta expresión para describir la mastitis como vergüenza de mujer recién parida. Se describe como un padecimiento que se considera caliente y no contagioso y que ocurre cuando a la mujer recién parida se le niega algo, se le regaña o se le desprecia.. Cuando ocurre, se interrumpe el flujo de la leche, la teta se endurece y duele mucho, y puede dar fiebre. Para su cura, se considera que lo mejor es ir con una curandera que soba a la mujer, le ponga la teta en una jícara de pichancha, y le hable para sacar la vergüenza. Esto se hace tres días seguidos. Aunque se resuelva, se considera que la leche podría no volver a fluir e incluso con un futuro parto la leche podría quedar salada. Entonces sólo se mama de una teta y las tetas pueden quedar disparejas. Tambíen se considera que se pueder ir al médico para sacar la leche podrida con un sacaleche y vendar la teta."
+217,To cramp up.,kayuubayaa,,,gu-kwa # yuuba yaa,,,,,,ri-ka # yuuba yaa,,,,,,gi-ka! # yuuba yaa,,,medicina,,,Acalambrarse.
+218,To crack.,kabi,,,gu-kwa # bi,,,,,za-ka # bi,ri-ka # bi,,,,,,gi-ka! # bi,,,,,,"Cuartearse, rajarse, agrietarse."
+219,"To be announced, to be called.",karidxi,,,gu-kwa # ridxi,,,,,,ri-ka # ridxi,,,,,,gi-ka! # ridxi,,,,na-,,"Anunciarse, llamársele."
+220,To develop eye cataracts.,kabelu,,,gu-kwa=be # lu,,,,,,,,,,,,gi-ka! =be # lu,,,"body part term, medicina",,,Desarrollar cataratas en los ojos.
+221,For lightning to strike.,karayu,,,gu-kwa rra*yu,,,,,,ri-ka rra*yu,,,,,,gi-ka! rra*yu,,,,na-,,Relampaguear.
+222,"To celebrate at the start of the month with fireworks at church. In particular, this refers to the months of June in honor of Saint John, of July in honor of Santiago, and of August in honor of the Assumption of Mary.",kazhibeewu,,,gu-kwa zhi* beewu*,,,,,,ri-ka zhi* beewu*,,-kaa* zhi* beewu*,,,,gi-ka! zhi* beewu*,ka-ka! zhi* beewu*,,,,,"Celebrar el inicio del mes lanzando cohetes en la iglesia. Esto se dice sobretodo de los meses de junio en honor a San Juan, de julio en honor a Santiago, y de agosto para celebrar la Asunción de la Virgen María."
+223,"For corn kernels to be overcooked, which gives the corn a burnt taste and smell and makes it stick to the pot.",kazhuba7,,,gu-kwa zhuba!7,,,,,,ri-ka zhuba!7,,,,,,gi-ka! zhuba!7,,,,na-,,Cocerse demasiado el maíz lo cual le da un olor y sabor a quemado y hace que se pegue a la olla.
+224,"To turn, to twist.",kabyeke,,,gu-kwa=b.y.eke,,,,,,ri-ka=b.y.eke,,,ka byeke ‘esta* enredado; esta* torcido’,,,gi-ka!=b.y.eke,,,,,,"Voltearse, torcerse."
+225,To fall asleep.,kabakaanda,,,gu-kwa=ba-kaanda,,,,,,,,,,,,gi-ka!=ba-kaanda,,,,na-,,Agarrarle el sueño.
+226,To burn.,kagi,,-u-kaa,gu-kwa gi,,,,,,ri-ka gi,,,ka* gi^ ‘esta* prendido; quemado; esta* encendido’,,,gi-ka! gi,,,,,,"Quemarse, arder."
+227,To bloom.,kagye7,,,gu-kwa=gye7,,,,,,ri-ka=gye7,,,,,,gi-ka!=gye7,,,,,,Florecer.
+228,For a thought or concept to be etched on one's mind.,kaike,,,gu-kwa=ike,,,,,,ri-ka=ike,,,,,,gi-ka!=ike,,,body part term,,,Pegarse o grabarse algo en la cabeza.
+229,"To expect something from someone, or to depend on someone.",kalu,,,gu-kwa=lu,,,,,za-ka=lu,ri-ka=lu,,,,,,gi-ka!=lu,,,body part term,,,Poner expectativas en alguien o depender de alguien.
+230,"To set aside. By extension, to shun, to reject.",kana7,,-u-kaa=na*7,gu-kwa=na*7,,,,,za-ka=na*7,ri-ka=na*7,,,,,,gi-ka!=na*7,,,body part term,,,"Hacerse a un lado. Por extensión, despreciarse, menospreciarse, rechazarse."
+231,"To cling to another, ex. a person or an animal clinging to another.",kanu,,-u-kaa=nu*,gu-kwa=nu*,,,,,,ri-ka=nu*,,,,,,gi-ka!=nu*,,,,,,"Juntarse o pegarse a otro, ej. una persona a otra o un animal a otro."
+232,To form mounds of soil at the foot of corn plants as a means to provide them with support,kayu,,-u-kaa=yu,gu-kwa=yu,,,,,,ri-ka=yu,,,,,,gi-ka!=yu,,,,,,Crear montículos de tierra al pie de las plantas de maíz para darles sostén
+233,"To grab, to take, to get, to obtain, to receive, to contract (ex. an illness).",kaa,re+ kaa*,,gu-kwaa*,,,,,za-kaa*,ri-kaa*,,,,,,gi-kaa*,ka-kaa*,,,,,"Agarrar, coger, tomar, obtener, recibir, contraer (ej. una enfermedad)."
+234,To receive or be given a greeting.,kaadyuzhi,,,,,,,,,,,,,,,,,,,,,Recibir saludos.
+235,"To breathe, to inhale.",kaabi,,,gu-kwaa* # bi,,,,,za-kaa* # bi,ri-kaa* # bi,,,,,[-kaa* # bi^],gi-kaa* # bi,ka-kaa* # bi,,,,,"Respirar, tomar aire, inhalar."
+236,To taste food as it is being prepared to check that it has the intended flavor.,kaajnizhe,,,gu-kwaa* # j.ni*zhe*,,,,,,ri-kaa* j.ni*zhe*,,,,,,gi-kaa*  # j.ni*zhe*,,,,na-,,Probar la comida que se está preparando para ver si tiene buen sabor.
+237,This verb phrase describes the feeling of stomach fluids rushing up into the head. This is considered to be a life threatening ailment.,kaanezaike,re+ kaa*,,gu-kwaa*,,,,,za-kaa*,ri-kaa*,,,,,,gi-kaa*,ka-kaa*,,medicina,,,Esta frase verbal describe la sensación de los líquidos del estómago subiéndose repentinamente a la cabeza. Este padecimiento se considera que puede causar la muerte.
+238,"To engage in a reciprocal relationship. This includes the relationship between a child, their parent(s) and godparent(s); between a couple and their marriage sponsors; social gatherings and festivities; as well as fights.",kaasaa,,,gu-kwaa* # saa,,,,,za-kaa* # saa,ri-ka* # saa; ~ ri-kaa* # saa,,,,,[-kaa* # sa^a],gi-kaa* # saa,,,,,,"Entrar en relación recíproca. Esto incluye las relaciones de padrinazgo, las reuniones sociales y las fiestas, así como las peleas."
+239,To take in someone's words in the sense of acquiescing or letting onself be convinced.,kaaxtiidxa,,,gu-kwaa* # x.tiidxa,,,,,,ri-kaa* # x.tiidxa,,,,,,gi-kaa* # x.tiidxa,,,,,,Aceptar las palabras de alguien a manera de acceder o dejarse convencer.
+240,To seek out a partner or spouse when attempting to reconcile after a quarrel.,kaaxxeela,,,gu-kwaa* # x.xeela,,,,,,,,,,,,gi-kaa* # x.xeela,,,,,,Ir a traer a la pareja a manera de reconciliación después de una riña.
+241,"To celebrate at the start of the month with fireworks at church. In particular, this refers to the months of June in honor of Saint John, of July in honor of Santiago, and of August in honor of the Assumption of Mary.",kaazhibeewu,,,,,,,,,,-ka zhi* beewu*,,,,[-kaa zhi^ beewu*],,,,,na-,,"Celebrar el inicio del mes lanzando cohetes en la iglesia. Esto se dice sobretodo de los meses de junio en honor a San Juan, de julio en honor a Santiago, y de agosto para celebrar la Asunción de la Virgen María."
+242,To sigh or to inhale somewhat uncontrollably as a result of having cried too much.,kaala7dxi,,,gu-kwaa*=la7dxi,,,,,,ri-kaa*=la7dxi,,,,,[-kaa*=la^7dxi],gi-kaa*=la7dxi,ka-kaa*=la7dxi,,,,,"Suspirar, inhalar un tanto incontroladamente después de llorar mucho."
+243,To have indigestion or a stomach upset from eating too much.,kaala7dxido7,,,,,,,,,,,,,,,,,,medicina,,,Empacharse.
+244,To take root.,kaaxku,,,gu-kwaa*=x.ku,,,,,,ri-kaa*=x.ku,,,,,[-kaa*=x.ku^],gi-kaa*=x.ku,,,,na-,,"Echar raíces, arraigarse."
+245,To try hard.,kaayu,,,gu-kwaa*=yu,,,,,za-kaa*=yu,ri-kaa*=yu,,,,,,gi-kaa*=yu,,,,,,Hacer la lucha.
+246,To become stuck.,laadxi,,-u-laadxi,gu-laadxi,,,,,,ri-laadxi,,,,,,gi-la!adxi,,,,na-,,Encajarse.
+247,To catch or seize something that is in motion.,naaze,,,gu-naaze,,,,,,ri-naaze,,,,,,gi-na!aze,,,,na-,,Detener o atrapar algo que está en movimiento.
+248,To fish.,naazebenda,,,gu-naaze # benda,,,,,,,,,,,,gi-na!aze # benda;  ri-naaze # benda,,,,,,Pescar.
+249,To take someone by the hand.,naazena7,zi!-naaze # na*7,,gu-naaze # na*7,,,,,,ri-naaze # na*7,,,,,,gi-na!aze # na*7,,,body part term,na-,,Llevar de la mano.
+250,To grab or hold something that is not in movement.,naaze-2,,,gu-naaze*,,,,,,ri-naaze*,,,"naaze*; naa*ze* (pcp:deriv) ‘agarrado; agarrado; que sostiene; ""lo tiene agarrado""’",,,gi-naa*ze*; ~ gi-na!aze*,,,,,,Detener o sostener algo que no está en movimiento.
+251,To deliver a baby.,naazeba7du,re-naaze* # ba7du,,,,,,,,ri-naaze* # ba7du,,,,,[-naaze* # ba^7du],,,,,,,Atender un parto.
+252,"To plow, especially when it is done with machinery.",ndaalayu,,,gu-nd.aa* # la=yu,,,,,,ri-ndaa* # la=yu,,,,,,gi-nd.aa* # la=yu,,,,na-,,"Arar, barbechar, especialmente cuando se hace con maquinaria."
+253,To harvest corn.,ndadi7niza,,,gu-ndadi!7 # niza,,,,,,ri-ndadi!7 # niza,,,,,,gi-ndadi!7 # niza,,,,,,Pizcar o cosechar maíz.
+254,"To be born, to sprout, to send out shoots.",ndani,,-u-si-ndani,gu-ndani,,,,,,ri-ndani,,,,,,gi-nda!ni (),,gu-ndani ‘nacido; crecido’,,,,"Nacer, germinar, brotar, retoñar."
+255,"To bend. to buckle, to warp.",pandu,,-u-zi-pandu ~ -u-si-pandu ‘enchuecar; encorvar; doblar’,bi-pandu,,,,,,ri-pandu,,,,,,gi-pa!ndu,,,,"na-pandu  (na optional) ‘out of line, out of true’ / ‘torcido; chueco’",,"Doblarse, enchuecarse, abollarse."
+256,"To leave, to get out, to appear, to escape, to extricate onself.",ree,,,bi-r.ee,,,,,za-r.ee,ri-r.ee,,,na-r.ee (stat - pcp) ‘salido’,wa-r.ee7 ~ wa-r.e*7,,gi-r.e!e (),ka-r.e!e,,,,,"Salirse, sacarse, quitarse, aparecer, escaparse o zafarse de algo."
+257,For interest or desire to leave the person.,reegana,,,bi-r.ee # ga*na,,,,,,,,,,,,,,,,,,Quitársele las ganas.
+258,To come out well.,reejneza,,,bi-r.ee # j.neza,,,,,za-r.ee zh.neza,,,,,,,,,,,na-,,Salir bien.
+259,To appear in front of one's eyes.,reelu,,,bi-r.ee # lu,,,,,,,,,,,,,,,body part term,,,Aparecer ante uno.
+260,"To take a measurement, to measure.",reemedida,,,,,,,,,,,,,,,,,,,,,"Sacar medida, medir."
+261,"To come out of an arduous task such as giving birth, raise children until they become financially independent, to dock a vessel, or from a situation of uncertainty.",reeka,,,,,,,,,ri-r.ee +ka*;  bi-r.ee +ka*,,-b.ee*=ka*,,,,gi-r.e!e +ka*,,,,,,"Salir de eso, en relación a una situación que representó mucho esfuerzo como por ejemplo parir, criar hijos hasta que logran su independencia económica, atracar una barca, terminar una tarea ardua, o pasar de lo incierto a lo seguro."
+262,To pull out for discarding.,reeguuna,,,,,,,,,,,,,,,,,,,na-,,Secar para desechar.
+263,To end up losing because of a bad business deal.,reeguniti,,,bi-r.ee gu-niti,,,,,za-r.ee gu-niti,,,,,,,,,,,,,Salir perdiendo por haber hecho un mal negocio.
+264,To end up in debt.,reeguzaabi,,,bi-r.ee gu-zaabi,,,,,za-r.ee gu-zaabi,,,,,,,,,,,,,Salir endeudándose.
+265,To have a runny nose.,reeguudxizhii,,,bi-r.ee guudxi*=zhii,,,,,,ri-r.ee guudxi*=zhii,,,,,,gi-r.e!e guudxi*=zhii,,,,,,Moquear.
+266,To drool while sleeping.,reenisabakaandarwaa,,,bi-r.ee # nisa=ba-kaanda rwaa,,,,,,ri-r.ee # nisa=ba-kaanda rwaa,,,,,,gi-r.e!e # nisa=ba-kaanda rwaa,,,,,,Babear al dormir.
+267,To become untangled.,reebyeke,,,bi-r.ee=b.y.eke,,,,,,,,,,,,,,,,na-,,Desenredarse.
+268,"To slice, as when slicing pork loin.",reebya7,,,,,,,,za-r.ee=bya7,ri-r.ee=bya7,,,,,,,ka-r.e!e=bya7,,,,,"Sacar tiras, como cuando el lomo de cerdo se rebana para sacar tiras."
+269,To become separated from a pair.,reechu,,,bi-r.ee chu*,,,,,za-r.ee chu*,ri-r.ee chu*,,,,,,,,,,,,Separarse del par.
+270,To become slippery,reechuuchi,,,bi-r.ee=chuu*chi*,,,,,,ri-r.ee chuu*chi*,,,,,,,za-r.ee chuu*chi*,,,,,"Salirle lo resbaloso, hacerse resbaloso."
+271,To become slippery.,reechwi7,,,bi-r.ee=chwi7,,,,,za-r.ee=chwi7,ri-r.ee=chwi7,,,,,,,,,,,,"Salirle lo resbaloso, hacerse resbaloso."
+272,To become slippery and fall on one's butt.,reechwi7zha7na,,,bi-r.ee=chwi7=zha7na,,,,,,,,,,,,,,,body part term,,,"Salirle lo resbaloso, hacerse resbaloso y caer de sentón."
+273,To end up in a jam as a result of a bad business deal that generated losses and/or debt.,reedaabi,,,bi-r.ee=daa*bi*,,,,,za-r.ee=daa*bi*,,,,,,,,,,,na-,,Acabar en un atorón por haber hecho un mal negocio que causó pérdidas y/o deudas.
+274,For a horse to come out bucking.,reegite,,,bi-r.ee gite,,,,,za-r.ee gite,,,,,,,,ka-r.e!e gite,,,,,Salir con cabriolas el caballo.
+275,"For the fireworks bull to come out. This is a bamboo frame roughly shaped as a bull, and which is outfitted with fireworks. A man carries the frame on his shoulders and runs around among attendees to a festivity, playfully chasing after them.",reegi,,,,,,,,,ri-ree=gi,,,,,,,,,,,,Salir el torito de los fuegos artificiales que se acostumbran en las fiestas.
+276,"For skin to peel off, to be skinned.",reegidiladi,,,bi-r.ee gidi=gidi (ladi),,,,,,ri-r.ee=gidi (ladi),,,,,,,,,,na-,,Despellejarse.
+277,For a path to be cleared.,reejneza-2,,,bi-r.ee j.neza,,,,,,,,,,,,,,,,,,Abrirse el camino.
+278,This verbal collocation is used in the completive aspect as an imperative expression to make someone leave.,reenaa,,,bi-ree naa,,,,,,,,,,,,,,,,,,"Esta colocación se usa en el aspecto completivo a manera de orden para correr a alguien, ej. ¡sácate de aquí!"
+279,To escape with someone.,reene,,,bi-r.ee=ne*,,,,,,ri-r.ee=ne*,,,,,,,,,,,,Escaparse o fugarse con alguien.
+280,"During the velas celebration, a floats parade takes place. Those on the floats traditionally throw fruit as gifts for spectators. This verb refers to this action. Nowadays, fruit has been replaced by gifts of everyday use such as soap, plastic utensils, etc.",reechekwaananaxi,,,bi-reeche* # kwaana=naxi,,ni-ree*che* # kwaana=naxi,,,,,,,,,[bi-reeche* kwa^ana=naxi],,,,,,,La regada de frutas durante las velas.
+281,To peel off the corn husks.,uchuxiniza,,,bi-chuxi* niza,,,,,,r.u-chuxi* niza,,,,,[uchuxi* ni^za],g.u-chu*xi* niza,,"ma! bi-ruxi* ni^za; 
+ya esta* deshojado el mai*z",,,,Deshojar maíz.
+282,To sow.,udxiibabini,,,bi-dx.iiba # bi-ni,,,,,,r.u-dx.iiba # bi-ni,,,,,,g.u-dx.i!iba # bi-ni,,,,na-,,Sembrar.
+283,To smoke (ex. a cigarette).,ugu7bageza,,,,,,,,,r.u-g.u7ba # geza,,,,,,,,,,,,Fumar.
+284,"To smoke. This may be in reference to filling a house with smoke in order to cleanse it. For this purpose, dry chilly peppers are roasted to produce smoke. This practice is done on a Tuesday or a Friday.",uguugu7xu,,,,,,,,,,,,,,,,,,medicina,,,Sahumar. Puede ser en referencia a la práctica de llenar una casa con humo de chile de árbol para limpiarla. Se considera que esta práctica se hace en martes o en viernes.
+285,To harvest fruit when it is still green.,uguuya,,,,,,,,,r.u-g.uu=ya,,,,,,,,,,,,Cortar fruta cuando aún está verde.
+286,To sow.,ukiiba,,,bi-k.iiba,,,,,,r.u-k.iiba,,,,,,(g)u-k.i!iba,,,,na-,,Sembrar.
+287,To smoke marihuana.,ukaagizhi,,,bi-kaa # gizhi,,,,,,r.u-kaa # gizhi,,,,,,,,,,,,Fumar marihuana.
+288,To smoke marihuana.,ukwigizhi,,,,,,,,,r.u-kw.i gizhi,,,,,,,,,,na-,,Fumar marihuana.
+289,"Wedge in, jam in, insert.",ulaadxi,,,bi-laadxi,,,,,,r.u-laadxi,laadxi,,"n.u-laadxi (stat) ‘""lo metio*""’",,,g.u-la!adxi (),,,,,,"Encajar, atorar, insertar."
+290,To make something rot.,usyu7dxu,,,bi-s.yu7dxu,,,,,,r.u-s.y.u7dxu,-yu7dxu,,na-yu7dxu ‘podrido’,,,g.u-s.yu!7dxu,,,,,,Hacer que algo se pudra.
+291,To do something three times.,usyonna,,,,,,,,,,(ra+) g.yo^nna,,,,,,,,,,,Hacer algo tres veces.
+292,"To air dry, or to dry as a result of a drought.",usibaa,,,,,,,,,r.u-si-baa*,-baa* ‘secarse’,,,,,g.u-si!-baa*,,,,,,Hacer que algo se seque al aire o bien a causa de una sequía.
+293,"To make something green, as when a plant is transplanted or when it is cared for after it began to wilt.",usiga7,,,bi.ni ga!7; ~ bi-si-ga!7,,,,,,r.uni ga!7,,,na-ga!7 ‘verde’,,POT (g)u-si!-ga!7,g.u-si!-ga!7,,,,na-,,"Hacer reverdecer, como cuando una planta se transplanta o cuando una planta que se está marchitando se cuida."
+294,To make a plant wilt.,usiguundu,,,bi-si-guundu,,,,,,r.u-si-guundu,-guundu,,,,POT (g)u-si!-guundu,g.u-si!-guundu,,,,,,Hacerlo marchitar.
+295,To stain with soot.,usilana,,,bi-su-lana,,,,,,r.u-si-lana,,,,,,g.u-si!-lana,,,,,,Entiznar.
+296,To bruise fruit.,usiteede,,,bi-si-teede*,,,,,,r.u-su-teede*,,,,,POT (g)u-si!-teede*,g.u-si!-teede*,,,,,,Mayugar la fruta.
+297,To gather firewood.,utopayaga,retopa ya!ga,,,,,,,,r.u-topa* # yaga,,,,,,,,,,,,Recoger leña.
+298,To make a hen brood.,uxuuba,,,bi-xuuba,,,,,,r.u-xuuba,-zhuuba,,,,,(g).u-xu!uba,k.u-xu!uba,,,,,Hacer que una gallina empolle sus huevos.
+299,To make a tortilla lie on a griddle so that it gets cooked.,uxuubageta,,,,,,,,,r.u-xuuba geta,,,,,,,ku-xu!uba geta,,,,,Hacer que se extienda la tortilla sobre un comal para que se cueza.
+300,To cook corn kernels with lime for nixtamalization.,uzaande,,,bi-z.aande,,,,,,r.u-z.aande,-y.aande,,,,,g.u-z.a!ande,ku-z.a!ande,,,,,Poner el maíz a cocer con cal para nixtamal.
+301,For corn kernels to be cooked in water and lime prior to grounding for nixtamalization.,uzaandezhuba7niyaa,,,,,,,,,r.u-z.aande # zhuba^ nyaa*,,,,,,,,,,,,Cocer el maíz para nixtamal.
+302,To lightly cook forn for a drink that resembles porridge but is lighter and smoother.,uzaandenyeyaa,,,,,,,,,r.u-z.aande nee ya!a; ~ r.u-z.aande nye* ya^a,,,,,,,,,,,,Cocer ligeramente el maíz para hacer atole.
+303,To cook corn until kernes break open. The corn is then made into a drink.,uzaandezhubaande,,,,,,,,,r.u-z.aande zhub=a!ande ; ~ r.u-z.aande zhuba!' zhub=a!ande ,,,,,[zhuba!ande7],,,,,,,Cocer el maíz hasta que se reviente para hacer pozol.
+304,"To make an object, especially one that is thin and/or pointed and long, go through another, as when threading something onto string, passing water down the throat, or running a comb through hair.",uzaa,,,bi-zaa,,,,,z.u-zaa,r.u-zaa,,,za*  (pcp:derived) ‘enganchado’,,,gu-za!a (),,,,,,"Hacer que un objeto delgado, largo y/o puntiagudo pase através de otro, como por ejemplo al ensartar algo con una aguja e hilo, al pasar agua por la garganta, o al pasar un peine por el cabello."
+305,To comb hair.,uzaabeguike,,,bi-zaa begu*,,,,,,r.u-zaa begu*,,,,,[-u-zaa begu* (i^ke)],gu-za!a begu* (),,,body part term,,,Peinarse.
+306,"To scratch, with an emphasis on sinking claws or fingernails into the skin.",uzaabizhuga,,,bi-zaa # bi-zhuga*; ~ bi-zaa # xu*ga*,,,,,,r.u-zaa # bi-zhuga*; ~ r.u-zaa # xu*ga*; ~ r.u-zaa # zhu*ga*,,,,,,gu-za!a # bi-zhuga* (); ~ gu-za!a # xu*ga*,,za*=bi^-zhuga ‘aran*ado’,,na-,,"Arañar, rasguñar, rascar con énfasis en el hecho de penetrar la piel con las uñas."
+307,To cut meat or fish in a stripped pattern prior to salting.,uzaafluuchi,,,,,,,,,r.u-zaa # fluu*chi*,,,,,,g.u-za!a # fluu*chi*,,,,,,Cortar rayas en la carne o en un pescado para que le penetre sal.
+308,To rinse.,uzaanisa,,,bi-zaa # nisa,,,,,z.u-zaa # nisa,r.u-zaa # nisa,,,,,,,,,,,,Enjuagar.
+309,"To encircle the neck with something, as when wearing a plumeria necklace, or when placing a helicon or a tuba on a musician.",uzaayanni,,,,,,,,z.u-zaa # yanni,r.u-zaa # ya^nni,,,,,,,,,,,,"Rodear el cuello con algo, como cuando se cuelga un collar de cacalosúchitl en el cuello, o cuando se coloca un helicón alrededor del cuello de quien lo va a tocar."
+310,To attend to or to care for.,uzaala7dxi,,,bi-zaa la7dxi,,,,,,ri-zaa la7dxi,,,,,,,,,,,,"Hacer caso a algo, atender algo, preocuparse por algo."
+311,"To deliver a religious discourse, notably one which would be delivered once a week prior to the celebration of a wedding and which allows, among other things, for the community to be informed about upcoming weddings. It may also refer to the act of offering bread and a drink to bring to an end the celebration that follows three weeks after a young woman leaves with her chosen partner or when a couple celebrates their marriage in a civil ceremony.",uzaabinabi,,,,,,,,,,,,,,,,,,,,,"Dar la amonestación religiosa previa a un matrimonio que se daría una vez a la semana y que, entre otras cosas, permitiría que la comunidad se entere de los matrimonios que están por celebrarse. También puede referirse al momento en que se ofrece pan y bebida para concluir una celebración tres semanas después de que se huye una novia o cuando una pareja se casa por el civil."
+312,To link arms.,uzaana7,,,,,,,,z.u-zaa=na*7,r.u-zaa=na*7,,,,,,,,,body part term,,,Entrelazar los brazos.
+314,To make someone or something be hurt or damaged.,uzyaa,,,bi-zyaa; ~ bi-su-zyaa,,,,,,r.u-zyaa,-zyaa ‘lastimarse’,,,,[izi!:a7],g.u-zya!a,,,,,,Hacer que algo o alguien se lastime o dañe.
+315,To make something.,uni,,-u-si-g.uni,bi.7ni,,,,,z.uni,r.uni,,,,wa-y.uni,,g.u*ni (I),ka-y.u!ni,,,na-,,Hacerlo.
+316,"To work, to do chores (ex. for a festivity).",unidxiinya1,,,bi7.ni # dxiinya,,,,,,r.uni # dxiinya,"-aka=dxiinya ‘trabajarse, celebrarse fiesta/acontecimiento’",,,,,,,,,na-,,"Trabajar, hacer faena (ej. en torno a una festividad)"
+317,To do harm to someone through black magic.,unidxiinya2,,,bi7.ni # dxiinya,,,"
+@quien a cualquiera
+@tempX NA
+@cntgX NA
+@porqX
+@progX
+@curaX se puede mezclar sa-fra*s, tulipa*n, cordoncillo, flor de china y se
+ban*a uno con eso 7 di*as seguidos por la noche
+@mediX",,,r.uni # dxiinya,,,,,[-uni # dxi^inya],,,,medicina,,,Hacerle maldad o brujería a alguien.
+318,To hunt.,uniguuze,,,bi7ni # guuze,,,,,,r.uni # guuze,,,,,,,,,,na-,,Cazar.
+319,To sow corn or break up dried corn kernels.,unizhuba7,,,,,,,,,r.uni # zhuba!7,,,,,,,ka-y.u!ni # zhuba!7,,,,,Sembrar o desgranar maíz.
+320,To grind.,uutu,,,bi.itu; ~ bi.itu7; ~ bi.itu,,,,,z.uutu,r.uutu,-y.uutu,,,,,g.u!7tu,ka-y.u!utu,b.y.utu ‘molido’,,,,Molerlo.
+321,To become sick with an undiagnosed ailment.,wii,,,bi-wii,,,,,,ri-wii,,,,,,gi-wi!i,,,,,,Enfermarse de un mal grave y que no ha sido diagnosticado.
+322,For land to become covered with brush.,xii,,,bi-xii,,,,,za-xii,ri-xii,,,,,,gi-xi!i,ka-xi!i,,,na-,,Llenarse de maleza.
+323,For corn and other harvested plants to be stricken by disease.,yababeenda,,,b.y.aba=beenda,,,,,,r.y.aba be7nda,,,,,,,,,,na-,,Caerle una plaga a la milpa y a otras cosechas.
+324,For plants to be stricken by disease causing atrophy and a grainy or bumpy texture.,yababi7xu,,,b.y.aba bi7xu,,,,,,r.yaba bi7xu,,,,,,,,,,,,Caerle una plaga a las plantas de manera que se atrofian y desarollan una apariencia granulosa.
+325,For corn kernels to soften as it is cooked.,yachazhuba7,,,b.yacha zhuba!7,,,,,,r.yacha zhuba!7,,,,,,,,,,,,Reblandecerse el maíz al cocerse.
+326,Process which causes corn stored in humid conditions to sprout making the corn unsuitable for consumption.,yuudxu,,-u-s.yu7dxu,b.yu7dxu,,,,,,r.yu7dxu,,,na-yuuchu; na-yuudxu ‘venirse a podrirse’,,,g.yu!7dxu (),ka-yu!7dxu,,medicina,,,"Pudrirse, infectarse, descomponerse, corromperse. Proceso en el cual la mazorca guardada en la humedad genera retoños que evitan que pueda consumirse la mazorca."
+327,To wither.,yuundu,,,b.y.uundu,,,,,,r.y.uundu,,,,,,g.y.u!undu,,,,na-,,Marchitarse.
+329,"To tell, to narrate.",ywi72,,-u-si-g.uwi7,gu-ywi7; ~ b.ywi7,,,,,,r.ywi7,,,,,,g.wi*7,,,,na-,,"Platicar, contar, narrar."
+331,"To wish someone well whether by congratulating them, welcoming them, wishing them good health and good fortune, or by presenting one's condolences.",zaaka1,,-u-sa!aka,gu-zaaka*; ~ bi-zaaka*,,,,,za-zaaka*,ri-zaaka*,,,na-zaaka* (stat) ‘sano; bien de salud; persona: sano’,,,gi-zaa*ka* (I),ka-zaa*ka*,,,,,"Expresarle buenos deseos a alguien, ya sea a manera de felicitaciones, para dar la bienvenida, para desear buena salud y suerte, o para dar el pésame."
+332,To become wide open as in the case of a door.,zhalle7ndaga,,,bi-zh.alle!7 # ndaga,,ni-zh.alle!7 # ndaga,,,,ri-zhalle!7 # ndaga,,,,,,gi!-zha!lle!7 # ndaga,,,,,,Abrirse de par en par.
+333,To break off dried corn kernels from the cob.,zhuuba1,,-u-xuuba,bi-zhuuba; ~ gu-zhuuba,,,,,ka-zhu!uba,ri-zhuuba,,,zhu!7ba (pcp:deriv) ‘desgranado’,,,gi-zhu!uba; ~ x.xu!7ba,,bi-zhuuba ‘desgranado’,,,,Desgranar maíz.
+334,"For a hen to lay down to brood eggs. This verb is also used in reference to other activities where an entity is extended, as in the case of tortillas extended over a griddle to cook, or seeds scattered over a griddle to toast. Similarly, this verb refers to the action of swimming, possible in reference to the extension of the body for swimming.",zhuuba2,,-u-xuuba,bi-zhuuba; ~ gu-zhuuba,,,,,,ri-zhuuba,,,zhu!7ba (pcp:deriv) ‘flotando; (esta*) empollando; /empollado - (gallina); (gallina) echada’,,,gi-zhu!uba; ~ x.xu!7ba,,,,,,"Tenderse la gallina sobre sus huevos para empollarlos. También se aplica a otras actividades donde el sujeto se extiende, como en el caso de las tortillas extendidas sobre un comal, o semillas esparcidas sobre un comal para tostarse. De igual manera se refiere a la acción de nadar, posiblemente debido a la extensión del cuerpo al nadar."
+335,To break off dried corn kernels from the cob.,zhuubaniza,,,gu-zhuuba,,,,,,ri-zhuuba # niza; ~ ri-zhuuba,,,,,,x.xu!7ba (I),,,,,,Desgranar maíz.
+336,The sound of a coyote howling.,7au7,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido que hace el coyote al aullar.
+337,Stubborn.,nadi7dickph,,,,,,,,,,,,,,,,,,,na-,,Terco o terca.
+338,To intrude.,andchuu,ri+ chuu*; ~ re+ chuu*,,ye+ chuu*,,,,,,,,,,,,chu!7,,,,,,"Ir a entrometerse, ir de chismoso."
+339,To go to cut as in to go harvest or to go and clear a field that is overgrown.,andchuugu,,-u-chuugu,,,,,,,ri+ chuugu*; ~ re+ chuugu*,,,,,,,,,,,,Ir a cortar en el sentido de ir a cosechar o de ir a desmontar.
+340,To go back home. It also refers to the first time a bride is dropped off at her partner's house where she will live from then on.,andbi7,,,,,,,,zi+ bi!7,re+ b.i!7; ~ ri+ b.i!7,,,,,,chi!+ bi!7,,,,,,Ir de regreso a casa. También se refiere a la primera vez en que una novia es entregada a la casa de su pareja para vivir ahí a partir de ese momento.
+341,To go shopping to Juchitán.,andbi7yoo,,,ye+ bi!7 # yoo; ~ bi-bi!7 # yoo,,,,,,ri+ bi!7 # yoo,,,,,,chi!+ # bi!7 yoo,,,,na-,,Ir de compras a Juchitán.
+342,To go stick one's nose in other people's business.,andchaazi,,,ye+ chaaze*,,,,,,ri+ chaazi*; ~ re+ chaazi*,,,,,,chi!+ chaaze*,,,,,,Ir a meterse en lo que no debe.
+343,To go clean a plot of land of weeds and plant overgrowth.,andgaana,,,ye+ gaana*,,,,,,re+ gaana*; ~ ri+ gaana*,,,,,,chi!+ gaana*,,,,,,Ir a limpiar un terreno o a cortar maleza.
+344,To go visit.,andganna,,,ye+ ganna*,,,,,ze!+ g.anna*; z.e*7+ g.anna*,ri+ g.anna*; ~ ri!+ ganna*; ~ re+ g.anna*; ~ re!+ ganna*,,,,,[chi! ga^nna*]; [ye*+ ga^nna*],chi!+ ganna*,,,,,,Ir a visitar.
+345,To be dying.,andgati,,,ye+ g.ati*,,,,,,ri+ g.ati*; ~ re+ g.ati*,,,,,,chi!+ g.ati*,,,,,,Estarse muriendo.
+346,"To go have breakfast, to go drinking alcohol.",andge7,,,ye+ g.e*7,,,,,,ri+ g.e*7; ~ re+ g. e!,,,,,,chi!+ g.e*7,,,,,,"Ir a desayunar, ir a tomar bebidas alcóholicas."
+347,To go in pursuit of something or someone.,andnanda,,,ye+ n.anda*,,,,,,ri+ n.anda*; ~ re+ n.anda*,,,n.anda*,,[ye n.a^nda*],chi!+ n.anda*,,,,,,Andar siguiendo algo o a alguien.
+348,To go reach a place.,andnda,,,ye+ nda*,,ni!+ nda*,,,zi+ nda*,ri+ nda*,,,,,,chi!+ nda*,,,,,,Ir a llegar.
+349,To be ressembling someone.,andndee,,,ye+ ndee*; ~ ye!+ ndee*,,,,,,ri+ ndee*,,,,,,chi!+ ndee*,,,,,,Ir pareciéndose a alguien.
+350,"To go show someone the way, to go clear a path.",andndeeneza,,,ye+ ndee* # neza,,,,,,re+ ndee* # neza; ~ ri+ ndee* # neza,,,,,[chi! ndee* ne^za],chi!+ ndee* # neza,,,,,,"Ir a encaminar a alguien, ir a trazar camino."
+351,To go on a night vigil.,andndeexkaanda,,,ye!+ ndee*=x.kaanda; ~ ye+ ndee*=x.kaanda,,,,,,re+ ndee*=xka!anda; ~ ri+ ndee*=xkaanda,,,,,[rindee* xka^anda],chi!+ + ndee*=x.kaanda,,,,,,Ir a hacer vigilia.
+352,To go choose.,andndi,,,ye+ ndi*,,,,,,ri+ ndi*,,,,,,chi!+ ndi*,,,,,,Ir a escoger.
+353,For the devil to be taking someone away.,andnebazeendu,,,ye+ ne*=ba-zeendu,,,,,,ri+ ne*=ba-zeendu; ~ re+ ne*=ba-zeendu,,,,,[ye ne* ba^zeendu]; [ri ne* bi^n=dxaba!7],chi!+ ne*=ba-zeendu,,,,na-,,Estar el diablo llevándose a alguien.
+354,To go take a look.,andnu,,,ye+ nu*,,,,,,ri+ nu*,,,na-nu*  (stat) ‘asomado’,,,chi!+ nu*,,,,na-,,Ir a asomarse.
+355,To go discard something.,andsa7bi,,,ye+ sa!7bi,,,,,,ri+ sa!7bi,,,,,,chi!+ sa!7bi,,,,na-,,Ir a tirar algo.
+356,To go give a massage.,andtaabi,,,ye!+ t.aabi*,,,,,zi!+ t.aabi*,ri+ t.aabi*,,,,,,chi!+ t.aabi*,,,,,,Ir a sobar o dar un masaje.
+357,To go eat.,andto,,,ye+ t.o*,,,,,,ri+ t.o*; ~ re+ t.o*,,,,,,chi!+ t.o*,,,,,,Ir a comer.
+358,To go and saturate with water (ex. plants) or fill with water (ex. a receptacle).,andtaa,,,ye+ taa*,,,,,,ri+ taa*; ~ re+ taa*,,,,,,chi!+ taa*,,,,,,"Ir a llenar de agua, ya sea regando algo o llenando un recipiente."
+359,To go on a walk.,andza,,,,,,,,,,,,,,,chi!+ za*;  re+ za*;  ye+ za*;  kana+ za*,,,,,,Ir a pasear.
+360,The sound of someone burping.,7aw7,,,,,,sound symbolic,,,,,,,,,,,,,na-,,Sonido de alguien eructando.
+361,The sound a motorcycle makes.,r3m,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido que hace una motocicleta.
+362,Swishing sound that a long skirt makes as the wearer walks.,wxwx,,,,,,sound symbolic,,,,,,,,,,,,,na-,,Siseo que hace una falda larga cuando camina quien la lleva puesta.
+363,The sound that a wet shoe makes.,dxakjhdxakjhdxakjh,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido que genera un zapato mojado.
+364,The sound a car or a bus makes.,emememrrrr1,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido que hace un coche o un camión.
+365,Whipping sound.,fiwfiw,,,,,,,,,,,,,,,,,,,,,Sonido de chicote o rama que golpea.
+366,The sound of laughter.,hahahaha,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido de una risa.
+367,The sound a hen makes when she is about to lay eggs.,kokokokokokoko,,,,,,sound symbolic,,,,,,,,,,,,,na-,,Sonido que hace la gallina cuando está por poner huevos.
+368,The sound of a turtledove.,kuku,,,,,,sound symbolic,,,,,,,,,,,,,na-,,Sonido que hace la tortolita.
+369,"The sound of something heavy that falls down to the ground, as in the case of a person falling backwards, or two people falling.",mbangommbangom,,,,,,,,,,,,,,,,,,sound symbolism,na-,,"Sonido de algo pesado que se cae, como por ejemplo una persona que se cae de espalda, o dos personas que se caen."
+370,The sound of gun shots.,paw7paw7,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido de balazos.
+371,The sound made when hitting with a hand as when slapping or spanking.,plaaplaa,,,,,,,,,,,,,,,,,,sound symbolism,na-,,"Sonido de una mano que golpea, como sería al dar una cachetada o una nalgada."
+372,The sound of a soda bottle being opened.,psppajhpsppjh,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido que se genera al destapar un refresco.
+373,The sound a motorcycle makes.,rrrrrrrrrrpapapapapapapapapapa,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido que hace una motocicleta.
+374,The sound a car makes.,rrun,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido que hace un coche.
+375,The sound of a kiss.,wp,,,,,,,,,,,,,,,,,,,,,Sonido de beso.
+376,The sound of someone's foot slipping in the mud.,zhaa,,,,,,sound symbolic,,,,,,,,,,,,,na-,,Sonido que hace el pie de alguien al resbalarse en el lodo.
+377,"Phrase intended to reprimand someone who, through a dismissive attitude, displays a lack of intelligence or capacity.",akesusimple,,,,,,,,,,,,,,,,,,,na-,,Frase que se usa para reprocharle a alguien que mediante una actitud de decidia no demuestra inteligencia o capacidad.
+378,Clay vessel with two handles. Small pocket bottle for carrying an alcoholic beverage.,anfaru,,,,,,,,,,,,,,,,,,,,,Ánfora.
+379,"Avelino, proper name.",abe,,,,,,nombre de hombre (especi*fico),,,,,,,,,,,,,na-,,"Avelino, nombre propio."
+380,Borrowing from Spanish used as a preposition to introduce a time.,ala,,,,,,,<a las> ‘a las’,,,,,,,,,,,,,,Préstamo del castellano que se utiliza como preposición para introducir un horario.
+381,Soul.,alma,,,,,,,,,,,,,,,,,,medicina,,,Alma.
+382,Cursed soul.,almakondenada,,,,,,,,,,,,,,,,,,medicina,,,Alma condenada.
+383,Measurement unit based on capacity of a culturally-defined container and used primarily for grains.,almu,,,,,,,,,,,,,,,,,,,,,Almud
+384,Female first name Susana,ana,,,,,,nombre de mujer (especi*fico),,,,,,,,,,,,,na-,,Susana.
+385,Name given to Ángela and Eliodoro Charis as a couple,anjelachare,,,,,,una pareja,,,,,,,,,,,,,na-,,Pareja formada por Ángela y Eliodoro Charis.
+386,Arch.,arrku,,,,,,,<arco> ‘arco’,,,,,,,,,,,,,,Arco.
+387,"Earring. In the community of La Ventosa, this may be restricted to hoop-shaped earrings whereas in Santa Mar*a Xadani, it may refer to earrings of any shape.",aru,,,,,,,,,,,,,,,,,,,,,"Arete. En la comunidad de La Ventosa puede estar limitado a los aretes en forma de argolla, mientras que en Santa Mari*a Xadani se refiere a aretes de cualquier forma."
+388,"Earrings featuring five coins in circulation in the mid 1900s, worth two pesos and fifty cents each.",aruyubya,,,,,,,,,,,,,,,,,,,,,"Aretes compuestos de cinco monedas de dos pesos con cincuenta centavos, monedas en uso a mediados del siglo veinte."
+389,Female first name Aurora.,awra,,,,,,nombre de mujer (especi*fico),,,,,,,,,,,,,na-,,Aurora.
+390,The month of April.,abril,,,,,,,,,,,,,,,,,,,,,El mes de abril.
+391,Airplane.,abyon,,,,,,No tiene otra palabra en JCH,,,,,,,,,,,,,na-,,Avión.
+392,Good-bye.,adyos,,,,,,,,,,,,,,,,,,,,,Adiós.
+393,Preposition that introduces a phrase which specifies the point in time after which the situation or event stated in the main clause of the utterance ocurred.,alu,,,,,,,,,,,,,,[alu:*],,,,,,,Preposición que introduce una frase que especifica un punto en el tiempo a partir del cual ocurre la situación o el evento en el que se enfoca el enunciado.
+394,By foot.,apye,,,,,,,<a pie> ‘a pie’,,,,,,,,,,,,,,A pie.
+395,Behind.,atra,,,,,,,<atra*s> ‘atra*s’,,,,,,,,,,,,na-,,Atrás.
+396,Fertilizer.,abono,,,,,,,,,,,,,,,,,,PLAGR,,,Abono.
+397,Lawyer.,abogadu,,,,,,,,,,,,,,,,,,,,,Abogado.
+398,Abalone.,abulon,,,,,,,,,,,,,,,,,,medicina,,,Abulón.
+399,The month of August.,agoxto,,,,,,,,,,,,,,,,,,,,,El mes de agosto.
+400,"Needle whether for sewing, knitting, weaving fishing nets, leather work, or injecting.",aguzha7,,,,,,,,,,,,,,,,,,,na-aguzha!7; (note phonology [na+ agu:zha!7]),,"Aguja. Se aplica a cualquier aguja, ya sea para coser, tejer con estambre, tejer redes de pescar, o para trabajar el cuero, asi* como para inyectar."
+401,Awl used to make small holes in leather.,aguzha7ro7,,,,,,,,,,,,,,[aguzha! ro!7],,,,,,,Lezna hacer agujeros en el cuero.
+402,Needle used for weaving fishing nets.,aguzha7tarraya,,,,,,,,,,,,,,[aguzha! tarra*ya],,,,,,,Aguja para tejer red de pescar.
+403,Pin.,aguzha7wiini,,,,,,,,,,,,,,[aguzha! wiini],,,,,na-,,Alfiler.
+404,Affirmative adverb.,aha7,,,,,,,,,,,,,,,,,,,,,Adverbio que expresa afirmación.
+405,Construction worker.,albanil,,,,,,,,,,,,,,,,,,,,,Albañil.
+406,Inflammation.,byabagi,,,,,,"
+@quien mujeres que ya han tenido hijos o recie*n parida
+@tempX caliente
+@cntgX no
+@porqX por sentarse en lo caliente cuando esta*n reglando, porque se
+mete con hombre despue*s de que e*l trabajo* en el campo y le
+deja calor a la mujer
+@progX si no se hace el lavado, todo el tiempo duele la panza y no se
+limpia bien
+@curaX se hace lavado de rosa de castilla; si acaba  a los tres di*as
+se pone en una batea, se pone caliente, se sienta ella para que le
+entre el vapor pero no se le hace lavado con el pito.
+flor de cempasu*chil se hierve y se sienta la mujer en la batea con el agua",,,,,,,,,,,,medicina,,,Inflamación.
+407,"Fine, broken up. By extension and in relation to money, it also refers to coins or change.",byuzhe,,,,"-u-si-b.yu*zhe* (x, r.u-si-b.yu*zhe*, x)  (caus)",,,,,,,,,,,,,,,(na-)b.yu*zhe* de,"-b.yu*zhe* (gi-b.yu*zhe*, ri-b.yu*zhe*, bi-b.yu*zhe*)  (vers); (na-)b.yu*zhe* de","Menudo, finito, fragmentado. Por extensión y en relación al dinero, cambio o sencillo."
+408,"Throat, trachea.",ba,,,,,,,,,,,,,,,,,,,,,"Garganta, traquea."
+409,"Fiasco, disappointment.",ba7dxi,,,,,,,,,,,,,,,,,,,na-,,"Fiasco, decepción."
+410,Hard knock on the head with the knuckles.,ba7mba,,,,,,,,,,,,,,,,,,,na-,,Coscorrón.
+411,Arrow.,baza,,,,,,,,,,,,,,,,,,,,,Flecha.
+412,"Hangout, meeting ground.",bacheeza,,,,,,,,,,,,,,,,,,,,,"Cantón, sitio de encuentro."
+413,"A bare space such as a bald spot on someone's head, or a clearing on a hill.",bachandxa,,,,,,,,,,,,,,,,,,,,,"Espacio pelón, como la calva de una persona o el claro en un cerro."
+414,Wooden tub generally used for clothes washing.,badya7,,,,,,,<batea>; batea ‘batea’,,,,,,,,,,,,na-ba-dya*7,,Batea.
+415,"Shadow, shade.",baka7nda,,,,,,,,,,,,,,,,,,,,,Sombra.
+416,"Sleep, dream.",bakaanda,,,,,,,,,,,,,,,,,,,,,Sueño.
+417,"A senseless, wandering dream that is not a nightmare.",bakaandakanazasi,,,,,,,,,,,,,,,,,,medicina,,,"Un sueño vagabundo, inofensivo, sin sentido ni significado"
+418,Spindle used by fishermen to wind thread used in fishing net weaving.,bakana7,,,,,,,,,,,,,,,,,,,,,El huso en que los pescadores devanan el hilo con que hacen las atarrayas.
+419,Firefly.,bakuzagi,,,,,,,,,,,,,,[baku*za! gi!],,,,animals -- bugs - group D,,,"Luciérnaga, cocuyo."
+420,"Ember, hot coal.",bakuuza,,,,,,,,,,,,,,,,,,,,,"Brasa, tizón."
+421,A type of sitting stool.,bakuuzha,,,,,,,,,,,,,,,,,,,na-,,Tipo de taburete.
+422,Pillow.,bakuugu,,,,,,,,,,,,,,,,,,,,,Almohada.
+423,Owl.,bakuzhu7,,,,,,,,,,,,,,,,,,animals-birds,,,"Tecolote, pequén."
+424,Calf.,bakya,,,,,,,,,,,,,,,,,,,na-,,Ternera.
+425,"Raft, canoe.",balaaga,,,,,,,,,,,,,,,,,,,,,"Balsa, canoa."
+426,"Honor and virtue, especially in the context of the value assigned to a woman's virginity and the bleeding from her first sexual experience.",balaana,,,,,,,,,,,,,,,,,,,,,"El honor o la honra, sobretodo en el contexto del valor que se le asigna a la virginidad y al sangrado de la primera experiencia sexual de una mujer."
+427,Tadpole.,balu7lu,,,,,,,,,,,,,,,,,,,,,Renacuajo.
+429,Termite.,bandaa1,,,,,,,,,,,,,,,,,,animals -- bugs - group F,,,Comején.
+430,Embankment built on a river or stream.,bandaa2,,,,,,,,,,,,,,,,,,,,,Paredón que limita los cauces de un río o arroyo.
+431,Drift wood and anything else that flowing waters may drag.,bandaawa,,,,,,,,,,,,,,,,,,,,,"Cosas que el agua corriente arrastra a su paso, como troncos, ramas o basura."
+432,Banana Leaf. It is considered to have medicinal properties useful in the treatment of burns.,bandagabidwaa,,,,,,,,,,,,,,,,,,medicina,,,Hoja de plátano. Se considera que tienen propiedades curativas en caso de quemaduras.
+433,Cape made out of palm leaves and designed for rain protection.,bandaganisa,,,,,,,,,,,,,,,,,,,,,Capa elaborada con hoja de palma diseñada para protegerse de la lluvia.
+434,"Shallow, as in the case of shallow waters.",bandase,,,,,,,,,,,,,,,,,,,,,"Poco profundo, como en el caso de aguas someras."
+435,Puddle.,basa,,,,,,,,,,,,,,,,,,,,,Charco.
+436,Adobe.,basoo,,,,,,,,,,,,,,,,,,,na-ba-soo (a:sim) ‘como adobe’,,Adobe.
+437,"Walking stick, cane.",baston,,,,,,,,,,,,,,,,,,,,,Bastón.
+438,"Tick, mite.",bataana,,,,,,,,,,,,,,,,,,"animals -- bugs - group B, medicina",,,Garrapata.
+439,"Tick, mite.",bataanadxita,,,,,,,,,,,,,,[bataa*na! dxi!ta],,,,,na-,,Garrapata.
+440,Spark.,batee,,,,,,,,,,,,,,,,,,,na-ba-tee* (a:sim),,Chispa.
+442,"Devil, demon.",bazeendu,,,,,,,,,,,,,,,,,,,,,"Diablo, demonio."
+443,"Grave, tomb.",ba7,,,,,,,,,,,,,,,,,,medicina,,,"Tumba, sepulcro, fosa."
+444,Sand covered with flowers that is shaped to represent a deceased and is placed at the foot of the home altar upon their passing. It is kept in the home throughout the nine initial days of mourning.,ba7yaa,,,,,,,,,,,,,,,,,,,,,"Representación de una tumba de un reciente difunto que se elabora de arena cubierta de flores, se coloca en el piso en la casa del difunto al pie del altar del hogar, y se conserva a lo largo de los nueve días posteriores al fallecimiento."
+445,With a shameless expression.,ba7balu,,,,,,,,,,,,,,,,,,body part term,,,Con cara de sinvergüenza.
+446,Child.,ba7du1,,,,,,,,,,,,,,,,,,,na-ba7du (a:sim) ‘no esta* completo todavi*a; no entiende todavi*a; es de edad pero no entiende; nin*o todavi*a’,,"Niña, niño."
+447,Spindle.,ba7du2,,,,,,,,,,,,,,,,,,,,,Pieza cilíndrica de madera que se usa para generar fuego por fricción.
+448,Child who is mischievous or hyperactive.,ba7dubazeendu,,,,,,,,,,,,,,[baduba-zeendu]; ~ [ba7duba-zeendu],,,,,,,"Niña o niño travieso, inquieto o hiperactivo."
+449,Women hired by the organizer of a celebration to visit the home of all those in the guest list to extend the invitation in person.,ba7dulugidxi,,,,,,,,,,,,,,,,,,,na-,,Mujeres contratadas por alguien que organiza una fiesta para que visiten en sus casas a todas las personas en la lista de invitados y les extiendan la invitación personalmente.
+450,Firstborn.,ba7dulugola,,,,,,,,,,,,,,,,,,,,,Primer hijo o hija.
+451,Firstborn.,ba7duprime,,,,,,,,,,,,,,,,,,,,,Primer hijo o hija.
+452,Child who cries a lot.,ba7duridxi7,,,,,,,,,,,,,,,,,,,na-,,Niña chillona o niño chillón.
+453,Bedeviled child (lit. devil's child).,ba7duzhiinyigabya,,,,,,,,,,,,,,,,,,,na-,,Hijo del demonio.
+454,"Maiden, young woman, girl.",ba7dudxaapa,,,,,,,,,,,,,,,,,,,,,"La muchacha, la joven, la niña."
+455,"Maiden, young woman, girl.",ba7dudxaapawiini,,,,,,,,,,,,,,[badudxapawiini],,,,,,,"La muchacha, la joven, la niña."
+456,"Young man, boy.",ba7dungiiyu,,,,,,,,,,,,,,[badungiiyu],,,,,,,"El muchacho, el joven, el niño."
+457,"Young man, boy.",ba7dungiiyuwiini,,,,,,,,,,,,,,,,,,,,,"El muchacho, el joven, el niño."
+458,Newborn baby.,ba7duri7ni,,,,,,,,,,,,,,[baduri!7ni],,,,,na-,,Bebé recién nacido.
+460,"Fetus, baby.",ba7duwiini,,,,,,,,,,,,,,[baduwiini],,,,medicina,,,"Feto, bebé."
+461,Demonym that refers to the inhabitants of Zapotec communities in the Central Valleys of Oaxaca. They are known as vendors of herbs.,ba7yistu,,,,,,,<Vallista> ‘persona que proviene de los Valles Centrales de Oaxaca’,,,,,,,,,,,medicina,,,"Vallistos, personas pertenecientes a las comunidades zapotecas de los Valles Centrales de Oaxaca. Se les conoce por su venta de hierbas."
+462,Bone.,baala,,,,,,,,,,,,,,,,,,,(na-)baa*la* (pcp:sim) ‘como hueso’,,Hueso.
+463,Mourning.,baana,,,,,,,,,,,,,,,,,,,na-baa*na*,,"Luto, duelo."
+464,"Ravine, crag.",baaza,,,,-u-si-baa*za*,,,,,,,,,,,,,,,"na-baa*za* (a:sim) ; CK re na-baaza* ‘with belly sucked in’ / ‘can*ada; forma inclinado, como barranco; cosa] medio boluda; que tine
+chipotes; pelota] en forma no redonda - tiene defecto’","gi-baa*za*, ri-baaza*, bi-baaza* (versA) ‘volverse flaco, suck in belly’","Cañada, peñasco."
+465,"Thin, slim.",baaza-2,,,,,,,,,,,,,,,,,,,,,Delgado.
+467,Earwig.,bakagela,,,,,,,,,,,,,,,,,,,na-,,Tijerilla.
+468,Tarantula.,bakixaba,,,,,,,,,,,,,,,,,,animals -- bugs - group G,,,Tarántula.
+469,Vaccine.,bakuna,,,,,,,,,,,,,,,,,,medicina,,,Vacuna.
+470,Last name Valdivieso.,baldibyesu,,,,,,apellido usado en La Ventosa,,,,,,,,,,,,,na-,,Apellido Valdivieso.
+471,"About a flavor that is between sweet and sour, or about one that cannot be easily defined.",balli7,,,,,,,,,,-balli!7,,,,,,,,,,,"De sabor entre dulce y amargo, o que no se puede determinar facilmente."
+472,"Sadness, longing.",bana7-2,,,,,,,,,,,,,,,,,,,,,"Tristeza, añoranza."
+473,How many?,banda,,,,,,,,,,,,,,,,,,,na-,,¿Cuántos?
+474,Flag.,bandera,,,,,,,,,,,,,,,,,,,,,Bandera.
+475,Sitting stool.,bangu7,,,,,,,<banco>; banco ‘banco’,,,,,,,,,,,,na-bangu!7,,Banco para sentarse.
+476,About a flavor that is not too sweet.,bapa,,,,-u-si-bapa (caus),,,,,,,,na-bapa,,[bappa],,,,,,-bapa ‘ponerse dulce’,De sabor que no está muy dulce.
+477,Cheap.,baratu,,,,,,,barato ‘<barato>’,,,,,,,,,,,,,,Barato.
+478,Unstable person.,baryable,,,,,,,,,,,,,,,,,,,,,Persona inestable.
+479,Palm of the hand.,bata1,,-u-si-bata,,,,,,,,,,,,,,,,body part term; animal body part term; anatomy,(na-)bata (pcp:sim) ‘ancho; cuadrado’,"gi-ba^ta, ri-bata, bi-bata (vers)",Palma de la mano.
+480,"Wide, flat and rectangular like a wooden plank.",bata2,,,,-u-si-bata,,,,,,,,,,,,,,,,"gi-ba!ta, ri-bata, bi-bata","Ancho, amplio, rectangular y plano como un tablón."
+482,Nickname given to a man by the name of Delfino.,baterya2,,,,,,apodo (masc),,,,,,,,,,,,,na-,,Apodo que designa a un hombre llamado Delfino.
+484,Arrow.,bazandi7,,,,,,,,,,,,,,,,,,,,,Flecha.
+486,Snail.,be2,,,,,,,,,,,,,,,,,,,na-,,Caracol.
+487,Whiteness.,be3,,,,,,,,,,,,,,,,,,,na-,,Blancura.
+488,Very white.,bebe,,,,,,,,,,,,,,,,,,,,,"Muy blanco, blanquísimo."
+489,Female first name Antelma.,be7lma,,,,,,apodo (fem),,,,,,,,,,,,,na-,,Antelma.
+491,Nickname given to a man by the name of Alberto who sells fish. Benda means 'fish'.,betubenda,,,,,,apodo de hombre,,,,,,,,,,,,,na-,,Apodo que designa a un hombre llamado Alberto y que vende pescado. Benda significa 'pescado'.
+492,Nickname given to a man by the name of Alberto who slaughters pigs. Biwi means 'pig'.,betubiwi,,,,,,apodo de hombre,,,,,,,,,,,,,na-,,Apodo que designa a un hombre llamado Alberto y que mata marranos para vender. Biwi significa 'marrano' o 'cerdo'.
+493,"Nickname given to a man by the name of Alberto, member of La Unión.",betubolla,,,,,,apodo de hombre,,,,,,,,,,,,,na-,,Apodo que designa a un hombre llamado Alberto que pertenece a La Unión.
+494,Nickname given to a man by the name of Alberto.,betugidxa,,,,,,apodo de hombre,,,,,,,,,,,,,na-,,Apodo que designa a un hombre llamado Alberto.
+495,Nickname given to a man by the name of Alberto.,betulinda,,,,,,apodo de hombre,,,,,,,,,,,,,na-,,Apodo que designa a un hombre llamado Alberto.
+496,Nickname given to a man by the name of Alberto who as a child would call a pepsi-cola pèji.,betupeji,,,,,,apodo de hombre,,,,,,,,,,,,,na-,,Apodo que designa a un hombre llamado Alberto que de niño le decía pèji a la pepsi-cola.
+497,Narrow.,be7,,,,-u-si-be*7 ‘hacerles angosto; angostar’,,,,,,,,,,,,,,,,"-be*7 (gi-, ri-, bi-) (vers) (viI) ‘angostarse’","Angosto, estrecho."
+498,Vein.,bena,,,,,,,<vena> ‘vena’,,,,,,,,,,,body part term; anatomy,,,Vena.
+499,Female first name Benita.,beni,,,,,,nombre de mujer (especi*fico),,,,,,,,,,,,,na-,,Benita.
+500,Name given to Benita and Julio as a couple.,benijulyu,,,,,,pareja,,,,,,,,,,,,,na-,,Pareja formada por Benita y Julio.
+501,Nickname given to a man by the name of Alberto because he sells chickens. Bere means 'chicken'.,betubere,,,,,,apodo de hombre,,,,,,,,,,,,,na-,,Apodo que designa a un hombre llamado Alberto porque vende pollos. Bere significa 'pollo'.
+502,Nickname given to a man by the name of Alberto who is short. Huiini means 'small'. He is known for telling good jokes.,betuwiini,,,,,,apodo de hombre,,,,,,,,,,,,,na-,,Apodo que designa a un hombre llamado Alberto por ser de baja estatura. Huiini significa 'pequeño'. Se le conoce porque es bueno para contar chistes.
+503,Female first name Marbella.,beya,,,,,,nombre de mujer (especi*fico),,,,,,,,,,,,,na-,,Marbella.
+506,Black and white skunk whose fur looks as if it had flowers.,be7tegye7,,,,,,,,,,,,,,[bete gye7],,,,,,,Zorrillo de color blanco y negro que parece floreado.
+507,Bunch.,be7za1,,,,,,,,,,,,,,,,,,,na-,,Racimo.
+508,"Smart, skillful.",be7za2,,,,,,,,,,,,,,,,,,,,,"Astuto, habilidoso."
+509,A person with a cleft palate.,beche7,,,,-u-zi-beche!7 / -u-si-beche!7 / -u-su-beche!7,,"@quien a los bebe*s de 2-3 meses de embarazo
+@porqX si a los 2-3 meses de embarazo si hay eclipse",,,,,,,,,,,,medicina,na-beche!7 (a:sim) ‘labio] leporino’,"ri-beche!7, bi-beche!7 (versA)",Persona con labio leporino.
+510,Affected with mange.,beede,,,,,,,,,,,,,,,,,,medicina,,,Sarnoso.
+511,"Bird that has lost its feathers, or a child so thin that they are just skin and bones.",beela,,,,,,,,,,,,,,,,,,,,,"Ave sin plumas, o una niña o un niño tan flaquito que parece que es puro pellejo y huesitos."
+512,"Mange. It can affect anyone. It is an ailment that is considered alive and is associated with heat. Therefore, it requires a heat-based remedy to kill it. A known treatment is the use of a burnt cherry tree leaf mixed with sulfur to rub the skin with for three days. There are also sulfur-based ointments and washes.",beede-2,,,,,,"@quien a cualquiera
+@tempX caliente
+@cntgX no
+@porqX se agarra la sarna que es viva y necesita remedio caliente para que
+se muera
+@progX
+@curaX la hoja de ciruelo, de cualquier ciruelo, quemada y se talla la piel
+tres di*as
+con azufre se hace polvo y se echa
+@mediX pomadas y aguitas de azufre pero no funciona",,,,,,,,,,,,medicina,na-bee*de* (a:sim) ‘sarnoso’,"gi-bee*de*, ri-beede*, bi-beede* (vers) ‘ponerse sarnoso’",Sarna. Puede afectar a cualquiera. Es una enfermedad que se considera viva y se asocia con el calor por lo cual requiere un remedio caliente para que se muera. Para su curación se puede usar la hoja de cualquier ciruelo quemada y con azufre para tallar la piel con eso durante tres días. También hay pomadas y aguas de azufre.
+513,Jaguar.,beedxe1,,,,,,,,,,,,,,,,,,animals -- big mammals - cat group,,,"Jaguar, tigre."
+514,"To honor a deceased one who may have passed away at least 6 months prior to the month of October, an offering is set up. This offering can be one of two types. One type is the offering called biyee or biguie' and it is made up of several components. One of them is a square frame with a cross on it. Both are hung from a structure made with four beams that serve as columns. This frame is called beedxe' or 'jaguar' and the cross is called ique beedxe' or 'head of the jaguar'. Both are decorated with flowers including marigolds, guie' daana' (Piper variifolium, 'cordoncillo' in Spanish) and 'cresta de gallo'.",beedxe2,,,,,,,,,,,,,,,,,,,,,"En honor a un difunto reciente, fallecido seis meses o más antes del mes de octubre, se acostumbra instalar una ofrenda la cual puede ser de dos tipos. Uno de ellos se conoce como biyee o biguie' y consiste de varios elementos. Uno de ellos es un armazón cuadrado con una cruz encima que se cuelgan de una estructura formada por cuatro morillos que funcionan como columnas. El armazón se llama beedxe' o 'jaguar' y la cruz se llama ique beedxe' o 'cabeza de jaguar'. Ambos se adornan con flores de cempasúchil, guie' daana' (Piper variifolium, cordoncillo) y cresta de gallo."
+515,"Strategy game played with one bean that represents a coyote and 12 corn kernels that represent chickens or dogs. The game is played on a small version of the beedxe', the frame that is part of the larger structure of an offering for a deceased one. In the game, the coyote tries to eat the chickens or the dogs, and they in turn try to corner the coyote.",beedxe3,,,,,,,,,,,,,,,,,,,,,"Juego de estrategia que se juega con un grano de frijol que representa a un coyote y doce granos de maíz que representan gallinas o perros. El juego se juega sobre una trama igual al beedxe', el armazón de la ofrenda para los difuntos que se conoce como biyee o biguie'. En el juego, el coyote intenta comerse a las gallinas o a los perros mientras que estos intentan acorralar al coyote."
+516,Anteater.,beedxechiinyu,,,,,,,,,,,,,,,,,,animals -- big mammals - cat group,,,Oso hormiguero.
+517,"House post, rung. They are used horizontally to build the roof of a canopy or at an angle to build a thatched roof.",beedxelase,,,,,,,,,,,,,,,,,,,na-,,"Paral de una casa, morillo o travesaño. Los travesaños se usan en horizontal para formar el techo de una enramada o inclinados para formar el techo de un jacal."
+518,Rung arranged in a number four shape to build the ridge of a thatched roof.,beedxetapa7,,,,,,,,,,,,,,,,,,,,,Travesaños colocados en número de cuatro para formar caballetes en el techo de un jacal.
+519,Ocelot. Dwells mostly within the tree canopy.,beedxeyaga,,,,,,,,,,,,,,,,,,animals -- big mammals - cat group,,,"Ocelote, tigrillo. Pasa la mayor parte del día en los árboles."
+521,Ground or minced meat.,beelabizhuzhedu,,,,,,comida,,,,,,,,[beela* bi^-zhuzhe* du^],,,,COMIDA,na-,,Carne molida o picada.
+522,Meat loin.,beelado7uryadu,,,,,,,,,,,,,,[beela* do^7 urya*du],,,,COMIDA,na-,,Corte de carne de lomo.
+523,Meat sold by cattle robbers.,beeladoogubaana,,,,,,,,,,,,,,[bela* do^o gu-baana],,,,,na-,,Carne que venden los que roban y matan ganado.
+524,Pork.,beeladxita,,,,,,,,,,,,,,[beela* dxi^ta],,,,,,,Carne de cerdo.
+525,Grilled meat.,beelagagi7lugi,,,,,,,,,,,,,,[beela* g.a^gi!7 lu gi],,,,,,,Carne asada.
+526,"Meat intended for roasting in a clay oven. In the town of Heroica Villa De San Blas Atempa, this refers to the small pieces of beef that are offered along the path of a procession during Holy Week.",beelakii,,,,,,,,,,,,,,,,,,,,,Carne para hornear en horno de barro. En la Heroica Villa De San Blas Atempa se refiere a los pedacitos de carne de res que se ofrecen a lo largo de las procesiones de Semana Santa.
+527,Flesh.,beelaladi,,,,,,,,,,,,,,[bela* la:^di],,,,,na-,,Carne del cuerpo humano.
+528,Gum.,beelalaya,,,,,,,,,,,,,,[beela* la^ya] [RLC07,,,,medicina,,,Encía.
+529,The fleshy growth known as pterygium or surfer's eye that develops on the surface of the eye due to exposure to UV rays. This is also refers to the flesh of the face in a literal sense.,beelalu,,,,,,"
+@spgXX carnosidad de los ojos
+@quien a cualquiera, gente grande
+@tempX caliente
+@cntgX no
+@porqX por desvelarse
+@progX empieza a salir un poquito de carnosidad en la orilla de adentro de
+los ojos
+@curaX operacio*n",,,,,,,,[beela* lu^],,,,medicina,,,La carnosidad conocida como pterigión que se forma en la superficie de los ojos por estar expuestos a los rayos ultravioletas. También se refiere de manera literal a la carne de la cara.
+530,Edge of the eye lid from which eyelashes grow.,beelarwaalaga,,,,,,,,,,,,,,,,,,,,,Orilla del párpado de donde crecen las pestañas.
+531,Meat that has been salted and air-dried for conservation.,beelauryadu,,,,,,comida,,,,,,,,[beela* u^rya*du],,,,COMIDA,na-,,Carne salada y oreada para su conservación como la cecina.
+532,Gangrene.,beelaya7se,,,,,,"
+@quien al que no se cuida una herida
+@tempX caliente
+@cntgX no
+@porqX por no cuidarse la herida; la caca de ganado es mali*sima
+@progX la herida se pone morada y si no se atiende va avanzando
+@curaX si va uno al doctor a tiempo hay remedio, pero si esta* avanzado se amputa la parte
+@mediX de farmacia",,,,,,,,,,,,medicina,,,Gangrena.
+533,Meat with fat that is made into tamales with a red sauce known in Spanish as 'molito rojo'.,beelaza,,,,,,,,,,,,,,,,,,,,,Carne con grasa que se hace en tamal con molito rojo.
+534,Bulging flesh on the sides of the breasts of both men and women.,beelazhidxi,,,,,,,,,,,,,,[beela* zhi^dxi],,,,,,,Carne que se cuelga a los lados de los pechos en hombres y mujeres.
+535,Stewed meat.,beelabidxu7ni,,,,,,comida,,,,,,,,[bela* dxu!7ni]; [bela*bi^dxu!7ni],,,,COMIDA,na-,,Carne guisada.
+536,"Orphan, beggar. It also refers to hangnails.",beelabizabi,,,,,,,,,,,,,,[bela*bi^za:bi*],,,,,,,"Huérfano, méndigo, pordiosero. También se refiere al cuerito que sale a los lados de las uñas conocido como padrastro."
+537,Pork.,beelabiwi,,,,,,,,,,,,,,,,,,,,,Carne de cerdo.
+538,"Pork cooked with tomato, garlic, and ground annatto but without oil.",beelabiwibidxu7nibidxi,,,,,,,,,,,,,,,,,,,,,"Carne de cerdo que se cuece con jitomate, ajo y achiote molido pero sin aceite."
+539,Beef.,beelayuze,,,,,,,,,,,,,,[bela*yu*ze*],,,,,na-,,Carne de res.
+540,Buttock.,beelazha7na,,,,,,,,,,,,,,"[beela* zha^7na], [bela*zha^7na]",,,,,na-,,"Nalga, pompa."
+541,"Venemous snake, possibly Agkistrodon bilineatus.",beendabeedxenisa,,,,,,,,,,,,,,,,,,animals -- snakes:  striking,na-,,"Cantil de agua, posiblemente Agkistrodon bilineatus."
+542,Rattlesnake.,beendagubizigope7,,,,,,,,,,,,,,,,,,animals -- snakes:  striking,na-,,Víbora de cascabel.
+543,Eel.,beendangalli7,,,,,,,,,,,,,,,,,,animals -- fishes - no se comen,,,Anguila.
+544,Month of July.,beewusantyaagu,,,,,,,,,,,,,,[be'wu* sa^n-tya!agu]; creaky voice on beewu*,,,,,na-,,Mes de julio.
+545,Comb.,begu,,,,,,,<peine> ‘peine’,,,,,,,,,,,,na-begu* (a:sim) ‘como peine’,,Peine.
+546,"Fire, flame.",belle,,,,,,,,,,,,,,,,,,,,,"Fuego, llama, flama, lumbre."
+547,Morning star whech beginds to shine around 5am and remains for a while.,bellegiflojo,,,,,,,,,,,,,,,,,,,,,Lucero de la mañana que sale a las 5am y permanece un tiempo.
+548,"Star, comet.",bellegi,,,,,,,,,,,,,,,,,,medicina,,,"Estrella, lucero, cometa."
+549,Star constellation in the shape of a fire blower like the ones made out of palm leaves. May be the Bid Dipper.,bellegisuplador,,,,,,,,,,,,,,,,,,,,,Constelación de estrellas en forma de soplador que posiblemente sea la Osa Mayor.
+550,Comet.,bellegiziyati,,,,,,,,,,,,,,,,,,,na-,,Cometa.
+551,Star that is considered the sky cross.,bellekru,,,,,,,,,,,,,,,,,,,,,Estrella que se considera como la cruz del cielo.
+552,"Expression used in games to indicate that a player is approaching the target. Equivalent to 'warm, warm'. Also used to describe that something happened very quickly, at lightning speed.",bellebelle,,,,,,,,,,,,,,,,,,juegos,,,"Expresión que se usa en los juegos para indicar que un jugador se está acercando al objetivo. Equivalente a 'caliente, caliente'. También se usa para describir algo que ocurrió muy rápidamente, como relámpago."
+553,Fish.,benda,,,,,,,,,,,,,,,,,,animals,,,"Pez, pescado."
+554,Egg battered fish.,bendabidxu7ni,,,,,,,,,,,,,,,,,,,,,Pescado capeado.
+555,"Puffer, batfish.",bendabidxi7,,,,,,,,,,,,,,,,,,animals -- fishes - no se comen,na-,,Pez sapo.
+556,Shrimp.,bendabwaa,,,,,,,,,,,,,,,,,,animals -- shell-fish - se comen,,,Camarón.
+557,Ground shrimp croquette.,bendabwaagukwadxitaladi,,,,,,,,,,,,,,[benda bwaa u-kwa* dxi^ta ladi],,,,,,,Tortita de camarón molido.
+558,Small shrimp for cocktails.,bendabwaapulpa,,,,,,,,,,,,,,,,,,,,,Camaroncito para coctél.
+559,Mosquito larva.,bendagalli7,,,,,,,,,,,,,,,,,,,,,Larva de zancudo.
+560,"Fish known in Spanish as 'paloma', tuna.",bendagudyos,,,,,,,,,,,,,,,,,,animals -- fishes - se comen:  del mar,na-,,"Pez paloma, atún."
+561,Fish similar to the one known in Spanish as 'sabalote'.,bendaguragu7,,,,,,,,,,,,,,,,,,,,,Pescado parecido al sabalote.
+562,Fish known as lisa.,bendalisa,,,,,,,,,,,,,,,,,,"animals -- fishes - se comen:  de los esteros, del Mar Muerto",na-,,Pez conocido como lisa.
+563,"Fish baked in a clay oven, flavored with salt, and eaten along with corn-based beverage.",bendanyeesukii,,,,,,comida,,,,,,,,,,,,comida; body part term,,,Guisado de pescado que se cocina con sal en el horno de olla de barro y se come acompañado de pozol.
+564,"Fish known in Spanish as 'paloma', tuna.",bendapaloma,,,,,,,,,,,,,,,,,,animals -- fishes - se comen:  del mar,na-,,"Pez paloma, atún."
+565,Type of fish.,bendaramada,,,,,,,,,,,,,,,,,,,na-,,Tipo de pescado.
+566,Flying fish.,bendaripapa,,,,,,,,,,,,,,,,,,animals -- fishes - no se comen,na-,,Pez volador.
+568,Small sardines.,bendaxki7ra,,,,,,,,,,,,,,,,,,,,,Sardinitas.
+569,Slug.,bendayaa1,,,,,,,,,,,,,,,,,,animals -- bugs - group G,na-,,Babosa.
+570,Locust.,bendayaa2,,,,,,,,,,,,,,,,,,animals -- bugs - group E,na-,,Insecto llamado langosta similar al chapulín y que se come la milpa.
+571,"Flavorful, large-headed fish.",bendayollo,,,,,,,,,,,,,,,,,,"animals -- fishes - se comen:  de los esteros, del Mar Muerto",na-,,Pescado de cabeza grande y que es muy sabroso.
+572,The sister of a woman who is a third party to the conversation.,benda-2,,,,,,,,,,,,,,,,,,,,,La hermana de una mujer que no es participante en la conversación.
+573,Older sister of a woman.,bendalugola,,,,,,,,,,,,,,[benda* lu^ go*la],,,,body part term,na-,,Hermana mayor de una mujer.
+574,Younger sister of a woman.,bendanawiini,,,,,,,,,,,,,,[benda* na^-wiini],,,,,na-,,Hermana menor de una mujer.
+575,Younger sister of a woman.,bendawaniisi,,,,,,,,,,,,,,[benda* wa^-niisi*],,,,,na-,,Hermana menor de una mujer.
+576,Younger sister of a woman.,bendawiini,,,,,,,,,,,,,,[benda* wi^ini],,,,,,,Hermana menor de una mujer.
+577,Male goat with large horns.,bendxu7,,,,,,,,,,,,,,,,,,animals -- big mammals - deer group,na-,,Cabra macho de cacho grande.
+578,"Mud, clay, swamp.",benye,,,,,,,,,,,,,,,,,,,na-benye (a:sim) ‘lodoso; turbio; sucio - agua; fangoso; cenagoso’,<-u.ni=benye> ‘enlodar; embarrar’,"Lodo, barro, cieno, fango, pantano."
+579,"Fine clay used by potters to make pots and other vessels meant to contain liquids, and also for fine finishes.",benyedo7,,,,,,,,,,,,,,,,,,,,,"Arcilla o barro fino que usan los alfareros para hacer tinajas, ollas y otros recipientes para líquidos, y para los terminados finos."
+580,Adobe mix for making bricks made with straw or with a plant known as 'guixi bataà'.,benyegizhi,,,,,,,,,,,,,,,,,,,,,Mezcla para hacer ladrillos de adobe que utiliza paja o incluso la planta conocida como 'guixi bataà'.
+581,"Fine clay used by potters for pots and other vessels and for fine finishes, or in construcción for wall plastering.",benyenwi,,,,,,,,,,,,,,,,,,,,,"Arcilla o barro fino que usan los alfareros para hacer tinajas y ollas y para los terminados finos, o que se usa en la construcción para el acabado de las paredes."
+582,"Clay that is coarse or has pebbles which make the final product porous. For this reason, this type of clay is used for objects that will not contain liquids, as might be piggy banks, clay figurines and other crafts.",benyeraaya,,,,,,,,,,,,,,,,,,,,,"Barro que por ser rugoso o tener piedrecitos desarrolla poros. Por eso se utiliza para elaborar objetos que no van a contener líquidos como por ejemplo alcancías, muñecas de barro y otras artesanías."
+583,Hand drill. The frame of the hand drill.,berbikin,,,,,,,,,,,,,,,,,,,,,Berbiquí. El armazón del barreno.
+584,"Hen, chicken.",bere,,,,,,,,,,,,,,,,,,animals -- large birds - group B,,,"Gallina, pollo."
+585,Wild bird similar to a hen that walks as if it were blind.,berelukanda,,,,,,,,,,,,,,[be:re lu: ka:nda*],,,,animals -- smaller birds - group B,na-,,Tipo de ave silvestre similar a una gallina que camina como si estuviera ciega.
+586,Chicken mixed with mayonnaise.,berenucha7mayonesa,,,,,,,,,,,,,,[bere nucha! mayone*sa],,,,,,,Pollo revuelto con mayonesa.
+587,Roasted chicken.,berenikaye7ke,,,,,,,,,,,,,,,,,,,,,Pollo rostizado.
+588,"Chicken dish prepared by washing the chicken in lemon, rinsing it, rubbing it with garlic, pepper and annatto, and cooking it in a clay pot or in a pan.",berenyeesukii,,,,,,,,,,,,,,,,,,body part term,,,"Asado de pollo. Para preparar, se lava el pollo con mucho limón, se enjuaga, se le unta ajo, pimienta y achiote molidos, y se pone a asar en tepalcate o en un sartén."
+589,"Roasted chicken, different from bere ñee suquiì, because it is prepared with raisins and a bit of cinnamon and cooked in a broth.",bereornyadu,,,,,,,<horneado> ‘horneado’,,,,,,,,,,,comida,,,Pollo horneado distinto de bere ñee suquiì pues lleva pasas y un poco de canela y se cuece en un poco de caldo.
+590,Type of hen that has a featherless head.,berepelona,,,,,,,<pelona> ‘pelona’,,,,,,,,,,,,,,Tipo de gallina que no tiene plumas en la cabeza.
+591,Roasted chicken commonly sold at the market.,beresekretarya,,,,,,,,,,,,,,,,,,,,,Pollo horneado como el que se vende en el mercado.
+592,A type of black hen used to cure someone who has been the object of black magic.,bereya7se,,,,,,,,,,,,,,,,,,medicina,,,Gallina negra para curar de brujería.
+593,Chicken cooked in a clay oven.,bereyaagi,,,,,,,,,,,,,,,,,,,,,Pollo horneado en horno de barro.
+594,Roasted chicken commonly sold at the market.,berechuga,,,,,,,,,,,,,,,,,,,,,Pollo horneado como el que se vende en el mercado.
+595,White type of chicken that is brought from outside the region in cages.,beredxu7,,,,,,,,,,,,,,,,,,,,,Pollo blanco que se trae de fuera en jaulas.
+596,Roadrunner.,beregidxa,,,,,,,,,,,,,,,,,,animals -- smaller birds - group B,,,Correcaminos.
+597,Wild hen.,beregi7xi,,,,,,,,,,,,,,,,,,animals -- smaller birds - group B,na-,,Gallina de monte.
+598,Broody hen.,berekooko,,,,,,,,,,,,,,[bere kooko],,,,,na-koko7 ‘esta* culeca’,,Gallina culeca.
+599,Type of hen that has a comb.,berekwixi7,,,,,,,,,,,,,,,,,,,,,Gallina con cresta.
+600,A type of hen that is sought out for purchase in markets.,berela7chi,,,,,,,,,,,,,,,,,,,na-,,Gallina de rancho que se busca específicamente en los mercados para comprarla.
+601,Roasted chicken commonly sold at the market.,berelegu,,,,,,,,,,,,,,,,,,,,,Pollo horneado como el que se vende en el mercado.
+602,Stone curlew.,berelelle,,,,,,,,,,,,,,,,,,,,,Alcaraván.
+603,Type of ant that builds its colony in the shape of a volcano and eats the insects that fall in it.,berendru7,,,,,,,,,,,,,,,,,,animals -- bugs - group D,na-,,Hormiga león que hace su hormiguero como volcán y se come a los insectos que caen en él.
+604,Grasshopper.,berendxinga,,,,,,,,,,,,,,,,,,animals -- bugs - group D,,,Grillo.
+605,Male turkey.,berengola,,,,,,,,,,,,,,,,,,,,,Guajolote macho.
+606,Type of hen native to the region.,berewala7dxi,,,,,,,,,,,,,,,,,,,,,Gallina nativa de la región.
+608,Naked neck chicken.,bereyanniraa,,,,,,,,,,,,,,,,,,,,,Gallina con el cuello sin plumas.
+609,Quail.,berezhunazhi,,,,,,,,,,,,,,,,,,animals -- smaller birds - group A,,,Codorniz o pollo de Dios.
+610,Red snapper.,bewa,,,,,,,,,,,,,,,,,,"animals -- fishes - se comen:  de los esteros, del Mar Muerto",,,Huachinango.
+611,Red snapper.,bewazhinya71,,,,,,,,,,,,,,,,,,"animals -- fishes - se comen:  de los esteros, del Mar Muerto",,,Huachinango.
+612,This refers to a song that is played to celebrate that a bride was confirmed to be a virgin.,bewazhinya72,,,,,,,,,,,,,,,,,,,,,Canción que se toca para celebrar que una novia salió virgen.
+613,Eye.,bezalu,,,,,,,,,,,,,,,,,,body part term; anatomy,,,Ojo.
+615,"Pimple, or a similar lesion on the face. It can happen to anyone, especially during puberty. It is also said that pimples happen when one's blood is running hot or when someone is feeling sexually aroused. Pimples are considered an ailment associated with heat. They can be treated with an avocado face mask. It is also said that pimples resolve upon marriage.",bezha,,,,,,"
+@quien a cualquiera le da
+@tempX caliente
+@cntgX no
+@porqX por pubertad
+@progX
+@curaX casarse...
+mascarilla de aguacate
+@mediX
+; 
+@quien a cualquiera a partir de los 12-13 an*os
+@tempX calientes
+@cntgX no
+@porqX porque la sangre anda caliente, porque la mujer quiere hombre y
+el hombre quiere mujer
+@progX
+@curaX mascarilla de yaxu 'aguacate' molido",,,,,,,,,,,,medicina,na-bezha* (a:sim) ‘como barro’,,Barro o granito de la cara. A cualquiera le puede salir sobretodo durante la pubertad. También se considera que sale porque la sangre anda caliente o porque una persona siente deseos sexuales. Se considera un malestar caliente. Para su cura se recomienda una mascarilla de aguacate. También se dice que casarse puede resolver los barritos.
+616,"Air, wind, breathing, breath.",bi,,,,,,,,,,,,,,,,,,,,,"Aire, viento, respiración, aliento."
+617,A person's testicles are considered to generate a particular type of air that makes a woman become bloated. This occurs when a woman who recently gave birth has sex before the 40-day period of care post-partum. This bloating is considered to be an ailment associated with heat and one that has no cure.,bitalega,,,,,,"
+@quien le da a las mujeres recie*n paridas que hacen el amor antes de cumplir cuarenta di*as
+@tempX caliente
+@cntgX no
+@porqX le da a las mujeres recie*n paridas que hacen el amor antes de cumplir cuarenta di*as
+@progX al di*a siguiente de hacer el amor se siente grande la panza, la matriz se llena de aire
+@curaX no se puede curar
+@mediX",,,,,,,,[bi: tale*ga],,,,medicina,,,"Se considera que los testículos generan un aire particular. Este aire hace que la mujer se empanzone, no por embarazo si no porque la matriz se llena con el aire. Esto ocurre cuando la mujer está recién parida y tiene relaciones sexuales antes de cumplir los 40 días después del parto. Este mal que genera el bi talèga se considera que es caliente y no tiene cura."
+618,"Curly, frizzy.",bi7chu,,,,,,,,,,,,,,,,,,,,,"Chino, crespo."
+619,"Skinny, so much so that the person looks as if they had dried up.",bidxi,,,,,,,,,,,,,,,,,,,na-,,"Flaco, tanto que parece que está seco."
+620,Small.,biru1,,,,-u-si-bi*ru*   (caus) ‘hacerlo empequen*ecer’,,,,,,,,,,,,,,,na-,-bii*ru*  (vi) (vers A) ‘empequen*ecerse’,Pequeño.
+621,"Small, anchovy-like fish that are abundant by the seashore.",biru2,,,,-usi-bii*ru* ‘hacer empequen*ecer’,,,,,,,,,,,,,,animals- fish,na-bii*ru*; na-bi*ru* ‘pequen*o’,-bii*ru*  versA; ~ -bi*ru* ‘empequen*ecerse’,Pececitos pequeños como el boquerón que abundan en las orillas del mar.
+622,Female first name Rusvita.,bita,,,,,,nombre de mujer (especi*fica),,,,,,,,,,,,,na-,,Rusvita.
+623,Shell.,bichuga1,,,,,,,,,,,,,,,,,,,,,"Cáscara, cascarón."
+624,Snail.,bichuga2,,,,,,,,,,,,,,,,,,,,,Caracol.
+625,"In honor of a loved one who has passed away six months or more before the month of October, it is customary to set up an offering. There are two different types. One is a pyramid-shaped altar with either seven or nine stairs. The other, known as <biyee> or <biguie'>, has various elements. A square frame with a cross on top is hung from a structure made of four andirons that serve as columns. The frame is referred to as <beedxe'> meaning 'jaguar' and the cross is called <ique beedxe'> meaning 'jaguar head'. Both of these are decorated with marigolds (<biguá gui'xhi'>), the flower known in Spanish as <cordoncillo> (<guie' daana>), and the flower known in Spanish as <cresta de gallo>. The two andirons in the rear support the <beedxe'> while the two in front form an arch. The andirons are adorned with leaves and banana bunches, and the entire structure is elaborately decorated with abundant fruits, especially coconuts, apples, sugarcane, plantains, bananas, peanuts, lemons, oranges, and mandarins. Decorations also include homemade bread loaves with the name of the deceased written in frosting, as well as stars known as <bichiisa> made from the leaves of the plant with the same name (<Beaucarnea sanctomariana>), and colored tissue paper referred to in Spanish as <papel picado> (purple for elders, blue for men, and white for children). A straw mat with a candle on each corner is placed in front of the structure. A photograph of the deceased person is placed near the center of the structure as a focal point, and photographs of others who have passed on can also be included. The <biyee> or <biguie'> is set up during the All Saints' festival, known as <zhandu'>. During the first year of an offering for a deceased person it is referred to as <zhandu' yaa>. Traditionally it was common for the <biyee> or <biguie'> for deceased children to be set up on October 30th while those for deceased adults were set up on October 31st. However, for political reasons, this distinction has been lost. Currently the southern part of Juchitán de Zaragoza honors all deceased on October 30th while the northern part does so on October 31st.",bigye7,,,,,,,,,,,,,,,,,,,,,"En honor a un difunto reciente, fallecido seis o más meses antes del mes de octubre, se acostumbra instalar una ofrenda la cual puede ser de dos tipos. Una es un altar piramidal con siete o nueve escalones. La otra se conoce como <biyee> o <biguie'> y consiste de varios elementos. Un armazón cuadrado con una cruz encima se cuelga de una estructura formada por cuatro morillos que funcionan como columnas. El armazón se llama <beedxe'> o 'jaguar' y la cruz se llama <ique beedxe'> o 'cabeza de jaguar'. Ambos se adornan con flores de cempasúchil, cordoncillo y cresta de gallo. Los dos morillos de atrás sostienen el <beedxe'> mientras que los dos morillos de adelante forman un arco. Los morillos se adornan con hojas y pencas de plátano. La estructura entera se adorna de manera muy elaborada. Los adornos incluyen frutas en abundancia, en particular cocos, manzanas, caña, plátanos macho y tabasco, cacahuate, limas, naranjas y mandarinas. Además se cuelgan panes de cazuela con el nombre del difunto escrito con betún de azúcar, estrellas llamadas <bichiisa> hechas con las hojas de la planta del mismo nombre (<Beaucarnea sanctomariana>) y papel de china picado de colores (morado para las personas mayores, azul para los hombres, blanco para los niños). También se coloca un petate frente a la estructura entera con adornos adicionales, y enmarcado por cuatro cirios que se ponen en las cuatro esquinas del petate. La fotografía del difunto va en una posición central y se pueden incluir fotografías de otros difuntos en lugares secundarios. El <biyee> o <biguie'> se instala en la fiesta de Todos Santos que se conoce en general como <zhandu'>. Cuando es el primer año que se recibe a un difunto reciente se le denomina <zhandu' yaa>. Comúnmente el <biyee> o <biguie'> se instala para los niños difuntos el día 30 de octubre y para los adultos el día 31 aunque por diferencias políticas, actualmente se ha perdido esta distinción y la parte sur de Juchitán de Zaragoza honra a todos los difuntos el día 30 mientras que la parte norte lo hace el día 31."
+626,Kindling,bikudxe,,,,,,,,,,,,,,,,,,,,,"Fajina, varitas de madera para encender una lumbre."
+628,"Jiménez Girón (1979:24) explains that this expression is used in relation to a woman who becomes pregnant although she assumed to be a virgin. By extension, it is also used to refer to a woman who neglected her role as a mother and later re-engages in it.",bireenendaani,,,,,,,,,,,,,,[bi-ree ne nda!ani],,,,body part term,,,"Jiménez Girón (1979:24) explica que esta expresión se usa en relación a una mujer que se embaraza siendo que se asumía vírgen, y por extensión también se usa para referirse a una mujer que desatendió su maternidad y después regresa a ella."
+629,Expression that describes a hen that lost its broodiness.,bireexkeeke,,,,,,,,,,,,,,,,,,,,,Expresión que describe que a una gallina se le quitó lo culeca.
+630,"Expression that describes someone who has no common sense. In more literal terms, this expression describes that someone has lost their drive and has been left sad and unable to react.",bireexi,,,,,,,,,,,,,,,,,,,,,Expresión que describe alguien que carece de juicio. Más literalmente se refiere a que el ánimo se le ha salido a alguien quien como resultado ha quedado triste o atontado.
+631,"City and municipality of Santo Domingo Chihuitán, Oaxaca, Mexico.",bixawi,,,,,,,,,,,,,,,,,,,na-,,"Ciudad y municipio de Santo Domingo Chihuitán, Oaxaca, México."
+632,"Neighborhood in Santo Domingo Tehuantepec, Oaxaca, Mexico.",bizhana,,,,,,,,,,,,,,,,,,,,,"Barrio de Santo Domingo Tehuantepec, Oaxaca, México."
+633,"Thing, thingy, gadget.",bizhe7,,,,,,,,,,,,,,,,,,,,,Cachivache.
+634,A ring of fabric placed on the head as a base on which to rest heavy objects to carry them.,bizhoonye,,,,,,,,,,,,,,,,,,,,,Yagual o rosca de tela que se pone en la cabeza para cargar objetos pesados.
+636,"Coyote, wolf.",bi7kugewu7,,,,,,,,,,,,,,[bi7ku geu*7],,,,animals -- big mammals - dog group,na-,,"Coyote, lobo."
+637,Nickname given to a man by the name of Juan. The literal meaning of the nickname is 'fibrous dog'.,bi7kula7sa,,,,,,apodo (masc),,,,,,,,,,,,,na-,,Apodo que designa a un hombre llamado Juan. El apodo significa literalmente 'perro fibroso'.
+638,Stray dog.,bi7kulugidxi,,,,,,,,,,,,,,,,,,,,,"Perro sin dueño, en situación de calle."
+640,Tick.,bidi,,,,,,,,,,,,,,,,,,animals -- bugs - group B,,,Talaje.
+641,Mountain tick.,bidigi7xi,,,,,,,,,,,,,,,,,,animals -- bugs - group B,na-,,Talaje de monte.
+642,"Dry, dried.",bidxi-2,,,,,,,,,,,,,,,,,,,,,Seco.
+643,"Person, people, inhabitants.",binni,,,,,,,,,,,,,,,,,,,,,"Persona, gente, los habitantes, el pueblo."
+644,Ancestors (lit. people from those days).,binnidedxike,,,,,,,,,,,,,,[ka+ binni* de^+ dxi-ke*],,,,,,,Los antepasados (lit. gente de aquellos días).
+646,"A person who is considered not to be whole because of a mental or cognitive disability, or because they do not have moral integrity and break their promises.",binnikegiza7,,,,,,,,,,,,,,,,,,,,,"Persona que no es íntegra, ya sea porque sufre de sus facultades mentales o porque no cumple sus promesas."
+648,A person who is crazy.,binnilugu7,,,,,,,<loco> ‘loco’,,,,,,,,,,,,,,Persona loca.
+649,A person who is smart or intelligent.,binninuuxpiaani,,,,,,,,,,,,,,,,,,,,,Persona inteligente.
+650,A person who is doubly stupid because they do not make good decisions and because the are not intelligent.,binninawatixpyaani,,,,,,,,,,,,,,,,,,,,,Persona doblemente tonta porque no toma buenas decisiones y porque no tiene inteligencia.
+651,A person who has a good and healthy life.,binninazaaka,,,,,,,,,,,,,,,,,,,,,Persona que tiene una vida saludable y de calidad.
+652,Miner.,binnirunidxiinyazhageteyu,,,,,,,,,,,,,,,,,,,na-,,Minero.
+653,Coal maker.,binnirunibuu,,,,,,,,,,,,,,[binni r.u^:ni buu*],,,,,na-,,Carbonero.
+654,A person who is stupid.,binniwati,,,,,,,,,,,,,,[binniwa*tti*],,,,,,,Persona tonta.
+655,Soul or spirit of both the living and the dead.,binniba7,,,,,,,,,,,,,,[binniba!7],,,,,,,Alma o espíritu tanto de los vivos como de los muertos.
+656,Young woman. Also used to specify that a young woman is a virgin.,binnidxaapa,,,,,,,,,,,,,,[binnidxa^apa],,,,,,,"Señorita, muchacha, mujer joven. También se usa para indicar que una mujer joven es virgen."
+657,"An unmarried woman, a spinster.",binnidxaapayooxo,,,,,,,,,,,,,,[bindxa^apayooxo7],,,,,na-,,"Soltera, solterona."
+659,Drunkard.,binnigwe7,,,,,,,,,,,,,,[binni gwe^7]; the high tone of gwe7 comes from sandhi and is not underlying,,,,medicina,,,Borracho.
+660,Beings with special powers. Also used to refer in particular to mythical beings that are credited with having built the Saint Vincent Church in one night.,binnigenda,,,,,,,,,,,,,,[binni ge!nda],,,,,,,Seres con poderes sobrehumanos. También se refiere en particular a los seres fantásticos a los que se les atribuye la construcción de la Iglesia de San Vicente en una noche.
+661,"Ranch folk or someone who lives in the sticks, or is wild or rebelious.",binnigi7xi,,,,,,,,,,,,,,[binni gi!7xi7],,,,,,,"Gente de rancho, gente del monte, gente rebelde."
+662,A person with a developmental disability. This term is pejorative.,binnigidxa,,,,,,,,,,,,,,[binnigi!:dxa],,,,,,,Persona con discapacidad cognitiva. Este término tiene conotaciones negativas.
+663,"Town dwellers, fellow countrywoman or countryman.",binnigidxi,,,,,,,,,,,,,,[binni gi!dxi],,,,,,,"Poblador, gente del pueblo, paisana o paisano."
+664,"A person of the physical world, as opposed to a soul. Earthling.",binnigidxilayu,,,,,,,,,,,,,,,,,,,,,"Gente terrenal, en contraste con las almas. Terrícola."
+665,Elderly person.,binnigola,,,,,,,,,,,,,,,,,,,,,Anciano o anciana.
+667,"Nuclear family member or close relative, especially those with whom one lives.",binnilidxi,,,,,,,,,,,,,,,,,,,na-,,"Familia o pariente cercano, sobretodo aquellos con quien vive uno."
+669,"A persone who is rough, cruel or a brute.",binnimani7,,,,,,,,,,,,,,,,,,,,,"Persona ruda, bruta o cruel."
+670,"A person who is good, kind, generous.",binninacha7wi,,,,,,,,,,,,,,[binnina^cha!7wi],,,,,,,"Gente buena, amable, generosa."
+671,Mean person.,binninadxaba7,,,,,,,,,,,,,,,,,,,,,Gente mala.
+672,"A person who is valued because of their profession or their work, as in the case of layers, professionals in general, or officials in charge.",binnirisaka,,,,,,,,,,,,,,[binniri^saka],,,,,na-,,"Persona que se valora por su profesión o por su cargo como por ejemplo abogados, licenciados, funcionarios."
+673,"A person native to a town or region and therefore, an Indigenous person.",binniwala7dxi,,,,,,,,,,,,,,[binniwa^-la^7dxi],,,,,na-,,Gente originaria de una población o de una región. Por ello también se refiere a los pueblos originarios y a sus miembros.
+674,Adult.,binniwaniisi,,,,,,,,,,,,,,[binni* wa^-nii*si*],,,,,na-,,Persona adulta.
+675,A person affected by an illness.,binniwara,,,,,,,,,,,,,,,,,,,na-,,Persona afectada por una enfermedad.
+676,"Nuclear family member or close relative, especially those with whom one lives.",binniyoo,,,,,,,,,,,,,,[binniyo^o],,,,,na-,,"Familia o pariente cercano, sobretodo aquellos con quien vive uno."
+677,"A Zapotec person, Zapotec peoples.",binniza,,,,,,,,,,,,,,[binni za!],,,,,,,"Persona zapoteca, pueblos zapotecos."
+678,"Accumulation, heap, pile.",bixi7,,,,,,,,,,,,,,,,,,,,,"Aglomeración, acumulación, montón."
+679,Kiss.,bizhidu71,,,,,,,,,,,,,,,,,,,,,Beso.
+680,Town close to the municipality of San Juan Guichicovi.,bizhidu72,,,,,,,,,,,,,,,,,,,na-,,Pueblo ubicado cerca de San Juan Guichicovi.
+681,Chubby.,bo7nyo,,,,-usi-bo!7nyo  (caus),,,,,,,,,,,,,,,na-,-bo!7nyo ‘ponerse gordo’,Gordito.
+682,"Nickname given to a man by the name of Oscar who is fair-skinned, has green eyes, and his skin turns red when exposed to the sun.",bodxongola,,,,,,,,,,,,,,,,,,,,,Apodo que designa a un hombre llamado Oscar por ser güero de ojos verdes y porque se le pone la piel roja con el sol.
+683,Demonym that refers to the inhabitants of the town of Unión Hidalgo.,bollalari,,,,,,apodo (fem) ?,<bola> ‘bola’,,,,,,,[bo!lla lari],,,,,na-,,Gentilicio referente a los habitantes de Unión Hidalgo.
+684,Adverb indicating a high degree of some property mentioned in the discourse. Comparable to 'very'.,brutu,,,,,,,<bruto> ‘bruto’,,,,,,,,,,,,,,Adverbio que indica alto grado de alguna propiedad mencionada. Similar a 'muy'.
+685,Demonstrative used only when referring to humans and therefore functions as a classifier.,bu,,,,,,,,,,,,,,,,,,,na-,,Demostrativo que se usa exclusivamente en referencia a humanos y por lo tanto tiene la función de clasificador.
+686,Sequence of demonstratives used only when referring to humans and specifies that the referent is at a medial distance.,buka,,,,,,,,,,,,,,,,,,,na-,,Secuencia de demostrativos que se usa exclusivamente en referencia a humanos y que especifica que la persona está ni muy cerca ni muy lejos.
+687,Sequence of demonstratives used only when referring to humans and specifies that the referent is at a far distance.,buke,,,,,,,,,,,,,,,,,,,,,Secuencia de demostrativos que se usa exclusivamente en referencia a humanos y que especifica que la persona está lejos.
+688,Sequence of demonstratives used only when referring to humans and specifies that the referent is the same one being talked about.,bukeka,,,,,,,,,,,,,,,,,,,,,Secuencia de demostrativos que se usa exclusivamente en referencia a humanos y que especifica que la misma persona a la que se ha hecho referencia en la conversación.
+689,Sequence of demonstratives used only when referring to humans and specifies that the referent is near.,buri7,,,,,,,,,,,,,,,,,,,na-,,Secuencia de demostrativos que se usa exclusivamente en referencia a humanos y que especifica que la persona está cerca.
+690,Sequence of demonstratives used only when referring to humans and specifies that the referent is closer than some other referent.,buri7ka7,,,,,,,,,,,,,,[bu-rikka!7],,,,,na-,,Secuencia de demostrativos que se usa exclusivamente en referencia a humanos y que especifica que la persona está más cerca que otro referente.
+691,"Swollen, puffed up.",bumbu,,-u-si-bumbu*,,,,,,,,,,,,,,,,,(na-)bumbu*,"-bumbu* (gi-bu*mbu*, ri-bumbu*, bi-) (vers)","Hinchado, abombado."
+692,Frequently drunk.,byadxi,,,,,,,,,,,,,,,,,,,,,Que está borracho con frecuencia.
+693,Undetermined unit of measurement.,bya72,,,,,,,,,,,,,,,,,,,,,Unidad no determinada de medida.
+694,Exactly the same.,bya7du7,,,,,,,,,,,,,,[bya7: du7],,,,,,,Igualito.
+695,The same.,bya7ka,,,,,,,,,,,,,,,,,,,,,Igual.
+696,Expression that establishes a limit of some amount. Comparable to 'that's enough' or 'that's plenty'.,bya7kati7,,,,,,,,,,,,,,,,,,,,,Expresión que establece un límite de alguna cantidad. Comparable a 'así nada más'.
+697,"Completely, exactly, precisely.",bya7si,,,,,,,,,,,,,,,,,,,,,"Completo, exacto, justo, a la medida."
+698,Expression used to establish a minimum amount required.,bya7ti7,,,,,,,,,,,,,,[bya7ti!7],,,,,,,Expresión que establece la cantidad mínima indispensable o necesaria.
+699,For something to be done in moderation or with control.,bya7ga,,,,,,,,,,,,,,,,,,,na-,,Con moderación y/o control.
+700,A phrase used to specify the size of something.,bya7ri7,,,,,,,,,,,,,,,,,,,na-,,Frase que permite precisar el tamaño de algo.
+701,Expression that allows the choice of any quantity or size.,bya7tiika,,,,,,,,,,,,,,,,,,,,,Expresión que da la opción de elegir cualquier cantidad o tamaño.
+702,Expression that allows the choice of any quantity or size.,bya7tiisi,,,,,,,,,,,,,,,,,,,,,Expresión que da la opción de elegir cualquier cantidad o tamaño.
+703,"Extended, spread out.",byaa1,,,,,,,,,,,,,,,,,,,(na-)byaa*,,Extendido.
+704,Woodpecker.,cha7ka1,,,,,,apodo (masc),,,,,,,,,,,,animals - smaller birds - group F,na-na-cha7ka (a:sim) ‘novillero’,,Pájaro carpintero.
+705,Skirt chaser.,cha7ka2,,,,,,,,,,,,,,,,,,,(na-)cha!7ka,,Mujeriego.
+706,Female first name Rosaura.,cha7wa,,,,,,,,,,,,,,,,,,,na-,,Rosaura.
+707,"Kind, respectful, mild mannered, well behaved.",cha7wi,,,,,,,,,,,,,,,,,,medicina,na-cha!7wi,,"Bueno, bondadoso, respetuoso, tranquilo, que se comporta bien."
+708,Female first name Clarita.,chata,,,,,,apodo (fem),,,,,,,,,,,,,na-,,Clarita.
+709,Name given to Rosario and Alberto as a couple.,chayubetu,,,,,,pareja,,,,,,,,,,,,,na-,,Pareja formada por Rosario y Alberto.
+710,Name given to Rosario and Armando as a couple.,chayumaandu,,,,,,pareja,,,,,,,,,,,,,na-,,Pareja formada por Rosario y Armando.
+711,"Community elder and knowledge bearer who leads in certain social functions such as asking for a young woman's hand in marriage, delivering the li-banà at a wedding, or facilitating conciliation of a married couple in conflict.",chago7la,,,,,,,,,,,,,,,,,,,na-,,"Persona mayor y conocedora que intercede en actos sociales para pedir la mano de una muchacha, administrar el li-banà en una boda, o reconciliar un matrimonio en conflicto."
+712,The name of a horse.,chamukuckph,,,,,,,,,,,,,,,,,,,na-,,Nombre de un caballo.
+713,"Slow, quiet, soft, good.",chaawi,,-u-zu-chaawi / -u-si-chaawi,,,,,,,,,,,,,,,,,na-cha!7wi ‘bueno; bondadoso; honesto; honrado; buena gente; amable’,,"Despacio, lento, quedo, suave, bueno."
+714,"Cheerful, sociable, charismatic. Describes a person of either sex who, even if they have a formal partner, will flirt with others.",chacha7,,,,,,,,,,,,,,,,,,,(na-)chacha!7,,"Alegre, sociable, carismático. Se utiliza en relación a ambos sexos para describir a una persona que aún si tiene pareja formal, le coquetea a otros."
+715,"A wank, male masturbation.",chaketa,,,,,,,,,,,,,,,,,,,,,"Chaqueta o manuela, forma coloquial de referirse a la masturbación de los hombres."
+716,Proximal demonstrative that directs motion towards a path that is close to the speaker. Equivalent to 'this way'.,cheri7,,,,,,,,,,,,,,,,,,,,,Demostrativo que dirige el movimiento hacia una dirección cercana. Equivalente a 'por aquí' y 'por acá'.
+717,Proximal demonstrative that directs motion towards a path that is further from the speaker or that is an alternative to another closer or previously stated path. Equivalent to 'that way'.,cheri7ka7,,,,,,,,,,,,,,,,,,,,,Demostrativo que dirige el movimiento hacia una dirección más lejana o alternativa a otra dirección anteriormente establecida. Equivalente a 'por allá'.
+718,Blind.,che7pa,,,,,,,,,,,,(na-)cheepa (pcp1a),,,,,,,,,Ciego.
+719,Nickname given to a man by the name of José.,cheenchu,,,,,,apodo de hombre,<Chencho> ‘Chencho’,,,,,,,,,,,,na-,,Apodo que designa a un hombre de nombre José.
+720,"Neighborhood in the Heroica Ciudad de Juchitán de Zaragoza, Oaxaca, Mexico.",chegiigu,,,,,,,,,,,,,,,,,,,,,"Barrio de la Heroica Ciudad de Juchitán de Zaragoza, Oaxaca, México."
+721,Nickname given to a man by the name of José whose spouse is Elena.,chelle2,,,,,,apodo de hombre,,,,,,,,,,,,,na-,,"Apodo que designa a un hombre llamado José, pareja de Elena."
+722,Nickname given to a man by the name of Saúl who wanted to become a bodyguard.,chelle3,,,,,,apodo de hombre,,,,,,,,,,,,,na-,,Apodo que designa a un hombre llamado Saúl que quería ser guardaespalda.
+723,"Wobbly, clumsy, hesitant.",chendxe,,,,,,,,,,,,na-chendxe* (pcp1),,,,,,,,,"Tambaleándose, torpemente, titubeando."
+724,Demonym that refers to the inhabitants of the neighbohoods west of the Río de los Perros in Juchitán de Zaragoza.,chegenyu,,,,,,,<cheguen*o> ‘persona que vive en el barrio de Juchita*n que se conoce como cheguigo’,,,,,,,,,,,,na-,,Gentilicio referente a los habitantes que viven del lado poniente del Río de los Perros en Juchitán de Zaragoza.
+725,Moving in an unstable manner due to a malformation.,cherenche,,,,,,,,,,,,,,,,,,,,,De movimientos inestables por malformación.
+726,"Demonym that refers to the followers of José Fe Gómez, better known as Che Gómez. Jiménez Girón (1979) states that Che Gómez created the Partido Verde ('Green Party) in the early 1900s. This movement led to cultural changes such as a change in the dates when those who have passed away are honored. Jiménez Girón (1979) also states that the followers of Che Gómez identified themselves by wearing a branch of a lime tree on their hat or hair.",chegomista,,,,,,,,,,,,,,,,,,,,,"Gentilicio que nombra a los seguidores del Lic. José Fe Gómez, conocido como Che Gómez. Según Jiménez Girón (1979), a principios del siglo XX, Che Gómez generó ""el movimiento del Partido Verde en el centro y sur de Juchitán"" de Zaragoza. Dicho movimiento tuvo consecuencias culturales como por ejemplo el cambio de fecha para la celebración de Todos Santos. Jiménez Girón (1979) menciona que los seguidores de Che Gómez se distinguían mediante una rama de lima que portaban en el sombrero o en el cabello."
+727,"The sound of something heavy falling into water, such as a coconut, a stone, or even thick drops falling into a vessel full of water.",chinglom,,,,,,sound symbolic,,,,,,,,,,,,,na-,,"Sonido de algo pesado que cae en el agua, como por ejemplo un coco, una piedra, o incluso gotas grandes que caen en una bandeja llena de agua."
+728,"Nickname given to a woman from La Ventosa who had 20 children. Because she makes a yearly pilgrimage to Esquipulas, Guatemala, she begs in town during the year to save money for the trip.",chikapu7,,,,,,,,,,,,,,,,,,,,,"Apodo que designa a una mujer del pueblo de La Ventosa que tuvo 20 hijos y que cada año hace una peregrinación a Esquipulas, Guatemala por lo cual durante el año pide limosna para juntar dinero para el viaje."
+729,A type of fishing net known in Spanish as 'chinchorro' and which is not cast as other nets.,chin1,,,,,,,,,,,,,,,,,,,na-,,Tipo de red de pescar conocida en castellano como chinchorro. Este tipo de red no se tira.
+730,High pitch sound made by objects such as the cymbals of a drum kit or a rattle.,chin2,,,,,,,,,,,,,,,,,,,,,"Sonido agudo, como el que hacen por ejemplo los platillos de una batería o una sonaja."
+731,Name given to Francisca and Porfirio as a couple.,chikafiryu,,,,,,una pareja,,,,,,,,,,,,,na-,,Pareja formada por Francisca y Porfirio.
+732,Name given to Francisco and Cristina as a couple.,chikutina,,,,,,pareja,,,,,,,,,,,,,na-,,Pareja formada por Francisco y Cristina.
+733,Nickname given to a woman by the name of Cirila from the town of Unión Hidalgo.,chillabolla,,,,,,apodo (fem),,,,,,,,,,,,,na-,,Apodo que designa a una mujer llamada Cirila de Unión Hidalgo.
+734,Demonyn that refers to the residents of Lázaro Cárdenas.,chima,,,,,,,,,,,,,,,,,,,na-,,Gentilicio que nombra a los residentes de Lázaro Cárdenas.
+735,China.,china,,,,,,,<China> ‘China’,,,,,,,,,,,,,,China.
+736,"Chinese, demonym that refers to people from China.",chinu,,,,,,,,,,,,,,,,,,,,,"Chino, gentilicio referente a quienes provienen de China."
+737,"In the past, long ago.",chike,,,,,,,,,,,,,,,,,,,na-,,"Antaño, de tiempo atrás."
+738,"Children's game in which one child is in a hammock and the other shakes the hammock hard to try to knock the child out of it. After a certain count, the children take turns.",chiintakamaya,,,,,,,,,,,,,,[chii^nta^ka^ma!ya],,,,,,,"Juego de niños en el que uno se acuesta en una hamaca y el otro la sacude fuertemente tratando de tirar al de la hamaca. Después de un cierto conteo, los niños se turnan."
+739,"Small, in small quantity, or of minimal substance.",chiirri1,,,,-usi-chii*rri*  (caus),,,,,,,,,,,,,,,na-,-chii*rri*,"Chiquito, pequeñito, de poca cantidad o sustancia."
+740,Saturated with water as in the case of a bog or swamp.,chiirri2,,,,,,,,,,,,,,,,,,,,,"Saturado de agua, como un cenagal o un tremedal."
+741,Nickname given to a woman whose father had hemorrhoids. The family is known as ca' bichoòxhè ('the Hemorrhoids'). Bichoòxhe means hemorrhoids.,chikitabichooxe,,,,,,,,,,,,,,,,,,,,,Apodo que designa a una mujer cuyo padre tenía almorranas. A la familia se le conoce como ca' bichoòxhè ('los Almorrana'). Bichoòxhe significa almorrana.
+742,Cat and mouse game in which children form a circle around one of them who is the mouse or the rat. The mouse must try to get out of the circle and the others must try to stop the mouse.,chingiriw,,,,,,,,,,,,,,,,,,,,,Juego del gato y el ratón. Los niños forman un círculo alrededor de uno de ellos quien es el ratón o la rata. Éste debe intentar salir del círculo y los demás deben intentar detenerle.
+743,"Hard, stiff.",chonga,,,,,,,,,,,,(na-)chonga (pcp1a),,cho^nga,,,,,,,"Duro, tieso."
+744,Nickname given to a man by the name of Virgilio who was known for having a large penis. The literal translation of the nickname is 'three legs/feet').,chonnanyee2,,,,,,apodo de hombre,,,,,,,,[chonna* nye^e],,,,,na-,,"Apodo que designa a un hombre llamado Virgilio por tener un pene muy grande. Literalmente, el apodo significa 'tres piernas/patas/pies'."
+745,Name given to Jesús and María Reyes as a couple.,chureye,,,,,,pareja,,,,,,,,,,,,,na-,,Pareja formada por Jesús y María Reyes.
+746,Nickname given to a man by the name of Jesús Salinas Castillejos.,chuyorro,,,,,,,,,,,,,,,,,,,,,Apodo que designa a un hombre llamado Jesús Salinas Castillejos.
+747,Smeared on and sticky.,chu7pi,,,,,,,,,,,,(na-)chuupi* (pcp1a),,,,,,,,,Embarrado y pegajoso.
+749,Describes the lack of an upper limb or part of it due to an amputation or a malformation.,chungu,,,,-u-chu*ngu* ~ -usi-chu*ngu* (caus),,,,,,,,,,,,,,,,-chu*ngu* (versA),Manco.
+750,Nickname given to a man by the name of Jesús because one day he was with his girlfriend when he got diarrhea.,churri2,,,,,,apodo de hombre,,,,,,,,,,,,,na-,,Apodo que designa a un hombre llamado porque un día estaba con su novia cuando le dió diarrea.
+751,"Peeled, shelled.",chuxi,,,,,,,,,,,,(na-)ruxi*,,,,,,,,,"Pelado, mondado, sin cáscara."
+752,Slippery.,chuuchi,,,,,,,,,,,,(na-)chuuchi* (pcp1a),,,,,,,,,Resbaloso.
+753,"Pruning, clearing, deweeding.",chuugu1,,,,,,,,,,,,,,,,,,,,,"Corte, poda, desmonte."
+754,"Jiménez Girón (1979) states that this lexeme derived from the verb 'to cut' refers to lots of uncultivated land that the chiefs or heads of villages (nguaxi) provided upon request to workers to cultivate, earning only half of the products they obtained. The question: pàgàlla cuchú'ugu'lu' ra cà?” to say ‘how much do you earn there?’ is related to this concept.",chuugu2,,,,,,,,,,,,,,,,,,,,,"Jiménez Girón (1979) indica que este lexema que se deriva del verbo 'cortar' se refiere a ""jornales agrarios de tierra inculta que los jefes o cabeza de pueblos (nguaxi) proporcionaban previa solicitud, a los trabajadores para cultivar, ganando solo la mitad de los productos que obtuvieren. De aquí viene la pregunta: pàgàlla cuchú'ugu'lu' ra cà?"" para decir '¿cuánto ganas ahí?'"
+755,"Closed, blocked. It can be used to refer to a narrow-minded person.",da7gu,,-u-taagu,,,,,,,,-d.aagu,,(na-)d.a!7gu (pcp3a),,,,,,,,,"Cerrado, tapado. Puede referirse a una personalidad cerrada."
+756,Filled with liquid including pus as in the case of wounds.,da7,,,,,,,,,,,,da!7,,,,,,,,,Lleno de líquido o incluso de pus como en el caso de una herida.
+757,"Stuffy nose. Condition associated with cold and can affect anyone although it is not considered to be contagious. It requires a heat-based remedy. Sniffing the root of the plant known as xcu be'te 'skunk root' (Petiveria alliacea y Fridericia mollissima) can resolve this condition, as well as applying Vicks Vaporub and chamomille.",da7gunezazhii,,,,,,"
+@quien cualquiera
+@tempX fri*a pero necesita caliente para cuarar
+@cntgX no
+@porqX
+@progX
+@curaX se huele raiz de x.ku be7te 'raiz de zorrillo' hasta que se destapa
+vapor
+vapor de vapor-rub y manzanilla
+@mediX",,,,,,,,,,,,medicina,,,Naríz tapada o congestionada. Malestar que se asocia con el frío y que le puede dar a cualquiera pero no se considera contagioso. Se requiere un remedio caliente para curarlo. Se puede oler la raíz de la planta conocida como xcu be'te o 'raíz de zorillo' (Petiveria alliacea y Fridericia mollissima). También se puede usar Vicks Vaporub y manzanilla.
+758,Finnicky.,da,,,,,,,,,,,,,,,,,,,na-,,Quisquilloso.
+759,Volcano located in Nisanda.,danidenisanda7,,,,,,,,,,,,,,,,,,,na-,,Volcán de Nisanda.
+760,Butte known as El Merodio.,danimeryodo,,,,,,,<Merodio> ‘Merodio’,,,,,,,,,,,"medicina
+plantas",,,Cerro El Merodio.
+761,"Dust. By extension, ash, gunpowder and powder in general as in the case of detergent.",de1,,,,,,,,,,,,,,,,,,,na-de (a:sim) ‘pulverizado’,gi-de!; ri-de; bi-de (vers) ‘quedarse/hacerse ceniza; hacerse polvo; pulverizarse; convertirse en ceniza’,"Polvo. Por extensión, ceniza, pólvora, y otros productos en polvo como el detergente."
+762,Superlative or intensifier used primarily with modifiers denoting smallness.,de2,,,,,,,,,,,,,,[de:],,,,,na-,,Superlativo o intensificador que se usa primordialmente con modificadores que denotan pequeñez.
+763,Name given to Adela and Cipriano as a couple.,dellapyanu,,,,,,una pareja,,,,,,,,,,,,,na-,,Pareja formada por Adela y Cipriano.
+764,"Borrowing from Spanish used as a preposition to introduce various kinds of information about the subject of the utterance such as physical properties (posture, composition, color, etc.), qualities, place of origin, or point of origin in time.",de,,,,,,,<de> ‘de’,,,,,,,,,,,,,,"Préstamo del castellano que se utiliza como preposición para introducir información de varios tipos sobre el sujeto del enunciado como por ejemplo sus propiedades físicas (postura, composición, color, etc.), cualidades, lugar de origen, o punto de origen en el tiempo."
+765,The back of a person or an animal.,deche1,,,,,,,,,,,,,,,,,,body part term,na-,,"Espalda, lomo."
+766,Jiménez Girón (1979:66) explains that this expression describes someone whose turning in all directions to make sure there is no danger in sight.,dechedechelu,,,,,,,,,,,,,,,,,,body part term,,,Jiménez Girón (1979:66) explica que esta expresión se usa para describir cuando se mira por todos lados para asegurarse de que no corre uno peligro.
+767,Borrowing from Spanish used as a preposition that introduces a phrase which specifies the point in time after which the situation or event stated in the main clause of the utterance ocurred. It may also introduce a point of reference.,dede,,,,,,,<desde> ‘desde’,,,,,,,,,,,,,,"Préstamo del castellano que se utiliza como preposición para introducir información que especifica un punto en el tiempo a partir del cual ocurre la situación o el evento en el que se enfoca el enunciado, o bien un punto de referencia."
+768,Adverb indicating a high degree of some property mentioned in the discourse or that intensifies it. Comparable to 'very'.,deete,,,,,,,,,,,,,,,,,,,,,Adverbio que indica alto grado de alguna propiedad mencionada o que la intensifica. Similar a 'muy' o al morfema '-ísimo'.
+769,Borrowing from Spanish used as a conjunction to introduce a subordinate clause as in the case of reported speech.,deke,,,,,,,<de que> ‘que’,,,,,,,[dekke],,,,,na-,,Préstamo del castellano que se utiliza como conjunción para introducir una frase subordinada como en el caso en el que se repite lo que alguien dijo.
+770,Borrowing from Spanish used as a preposition that introduces information about the location of the utterance subject.,delante,,,,,,,<delante> ‘delante’,,,,,,,,,,,,,,Préstamo del castellano que se utiliza como preposición para introducir información sobre la ubicación del sujeto del enunciado.
+771,Fasting.,denayuno,,,,,,,,,,,,,,,,,,,,,En ayunas.
+772,"The sound of a metal object hitting something or being struck, such as a wrench hitting the floor, or when the bells are rung to call to mass.",dindindindin,,,,,,,,,,,,,,,,,,,,,"Sonido de algo de metal que se golpea, como por ejemplo si se cae una herramienta como una perica en el piso, o cuando tocan las campanas para llamar a misa."
+773,Curse.,di,,,,,,,,,,,,,,,,,,,,,Maldición.
+774,"The month of December. From Spanish ""diciembre"".",disyembre,,,,,,,,,,,,,,,,,,,,,El mes de diciembre.
+775,"Trembling, shivering.",diti,,,,,,,,,,,,,,,,,,,na-,,"Temblorina, escalofríos."
+776,Rope made from agave fibre.,doopita,,,,,,,<pita> CK ‘pita’,,,,,,,,,,,,,,Cuerda o mecate de pita.
+777,Distal demonstrative. Equivalent to 'that'.,dxa7nge,,,,,,,,,,,,,,,,,,,,,"Demostrativo que apunta hacia algo que está lejos. Equivalente a 'aquel', 'aquella', y 'aquello'."
+778,"The sound some makes when it is very wet, such as a wet shoe. By extension, this sound symbolic expression is used to refer to someone who is very drunk.",dxe7dxe7,,,,,,sound symbolic,,,,,,,,,,,,,na-dxe7,,"Sonido de algo que está muy mojado como por ejemplo un zapato mojado. Por extensión, se usa para expresar que alguien está muy borracho."
+779,The sound a puppy makes when suckling or that a baby makes when sucking from a baby bottle.,dxu7dxu7dxu7,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido que hace un cachorrito al mamar o que hace un bebé al beber de una mamila.
+780,Name given to Eresma and Rosalino as a couple.,emarosa,,,,,,pareja,,,,,,,,,,,,,na-,,Pareja formada por Eresma y Rosalino.
+781,Public land known as Ejido Chari.,ejiduchare,,,,,,,,,,,,,,,,,,,,,Ejido Chari.
+782,Public land known as Ejido Zapata.,ejidusapata,,,,,,,,,,,,,,,,,,,,,Ejido Zapata.
+783,"The month of January. From Spanish ""enero"".",eneru,,,,,,,,,,,,,,,,,,,,,El mes de enero.
+784,The sound of a bird's wings flapping.,fafafafafafafafafafa,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido del aletear de un pájaro.
+785,Name given to Juan and Eugenia as a couple.,fankeniya,,,,,,pareja,,,,,,,,,,,,,na-,,Pareja formada por Juan and Eugenia.
+786,Name given to Juana and Miguel as a couple.,fanamigel,,,,,,pareja,,,,,,,,,,,,,na-,,Pareja formada por Juana y Miguel.
+787,Outside.,fera,,,,,,,<afuera> ‘Sp’,,,,,,,,,,,,,,Afuera.
+788,"The month of February. From Spanish ""febrero"".",febreru,,,,,,,,,,,,,,,,,,,,,El mes de febrero.
+789,Nickname given to a woman who was a traditional healer in Juchitán de Zaragoza. She was a nagual who could turn into a dove.,felistamun,,,,,,,,,,,,,,,,,,,,,Apodo que designa a una mujer de Juchitán de Zaragoza que era médica tradicional y era nahual de forma de paloma.
+790,"The sounds a horse makes when it poops while walking, or that a donkey makes when it farts and poops.",fu7fu7popopo,,,,,,,,,,,,,,,,,,sound symbolism,na-,,"Sonidos que emite un caballo cuando caga mientras camina, o de un burro cuando echa pedos y caga."
+791,"Stingy, cheap, tightfisted.",gibi7,,,,,,,,,,,,na-g.ibi!7 (pcp3a),,,,,,,,"-gibi!7 (x, ri-, bi-) (vers) (viA) ‘ponerse codo/tacan*o’","Mezquino, tacaño, agarrado."
+792,This adjective refers to plants that have matured and grown tall or long.,ga7-2,,,,"-u-si-ga!7 (x, r.u-si-ga!7, x)  (caus) ‘hacer crecer’",,,,,,,,,,,,,,,,,Este adjetivo se refiere a plantas que han madurado y crecido altas o largas.
+793,Hell.,gabya1,,,,,,,,,,,,,,,,,,,,,Infierno.
+794,Measurement that translates as a quart.,gabya2,,,,,,,,,,,,,,,,,,,,,Medida equivalente a una cuarta.
+795,"The half, the center, the middle.",galaa,,,,,,,,,,,,,,[galaa*],,,,,na-,,"Mitad, centro, medio."
+796,At the center of a top or summit.,galaabato7,,,,,,,,,,,,,,[ga-laa ba^-to7],,,,,na-,,En el mero centro de una cima.
+797,"Half of a bunch or cluster, ex. half of a bunch of grapes, half a dozen.",galaadetibe7za,,,,,,,,,,,,,,[* not carried over onto de+],,,,,,,"Mitad de un conjunto, ej. la mitad de un racimo, de un bonche, the una docena."
+798,"Midday, noon.",galaadxi,,,,,,,,,,,,,,"[ga-laa* dxi^], [ga-llaa* dxi!], [ga-la* dxi^]",,,,,na-,,"Medio día, las doce del día."
+799,Midnight.,galaageela,,,,,,,,,,,,,,"[ga-llaa* ge!ela], [ga-laa* ge^ela], [gala* ge^ela]",,,,cuerpo,,,Medianoche.
+800,The center of something.,galawi7,,,,,,,,,,,,,,,,,,,na-,,Centro de algo.
+801,The sound of a galloping horse.,garapagarapa,,,,,,,,,,,,,,[ga+'rap:a],,,,sound symbolism,na-,,Sonido de un caballo galopando.
+802,Nearby.,gaxa,,,,,,,,,,,,,,,,,,,na-gaxa ‘cerca [CK GLOSS]’,,Cerca.
+803,Stupidity.,gendanagidxa,,,,,,,,,,,,,,,,,,,,,"Tontería, idiotez."
+804,"Cowardice, fear. This term is used in a pejorative way to refer to the personality of men who do not conform to binary heteronormative gender norms.",gendanamuzhe7,,,,,,,,,,,,,,,,,,,,,"Cobardía, miedo, temor. Este término se usa con conotaciones negativas para referirse a la personalidad de hombres que no se adhieren a los cánones binarios y heteroxexuales de género."
+805,Old age.,gendanayooxo,,,,,,,,,,,,,,,,,,,,,Vejez.
+806,"Something diabolical, perverse, evil.",gendabazeendu,,,,,,,,,,,,,,,,,,,,,"Algo endemoniado, diabólico, perverso."
+807,"Childhood, childishness. It may also be used to refer to virginity.",gendaba7du,,,,,,,,,,,,,,,,,,,,,"Niñez, niñería, cosa de niños. Tambíén puede usarse para referirse a la virginidad."
+808,Witchcraft.,gendabidxaa,,,,,,,,,,,,,,,,,,,,,Brujería.
+809,"Serenity, stillness, calm, peace.",gendadxido7,,,,,,,,,,,,,,,,,,,,,"Tranquilidad, quietud, calma, paz."
+810,Behavior and cultural practices of those external to the community. May be used to refer to cases in which someone rejects their traditional practices and adopts those of some other community.,gendadxu,,,,,,,,,,,,,,,,,,,,,Comportamiento y prácticas culturales de quien es extranjero. También se refiere al caso de una persona que rechaza las prácticas culturales de su comunidad y adopta aquellas de otra.
+811,"Stinginess, tightfistedness.",gendagibi7,,,,,,,,,,,,,,,,,,,,,"Mezquindad, tacañería, codez."
+812,Old age.,gendagola,,,,,,,,,,,,,,,,,,,,,Vejez.
+813,Theft.,gendagubaana,,,,,,,,,,,,,,,,,,,,,"Robo, hurto."
+814,Death.,gendaguti,,,,,,,,,,,,,,,,,,,,,"Muerte, fallecimiento, deceso, defunción."
+815,Drunkedness.,gendagwe7,,,,,,,,,,,,,,,,,,,,,"Estado de ebriedad, borrachera."
+816,"Pretentious and arrogant personality of someone who sticks their nose everywhere shamelessly, thinks they are a know-it-all, and never acknowledges not to know something.",gendakeraxaike,,,,,,,,,,,,,,,,,,body part term,,,"Personalidad pretenciosa y engreída de alquien que no le importa dónde se mete, no le da pena, dice que todo lo sabe y nunca reconoce cuando no sabe algo."
+817,"Shamelessness, dishonesty.",gendakiritwilu,,,,,,,,,,,,,,,,,,body part term,,,Falta de vergüenza.
+818,Blindness.,gendalucheepa,,,,,,,,,,,,,,,,,,body part term,,,Ceguera.
+819,"Brutality, barbarism, savagery.",gendamani7,,,,,,,,,,,,,,,,,,,,,"Bestialidad, brutalidad, salvajismo."
+820,"Something cutesy or adorable. Also, to monkey around.",gendamigu,,,,,,,,,,,,,,,,,,,,,"Monería, o portarse como un mono."
+821,"Life, existence.",gendanabani,,,,,,,,,,,,,,,,,,,,,"Vida, existencia."
+822,"Kindness, generosity.",gendanacha7wi,,,,,,,,,,,,,,,,,,,na-,,"Bondad, generosidad."
+823,"Astuteness, cleverness, courage, fearlessness, audacity.",gendanadxi7balu,,,,,,,,,,,,,,,,,,body part term,,,"Sagacidad, valentía, intrepidez, osadía."
+824,Mischief.,gendanadxi7nya,,,,,,,,,,,,,,,,,,,na-,,Travesura.
+825,"Love, fondness, adoration.",gendanadxii,,,,,,,,,,,,,,,,,,,,,"Amor, querencia, adoración."
+826,Pain.,gendanana,,,,,,,,,,,,,,,,,,,na-,,Dolor.
+827,Idiocy.,gendanawati,,,,,,,,,,,,,,,,,,,na-,,Idiotez.
+828,The act of spitting. A spit.,gendaruxuubaxinni,,,,,,,,,,,,,,,,,,,,,El acto de escupir. El escupitajo.
+829,Swimming,gendarizhuuba,,,,,,,,,,,,,,,,,,,,,Natación.
+830,Adhered.,gi7di2,,,,,,,,,,,,,,,,,,,na-,,"Pegado, adherido."
+831,"Town of San Pedro Huilotepec, Oaxaca, Mexico.",gibizhu,,,,,,,,,,,,,,,,,,,na-,,"San Pedro Huilotepec, Oaxaca, México."
+832,The woods.,gi7xi,,,,,,,,,,,,,,,,,,,,,Monte.
+833,Tlacotepec.,gi7xibikuudxe,,,,,,,,,,,,,,,,,,,,,Tlacotepec.
+834,Eyelid.,gidilaga,,,,,,,,,,,,,,,,,,body part term,na-,,Párpado.
+835,"Zoque town of San Juan Guichicovi, Oaxaca, Mexico.",gidxikubi,,,,,,,,,,,,,,,,,,,na-,,"El pueblo Zoque de San Juan Guichicovi, Oaxaca, México."
+836,"Town of San Francisco Ixhuatán, Oaxaca, Mexico.",gidxiyaza,,,,,,,,,,,,,,,,,,,na-,,"San Francisco Ixhuatán, Oaxaca, México."
+837,"Zapotec town of Santa María Xadani, Oaxaca, Mexico.",gidxizhadani,,,,,,,,,,,,,,,,,,,,,"Pueblo zapoteco de Santa María Xadani, Oaxaca, México."
+838,"City known as Heroica Ciudad de Juchitán de Zaragoza, Oaxaca, Mexico.",gidxigye7,,,,,,,,,,,,,,,,,,,na-,,"Heroica Ciudad de Juchitán de Zaragoza, Oaxaca, México."
+839,"River known as Río de los perros ('river of the dogs') in the city known as Heroica Ciudad de Juchitán de Zaragoza, Oaxaca, Mexico.",giigubi7ku,,,,,,,,,,,,,,,,,,,na-,,"Río de los perros en la Heroica Ciudad de Juchitán de Zaragoza, Oaxaca, México."
+840,Last name Gurrión.,gorryon,,,,,,apellido usado en La Ventosa,,,,,,,,,,,,,na-,,Apellido Gurrión.
+841,"The sound made by a lever raft, especially when water hits the raft.",golomgolom,,,,,,,,,,,,,,,,,,sound symbolism,na-,,"Sonido que hace una balsa de palanca, sobretodo cuando el agua golpea la balsa."
+842,Demonym that refers to the supreme leader of an all-male religious society.,gunixi7gola,,,,,,,,,,,,,,,,,,,na-,,Gentilicio que hace referencia al jefe supremo de una sociedad religiosa de varones.
+843,"The racoons' bathing place. Táquiu Nìgu in his dictionary (Jiménez Girón, 1979), describes this term in reference to the title of a mystery he experienced and that he shared with a young man by the name of Fred Ruis Martínez who wrote it down in a manuscript deposited at the cultural center known as Casa de la Cultura de Juchitán.",guzega7na,,,,,,,,,,,,,,,,,,,,,"El bañadero de los mapaches. Táquiu Nìgu en su diccionario (Jiménez Girón, 1979) explica que este término se refiere al título de un caso misterioso y verídico que él mismo vivió y se lo compartió al jóven Fred Ruis Martínez quien lo escribió en un manuscrito que se depositó en la Casa de la Cultura de Juchitán."
+844,The sound that the bodies of a man and a woman make when having sex.,gwa7gwa7,,,,,,sound symbolic,,,,,,,,,,,,,na-,,Sonido que generan los cuerpos de un hombre y una mujer cuando están teniendo sexo.
+845,"Term that refers both to the town of Asunción Ixtaltepec, Oaxaca, México as well as to its inhabitants. The town is known for its unique variety of Zapotec.",gyaati,,,,,,,,,,,,,,[gya!7ti7]??; [gyaati],,,,,na-,,"Término que designa al pueblo de Asunción Ixtaltepec, Oaxaca, México y a sus habitantes. El pueblo se conoce por su variente única de zapoteco."
+846,"Chontal town of San Pedro Huamelula, Oaxaca, Mexico.",gyaga,,,,,,,,,,,,,,,,,,,,,"El pueblo chontal de San Pedro Huamelula, Oaxaca, México."
+847,"Táquiu Nìgu in his dictionary (Jiménez Girón, 1979:101) uses this term to refer to a short water stream runing northeast to southeast near the butte of the same name, and which is divided longitudinaly by the geographic marker that divides the districts of Juchitán de Zaragoza and Santo Dominto Tehuantepec. Because it is a path used by two towns, the ancestral inhabitants of the region placed a cross in this location, later worshiped by cattle ranchers who set up a shrine and celebrate during the vela igu. It is also a place known for the presence of crocodiles.",igu,,,,,,,,,,,,,,,,,,,,,"Táquiu Nìgu en su diccionario (Jiménez Girón, 1979:101) explica que este nombre ""designa a un estero de poca longitud, que corre de noroeste a sureste, cerca de un cerro del mismo nombre, dividido este longitudinalmente por la mojonera que sirve de lindero a los distritos de Juchitán y Tehuantepec; lugar donde, por la presencia de feroces cocodrilos, los antiguos erigieron una cruz por ser paso del camino vecinal de los dos pueblos, y que ahora los ganaderos de los alrededores, organizados en sociedad adoran en una pequeña ermita y festejan en la grandiosa vela igu."""
+848,"City and port known as Salina Cruz, Oaxaca, Mexico.",ikezidibya,,,,,,,,,,,,,,,,,,,,,"Ciudad y puerto de Salina Cruz, Oaxaca, México."
+849,The sound someone makes to express their surprise or their admiration for something.,jajo7,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido que hace una persona al expresar sorpresa o admiración.
+850,Drink made with mezcal and soda.,jay1,,,,,,,,,,,,,,,,,,,,,Bebida preparada con mezcal y refresco.
+851,Male first name Jaime.,jay2,,,,,,"nombre de hombre (especi*fico)
+GPB16: the; refers to the fact that there is a ja!y in LOAN which means mezcal con refresco",,,,,,,,,,,,,,,Jaime.
+852,"The sound a person makes, generally a woman or a muxé', to express joy or mockery.",jejey7,,,,,,sound symbolic,,,,,,,,,,,,,na-,,"Sonido que hace una persona, generalmente una mujer o una persona muxé', para expresar alegría o burla."
+853,Last name Jiménez.,jimene,,,,,,apellido usado en La Ventosa,,,,,,,,,,,,,na-,,Apellido Jiménez.
+854,"The month of July. From Spanish ""julio"".",julyu,,,,,,,,,,,,,,,,,,,,,El mes de julio.
+855,"The month of June. From Spanish ""junio"".",junyu,,,,,,,,,,,,,,,,,,,,,El mes de junio.
+856,Last name Fuentes which is common in La Ventosa.,jwente2,,,,,,,<Fuentes> ‘Fuentes’,,,,,,,,,,,,na-,,"Apellido Fuentes, común en La Ventosa."
+857,Sequence of particles that negates the information they precede.,kadi,,,,,,,,,,,,,,,,,,,,,Secuencia de partículas que niega la información que introducen.
+858,Not yet.,ka7ru7,,,,,,,,,,,,,,[ka!7ru7],,,,,,,"Todavía no, aún no."
+859,Negative particle that expresses astonishment or surprise. Its use is associated with elderly women.,kaa-2,,,,,,,,,,,,,,,,,,,,,Partícula negativa que espresa extrañeza o asombro. Su uso se asocia con el habla de señoras mayores.
+860,"No, does not.",ke-2,,,,,,,,,,,,,,,,,,,,,No.
+861,"No, does not.",ki,,,,,,,,,,,,,,,,,,,,,No.
+862,Cooked.,kii,,,,,,,,,,,,,,,,,,,na-,,Cocido.
+863,Negative particle that responds to a yes/no question.,ko7,,,,,,,,,,,,,,,,,,,,,Partícula negativa que responde a una pregunta cuya respuesta es sí o no.
+864,No,ko7-2,,,ko7 ka na!,,,,,,,,,,,,,,,,,,No
+865,Last name Cruz. It also refers to the religious celebration known as the passion of the cross.,krus,,,,,,apellido usado en La Ventosa,,,,,,,,,,,,,na-,,Apellido Cruz. También se refiere a la celebración religiosa conocida como pasión de la Cruz.
+866,New,kubi,,,,"-u-si-ku*bi (x, r.u-si-ku*bi, x)  (caus)",,,,,,,,,,,,,,,,"-ku*bi (gi-ku*bi (I), ri-ku*bi, bi-ku*bi)  (viA) ‘hacerse nuevo’",Nuevo.
+867,Convincing. This participle derives from the notion of softening. It can be used to refer to a man who is adept at seducing women.,kuudxi,,,,,,,,,,,,,,,,,,,,,Convencedor. Este participio proviene del concepto de ablandar. Se puede usar para describir a un hombre que seduce a las mujeres.
+868,"Dove, pigeon.",kuurru,,,,,,,,,,,,,,,,,,,,,"Paloma, torcaza."
+869,Strap of leather used to tie cattle to a yoke.,kuyunda,,,,,,,,,,,,,,,,,,,,,Coyunda.
+870,The quacking sound of a duck.,kwa7kwa7,,,,,,sound symbolic,,,,,,,,,,,,,na-,,Sonido que hace el pato al graznar.
+871,"Glutton, big eater.",la-2,,,,-u-si-la* (caus),,,,,,,,,,,,,,,na-la* ‘muy comilo*n; goloso; el que come mucho; gloto*n’,"gi-la*, ri-la*, bi-la*; CK ‘hacerse goloso ’","Glotón, tragón."
+872,Referential particle to which bound pronouns or the plural marker can cliticize. This is used in cases where the utterance does not involve a verb stem to which the bound morphemes can attach as when a referent is topicalized or focalized.,laa,,,,,,,,,,,,,,,,,,,,,Partícula que hace referencia a una entidad de la que se habla y que permite que un morfema dependiente tenga una base a la cuál se pueda adherir. Esto suele ocurrir cuando no hay una raíz verbal a la cual se pueda adherir un pronombre dependiente o el marcador del plural como cuando se focaliza la entidad de la que se habla.
+873,First person plural inclusive reflexive pronoun.,laakanu,,,,,,,,,,,,,,,,,,,,,Pronombre reflexivo de segunda persona del plural inclusivo equivalente a 'nosotros mismos'.
+874,Third person singular reflexive pronoun.,laakalaa,,,,,,,,,,,,,,[laa +ka la^a],,,,,,,"Pronombre reflexivo de tercera persona del singular equivalente a 'él mismo', 'ella misma' y 'sí mismo'."
+875,Second person singular reflexive pronoun.,laakalii,,,,,,,,,,,,,,[laa +ka na^a],,,,,,,Pronombre reflexivo de segunda persona del singular equivalente a 'tú mismo' y 'tí mismo'.
+876,First person singular reflexive pronoun.,laakanaa,,,,,,,,,,,,,,[laa +ka na^a],,,,,,,Pronombre reflexivo de primera persona del singular equivalente a 'yo mismo' y 'mí mismo'.
+877,"In between, amidst.",lade,,,,,,,,,,,,,,,,,,,na-lade* (a:sim),,"Entre, en medio, entremedio."
+878,"Refers to the eye. This noun can be used on its own or in compounds to refer to the tear gland, the eyelid, the eye lashes and the eye brows.",laga1,,,,,,,,,,,,,,,,,,body part term,,,"Relativo al ojo. Este sustantivo se puede usar sólo o bien en compuestos para nombrar la glándula lacrimal, el párpado, las pestañas, las cejas."
+879,Meanwhile.,laga2,,,,,,,,,,,,,,[la:ga],,,,,,,Mientras tanto.
+880,Wrinkles on the side of the eye.,lagateede,,,,,,,,,,,,,,,,,,,,,Las arrugas en las orillas de los ojos que se conocen como patas de gallo.
+881,"Demonym that refers to the inhabitants of the town of El Espinal. This demonym is also used in nickname, ex. Juán Lenyú', Maryá Lenyá'.",lenyu,,,,,,,<espinalen*o> ‘persona que proviene de El Espinal’,,,,,,,,,,,,,,"Gentilicio referente a los habitantes de El Espinal. Se usa en ciertos apodos como por ejemplo, ej. Juán Lenyú', Maryá Lenyá'."
+882,Free second person singular pronoun which may may serve as subject as well as object.,lii,,,,,,,,,,,,,,,,,,,,,"Pronombre independiente de segunda persona del singular que puede cumplir la función de sujeto y de objeto, equivalente a 'tú' y a 'tí'."
+883,Cross-eyed.,luchanga,,,,,,,,,,,,,,,,,,,,,Bizco.
+884,"The month of March. From Spanish ""marzo"".",marrsu,,,,,,,,,,,,,,,,,,,,,El mes de marzo.
+885,"The month of May. From Spanish ""mayo"".",mayu,,,,,,,,,,,,,,,,,,,,,El mes de mayo.
+886,"The sound a female goat makes when looking for her offspring, or that a male goat makes when following a female to mate.",me7,,,,,,,,,,,,,,,,,,,,,"Sonido que hace una chiva buscando a sus hijos, o que hace un chivo cuando anda tras de una hembra para aparearse."
+887,Last name Mijango which is common in La Ventosa.,mejangu,,,,,,,,,,,,,,,,,,,na-,,"Apellido Mijango, común en La Ventosa."
+888,The sound of a cat meowing.,miyowmiyow,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido de un gato maullando.
+889,Monkey.,migu,,,,,,,<mico> ‘mico’,,,,,,,,,,,animals -- big mammals - group Y,na-,,"Chango, mono."
+890,The sound of someone from the United States of America speaking English.,mixinway,,,,,,,,,,,,,,,,,,,,,Sonido de los estadounidenses hablando inglés.
+891,Male first name Ramón.,mun,,,,,,,,,,,,,,,,,,,na-,,Ramón.
+892,Stuck.,naga7,,,,,,,,,,,,,,,,,,,,,"Atorado, atascado."
+893,Choked up.,naga7yanni,,,,,,,,,,,,,,,,,,,,,Atragantado o atragantada.
+894,Describes someone who feels hate towards others.,nannala7dxi,,,,,,,,,,,,,,,,,,medicina,,,"Que siente odio, rencor o resentimiento contra otros."
+895,Describes that the subject of the conversation has something.,napa,,,,,,,,,,,,,,,,,,,na-,,Que tiene algo.
+896,Proximal demonstrative. Equivalent to 'this'.,ndi7,,,,"-u-zi-ndi*7 ~ -u-zu-ndi*7 (x, r.u-, bi-) ‘ponerse salido/derecho’",,,,,,,,,,,,,,,na-ndi*7,,"Demostrativo que señala algo que está cerca. Equivalente a 'este', 'esta', y 'esto'."
+897,Proximal demonstrative that selects something close to the speaker among various options. Equivalent to 'this one'.,ndi7ka7,,,,,,,,,,,,,,,,,,,,,"Demostrativo que señala algo que está cerca y lo selecciona entre varias alternativas. Similar a 'este mero', 'esta mera', y 'esto mero'."
+898,Medial demonstrative. Equivalent to 'that'.,nga,,,,,,,,,,,,,,,,,,,,,"Demostrativo que señala algo que no está cerca. Equivalente a 'ese', 'esa', y 'eso'."
+899,Medial demonstrative that selects something that is not close to the speaker among various options. Equivalent to 'that one'.,ngaka7,,,,,,,,,,,,,,,,,,,,,"Demostrativo que señala algo que no está cerca y lo selecciona entre varias alternativas. Similar a 'ese mero', 'esa mera', y 'eso mero'."
+900,Distal demonstrative. Equivalent to 'that'.,nge,,,,,,,,,,,,,,,,,,,,,"Demostrativo que señala algo que está lejos. Equivalente a 'aquel', 'aquella', y 'aquello'."
+901,Sequence of a distal demonstrative and a medial demonstrative to emphasize the reference to someone or something.,ngenga,,,,,,,,,,,,,,,,,,,,,Secuencia de un demostrativo de distancia y un demostrativo medio para enfatizar la referencia a algo o alguien.
+902,Girlfriend.,nudxeela,,,,,,,,,,,,,,,,,,,,,Novia.
+903,Describes that an entity has something stuck into it.,nulaadxi,,,,,,,,,,,,,,,,,,,na-,,Que tiene algo metido o atorado.
+904,Nickname given to a woman by the name of Cármen because she was stocky.,nadxoda,,,,,,,,,,,,,,,,,,,,,Apodo que designa a una mujer llamada Cármen por ser corpulenta.
+905,"Lent, Easter",nabaana,,,,,,,,,,,,,,,,,,,,,"Cuaresma, Semana Santa"
+906,Easter,nabaanaro7,,,,,,,,,,,,,,,,,,,,,Semana Santa
+907,A person prone to hitting others without much provocation.,nababa7na7,,,,,,,,,,,,,,,,,,,,,Persona que tiende a golpear sin mucha provocación.
+908,"Narrow, skinny, like bones.",nabe7dxita,,,,,,,,,,,,,,[nabe* dxi!ta],,,,,,,"Angosto, flaco como hueso."
+909,Stillbirth.,nabidxiguzhanabe,,,,,,,,,,,,,,,,,,medicina,,,Parto de un feto muerto.
+910,Describes someone who is fussy and easily disgusted.,nabixi7,,,,,,,,,,,,,,,,,,medicina,,,Describe a una persona que es quisquillosa y se asquea facilmente.
+911,"Jet black, like the feathers of a rook known in Spanish as 'zanate clarinero' (Quiscalus mexicanus).",nabuubu,,,,,,,,,,,,,,,,,,,,,"Muy negro, como el plumaje del zanate clarinero (Quiscalus mexicanus)."
+912,Scarce.,nacha,,,,,,,,,,,,,,,,,,,,,Escaso.
+913,Disqualified.,nadiinye,,,,,,,,,,,,,,,,,,,,,Descalificada o descalificado.
+914,"Sharp, clever, brave, courageous, daring.",nadxi7balu,,,,,,,,,,,,,,,,,,body part term,,,"Sagaz, listo, valiente, intrépido, osado, aventado."
+915,Describes someone who feels love towards another person.,nadxii,,,,,,,,,,,,,,,,,,,,,Que quiere o ama a alguien.
+916,"Green in the sense of a plant that has developed into a green and lush plant. By extension, this term also refers to the color green.",naga7-2,,,,,,,,,,,,,,,,,,,,,"Verde, en el sentido de una planta que ha crecido verde y frondosa. Por extensión se refiere también al color verde."
+917,Wide.,nagala,,,,,,,,,,,,,,,,,,,na-,,Ancho.
+918,Difficult.,nagana,,,,,,,,,,,,,,,,,,,,,Difícil.
+919,"Liked, loved.",nakii,,,,,,,,,,,,,,,,,,,na-,,"Apreciado, amado."
+920,"Obligated, seduced (translated from Jiménez Girón 1979).",nakiinde,,,,,,,,,,,,,,,,,,,,,"Comprometido, seducido (Jiménez Girón 1979)."
+921,Broody.,nakooko,,,,,,,,,,,,,,,,,,,,,"A punto de echarse para empollar, en relación a una gallina."
+922,Well groomed.,namigu,,,,,,,<mico> ‘mico’,,,,,,,,,,,,,,"Bien arreglado, pulcro."
+923,"Of little substance and flavor as in the case of a Cucurbitaceae fruit (melon, watermelon, pumpkin, cucumber) that was cut too early or too late.",nareela,,,,,,,,,,,,,,,,,,,,,"De poca sustancia o sabor como en el caso de una fruta cucurbitácea (melón, sandía, calabaza, pepino) que se ha cortado antes de tiempo o demasiado tarde."
+924,"Funny, amusing, humorous.",nayaawi,,,,,,,,,,,,,,,,,,,,,"Chistoso, gracioso, humorístico."
+925,Dark circles under the eyes.,nayaasenyeelaga,,,,,,,,,,,,,,,,,,body part term,,,Ojeras.
+926,Healthy with regards to a person's health (not with regards to food or habits).,nazaaka,,,,,,,,,,,,,,,,,,,,,"Saludable, con respecto a la salud de una persona (no con respecto a alimentos o comportamiento)."
+927,Lovingly.,nazhii,,,,,,,,,,,,,,,,,,,,,Con mucho amor o cariño.
+928,Free first person singular pronoun which may may serve as subject as well as object.,naa,,,,,,,,,,,,,,,,,,,,,"Pronombre independiente de primera persona del singular que puede cumplir la función de sujeto y de objeto, equivalente a 'yo', a 'mí' y al pronombre dependiente '-me'."
+929,Describes a tortilla eaten on its own and not as part of a meal.,nazha,,-u-si-nazha*,,,,,,,,,,"na-nazha* (stat) ‘so*lo, sin comida’",,,,,,,(na-)nazha*,,Describe una tortilla que se come sin comida.
+930,"Thin, light. With regards to money, it refers to small coins especially as opposed to bills.",ndase,,,,,,,,,,,,,,,,,,,na-ndase,,"Menudito, suave, ligero. En relación al dinero, se usa para referirse a las monedas en comparación con los billetes."
+931,"Pair. It also refers to each unit in a pair such as each panel in a two-panel door or each head of cattle in a yoke. Also, each unit in a complex structure as in the case of single leaflets of a compound leaf.",ndaga1,,,,,,,,,,,,,,,,,,,na-ndaga (a:sim),,"Par, pareja. También se refiere a cada unidad que conforma un par como por ejemplo cada hoja que compone una puerta, cada cabeza de ganado en una yunta, o que conforma un conjunto como en el caso de una hojuela (foliolo) de una hoja compuesta."
+932,Step.,ndaga2,,,,,,,,,,,,,,,,,,,na-,,Paso.
+933,Male first name Enri.,ndxi2,,,,,,nombre de hombre (especi*fico),,,,,,,,,,,,,na-,,Enri.
+934,Conjunction that introduces a situation or cause that is in oposition to another.,neka,,,,,,,,,,,,,,[ne*kka*],,,,,na-,,Conjunción que introduce una situación o causa opuesta a otra.
+935,Southbound road.,nezagete7,,,,,,,,,,,,,,,,,,,,,Camino que lleva hacia el sur.
+936,Northbound road.,nezagya7,,,,,,,,,,,,,,,,,,,,,Camino que lleva hacia el norte.
+937,"Chief or head of a community. More generally, an important person.",ngwaxi,,,,,,,,,,,,,,,,,,,,,"Jefe o cabeza de un pueblo. Más generalmente, persona importante."
+938,Borrowing from Spanish that negates the phrase it introduces or that concatenates two negative clauses.,nin,,,,,,,<ni> ‘ni’,,,,,,,,,,,,,,"Préstamo del castellano que se utiliza para introducir un sustantivo o una frase que se niega, y también para combinar dos frases negativas."
+939,Water spring.,nisadu7ga,,,,,,,,,,,,,,,,,,,na-,,Manantial.
+940,Hot spring.,nisandadxinya,,,,,,,,,,,,,,[nisa nda* dxi^nya],,,,,na-,,Manantial de aguas termales.
+941,"Lagoon off the southern coast of the Isthmus of Tehuantepec known as El Mar Muerto ('The Dead Sea'), bordering the communities of Chicapa de Castro, Santa María Xadani, Álvaro Obregón, San Mateo del Mar, Santa María del Mar, and San Dionisio del Mar",nisado7yati,,,,,,,,,,,,,,,,,,,na-,,"Laguna de la costa sur de Istmo de Tehuantepec conocida como El Mar Muerto, enmarcada por las comunidades de Chicapa de Castro, Santa María Xadani, Álvaro Obregón, San Mateo del Mar, Santa María del Mar, y San Dionisio del Mar."
+942,For corn to reach the point prior to becoming ripe.,nizawayachi,,,,,,,,,,,,na-waa*chi*,,,"x,  x,  x,  ka-waa*chi*",,,,,,Sazonarse la mazorca.
+943,"The month of Noviembre. From Spanish ""noviembre"".",nobyembre,,,,,,,,,,,,,,,,,,,,,El mes de noviembre.
+944,Interrogative particle that marks yes/no questions which end with the interrogative particle +la!.,nyee,,,,,,,,,,,,,,,,,,,na-,,Partícula interrogativa que se usa al principio de una pregunta cuya respuesta sería un sí o un no y que termina con la partícula interrogativa +la!.
+945,Borrowing from Spanish that introduces an alternative.,o,,,,,,,<o> ‘o’,,,,,,,,,,,,na-,,Préstamo del castellano que se utiliza para introducir una alternativa.
+946,When?,ora,,,,,,,,,,,,,,,,,,body part term,,,¿Cuándo?
+947,"The month of October. From Spanish ""octubre"".",otubre,,,,,,,,,,,,,,,,,,,,,El mes de octubre.
+948,"Particle used to form a conditional clause, or that introduces a question about quantity, location, or destination.",pa,,,,,,,,,,,,,,,,,,,na-,,"Partícula que se usa en una cláusa condicional, o al principio de una pregunta sobre cantidad, lugar o destino."
+949,A type of dove that dwells in the hills.,palomagi7xi,,,,,,,,,,,,,,,,,,animals -- smaller birds - group A,na-,,Paloma o tortolita de monte.
+950,Borrowing from Spanish used as a preposition that introduces an intention or purpose.,para,,,,,,,<para> ‘para’,,,,,,,,,,,,,,Préstamo del castellano que se utiliza como preposición para introducir una intención u objetivo.
+951,"Conjunction that introduces a situation or cause that is in oposition to another. At the beginning of a clause, it is used for emphasis.",peru,,,,,,,<pero> ‘pero’,,,,,,,,,,,,,,Préstamo del castellano que se utiliza como conjuncion que introduce algo inesperado o contradictorio. Al principio de una frase se usa para dar énfasis.
+952,"The sound of water dripping, the sound a baby makes with their hands hitting the floor when crawling, or the sound of someone walking with flip-flops in the mud.",plakplakplak,,,,,,,,,,,,,,,,,,sound symbolism,na-,,"Sonido de agua que gotea, de los manotazos de un bebé gateando, o de alguien que camina con chanclas en el lodo."
+953,"The sound of a high calibre rifle shot, or of a punch in the face.",pum,,,,,,,,,,,,,,,,,,,,,"Sonido de un balazo de rifle de alto calibre, o de un puñetazo en la cara."
+954,Conjunction that introduces a cause or reason.,purti7,,,,,,,<por> ‘por’,,,,,,,,,,,,,,Conjunción que introduce una causa o razón.
+955,Borrowing from Spanish used as a preposition that introduces that which is the stimulus or cause of a reaction.,pur,,,,,,,<por> ‘por’,,,,,,,[purr]; so correct relevant entries and examples,,,,,na-,,Préstamo del castellano que se utiliza como preposición para introducir aquello que estimula o causa una reacción.
+956,The sound an electric nixtamalization mill makes.,raw7raw7,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido que hace el molino de nixtamal eléctrico.
+957,Locative preposition.,ra,,,,,,,,,,,,,,,,,,,na-,,Preposición que introduce una ubicación.
+958,Locative particle.,raa,,,,,,,,,,,,,,,,,,,,,Partícula que introduce una ubicación.
+959,Proximal demonstrative equivalent to 'this'. It can be used in combination with the locative clitic in the expression rarì' as well as with the verbo to go in the potential aspect in the expression chérì' to direct motion in a designated direction.,ri7,,,,,,,,,,,,,,,,,,,,,"Demostrativo que apunta hacia algo que está cerca. Equivalente a 'este', 'esta', y 'esto'. Se puede utilizar en combinación con un locativo en la expresión rarì' para indicar una ubicación, así como con una forma imperativa del verbo 'ir' en la expresión chérì' para dirigir movimiento en una dirección específica."
+960,"Demonstrative that refers to a direction, location or time in contrast with some other.",ri7ka7,,,,,,,,,,,,,,[rika!7],,,,,na-,,"Demostrativo que apunta hacia una dirección, ubicación o referencia en el tiempo en contraste con otra."
+961,"A sound one makes when drawing lines or stripes fast, or stringing something fast. By extension, this sound can be used to describe something that is fast or to ask for something to be done quickly.",rrarra,,,,,,,,,,,,,,,,,,,na-,,"Sonido que se genera al trazar líneas o rayas rápido o al ensartar algo rápido. Por extensión, este sonido se puede usar para describir algo rápido o pedir rapidez."
+962,The sound a dog makes when gnawing the flesh off a bone.,rraw7rraw7,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido que hace un perro al roer la carne de un hueso.
+963,The sound made when dragging somethings such as someone who is drunk.,rrerre,,,,,,sound symbolic,,,,,,,,,,,,,na-,,"Sonido que se genera al arrastrar algo, como por ejemplo a una persona borracha."
+964,The sound of something tearing such as paper or fabric.,rre7rre7,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido de algo que se desgarra como el papel o la tela.
+965,The sound of someone whipping a hot chocolate drink to make it froth.,rrukurruku,,,,,,,,,,,,,,,,,,,,,Sonido que se genera al batir el chocolate para que espume.
+966,Mouth.,rwaa1,,,,,,,,,,,,,,,,,,,na-rwaa (a:sim),,Boca.
+967,Edge.,rwaa2,,,,,,,,,,,,,,,,,,,na-rwaa (a:sim),,"Orilla, borde."
+968,"Blade, cutting edge.",rwaa3,,,,,,,,,,,,,,,,,,,,,Filo.
+969,"The month of September. From Spanish ""septiembre"".",setyembre,,,,,,,,,,,,,,,,,,,,,El mes de septiembre.
+970,Borrowing from Spanish used as a preposition that introduces a source of information.,sigun,,,,,,,<segu*n> ‘segu*n’,,,,,,,,,,,,,,Préstamo del castellano que se utiliza como preposición para introducir una fuente de información.
+971,Borrowing from Spanish used as a preposition that introduces something that is lacking.,sin,,,,,,,<sin> ‘sin’,,,,,,,,,,,,na-,,Préstamo del castellano que se utiliza como preposición para introducir algo de lo que se carece.
+972,"Nickname given to a man  known as Sr. Abundio. One day, a woman was on the road to Ciudad Ixtepec and Abundio decided to rob her. The woman knew a friend of Abundio and pleaded not to be robbed. However, he still robbed her and also killed her. Later in his life, Abundio went crazy and would be seen dancing around on the streets. The nickname refers to this in the use of the word kúmbia ('cumbia', a popular genre of music and dance). People would say that this was a punishment for what he did to the woman.",takumbya,,,,,,,,,,,,,,,,,,,,,"Apodo que designa a un hombre conocido como el Sr. Abundio. Un día, una señora iba en el camino hacia Ciudad Ixtepec y el Sr. Abundio la asaltó. La señora conocía a un señor que era amigo del Sr. Abundio y le pidió que no la asaltara, pero él lo hizo y la mató. Tiempo después, el Sr. Abundio se volvió loco y andaba en las calles bailando. El apodo hace referencia a esto en el uso de la palabra kúmbia ('cumbia'). La gente decía que eso era su castigo por lo que le hizo a la señora."
+973,The sound of something heavy and somewhat flacid as it drops.,ta7,,,,,,,,,,,,,,,,,,,na-,,Sonido de algo pesado y flojo que se deja caer.
+974,The sound of teeth chattering.,takatakatakataka,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido de dientes que castañean.
+975,"Gobble, the sound a turkey makes.",toutou7,,,,,,sound symbolic,,,,,,,,,,,,,na-,,Sonido del graznido del guajolote.
+976,The name of a dog that means 'what's your name?'.,tulou7,,,,,,,,,,,,,,[tu lou*7],,,,,na-,,Nombre de perro. Significa '¿cómo te llamas?'.
+977,"Describes someone's limb or part of a limb that has been amputated or mutilated, and by extension may describe the person.",tunku2,,,,,,,<tunco> ‘tunco’,,,,,,,,,,,medicina,,,"Tunco, manco, mocho."
+978,Name given to an animal within the catlle herd.,tyempudyawa,,,,,,nombre de ganado,,,,,,,,,,,,,na-,,Nombre de ganado.
+980,The sound of a dog barking.,wawwaw,,,,,,sound symbolic,,,,,,,,,,,,,na-,,Sonido de un perro ladrando.
+981,Coyote.,xpi7kubinnidxaba7,,,,,,,,,,,,,,[x.pi7ku binnidxa^ba!7]; 7 remains!!,,,,,,,Coyote.
+982,Expresión that conveys surprise or astonishment.,yangakaa,,,,,,,,,,,,,,[ya nga! ka^a ],,,,,na-,,Exclamación que expresa sorpresa o asombro.
+983,Male first name Ángel.,yaanke,,,,,,nombre de hombre (especi*fico),,,,,,,,,,,,,na-,,Ángel.
+984,Male first name Adrián.,yan,,,,,,nombre de hombre (especi*fico),,,,,,,,,,,,,na-,,Adrián.
+985,Plains.,yanu1,,,,,,nombre de hombre (especi*fico),,,,,,,,,,,,,na-,,Llano.
+986,Male first name Mariano.,yanu2,,,,,,nombre de hombre (especi*fico),,,,,,,,,,,,,na-,,Mariano.
+987,Male first name Héctor.,yeeto,,,,,,nombre de hombre (especi*fico),,,,,,,,,,,,,na-,,Héctor.
+988,Male first name Rafael.,yel,,,,,,nombre de hombre (especi*fico),,,,,,,,,,,,,na-,,Rafael.
+989,Male first name Lorenzo.,yenchu,,,,,,nombre de hombre (especi*fico),,,,,,,,,,,,,na-,,Lorenzo.
+990,Male first name Efraín.,yin,,,,,,nombre de hombre (especi*fico),,,,,,,,,,,,,na-,,Efraín.
+991,Male first name Óscar.,yooka,,,,,,nombre de hombre (especi*fico),,,,,,,,,,,,,na-,,Óscar.
+992,Male first name Gerónimo.,yoomo,,,,,,nombre de hombre (especi*fico),,,,,,,,,,,,,na-,,Gerónimo.
+993,Long.,zyuulla,,,,"<-u-si-z.yuula> -u-si-z.yuula (x, r.u-, x) (caus)",,,,,,,,,,,,,,,na-yuula ‘largo’,"-z.yuula (x, ri-, bi-) (vers) ‘alargarse; hacerse largo’",Largo.
+994,Complete.,za7,,,,,,,,,,,,,,,,,,,,,Completo.
+996,Distal demonstrative. Equivalent to 'that'. It is often used in combination with què to frame that which is being referred to.,zha-2,,,,,,,,,,,,,,,,,,,na-,,"Demostrativo que apunta hacia algo que está lejos. Equivalente a 'aquel', 'aquella', y 'aquello'. Suele usarse en combinación con què para enmarcar aquello a lo que se está refiriendo."
+997,The sound of someone scratching themselves with their fingernails.,zha7zha7,,,,,,sound symbolic,,,,,,,,,,,,,na-,,Sonido de alguien rascándose con las uñas.
+998,"Sky, firmament, horizon.",zhagiba7,,,,,,,,,,,,,,[zha: i-ba7],,,,,,,"Cielo, firmamento, horizonte."
+999,Fire pit (lit. under the fire ring).,zhade,,,,,,,,,,,,,,,,,,,,,"Fogón, hoguera, donde se mete la leña (lit. debajo del fogón)."
+1000,"Underneath, below.",zhagete7,,,,,,,,,,,,,,,,,,,,,"Abajo, debajo."
+1001,Nape,zhaike1,,,,,,,,,,,,,,,,,,body part term,,,Nuca.
+1002,A person who limps or otherwise walks with difficulty.,zha7chaani,,,,,,,,,,,,,,,,,,,na-,,Cojo o que camina con dificultad.
+1003,Buttock.,zha7na1,,,,,,,,,,,,,,,,,,body part term,,,"Nalga, pompa."
+1004,"Underneath, below.",zha7na2,,,,,,,,,,,,,,,,,,,na-,,"Abajo, debajo."
+1005,Eye of a needle.,zha7naaguzha7,,,,,,,,,,,,,,,,,,,na-,,Ojo de aguja.
+1006,Knuckle.,zha7nabikwinina7,,,,,,,,,,,,,,,,,,body part term,,,Nudillo.
+1007,"The base of a fingernail or toenail. Also, in a literal sense, under a fingernail or toenail.",zha7nabizhuga,,,,,,,,,,,,,,,,,,body part term,,,Raíz de una uña o literalmente debajo de la uña.
+1008,"The base of the ear, perhaps more specifically the earlobe. Also, in a literal sense, under the ear.",zha7nadyaga,,,,,,,,,,,,,,,,,,,,,"Base de la oreja, o literalmente abajo de la oreja."
+1009,The sole of a leather sandal.,zha7nagelagidi,,,,,,,,,,,,,,,,,,,na-,,Suela de huarache.
+1010,The fold under a person's lip.,zha7nagidirwaa,,,,,,,,,,,,,,,,,,,,,El doblez debajo del labio inferior.
+1011,A person with wide hips and/or protuberant buttocks.,zha7nangola,,,,,,,,,,,,,,,,,,,,,Una persona de caderas anchas y/o nalgas protuberantes.
+1012,Narrow-waisted or of small hips and buttocks.,zha7nawiini,,,,,,,,,,,,,,,,,,,na-,,De cintura delgadita y/o de cadera chica.
+1013,"Utter, and also in a literal sense, under a breast.",zha7nazhidxi,,,,,,,,,,,,,,,,,,,,,"Ubre, y literalmente debajo del seno."
+1014,"The sound made when dragging a large, bulky weight along the floor.",zhezhe,,,,,,,,,,,,,,,,,,sound symbolism,na-,,Sonido que se genera al arrastrar un bulto grande o algo similar por el suelo.
+1015,"The sound of someone cutting wood, sweeping or scratching themselves.",zhegezhegezhegezhege,,,,,,,,,,,,,,,,,,sound symbolism,na-,,"Sonido de alguien cortando leña, barriendo o rascándose."
+1016,Interrogative particle that introduces information questions.,zhi,,,,,,,,,,,,,,,,,,,,,Partícula interrogativa que se usa para introducir preguntas que solicitan información.
+1017,Child born out of wedlock or from an extramarital affaire.,zhiinyigi7xi,,,,,,,,,,,,,,,,,,,,,Hijo o hija nacido fuera del matrimonio y/o de una relación extramarital.
+1018,A brood of chicks.,zhuuba1-2,,,,,,,,,,,,,,,,,,,,,Una nidada de polluelos.
+1019,A swim.,zhuuba2-2,,,,,,,,,,,,,,,,,,,,,Una nadada.
+1020,"Sediment or residue, as in the case of beverages such as coffee or corn-based drinks.",zhya1,,,,,,,,,,,,,,,,,,,na-zhya* (a:sim) ‘di*cese del li*quido resultante de un precipitado’,,"Sedimento o residuo, como en el caso de bebidas como el café o el atole."
+1021,"Grumpiness, pouting, anger.",zhyana,,,,,,"
+@quien cualquier gente grande
+@tempX caliente
+@cntgX no
+@porqX da por enojarse mucho
+@progX se enoja uno mucho, se empieza uno a secar, casi siempre se
+muere uno. No hay que comer huevo o marrano despue*s de que se
+enojo* uno porque se muere; tambie*n da diabetes.
+@curaX no, mucha gente se muere de eso
+@mediX",,,,,,,,[zhi.a:na],,,,medicina,na-,,"Muina, coraje."

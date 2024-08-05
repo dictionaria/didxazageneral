@@ -15,7 +15,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/juchitanzapotec",
             "rdf:type": "prov:Entity",
-            "dc:created": "696ca97",
+            "dc:created": "05b51fb",
             "dc:title": "Repository"
         },
         {
@@ -40,7 +40,7 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#EntryTable",
-            "dc:extent": 100,
+            "dc:extent": 933,
             "tableSchema": {
                 "columns": [
                     {
@@ -98,7 +98,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#SenseTable",
-            "dc:extent": 100,
+            "dc:extent": 981,
             "tableSchema": {
                 "columns": [
                     {
@@ -128,11 +128,23 @@
                     },
                     {
                         "datatype": "string",
+                        "name": "Causative"
+                    },
+                    {
+                        "datatype": "string",
                         "name": "Completive"
                     },
                     {
                         "datatype": "string",
+                        "name": "Conversive"
+                    },
+                    {
+                        "datatype": "string",
                         "name": "Counterfactual"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Cultural_Notes"
                     },
                     {
                         "datatype": "string",
@@ -156,6 +168,14 @@
                     },
                     {
                         "datatype": "string",
+                        "name": "Participle"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Perfect"
+                    },
+                    {
+                        "datatype": "string",
                         "name": "Phonetic"
                     },
                     {
@@ -172,10 +192,6 @@
                     },
                     {
                         "datatype": "string",
-                        "name": "SPR"
-                    },
-                    {
-                        "datatype": "string",
                         "name": "Semantic_Domain"
                     },
                     {
@@ -184,11 +200,7 @@
                     },
                     {
                         "datatype": "string",
-                        "name": "Subordinator"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Variant"
+                        "name": "Versive"
                     },
                     {
                         "datatype": "string",
@@ -216,7 +228,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ExampleTable",
-            "dc:extent": 413,
+            "dc:extent": 2253,
             "tableSchema": {
                 "columns": [
                     {
@@ -293,6 +305,10 @@
                         "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#comment",
                         "required": false,
                         "name": "Comment"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Alfabeto_Popular"
                     },
                     {
                         "datatype": "string",
