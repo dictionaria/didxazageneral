@@ -53,25 +53,20 @@ def etymology(log, text, text_id):
         yield 'Etymology', val
 
 
-def similative(text, text_id):
-    #similative = partial(simple_field, 'Similative', 'jz_pdlma')
-    pdlmas = text[text_id].get('jz_pdlma', ())
-    assert pdlmas, f'text_id {text_id}: Similative'
-    englishes = text[text_id].get('en', ())
-    spanishes = text[text_id].get('sp', ())
-    if not englishes and not spanishes:
-        yield 'Similative', ', '.join(pdlmas)
-    elif not englishes or not spanishes:
-        return 'Similative', '{} ‘{}’'.format(
-            ', '.join(pdlmas), ', '.join(englishes) or ', '.join(spanishes))
+def cultural_notes(log, text, text_id):
+    if (textvalues := text.get(text_id)):
+        assert len(textvalues) == 1, 'CULTX: text_id {}: multiple values {}'.format(
+            text_id, ', '.join(textvalues))
+        yield 'Cultural_Notes', '; '.join(textvalues['sp'])
     else:
-        yield 'Similative', '{} ‘{} / {}’'.format(
-            ', '.join(pdlmas), ', '.join(englishes), ', '.join(spanishes))
+        log.warn('CULTX: text_id {}: missing values'.format(text_id))
 
 
 def simple_field(column_name, language_id, text, text_id):
-    assert len(text[text_id]) == 1, 'text_id {}: {}: multiple values {}'.format(
-        text_id, column_name, ', '.join(text[text_id]))
+    assert text[text_id], '{}: text_id {}: missing value'.format(
+        column_name, text_id)
+    assert len(text[text_id]) == 1, '{}: text_id {}: multiple values {}'.format(
+        column_name, text_id, ', '.join(text[text_id]))
     yield column_name, '; '.join(text[text_id][language_id])
 
 
@@ -98,11 +93,16 @@ future = partial(simple_field, 'Future', 'jz_pdlma')
 progressive = partial(simple_field, 'Progressive', 'jz_pdlma')
 counterfactual = partial(simple_field, 'Counterfactual', 'jz_pdlma')
 andative = partial(simple_field, 'Andative', 'jz_pdlma')
+similative = partial(translated_field, 'Similative')
 spr = partial(simple_field, 'SPR', 'jz_pdlma')
 more_active = partial(translated_field, 'More_Active')
 less_active = partial(translated_field, 'Less_Active')
 participle = partial(translated_field, 'Participle')
 pseudo_participle = partial(translated_field, 'Pseudo_Participle')
+causative = partial(translated_field, 'Causative')
+conversive = partial(translated_field, 'Conversive')
+perfect = partial(simple_field, 'Perfect', 'jz_pdlma')
+versive = partial(translated_field, 'Versive')
 # XXX: maybe this should be a proper array field?
 subordinator = partial(simple_field, 'Subordinator', 'jz_pdlma')
 
@@ -219,8 +219,8 @@ class Dataset(BaseDataset):
         sql = 'SELECT pos_id, pos_text_id FROM pos'
         pos_tags = {
             pos_id: _get_pos_text(pos_id, text_id)
-            for pos_id, text_id in self.query(sql)}
 
+            for pos_id, text_id in self.query(sql)}
         entries = []
         entry_id_map = {}
         id_maker = EntryIDMaker()
@@ -249,14 +249,15 @@ class Dataset(BaseDataset):
             })
 
         # no values in current sample:
-        # 'SCIXX': 'Scientific_Name'
-        # 'CULTX': 'Cultural notes'
-        # 'STA': 'Stative'
-        # 'PRF': 'Perfect'
-        # 'PPGXX_DIRTY': 'Untreated_PPGXX_Non_3rd_Person_Form'
-        # 'VERSX': 'Versive'
-        # 'CNVRS': 'Conversive'
-        # 'CAUSX': 'Causative'
+        #   'CMTSX_DIRTY': 'Comments'
+        #   'PPGXX_DIRTY': 'Untreated_PPGXX_Non_3rd_Person_Form'
+        #   'SCIXX': 'Scientific_Name'
+        #   'STA': 'Stative'
+        # no human-readable name in original database
+        #   1WEXX_DIRTY 1WSXX_DIRTY ARGXX_DIRTY COGXX_DIRTY ENGXX_DIRTY
+        #   LGXXX_DIRTY MBXXX_DIRTY PPXXX ROOTX_DIRTY RTGLX_DIRTY RTGRX_DIRTY
+        #   SPGX_DIRTY SUGRX_DIRTY SUGSX_DIRTY SUXEX_DIRTY SUXSX_DIRTY
+        #   SUXXX_DIRTY SYNXX UNDXX_DIRTY USEXX_DIRTY XREFX
         field_converters = {
             'PUB_DEF': meaning_description,
             'PSHXX': phonetic_repr,
@@ -264,8 +265,8 @@ class Dataset(BaseDataset):
             'SEMFX': semantic_domain,
             'ETYMX': partial(etymology, args.log),
             'POT': potential,
-            'HAB': habitual,
             'CMP': completive,
+            'HAB': habitual,
             'FUT': future,
             'PRG': progressive,
             'CTF': counterfactual,
@@ -275,6 +276,12 @@ class Dataset(BaseDataset):
             'ACT+X': more_active,
             'ACT-X': less_active,
             'PSPCP': pseudo_participle,
+            'CAUSX': causative,
+            'CNVRS': conversive,
+            'CULTX': partial(cultural_notes, args.log),
+            'PCPXX': participle,
+            'PRF': perfect,
+            'VERSX': versive,
             # FIXME: this seems to be defined as separate text entries
             'SBDXX': subordinator,
         }
@@ -310,8 +317,9 @@ class Dataset(BaseDataset):
 
         sql = 'SELECT example_id, text_id FROM example'
         examples = [
-            make_example(example_id, text[text_id], example_senses[example_id])
-            for example_id, text_id in self.query(sql)]
+            make_example(example_id, textvalues, example_senses[example_id])
+            for example_id, text_id in self.query(sql)
+            if (textvalues := text.get(text_id))]
 
         media = []
 
