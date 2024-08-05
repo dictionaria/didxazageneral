@@ -24,20 +24,27 @@ def meaning_description(text, text_id):
 
 
 def etymology(log, text, text_id):
-    assert len(text[text_id]) == 2, ', '.join(text[text_id])
-    if len(text[text_id]['jz_pdlma']) != 1:
+    if len(text[text_id].get('jz_pdlma', ())) == 0:
+        log.warn(
+            f'ETYMX: text_id {text_id}: missing text value for jz_pdlma')
+    elif len(text[text_id].get('jz_pdlma', ())) > 1:
         log.warn(
             'ETYMX: text_id {}:'
             ' expecting exactly one text value for jz_pdlma: {}'.format(
                 text_id,
                 text[text_id]['jz_pdlma']))
-    elif len(text[text_id]['sp']) != 1:
+    elif len(text[text_id].get('sp', ())) == 0:
+        log.warn(
+            f'ETYMX: text_id {text_id}: missing text value for sp')
+    elif len(text[text_id].get('sp', ())) > 1:
         log.warn(
             'ETYMX: text_id {}:'
             ' expecting exactly one text value for sp: {}'.format(
                 text_id,
                 text[text_id]['sp']))
     else:
+        assert len(text[text_id]) == 2, 'text_id {}: {}'.format(
+            text_id, ', '.join(text[text_id]))
         val = '; '.join(
             f'{old_form} ‘{description}’'
             for old_form, description in zip(
@@ -46,8 +53,25 @@ def etymology(log, text, text_id):
         yield 'Etymology', val
 
 
+def similative(text, text_id):
+    #similative = partial(simple_field, 'Similative', 'jz_pdlma')
+    pdlmas = text[text_id].get('jz_pdlma', ())
+    assert pdlmas, f'text_id {text_id}: Similative'
+    englishes = text[text_id].get('en', ())
+    spanishes = text[text_id].get('sp', ())
+    if not englishes and not spanishes:
+        yield 'Similative', ', '.join(pdlmas)
+    elif not englishes or not spanishes:
+        return 'Similative', '{} ‘{}’'.format(
+            ', '.join(pdlmas), ', '.join(englishes) or ', '.join(spanishes))
+    else:
+        yield 'Similative', '{} ‘{} / {}’'.format(
+            ', '.join(pdlmas), ', '.join(englishes), ', '.join(spanishes))
+
+
 def simple_field(column_name, language_id, text, text_id):
-    assert len(text[text_id]) == 1, ', '.join(text[text_id])
+    assert len(text[text_id]) == 1, 'text_id {}: {}: multiple values {}'.format(
+        text_id, column_name, ', '.join(text[text_id]))
     yield column_name, '; '.join(text[text_id][language_id])
 
 
@@ -74,7 +98,6 @@ future = partial(simple_field, 'Future', 'jz_pdlma')
 progressive = partial(simple_field, 'Progressive', 'jz_pdlma')
 counterfactual = partial(simple_field, 'Counterfactual', 'jz_pdlma')
 andative = partial(simple_field, 'Andative', 'jz_pdlma')
-similative = partial(simple_field, 'Similative', 'jz_pdlma')
 spr = partial(simple_field, 'SPR', 'jz_pdlma')
 more_active = partial(translated_field, 'More_Active')
 less_active = partial(translated_field, 'Less_Active')
@@ -204,13 +227,19 @@ class Dataset(BaseDataset):
         sql = (
             'SELECT entry_id, headword_text_id, pos_id, HEX(uuid_toolbox)'
             ' FROM entry')
-        for entry_id, headword_text_id, pos_id, uuid_toolbox in self.query(sql):
+        for entry_id, headword_text_id, pos_id, _ in self.query(sql):
+            if not pos_id:
+                args.log.error(f'entry {entry_id}: missing part of speech')
+                continue
             new_id = id_maker.make_id(entry_id)
             entry_id_map[entry_id] = new_id
             pdlmas = text[headword_text_id]['jz_pdlma']
             assert len(pdlmas) == 1
             alfabetos_populares = text[headword_text_id]['jz_ap']
-            assert len(alfabetos_populares) == 1
+            if not alfabetos_populares:
+                args.log.error(f'entry {entry_id}: missing alfabetos populares transcription')
+                continue
+            assert len(alfabetos_populares) == 1, f'entry {entry_id}'
             entries.append({
                 'ID': new_id,
                 'Language_ID': juchitan_zapotec_id,
@@ -263,9 +292,10 @@ class Dataset(BaseDataset):
         sql = 'SELECT sense_id, entry_id FROM sense'
         senses = [
             ChainMap(
-                {'ID': sense_id, 'Entry_ID': entry_id_map[entry_id]},
+                {'ID': sense_id, 'Entry_ID': new_entry_id},
                 sense_fields.get(sense_id) or {})
-            for sense_id, entry_id in self.query(sql)]
+            for sense_id, entry_id in self.query(sql)
+            if (new_entry_id := entry_id_map.get(entry_id))]
 
         # XXX: The `sense_field_example` table lets you tie the examples
         # directly to sense fields.  This is more granular than what we
