@@ -51,7 +51,9 @@ def collect_entries(sql_entries, sql_pos_tags, text, language_id, log):
     id_maker = EntryIDMaker()
     for entry_id, headword_text_id, pos_id, _ in sql_entries:
         if not pos_id:
-            log.error(f'entry {entry_id}: missing part of speech')
+            log.error(
+                f'entry {entry_id}:'
+                ' dropped due to missing part of speech')
             continue
         new_id = id_maker.make_id(entry_id)
         entry_id_map[entry_id] = new_id
@@ -59,7 +61,9 @@ def collect_entries(sql_entries, sql_pos_tags, text, language_id, log):
         assert len(pdlmas) == 1
         alfabetos_populares = text[headword_text_id]['jz_ap']
         if not alfabetos_populares:
-            log.error(f'entry {entry_id}: missing alfabetos populares transcription')
+            log.error(
+                f'entry {entry_id}:'
+                ' dropped due to missing alfabetos populares transcription')
             continue
         assert len(alfabetos_populares) == 1, f'entry {entry_id}'
         entries.append({
@@ -221,7 +225,7 @@ def collect_senses(sql_senses, sql_sense_fields, entry_id_map, text, log):
             return True
         else:
             log.error(
-                f'sense {sense_id} (for entry {entry_id})'
+                f'sense {sense_id} (for entry {entry_id}):'
                 ' dropped due to missing English meaning description')
             return False
 
