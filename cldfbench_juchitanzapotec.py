@@ -11,42 +11,65 @@ from pybtex.database import parse_string
 from pydictionaria import sfm2cldf
 
 
-# FIXME: There Must Be a Better Way™
-# I have like three maps around the same thing:
-#
-#  1. `FIELD_COLUMNS`
-#  2. the list of function declarations down below
-#  3. `field_converters` inside of `makecldf`
-#
-# The first two are constant, so they make sense in global scope.  The last
-# depends on `args.log`, so it needs to be created inside of `makecldf`.
-FIELD_COLUMNS = {
-    'PUB_DEF': 'Meaning Description',
-    'PSHXX': 'Phonetic',
-    'VARXX': 'Variant',
-    'SEMFX': 'Semantic Domain',
-    'ETYMX': 'Etymology',
-    'POT': 'Potential',
-    'CMP': 'Completive',
-    'HAB': 'Habitual',
-    'FUT': 'Future',
-    'PRG': 'Progressive',
-    'CTF': 'Counterfactual',
-    'AND': 'Andative',
-    'SIMIL': 'Similative',
-    'SPRXX': 'SPR',
-    'ACT+X': 'More Active',
-    'ACT-X': 'Less Active',
-    'PSPCP': 'Pseudo Participle',
-    'CAUSX': 'Causative',
-    'CNVRS': 'Conversive',
-    'CULTX': 'Cultural_Notes',
-    'PCPXX': 'Participle',
-    'PRF': 'Perfect',
-    'VERSX': 'Versive',
-    # FIXME: this seems to be defined as separate text entries
-    'SBDXX': 'Subordinator',
-}
+def collect_text_values(sql_textvalues):
+    text = defaultdict(lambda: defaultdict(list))
+    for text_id, language_id, content in sql_textvalues:
+        text[text_id][language_id].append(content)
+    return text
+
+
+class EntryIDMaker:
+    def __init__(self):
+        self._previous = set()
+
+    def make_id(self, original_id):
+        normalised = slug(original_id)
+        new_id = normalised
+        no = 1
+        while new_id in self._previous:
+            no += 1
+            new_id = f'{normalised}-{no}'
+        self._previous.add(new_id)
+        return new_id
+
+
+def collect_entries(sql_entries, sql_pos_tags, text, language_id, log):
+    def _get_pos_text(pos_id, text_id):
+        pos = text.get(text_id, {}).get('en')
+        if pos:
+            assert len(pos) == 1
+            return pos[0]
+        else:
+            log.warn(f'pos_id {pos_id}: no English PoS tag found')
+            return pos_id
+
+    pos_tags = {
+        pos_id: _get_pos_text(pos_id, text_id)
+        for pos_id, text_id in sql_pos_tags}
+    entries = []
+    entry_id_map = {}
+    id_maker = EntryIDMaker()
+    for entry_id, headword_text_id, pos_id, _ in sql_entries:
+        if not pos_id:
+            log.error(f'entry {entry_id}: missing part of speech')
+            continue
+        new_id = id_maker.make_id(entry_id)
+        entry_id_map[entry_id] = new_id
+        pdlmas = text[headword_text_id]['jz_pdlma']
+        assert len(pdlmas) == 1
+        alfabetos_populares = text[headword_text_id]['jz_ap']
+        if not alfabetos_populares:
+            log.error(f'entry {entry_id}: missing alfabetos populares transcription')
+            continue
+        assert len(alfabetos_populares) == 1, f'entry {entry_id}'
+        entries.append({
+            'ID': new_id,
+            'Language_ID': language_id,
+            'Headword': alfabetos_populares[0],
+            'Part_Of_Speech': pos_tags[pos_id],
+            'PDLMA': pdlmas[0],
+        })
+    return entries, entry_id_map
 
 
 def field_noop(text, text_id):
@@ -145,19 +168,98 @@ versive = partial(translated_field, 'Versive')
 subordinator = partial(simple_field, 'Subordinator', 'jz_pdlma')
 
 
-class EntryIDMaker:
-    def __init__(self):
-        self._previous = set()
+def collect_senses(sql_senses, sql_sense_fields, entry_id_map, text, log):
+    # no values in current sample:
+    #   'CMTSX_DIRTY': 'Comments'
+    #   'PPGXX_DIRTY': 'Untreated_PPGXX_Non_3rd_Person_Form'
+    #   'SCIXX': 'Scientific_Name'
+    #   'STA': 'Stative'
+    # no human-readable name in original database
+    #   1WEXX_DIRTY, 1WSXX_DIRTY, ARGXX_DIRTY, COGXX_DIRTY, ENGXX_DIRTY,
+    #   LGXXX_DIRTY, MBXXX_DIRTY, PPXXX, ROOTX_DIRTY, RTGLX_DIRTY,
+    #   RTGRX_DIRTY, SPGX_DIRTY, SUGRX_DIRTY, SUGSX_DIRTY, SUXEX_DIRTY,
+    #   SUXSX_DIRTY, SUXXX_DIRTY, SYNXX, UNDXX_DIRTY, USEXX_DIRTY, XREFX
+    field_converters = {
+        'PUB_DEF': meaning_description,
+        'PSHXX': phonetic_repr,
+        'VARXX': variant,
+        'SEMFX': semantic_domain,
+        'ETYMX': partial(etymology, log),
+        'POT': potential,
+        'CMP': completive,
+        'HAB': habitual,
+        'FUT': future,
+        'PRG': progressive,
+        'CTF': counterfactual,
+        'AND': andative,
+        'SIMIL': similative,
+        'SPRXX': spr,
+        'ACT+X': more_active,
+        'ACT-X': less_active,
+        'PSPCP': pseudo_participle,
+        'CAUSX': causative,
+        'CNVRS': conversive,
+        'CULTX': partial(cultural_notes, log),
+        'PCPXX': participle,
+        'PRF': perfect,
+        'VERSX': versive,
+        # FIXME: this seems to be defined as separate text entries
+        'SBDXX': subordinator,
+    }
 
-    def make_id(self, original_id):
-        normalised = slug(original_id)
-        new_id = normalised
-        no = 1
-        while new_id in self._previous:
-            no += 1
-            new_id = f'{normalised}-{no}'
-        self._previous.add(new_id)
-        return new_id
+    sense_fields = defaultdict(dict)
+    for sense_id, field_id, text_id in sql_sense_fields:
+        converter = field_converters.get(field_id, field_noop)
+        for column, value in converter(text, text_id):
+            if column in sense_fields[sense_id]:
+                log.warn(f'sense_id {sense_id}: {field_id}: duplicate sense field')
+            else:
+                sense_fields[sense_id][column] = value
+
+    return [
+        ChainMap(
+            {'ID': sense_id, 'Entry_ID': new_entry_id},
+            sense_fields.get(sense_id) or {})
+        for sense_id, entry_id in sql_senses
+        if (new_entry_id := entry_id_map.get(entry_id))]
+
+
+# FIXME: There Must Be a Better Way™
+# I have like three maps around the same thing:
+#
+#  1. `FIELD_COLUMNS`
+#  2. the list of converter function declarations above
+#  3. `field_converters` inside of `collect_senses`
+#
+# The first two are constant, so they make sense in global scope.  The last
+# depends on `args.log`, so it needs to be created inside of `makecldf`.
+FIELD_COLUMNS = {
+    'PUB_DEF': 'Meaning Description',
+    'PSHXX': 'Phonetic',
+    'VARXX': 'Variant',
+    'SEMFX': 'Semantic Domain',
+    'ETYMX': 'Etymology',
+    'POT': 'Potential',
+    'CMP': 'Completive',
+    'HAB': 'Habitual',
+    'FUT': 'Future',
+    'PRG': 'Progressive',
+    'CTF': 'Counterfactual',
+    'AND': 'Andative',
+    'SIMIL': 'Similative',
+    'SPRXX': 'SPR',
+    'ACT+X': 'More Active',
+    'ACT-X': 'Less Active',
+    'PSPCP': 'Pseudo Participle',
+    'CAUSX': 'Causative',
+    'CNVRS': 'Conversive',
+    'CULTX': 'Cultural_Notes',
+    'PCPXX': 'Participle',
+    'PRF': 'Perfect',
+    'VERSX': 'Versive',
+    # FIXME: this seems to be defined as separate text entries
+    'SBDXX': 'Subordinator',
+}
 
 
 ExampleAssoc = namedtuple('ExampleAssoc', 'example_id sense_ids field_ids')
@@ -193,6 +295,24 @@ def make_example(example_assoc, textvalues):
     return {k: v for k, v in example if v}
 
 
+def collect_examples(sql_examples, sql_example_assocs, text):
+    # This function assumes that `sql_examples` is sorted by example ID.
+    grouped_rows = (
+        (example_id, list(rows))
+        for example_id, rows in groupby(sql_example_assocs, lambda r: r[0]))
+    example_senses = {
+        example_id: ExampleAssoc(
+            example_id=example_id,
+            sense_ids={sid for _, sid, _ in rows},
+            field_ids={fid for _, _, fid in rows if fid})
+        for example_id, rows in grouped_rows}
+
+    return [
+        make_example(example_senses[example_id], textvalues)
+        for example_id, text_id in sql_examples
+        if (textvalues := text.get(text_id))]
+
+
 class Dataset(BaseDataset):
     dir = pathlib.Path(__file__).parent
     id = "juchitanzapotec"
@@ -211,11 +331,11 @@ class Dataset(BaseDataset):
         """
         pass
 
-    def query(self, sql):
+    def query(self, query):
         db = sqlite3.connect(self.raw_dir / 'jzd.dictionaria.20240608.sqlite')
         try:
             cu = db.cursor()
-            yield from cu.execute(sql)
+            yield from cu.execute(query)
         finally:
             db.close()
 
@@ -245,130 +365,33 @@ class Dataset(BaseDataset):
         else:
             media_catalog = {}
 
-        text = defaultdict(lambda: defaultdict(list))
-        sql = 'SELECT text_id, language_id, content FROM textvalue'
-        for text_id, language_id, content in self.query(sql):
-            text[text_id][language_id].append(content)
+        sql_text_values = self.query(
+            'SELECT text_id, language_id, content FROM textvalue')
+        text = collect_text_values(sql_text_values)
 
-        def _get_pos_text(pos_id, text_id):
-            pos = text.get(text_id, {}).get('en')
-            if pos:
-                assert len(pos) == 1
-                return pos[0]
-            else:
-                args.log.warn(f'pos_id {pos_id}: no English PoS tag found')
-                return pos_id
-
-        sql = 'SELECT pos_id, pos_text_id FROM pos'
-        pos_tags = {
-            pos_id: _get_pos_text(pos_id, text_id)
-            for pos_id, text_id in self.query(sql)}
-        entries = []
-        entry_id_map = {}
-        id_maker = EntryIDMaker()
-        sql = (
+        sql_pos_tags = self.query('SELECT pos_id, pos_text_id FROM pos')
+        sql_entries = self.query(
             'SELECT entry_id, headword_text_id, pos_id, HEX(uuid_toolbox)'
             ' FROM entry')
-        for entry_id, headword_text_id, pos_id, _ in self.query(sql):
-            if not pos_id:
-                args.log.error(f'entry {entry_id}: missing part of speech')
-                continue
-            new_id = id_maker.make_id(entry_id)
-            entry_id_map[entry_id] = new_id
-            pdlmas = text[headword_text_id]['jz_pdlma']
-            assert len(pdlmas) == 1
-            alfabetos_populares = text[headword_text_id]['jz_ap']
-            if not alfabetos_populares:
-                args.log.error(f'entry {entry_id}: missing alfabetos populares transcription')
-                continue
-            assert len(alfabetos_populares) == 1, f'entry {entry_id}'
-            entries.append({
-                'ID': new_id,
-                'Language_ID': juchitan_zapotec_id,
-                'Headword': alfabetos_populares[0],
-                'Part_Of_Speech': pos_tags[pos_id],
-                'PDLMA': pdlmas[0],
-            })
+        entries, entry_id_map = collect_entries(
+            sql_entries, sql_pos_tags, text, juchitan_zapotec_id, args.log)
 
-        # no values in current sample:
-        #   'CMTSX_DIRTY': 'Comments'
-        #   'PPGXX_DIRTY': 'Untreated_PPGXX_Non_3rd_Person_Form'
-        #   'SCIXX': 'Scientific_Name'
-        #   'STA': 'Stative'
-        # no human-readable name in original database
-        #   1WEXX_DIRTY, 1WSXX_DIRTY, ARGXX_DIRTY, COGXX_DIRTY, ENGXX_DIRTY,
-        #   LGXXX_DIRTY, MBXXX_DIRTY, PPXXX, ROOTX_DIRTY, RTGLX_DIRTY,
-        #   RTGRX_DIRTY, SPGX_DIRTY, SUGRX_DIRTY, SUGSX_DIRTY, SUXEX_DIRTY,
-        #   SUXSX_DIRTY, SUXXX_DIRTY, SYNXX, UNDXX_DIRTY, USEXX_DIRTY, XREFX
-        field_converters = {
-            'PUB_DEF': meaning_description,
-            'PSHXX': phonetic_repr,
-            'VARXX': variant,
-            'SEMFX': semantic_domain,
-            'ETYMX': partial(etymology, args.log),
-            'POT': potential,
-            'CMP': completive,
-            'HAB': habitual,
-            'FUT': future,
-            'PRG': progressive,
-            'CTF': counterfactual,
-            'AND': andative,
-            'SIMIL': similative,
-            'SPRXX': spr,
-            'ACT+X': more_active,
-            'ACT-X': less_active,
-            'PSPCP': pseudo_participle,
-            'CAUSX': causative,
-            'CNVRS': conversive,
-            'CULTX': partial(cultural_notes, args.log),
-            'PCPXX': participle,
-            'PRF': perfect,
-            'VERSX': versive,
-            # FIXME: this seems to be defined as separate text entries
-            'SBDXX': subordinator,
-        }
-
-        sense_fields = defaultdict(dict)
-        sql = 'SELECT sense_id, field_id, text_id FROM sense_field'
-        for sense_id, field_id, text_id in self.query(sql):
-            converter = field_converters.get(field_id, field_noop)
-            for column, value in converter(text, text_id):
-                if column in sense_fields[sense_id]:
-                    args.log.warn(f'sense_id {sense_id}: {field_id}: duplicate sense field')
-                else:
-                    sense_fields[sense_id][column] = value
-
-        sql = 'SELECT sense_id, entry_id FROM sense'
-        senses = [
-            ChainMap(
-                {'ID': sense_id, 'Entry_ID': new_entry_id},
-                sense_fields.get(sense_id) or {})
-            for sense_id, entry_id in self.query(sql)
-            if (new_entry_id := entry_id_map.get(entry_id))]
+        sql_sense_fields = self.query(
+            'SELECT sense_id, field_id, text_id FROM sense_field')
+        sql_senses = self.query('SELECT sense_id, entry_id FROM sense')
+        senses = collect_senses(
+            sql_senses, sql_sense_fields, entry_id_map, text, args.log)
 
         # XXX: The `sense_field_example` table lets you tie the examples
         # directly to sense fields.  This is more granular than what we
         # support, so I'm just attaching these directly to the sense itself.
-        sql = (
+        sql_example_assocs = self.query(
             'SELECT example_id, sense_id, field_id FROM sense_field_example'
             ' UNION ALL'
             " SELECT example_id, sense_id, NULL FROM sense_example"
             ' ORDER BY example_id')
-        row_groups = (
-            (example_id, list(rows))
-            for example_id, rows in groupby(self.query(sql), lambda r: r[0]))
-        example_senses = {
-            example_id: ExampleAssoc(
-                example_id=example_id,
-                sense_ids={sid for _, sid, _ in rows},
-                field_ids={fid for _, _, fid in rows if fid})
-            for example_id, rows in row_groups}
-
-        sql = 'SELECT example_id, text_id FROM example'
-        examples = [
-            make_example(example_senses[example_id], textvalues)
-            for example_id, text_id in self.query(sql)
-            if (textvalues := text.get(text_id))]
+        sql_examples = self.query('SELECT example_id, text_id FROM example')
+        examples = collect_examples(sql_examples, sql_example_assocs, text)
 
         media = []
 
