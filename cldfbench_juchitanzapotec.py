@@ -55,10 +55,6 @@ def collect_entries(sql_entries, sql_pos_tags, text, language_id, log):
                 f'entry {entry_id}:'
                 ' dropped due to missing part of speech')
             continue
-        new_id = id_maker.make_id(entry_id)
-        entry_id_map[entry_id] = new_id
-        pdlmas = text[headword_text_id]['jz_pdlma']
-        assert len(pdlmas) == 1
         alfabetos_populares = text[headword_text_id]['jz_ap']
         if not alfabetos_populares:
             log.error(
@@ -66,6 +62,10 @@ def collect_entries(sql_entries, sql_pos_tags, text, language_id, log):
                 ' dropped due to missing alfabetos populares transcription')
             continue
         assert len(alfabetos_populares) == 1, f'entry {entry_id}'
+        new_id = id_maker.make_id(entry_id)
+        entry_id_map[entry_id] = new_id
+        pdlmas = text[headword_text_id]['jz_pdlma']
+        assert len(pdlmas) == 1
         entries.append({
             'ID': new_id,
             'Language_ID': language_id,
