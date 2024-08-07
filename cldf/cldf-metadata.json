@@ -15,7 +15,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/juchitanzapotec",
             "rdf:type": "prov:Entity",
-            "dc:created": "05b51fb",
+            "dc:created": "a38cf5f",
             "dc:title": "Repository"
         },
         {
@@ -309,6 +309,10 @@
                     {
                         "datatype": "string",
                         "name": "Alfabeto_Popular"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Associated_Grammatical_Features"
                     },
                     {
                         "datatype": "string",
