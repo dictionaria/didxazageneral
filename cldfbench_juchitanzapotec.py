@@ -216,12 +216,22 @@ def collect_senses(sql_senses, sql_sense_fields, entry_id_map, text, log):
             else:
                 sense_fields[sense_id][column] = value
 
+    def _has_meaning_description(sense_id, entry_id):
+        if sense_fields[sense_id].get('Description'):
+            return True
+        else:
+            log.error(
+                f'sense {sense_id} (for entry {entry_id})'
+                ' dropped due to missing English meaning description')
+            return False
+
     return [
         ChainMap(
             {'ID': sense_id, 'Entry_ID': new_entry_id},
             sense_fields.get(sense_id) or {})
         for sense_id, entry_id in sql_senses
-        if (new_entry_id := entry_id_map.get(entry_id))]
+        if (new_entry_id := entry_id_map.get(entry_id))
+        and _has_meaning_description(sense_id, entry_id)]
 
 
 # FIXME: There Must Be a Better Way™
