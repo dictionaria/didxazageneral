@@ -309,7 +309,7 @@ def make_example(example_assoc, textvalues):
     return {k: v for k, v in example if v}
 
 
-def collect_examples(sql_examples, sql_example_assocs, text):
+def collect_examples(sql_examples, sql_example_assocs, text, log):
     # This function assumes that `sql_examples` is sorted by example ID.
     grouped_rows = (
         (example_id, list(rows))
@@ -321,10 +321,24 @@ def collect_examples(sql_examples, sql_example_assocs, text):
             field_ids={fid for _, _, fid in rows if fid})
         for example_id, rows in grouped_rows}
 
-    return [
+    def _valid_example(example):
+        if not example.get('Primary_Text'):
+            log.error('example {}: dropped due to missing primary text'.format(
+                example['ID']))
+            return False
+        elif not example.get('Translated_Text'):
+            log.error('example {}: missing English translation'.format(
+                example['ID']))
+            # TODO: set to False once we get more English translations
+            return True
+        else:
+            return True
+
+    examples = (
         make_example(example_senses[example_id], textvalues)
         for example_id, text_id in sql_examples
-        if (textvalues := text.get(text_id))]
+        if (textvalues := text.get(text_id)))
+    return list(filter(_valid_example, examples))
 
 
 class Dataset(BaseDataset):
@@ -405,7 +419,8 @@ class Dataset(BaseDataset):
             " SELECT example_id, sense_id, NULL FROM sense_example"
             ' ORDER BY example_id')
         sql_examples = self.query('SELECT example_id, text_id FROM example')
-        examples = collect_examples(sql_examples, sql_example_assocs, text)
+        examples = collect_examples(
+            sql_examples, sql_example_assocs, text, args.log)
 
         media = []
 
