@@ -1,4 +1,4 @@
-from collections import ChainMap, defaultdict
+from collections import ChainMap, defaultdict, namedtuple
 from functools import partial
 from itertools import groupby
 import pathlib
@@ -9,6 +9,44 @@ from csvw.utils import slug
 
 from pybtex.database import parse_string
 from pydictionaria import sfm2cldf
+
+
+# FIXME: There Must Be a Better Way™
+# I have like three maps around the same thing:
+#
+#  1. `FIELD_COLUMNS`
+#  2. the list of function declarations down below
+#  3. `field_converters` inside of `makecldf`
+#
+# The first two are constant, so they make sense in global scope.  The last
+# depends on `args.log`, so it needs to be created inside of `makecldf`.
+FIELD_COLUMNS = {
+    'PUB_DEF': 'Meaning Description',
+    'PSHXX': 'Phonetic',
+    'VARXX': 'Variant',
+    'SEMFX': 'Semantic Domain',
+    'ETYMX': 'Etymology',
+    'POT': 'Potential',
+    'CMP': 'Completive',
+    'HAB': 'Habitual',
+    'FUT': 'Future',
+    'PRG': 'Progressive',
+    'CTF': 'Counterfactual',
+    'AND': 'Andative',
+    'SIMIL': 'Similative',
+    'SPRXX': 'SPR',
+    'ACT+X': 'More Active',
+    'ACT-X': 'Less Active',
+    'PSPCP': 'Pseudo Participle',
+    'CAUSX': 'Causative',
+    'CNVRS': 'Conversive',
+    'CULTX': 'Cultural_Notes',
+    'PCPXX': 'Participle',
+    'PRF': 'Perfect',
+    'VERSX': 'Versive',
+    # FIXME: this seems to be defined as separate text entries
+    'SBDXX': 'Subordinator',
+}
 
 
 def field_noop(text, text_id):
@@ -122,27 +160,32 @@ class EntryIDMaker:
         return new_id
 
 
-def make_example(example_id, textvalues, senses):
+ExampleAssoc = namedtuple('ExampleAssoc', 'example_id sense_ids field_ids')
+
+
+def make_example(example_assoc, textvalues):
     # XXX: multiple values for the same language might mean different things...
     #  * example_id 3 has two alternative phrasings for the same Spanish
     #    translation.
     #  * example_id 75 has a Q–A dialogue, where the dialogue bits are split
     #    across different text values.
-    pdlma = ' / '.join(textvalues.get('jz_pdlma', ()))
-    surface_form = ' / '.join(textvalues.get('jz_pdlma_sur', ()))
+    pdlma = '; '.join(textvalues.get('jz_pdlma', ()))
+    surface_form = '; '.join(textvalues.get('jz_pdlma_sur', ()))
     primary = pdlma or surface_form
-    translation = ' / '.join(textvalues.get('en', ()))
-    spanish = ' / '.join(textvalues.get('sp', ()))
-    alfabeto_popular = ' / '.join(textvalues.get('jz_ap', ()))
+    translation = '; '.join(textvalues.get('en', ()))
+    spanish = '; '.join(textvalues.get('sp', ()))
+    alfabeto_popular = '; '.join(textvalues.get('jz_ap', ()))
 
     example = [
-        ('ID', example_id),
+        ('ID', example_assoc.example_id),
         ('Language_ID', 'jzd'),
         ('Primary_Text', primary),
         ('Surface_Form_PDLMA', surface_form),
         ('Translated_Text', translation),
         ('alt_translation1', spanish),
-        ('Sense_IDs', sorted(senses)),
+        ('Sense_IDs', sorted(example_assoc.sense_ids)),
+        ('Associated_Grammatical_Features', '; '.join(sorted(
+            FIELD_COLUMNS[fid] for fid in example_assoc.field_ids))),
         # XXX: At the time of writing there aren't any alfabeto popular
         # transcriptions yet.
         ('Alfabeto_Popular', alfabeto_popular),
@@ -219,7 +262,6 @@ class Dataset(BaseDataset):
         sql = 'SELECT pos_id, pos_text_id FROM pos'
         pos_tags = {
             pos_id: _get_pos_text(pos_id, text_id)
-
             for pos_id, text_id in self.query(sql)}
         entries = []
         entry_id_map = {}
@@ -254,10 +296,10 @@ class Dataset(BaseDataset):
         #   'SCIXX': 'Scientific_Name'
         #   'STA': 'Stative'
         # no human-readable name in original database
-        #   1WEXX_DIRTY 1WSXX_DIRTY ARGXX_DIRTY COGXX_DIRTY ENGXX_DIRTY
-        #   LGXXX_DIRTY MBXXX_DIRTY PPXXX ROOTX_DIRTY RTGLX_DIRTY RTGRX_DIRTY
-        #   SPGX_DIRTY SUGRX_DIRTY SUGSX_DIRTY SUXEX_DIRTY SUXSX_DIRTY
-        #   SUXXX_DIRTY SYNXX UNDXX_DIRTY USEXX_DIRTY XREFX
+        #   1WEXX_DIRTY, 1WSXX_DIRTY, ARGXX_DIRTY, COGXX_DIRTY, ENGXX_DIRTY,
+        #   LGXXX_DIRTY, MBXXX_DIRTY, PPXXX, ROOTX_DIRTY, RTGLX_DIRTY,
+        #   RTGRX_DIRTY, SPGX_DIRTY, SUGRX_DIRTY, SUGSX_DIRTY, SUXEX_DIRTY,
+        #   SUXSX_DIRTY, SUXXX_DIRTY, SYNXX, UNDXX_DIRTY, USEXX_DIRTY, XREFX
         field_converters = {
             'PUB_DEF': meaning_description,
             'PSHXX': phonetic_repr,
@@ -308,16 +350,23 @@ class Dataset(BaseDataset):
         # directly to sense fields.  This is more granular than what we
         # support, so I'm just attaching these directly to the sense itself.
         sql = (
-            'SELECT example_id, sense_id FROM sense_example'
-            ' UNION SELECT example_id, sense_id FROM sense_field_example'
+            'SELECT example_id, sense_id, field_id FROM sense_field_example'
+            ' UNION ALL'
+            " SELECT example_id, sense_id, NULL FROM sense_example"
             ' ORDER BY example_id')
+        row_groups = (
+            (example_id, list(rows))
+            for example_id, rows in groupby(self.query(sql), lambda r: r[0]))
         example_senses = {
-            example_id: {sid for _, sid in rows}
-            for example_id, rows in groupby(self.query(sql), lambda r: r[0])}
+            example_id: ExampleAssoc(
+                example_id=example_id,
+                sense_ids={sid for _, sid, _ in rows},
+                field_ids={fid for _, _, fid in rows if fid})
+            for example_id, rows in row_groups}
 
         sql = 'SELECT example_id, text_id FROM example'
         examples = [
-            make_example(example_id, textvalues, example_senses[example_id])
+            make_example(example_senses[example_id], textvalues)
             for example_id, text_id in self.query(sql)
             if (textvalues := text.get(text_id))]
 
