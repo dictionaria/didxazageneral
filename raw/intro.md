@@ -55,7 +55,7 @@ credit them, as well as community of origin.  In the dictionary, each of these
 codes is followed by two digits for the year in which the language data was
 provided.
 
-<table class="table table-nonfluid">
+<table class="table table-nonfluid table-bordered">
   <tr><td>EJG</td><td>Eustaquio Jiménez Girón</td></tr>
   <tr><td>GPB</td><td>Gabriela Pérez Báez</td></tr>
   <tr><td>JAR</td><td>Javier Aragón Ríos</td></tr>
@@ -77,7 +77,7 @@ corresponding attribution.
 
 ## The Diidxazá language and its speakers
 
-<table class="table table-nonfluid">
+<table class="table table-nonfluid table-bordered">
   <tr><th>ISO 639-3</th>
   <td>zai</td></tr>
   <tr><th>Language names</th>
