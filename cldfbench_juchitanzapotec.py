@@ -1,8 +1,10 @@
-from collections import ChainMap, defaultdict, namedtuple
+from collections import ChainMap, Counter, defaultdict, namedtuple
 from functools import partial
 from itertools import groupby
 import pathlib
+import re
 import sqlite3
+from string import Template
 
 from cldfbench import CLDFSpec, Dataset as BaseDataset
 from csvw.utils import slug
@@ -33,7 +35,7 @@ class EntryIDMaker:
         return new_id
 
 
-def collect_entries(sql_entries, sql_pos_tags, text, language_id, log):
+def get_pos_descriptions(text, sql_pos_tags, log):
     def _get_pos_text(pos_id, text_id):
         pos = text.get(text_id, {}).get('en')
         if pos:
@@ -43,9 +45,12 @@ def collect_entries(sql_entries, sql_pos_tags, text, language_id, log):
             log.warn(f'pos_id {pos_id}: no English PoS tag found')
             return pos_id
 
-    pos_tags = {
+    return {
         pos_id: _get_pos_text(pos_id, text_id)
         for pos_id, text_id in sql_pos_tags}
+
+
+def collect_entries(sql_entries, text, language_id, log):
     entries = []
     entry_id_map = {}
     id_maker = EntryIDMaker()
@@ -70,7 +75,7 @@ def collect_entries(sql_entries, sql_pos_tags, text, language_id, log):
             'ID': new_id,
             'Language_ID': language_id,
             'Headword': alfabetos_populares[0],
-            'Part_Of_Speech': pos_tags[pos_id],
+            'Part_Of_Speech': pos_id,
             'PDLMA': pdlmas[0],
         })
     return entries, entry_id_map
@@ -393,16 +398,22 @@ class Dataset(BaseDataset):
         else:
             media_catalog = {}
 
+        intro_template = Template(
+            self.etc_dir.joinpath('intro-template.md')
+            .read_text(encoding='utf-8'))
+
         sql_text_values = self.query(
             'SELECT text_id, language_id, content FROM textvalue')
         text = collect_text_values(sql_text_values)
 
         sql_pos_tags = self.query('SELECT pos_id, pos_text_id FROM pos')
+        pos_tags = get_pos_descriptions(text, sql_pos_tags, args.log)
+
         sql_entries = self.query(
             'SELECT entry_id, headword_text_id, pos_id, HEX(uuid_toolbox)'
             ' FROM entry')
         entries, entry_id_map = collect_entries(
-            sql_entries, sql_pos_tags, text, juchitan_zapotec_id, args.log)
+            sql_entries, text, juchitan_zapotec_id, args.log)
 
         sql_sense_fields = self.query(
             'SELECT sense_id, field_id, text_id FROM sense_field')
@@ -421,6 +432,11 @@ class Dataset(BaseDataset):
         sql_examples = self.query('SELECT example_id, text_id FROM example')
         examples = collect_examples(
             sql_examples, sql_example_assocs, text, args.log)
+
+        sql_contributors = list(self.query(
+            'SELECT contributor_id, full_name'
+            ' FROM contributor'
+            ' ORDER BY contributor_id'))
 
         media = []
 
@@ -451,6 +467,45 @@ class Dataset(BaseDataset):
                 sid for sid in example['Sense_IDs'] if sid in sense_ids]
 
         # output
+
+        pos_counts = Counter(
+            pos
+            for row in entries
+            for pos in re.split(r'\s*,\s*', row.get('Part_Of_Speech') or ''))
+        intro_params = {
+            'entries': len(entries),
+            'nouns': sum(
+                count
+                for pos, count in pos_counts.items()
+                if re.match('s|nn?:', pos)),
+            'verbs': sum(
+                count
+                for pos, count in pos_counts.items()
+                if re.match('v(?:$|[A-Z:])', pos)),
+            'modifiers': sum(
+                count
+                for pos, count in pos_counts.items()
+                if pos.startswith('mod')),
+            'adjectives': sum(
+                count
+                for pos, count in pos_counts.items()
+                if re.match('a(?:$|m)', pos)),
+            'contributors': '<table class="table table-nonfluid">\n{}\n</table>'.format(
+                '\n'.join(
+                    '  <tr>{}</tr>'.format(''.join(f'<td>{c}</td>' for c in row))
+                    for row in sql_contributors)),
+        }
+        # hand-written values from the original pdf
+        default_params = {
+            'entries': 9602,
+            'nouns': 2908,
+            'verbs': 2669,
+            'modifiers': 664,
+            'adjectives': 251,
+        }
+        with open(self.raw_dir / 'intro.md', 'w', encoding='utf-8') as f:
+            f.write(intro_template.substitute(
+                ChainMap(intro_params, default_params)))
 
         if sources:
             args.writer.cldf.add_sources(sources)
