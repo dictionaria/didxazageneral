@@ -66,7 +66,7 @@ corresponding attribution.
 
 ## The Diidxazá language and its speakers
 
-<table class="table table-nonfluid">
+<table class="table table-nonfluid table-bordered">
   <tr><th>ISO 639-3</th>
   <td>zai</td></tr>
   <tr><th>Language names</th>

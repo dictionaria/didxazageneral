@@ -490,7 +490,7 @@ class Dataset(BaseDataset):
                 count
                 for pos, count in pos_counts.items()
                 if re.match('a(?:$|m)', pos)),
-            'contributors': '<table class="table table-nonfluid">\n{}\n</table>'.format(
+            'contributors': '<table class="table table-nonfluid table-bordered">\n{}\n</table>'.format(
                 '\n'.join(
                     '  <tr>{}</tr>'.format(''.join(f'<td>{c}</td>' for c in row))
                     for row in sql_contributors)),
