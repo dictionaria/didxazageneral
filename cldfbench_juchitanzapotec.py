@@ -20,21 +20,6 @@ def collect_text_values(sql_textvalues):
     return text
 
 
-class EntryIDMaker:
-    def __init__(self):
-        self._previous = set()
-
-    def make_id(self, original_id):
-        normalised = slug(original_id)
-        new_id = normalised
-        no = 1
-        while new_id in self._previous:
-            no += 1
-            new_id = f'{normalised}-{no}'
-        self._previous.add(new_id)
-        return new_id
-
-
 def get_pos_descriptions(text, sql_pos_tags, log):
     def _get_pos_text(pos_id, text_id):
         pos = text.get(text_id, {}).get('en')
@@ -50,7 +35,35 @@ def get_pos_descriptions(text, sql_pos_tags, log):
         for pos_id, text_id in sql_pos_tags}
 
 
-def collect_entries(sql_entries, text, language_id, log):
+def get_pos_graph(sql_pos_parents):
+    return {
+        pos_id: parent_id
+        for pos_id, parent_id in sql_pos_parents
+        if parent_id}
+
+
+def get_pos_root(pos_graph, pos_id):
+    while pos_id in pos_graph:
+        pos_id = pos_graph[pos_id]
+    return pos_id
+
+
+class EntryIDMaker:
+    def __init__(self):
+        self._previous = set()
+
+    def make_id(self, original_id):
+        normalised = slug(original_id)
+        new_id = normalised
+        no = 1
+        while new_id in self._previous:
+            no += 1
+            new_id = f'{normalised}-{no}'
+        self._previous.add(new_id)
+        return new_id
+
+
+def collect_entries(sql_entries, text, language_id, pos_graph, log):
     entries = []
     entry_id_map = {}
     id_maker = EntryIDMaker()
@@ -60,6 +73,7 @@ def collect_entries(sql_entries, text, language_id, log):
                 f'entry {entry_id}:'
                 ' dropped due to missing part of speech')
             continue
+        pos_root_id = get_pos_root(pos_graph, pos_id)
         alfabetos_populares = text[headword_text_id]['jz_ap']
         if not alfabetos_populares:
             log.error(
@@ -75,8 +89,9 @@ def collect_entries(sql_entries, text, language_id, log):
             'ID': new_id,
             'Language_ID': language_id,
             'Headword': alfabetos_populares[0],
-            'Part_Of_Speech': pos_id,
+            'Part_Of_Speech': pos_root_id,
             'PDLMA': pdlmas[0],
+            'PoS_Narrow': pos_id,
         })
     return entries, entry_id_map
 
@@ -406,12 +421,14 @@ class Dataset(BaseDataset):
 
         sql_pos_tags = self.query('SELECT pos_id, pos_text_id FROM pos')
         pos_tags = get_pos_descriptions(text, sql_pos_tags, args.log)
+        sql_pos_parents = self.query('SELECT pos_id, parent_pos_id FROM pos')
+        pos_graph = get_pos_graph(sql_pos_parents)
 
         sql_entries = self.query(
             'SELECT entry_id, headword_text_id, pos_id, HEX(uuid_toolbox)'
             ' FROM entry')
         entries, entry_id_map = collect_entries(
-            sql_entries, text, juchitan_zapotec_id, args.log)
+            sql_entries, text, juchitan_zapotec_id, pos_graph, args.log)
 
         sql_sense_fields = self.query(
             'SELECT sense_id, field_id, text_id FROM sense_field')
