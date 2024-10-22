@@ -11,7 +11,7 @@ includes:
  * **$verbs** verbs, each with at least three inflectional forms in the
    habitual, potential and completive which have been used to code each verb for
    one of four verb classes recognized for Zapotec languages (cf. Pérez Báez
-   & Kaufman.  2016); many entries have additional inflectional forms.
+   & Kaufman 2016); many entries have additional inflectional forms.
  * **$modifiers** modifiers, each coded for any one of six types based on
    derivational patterns
  * **$adjectives** underived adjectives
