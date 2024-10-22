@@ -15,7 +15,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/juchitanzapotec",
             "rdf:type": "prov:Entity",
-            "dc:created": "1bacca4",
+            "dc:created": "815e5f1",
             "dc:title": "Repository"
         },
         {
@@ -40,7 +40,7 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#EntryTable",
-            "dc:extent": 933,
+            "dc:extent": 1077,
             "tableSchema": {
                 "columns": [
                     {
@@ -98,7 +98,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#SenseTable",
-            "dc:extent": 933,
+            "dc:extent": 1077,
             "tableSchema": {
                 "columns": [
                     {
@@ -228,7 +228,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ExampleTable",
-            "dc:extent": 2253,
+            "dc:extent": 484,
             "tableSchema": {
                 "columns": [
                     {
@@ -308,11 +308,7 @@
                     },
                     {
                         "datatype": "string",
-                        "name": "Alfabeto_Popular"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Associated_Grammatical_Features"
+                        "name": "PDLMA"
                     },
                     {
                         "datatype": "string",

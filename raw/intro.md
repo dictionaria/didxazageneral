@@ -3,16 +3,16 @@
 This Diidxazá – Spanish – English Dictionary is the result of efforts over
 decades to document Diidxazá as spoken in the communities of La Ventosa, Santa
 María Xadani and Juchitán de Zaragoza in the Isthmus of Tehuantepec, Oaxaca,
-Mexico.  The dictionary has 933 lexical entries with meaning descriptions
+Mexico.  The dictionary has 1077 lexical entries with meaning descriptions
 in Mexican Spanish and US English.  Among other categories, the dictionary
 includes:
 
- * **361** nouns
- * **245** verbs, each with at least three inflectional forms in the
+ * **477** nouns
+ * **288** verbs, each with at least three inflectional forms in the
    habitual, potential and completive which have been used to code each verb for
    one of four verb classes recognized for Zapotec languages (cf. Pérez Báez
-   & Kaufman.  2016); many entries have additional inflectional forms.
- * **68** modifiers, each coded for any one of six types based on
+   & Kaufman 2016); many entries have additional inflectional forms.
+ * **74** modifiers, each coded for any one of six types based on
    derivational patterns
  * **42** underived adjectives
 
@@ -60,6 +60,7 @@ provided.
   <tr><td>GPB</td><td>Gabriela Pérez Báez</td></tr>
   <tr><td>JAR</td><td>Javier Aragón Ríos</td></tr>
   <tr><td>JLC</td><td>Javier López Cartas</td></tr>
+  <tr><td>ND</td><td>Jiménez Jiménez & Marcial Cerqueda</td></tr>
   <tr><td>RGL</td><td>Rosalino Gallegos Luis</td></tr>
   <tr><td>RLC</td><td>Rosaura López Cartas</td></tr>
   <tr><td>RLL</td><td>Reyna Guadalupe López López</td></tr>
