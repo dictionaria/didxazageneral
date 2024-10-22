@@ -365,7 +365,7 @@ class Dataset(BaseDataset):
         pass
 
     def query(self, query):
-        db = sqlite3.connect(self.raw_dir / 'jzd.dictionaria.20240608.sqlite')
+        db = sqlite3.connect(self.raw_dir / 'jzd.dictionaria.sqlite')
         try:
             cu = db.cursor()
             yield from cu.execute(query)
