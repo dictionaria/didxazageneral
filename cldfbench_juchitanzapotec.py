@@ -292,10 +292,10 @@ def make_example(example_assoc, textvalues):
     #    across different text values.
     pdlma = '; '.join(textvalues.get('jz_pdlma', ()))
     surface_form = '; '.join(textvalues.get('jz_pdlma_sur', ()))
-    primary = pdlma or surface_form
     translation = '; '.join(textvalues.get('en', ()))
     spanish = '; '.join(textvalues.get('sp', ()))
     alfabeto_popular = '; '.join(textvalues.get('jz_ap', ()))
+    primary = alfabeto_popular
 
     example = [
         ('ID', example_assoc.example_id),
@@ -307,9 +307,7 @@ def make_example(example_assoc, textvalues):
         ('Sense_IDs', sorted(example_assoc.sense_ids)),
         ('Associated_Grammatical_Features', '; '.join(sorted(
             FIELD_COLUMNS[fid] for fid in example_assoc.field_ids))),
-        # XXX: At the time of writing there aren't any alfabeto popular
-        # transcriptions yet.
-        ('Alfabeto_Popular', alfabeto_popular),
+        ('PDLMA', pdlma),
     ]
     return {k: v for k, v in example if v}
 
