@@ -1,0 +1,26 @@
+Quickstart
+==========
+
+## Requirements
+
+ * Python 3.8 or higher
+
+## Setup
+
+Set up and activate virtual environment (unix version):
+
+    $ python3 -m venv ENV
+    $ . ENV/bin/activate
+
+Install dependencies:
+
+    $ pip install -e '.[test]'
+
+If you haven't done so already, set up the CLLD catalogs (keep in mind that this
+clones a 2-ish GB git repo into your config folder, so it might take a minute).
+
+    $ cldfbench catconfig
+
+## Regenerate the cldf data
+
+    $ cldfbench makecldf cldfbench_juchitanzapotec.py
