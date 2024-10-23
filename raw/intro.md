@@ -470,7 +470,7 @@ supported by a University of Oregon sabbatical year and a 2024 National
 Endowment for the Humanities Documenting Endangered Languages fellowship
 (award # FN-298418).
 
-Christopher Brendel was worked tirelessly to overcome the data legacy issues
+Christian Brendel was worked tirelessly to overcome the data legacy issues
 stemming from the long history of documentation behind this dictionary and has
 been a dedicated partner in bringing this dictionary to light.
 
