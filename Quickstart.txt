@@ -1,6 +1,16 @@
 Quickstart
 ==========
 
+## What am I looking at?
+
+ * This is a [cldfbench](https://github.com/cldf/cldfbench) project.
+ * The folder `raw/` is used for the source data.
+ * The folder `etc/` contains configs and other stuff used by the data curators.
+ * `cldfbench_juchitanzapotec.py` is the conversion script.  It's not run
+   directly but rather through the `cldfbench` command-line program.
+ * The folder `cldf/` contains the resulting CLDF.  It will be cleared out every
+   time the conversion script is run, so don't get attached to its content.
+
 ## Requirements
 
  * Python 3.8 or higher
