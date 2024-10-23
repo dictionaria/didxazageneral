@@ -7,8 +7,8 @@ Mexico.  The dictionary has 1077 lexical entries with meaning descriptions
 in Mexican Spanish and US English.  Among other categories, the dictionary
 includes:
 
- * **477** nouns
- * **288** verbs, each with at least three inflectional forms in the
+ * **412** nouns
+ * **311** verbs, each with at least three inflectional forms in the
    habitual, potential and completive which have been used to code each verb for
    one of four verb classes recognized for Zapotec languages (cf. Pérez Báez
    & Kaufman 2016); many entries have additional inflectional forms.

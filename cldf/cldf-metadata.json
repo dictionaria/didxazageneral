@@ -15,7 +15,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/juchitanzapotec",
             "rdf:type": "prov:Entity",
-            "dc:created": "374da84",
+            "dc:created": "7b58c01",
             "dc:title": "Repository"
         },
         {
@@ -75,6 +75,11 @@
                     {
                         "datatype": "string",
                         "name": "PDLMA"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "PoS_Narrow",
+                        "titles": "PoS (Narrow)"
                     }
                 ],
                 "foreignKeys": [
