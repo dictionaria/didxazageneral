@@ -55,7 +55,27 @@ credit them, as well as community of origin.  In the dictionary, each of these
 codes is followed by two digits for the year in which the language data was
 provided.
 
-$contributors
+<table class="table table-nonfluid table-bordered">
+  <tr><td>ATR</td><td>Avelino Trujillo Ruiz</td><td>La Ventosa</td></tr>
+  <tr><td>AV</td><td>Abel Valdivieso</td><td>La Ventosa</td></tr>
+  <tr><td>BSL</td><td>Bulmaro Sánchez López</td><td>La Ventosa</td></tr>
+  <tr><td>CE</td><td>Cecilia Esteban</td><td>La Ventosa</td></tr>
+  <tr><td>CS</td><td>Concepción Sánchez</td><td>La Ventosa</td></tr>
+  <tr><td>CT</td><td>Caín Toledo</td><td>La Ventosa</td></tr>
+  <tr><td>FSL</td><td>Fernando Sánchez López</td><td>La Ventosa</td></tr>
+  <tr><td>GB</td><td>Gabina Vásquez Luis</td><td>Juchitán de Zaragoza</td></tr>
+  <tr><td>JAR</td><td>Javier Aragón Ríos</td><td>La Ventosa</td></tr>
+  <tr><td>JLC</td><td>Javier López Cartas</td><td>La Ventosa</td></tr>
+  <tr><td>LLL</td><td>Leiber López López</td><td>La Ventosa</td></tr>
+  <tr><td>MLC</td><td>Modesta López López</td><td>La Ventosa</td></tr>
+  <tr><td>PTV</td><td>Pedro Trujillo Vera</td><td>La Ventosa</td></tr>
+  <tr><td>RGL</td><td>Rosalino Gallegos Luis</td><td>Santa María Xadani</td></tr>
+  <tr><td>RLC</td><td>Rosaura López Cartas</td><td>La Ventosa</td></tr>
+  <tr><td>RLL</td><td>Reyna Guadalupe López López</td><td>La Ventosa</td></tr>
+  <tr><td>SOO</td><td>Sivia Orozco Orozco</td><td>La Ventosa</td></tr>
+  <tr><td>VC</td><td>Víctor Cata</td><td>Juchitán de Zaragoza</td></tr>
+  <tr><td>VOT</td><td>Velma Orozco Trujillo</td><td>La Ventosa</td></tr>
+</table>
 
 *Table 1. Language knowledge contributors*
 
