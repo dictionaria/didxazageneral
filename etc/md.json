@@ -15,7 +15,7 @@
         "metalanguages": {
             "gxx": "Spanish"
         },
-        "custom_fields": ["PDLMA", "Spanish"],
-        "second_tab": ["PoS (Narrow)"]
+        "custom_fields": ["Spanish"],
+        "second_tab": [ "PoS (Narrow)", "PDLMA"]
     }
 }
