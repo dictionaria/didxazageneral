@@ -89,8 +89,9 @@ def collect_entries(sql_entries, text, language_id, pos_graph, log):
             'ID': new_id,
             'Language_ID': language_id,
             'Headword': alfabetos_populares[0],
-            'Part_Of_Speech': pos_id,
-            'PDLMA': pdlmas[0]
+            'Part_Of_Speech': pos_root_id,
+            'PDLMA': pdlmas[0],
+            'PoS_Narrow': pos_id,
         })
     return entries, entry_id_map
 
@@ -459,6 +460,7 @@ class Dataset(BaseDataset):
         sfm2cldf.make_cldf_schema(
             args.writer.cldf, properties,
             entries, senses, examples, media)
+        args.writer.cldf['EntryTable', 'PoS_Narrow'].titles = 'PoS (Narrow)'
 
         sfm2cldf.attach_column_titles(args.writer.cldf, properties)
 
