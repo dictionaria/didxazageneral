@@ -398,7 +398,7 @@ class Dataset(BaseDataset):
         properties = md.get('properties') or {}
         juchitan_zapotec_name = md['language']['name']
         juchitan_zapotec_id = 'jzd'
-        # isocode = md['language']['isocode']
+        isocode = md['language']['isocode']
         glottocode = md['language']['glottocode']
 
         if (self.raw_dir / 'sources.bib').exists():
@@ -531,7 +531,7 @@ class Dataset(BaseDataset):
         language = {
             'ID': juchitan_zapotec_id,
             'Name': juchitan_zapotec_name,
-            # 'ISO639P3code': isocode,
+            'ISO639P3code': isocode,
             'Glottocode': glottocode,
         }
         args.writer.objects['LanguageTable'] = [language]
