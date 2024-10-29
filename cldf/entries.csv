@@ -1,7 +1,7 @@
 ID,Language_ID,Headword,Part_Of_Speech,Attribution,PDLMA,PoS_Narrow
 bendalutapa7,jzd,(benda lu) tapá',s,,(benda lu) tapa!7,s
-gendabyaani,jzd,(g)(e)ndabiaani',n,"EJG, GPB, ND, VP",(g)(e)nda+ b.yaani,nom
-gendabinnigwe7,jzd,(g)(e)ndabinni güé',n,"EJG, GPB",(g)(e)nda+ binni gwe!7,nom
+gendabyaani,jzd,(g)(e)ndabiaani',n,EJG;GPB;ND;VP,(g)(e)nda+ b.yaani,nom
+gendabinnigwe7,jzd,(g)(e)ndabinni güé',n,EJG;GPB,(g)(e)nda+ binni gwe!7,nom
 gendagorrda,jzd,(g)(e)ndagòrrda,n,GPB,(g)(e)nda+ go*rrda,nom
 gendakeryabayu,jzd,(g)(e)ndaquériabayu,n,GPB,(g)(e)nda+ ke!+ r.yaba=yu,nom
 gendananna,jzd,(g)(e)ndanannà,n,GPB,(g)(e)nda+ n.anna*,nom
@@ -11,391 +11,391 @@ gendanaro7ba,jzd,(g)(e)ndanaró'ba',n,GPB,(g)(e)nda+ na-ro!7ba,nom
 gendanawiini,jzd,(g)(e)ndanahuiini',n,GPB,(g)(e)nda+ na-wiini,nom
 gendanayaawi,jzd,(g)(e)ndanayaàhuì',n,GPB,(g)(e)nda+ na-yaa*wi*,nom
 gendanazhii,jzd,(g)(e)ndanaxiì,n,GPB,(g)(e)nda+ na-zhii*,nom
-gabati7,jzd,(g)ábátí',av,"EJG, GPB, ND, VP",(g)a!-ba!ti!7,av:loc
+gabati7,jzd,(g)ábátí',av,EJG;GPB;ND;VP,(g)a!-ba!ti!7,av:loc
 gendachipi,jzd,(gu)endachìpi,n,GPB,(g)enda+ chi*pi,nom
-gendananda7,jzd,(gu)endanandá',n,"EJG, ND, VP",(g)enda+ na-nda!7,nom
+gendananda7,jzd,(gu)endanandá',n,EJG;ND;VP,(g)enda+ na-nda!7,nom
 gendanayaabi,jzd,(gu)endanayaabi',n,,(g)enda+ na-yaabi,nom
-gizii,jzd,(gu)izii,s,"EJG, GPB",(g)i-zii,s
-gichalaga,jzd,(gu)icha laga,s,"EJG, GPB, ND, VP",(g)icha laga,s
-gidxaga,jzd,(gu)idxaga,s,"EJG, GPB, ND, VP",(g)idxa=ga,s
+gizii,jzd,(gu)izii,s,EJG;GPB,(g)i-zii,s
+gichalaga,jzd,(gu)icha laga,s,EJG;GPB;ND;VP,(g)icha laga,s
+gidxaga,jzd,(gu)idxaga,s,EJG;GPB;ND;VP,(g)idxa=ga,s
 gubinya,jzd,(g)ubìña,s,VP,(g)u-bi*nya,s
 gendabi7chi,jzd,(gue)ndabi'chi',n,,(ge)nda+ bi7chi,nom
 gendacha7ka,jzd,(gue)ndachá'ca',n,,(ge)nda+ cha!7ka,nom
 gendachago7la,jzd,(gue)ndachago'la',n,GPB,(ge)nda+ cha-go7la,nom
 gendaga7na,jzd,(gue)ndagá'na',n,,(ge)nda+ ga!7na,nom
-gendagidxa,jzd,(gue)ndaguidxa,n,"EJG, ND",(ge)nda+ gidxa,nom
+gendagidxa,jzd,(gue)ndaguidxa,n,EJG;ND,(ge)nda+ gidxa,nom
 gendala7sisi,jzd,(gue)ndalá'si'sì,n,GPB,(ge)nda+ la!7si +si*,nom
 gendanananda,jzd,(gue)ndanananda,n,,(ge)nda+ na-nanda,nom
 gendanazaaka,jzd,(gue)ndanazaacà',n,,(ge)nda+ na-zaaka*,nom
 gendarakalu,jzd,(gue)ndaraca lu,n,GPB,(ge)nda+ r.aka lu,nom
 gendarannala7dxi,jzd,(gue)ndaranna la'dxi',n,,(ge)nda+ r.anna la7dxi,nom
 gendaridxagayaa,jzd,(gue)ndadxagayaa,n,GPB,(ge)nda+ ri.dxaga=yaa,nom
-giza7,jzd,(gui)zá',mod,"GPB, VP",(gi-)za!7,mod
-gichaikelaga,jzd,(guicha) ique laga,s,"EJG, ND",(gicha) ike laga,s
-nacha7wi,jzd,(na)chá'hui',mod,"EJG, GPB, ND, VP",(na)-cha!7wi,mod3a:sim
-nabyuzhe,jzd,(na)biùxè,mod,"EJG, GPB, ND, VP",(na-)b.y.u*zhe*,mod1a:sim
+giza7,jzd,(gui)zá',mod,GPB;VP,(gi-)za!7,mod
+gichaikelaga,jzd,(guicha) ique laga,s,EJG;ND,(gicha) ike laga,s
+nacha7wi,jzd,(na)chá'hui',mod,EJG;GPB;ND;VP,(na)-cha!7wi,mod3a:sim
+nabyuzhe,jzd,(na)biùxè,mod,EJG;GPB;ND;VP,(na-)b.y.u*zhe*,mod1a:sim
 nabaala,jzd,(na)baàlà',mod,ND,(na-)baa*la*,mod1:sim
-nabaaza,jzd,(na)baazà',mod,"EJG, GPB, VP",(na-)baaza*,mod1:sim
-naballi7,jzd,(na)ballí',mod,"EJG, GPB, VP",(na-)balli!7,mod1a:sim
-nabapa,jzd,(na)bapa,mod,"EJG, ND",(na-)bapa,mod1a:sim
-nabata,jzd,(na)bata,mod,"EJG, ND, VP",(na-)bata,mod1a:sim
-nabe7,jzd,(na)bè',mod,"EJG, GPB, ND, VP",(na-)be*7,mod1a:sim
-nabi7chu,jzd,(na)bí'chu',mod,"EJG, ND",(na-)bi!7chu,mod3a:sim
+nabaaza,jzd,(na)baazà',mod,EJG;GPB;VP,(na-)baaza*,mod1:sim
+naballi7,jzd,(na)ballí',mod,EJG;GPB;VP,(na-)balli!7,mod1a:sim
+nabapa,jzd,(na)bapa,mod,EJG;ND,(na-)bapa,mod1a:sim
+nabata,jzd,(na)bata,mod,EJG;ND;VP,(na-)bata,mod1a:sim
+nabe7,jzd,(na)bè',mod,EJG;GPB;ND;VP,(na-)be*7,mod1a:sim
+nabi7chu,jzd,(na)bí'chu',mod,EJG;ND,(na-)bi!7chu,mod3a:sim
 nabiru,jzd,(na)bìrù,mod,,(na-)bi*ru*,mod1:sim
-nabidxi,jzd,(na)bidxi,mod,"EJG, ND, VP",(na-)bidxi,mod1a:sim
+nabidxi,jzd,(na)bidxi,mod,EJG;ND;VP,(na-)bidxi,mod1a:sim
 nabo7nyo,jzd,(na)bó'ño',mod,GPB,(na-)bo!7nyo,mod3a:sim
-nabumbu,jzd,(na)bumbù,mod,"EJG, ND, VP",(na-)bumbu*,mod1a:sim
-nabyaa,jzd,(na)biaà,mod,"EJG, GPB, ND, VP",(na-)byaa*,mod1a:sim
+nabumbu,jzd,(na)bumbù,mod,EJG;ND;VP,(na-)bumbu*,mod1a:sim
+nabyaa,jzd,(na)biaà,mod,EJG;GPB;ND;VP,(na-)byaa*,mod1a:sim
 nacha7ka,jzd,(na)chá'ca',mod,,(na-)cha!7ka,mod1a:sim
-nachacha7,jzd,(na)chachá',mod,"EJG, GPB, VP",(na-)chacha!7,mod1a
+nachacha7,jzd,(na)chachá',mod,EJG;GPB;VP,(na-)chacha!7,mod1a
 nachi7,jzd,(na)chì',mod,,(na-)chi*7,mod1a
-nadxa7,jzd,(na)dxá',mod,"EJG, GPB",(na-)dxa!7,mod3a
+nadxa7,jzd,(na)dxá',mod,EJG;GPB,(na-)dxa!7,mod3a
 nagudaa,jzd,(na)gudaà,mod,,(na-)gu-daa*,mod1a
-nakaanga,jzd,(na)caanga',mod,"EJG, VP",(na-)kaanga,mod1a
-nakaawa,jzd,(na)caahua',mod,"GPB, ND",(na-)kaawa,mod1a
-nakeebe,jzd,(na)queebe',mod,"EJG, VP",(na-)keebe,mod1a
-nakubi,jzd,(na)cùbi,mod,"EJG, GPB, ND, VP",(na-)ku*bi,mod1a
-nala,jzd,(na)là,mod,"EJG, GPB, VP",(na-)la*,mod1a
-nalagalu,jzd,(na-)laga (lu),mod,"EJG, GPB, VP",(na-)laga (lu),mod1
-nalilli,jzd,(na)lillì,mod,"EJG, GPB, ND, VP",(na-)lilli*,mod1a
+nakaanga,jzd,(na)caanga',mod,EJG;VP,(na-)kaanga,mod1a
+nakaawa,jzd,(na)caahua',mod,GPB;ND,(na-)kaawa,mod1a
+nakeebe,jzd,(na)queebe',mod,EJG;VP,(na-)keebe,mod1a
+nakubi,jzd,(na)cùbi,mod,EJG;GPB;ND;VP,(na-)ku*bi,mod1a
+nala,jzd,(na)là,mod,EJG;GPB;VP,(na-)la*,mod1a
+nalagalu,jzd,(na-)laga (lu),mod,EJG;GPB;VP,(na-)laga (lu),mod1
+nalilli,jzd,(na)lillì,mod,EJG;GPB;ND;VP,(na-)lilli*,mod1a
 nama7,jzd,(na)má',mod,GPB,(na-)ma!7,mod1a
 nanazha,jzd,(na)naxà,mod,GPB,(na-)nazha*,mod
-nandase,jzd,(na)ndase,mod,"EJG, GPB, ND",(na-)nd.ase,mod
-narenda,jzd,(na)rèndà,mod,"EJG, VP",(na-)re*nda*,mod1~3
+nandase,jzd,(na)ndase,mod,EJG;GPB;ND,(na-)nd.ase,mod
+narenda,jzd,(na)rèndà,mod,EJG;VP,(na-)re*nda*,mod1~3
 natunku,jzd,(na)tùncu,mod,GPB,(na-)tu*nku,mod
-nayaabi,jzd,(na)yaabi',mod,"EJG, GPB, ND, VP",(na-)yaabi,mod1:sim
+nayaabi,jzd,(na)yaabi',mod,EJG;GPB;ND;VP,(na-)yaabi,mod1:sim
 be,jzd,be,prn,GPB,+be*,prn:3r
 di7,jzd,dí',dem,GPB,+di!7,dem
 du,jzd,du,prn,GPB,+du*,prn:4X
 ka7,jzd,cá',prt,,+ka!7,prt
-ka,jzd,cà,dem,"GPB, ND, VP",+ka*,dem
-ke,jzd,què,dem,"GPB, ND, VP",+ke*,dem
-keka,jzd,quècà,dem,"GPB, ND, VP",+ke* +ka*,dem
-la,jzd,lá,int,"EJG, GPB, ND, VP",+la!,int
+ka,jzd,cà,dem,GPB;ND;VP,+ka*,dem
+ke,jzd,què,dem,GPB;ND;VP,+ke*,dem
+keka,jzd,quècà,dem,GPB;ND;VP,+ke* +ka*,dem
+la,jzd,lá,int,EJG;GPB;ND;VP,+la!,int
 lu7,jzd,lu',prn,GPB,+lu7,prn:2
 me,jzd,me,prn,GPB,+me*,prn:3n-r
-ni,jzd,ni,prn,"GPB, ND, VP",+ni*,prn:3i
+ni,jzd,ni,prn,GPB;ND;VP,+ni*,prn:3i
 ni7,jzd,ni',prn,GPB,+ni7,prn:3n
 nu,jzd,nu,prn,GPB,+nu*,prn:4I
 tu,jzd,tu,prn,GPB,+tu*,prn:5
 ya7,jzd,yá',prn,,+ya!7,prn:1
-zha,jzd,xà,prn,"GPB, VP",+zha*,prn:3m
-zhe,jzd,xè,prn,"GPB, VP",+zhe*,prn:3ch
-ywa7,jzd,rua'  ~ riua',v,"GPB, ND, RLC",-(y.)wa7,vA~B:t
-a,jzd,ra,v,"EJG, GPB, VP",-a,v:i
-a7ga,jzd,ra'ga',v,"EJG, GPB, ND, VP",-a7ga,vC:i
-a7sa1,jzd,ra'sa',v,"EJG, GPB, ND, VP",-a7sa,vC:t
-a7sa2,jzd,ra'sa',v,"GPB, ND",-a7sa,vC:i
-a7ta,jzd,ra'ta',v,"EJG, GPB, ND, VP",-a7ta,vC:i
-aana,jzd,raana',v,"EJG, GPB, ND, VP",-aana,vB:t
+zha,jzd,xà,prn,GPB;VP,+zha*,prn:3m
+zhe,jzd,xè,prn,GPB;VP,+zhe*,prn:3ch
+ywa7,jzd,rua'  ~ riua',v,GPB;ND;RLC,-(y.)wa7,vA~B:t
+a,jzd,ra,v,EJG;GPB;VP,-a,v:i
+a7ga,jzd,ra'ga',v,EJG;GPB;ND;VP,-a7ga,vC:i
+a7sa1,jzd,ra'sa',v,EJG;GPB;ND;VP,-a7sa,vC:t
+a7sa2,jzd,ra'sa',v,GPB;ND,-a7sa,vC:i
+a7ta,jzd,ra'ta',v,EJG;GPB;ND;VP,-a7ta,vC:i
+aana,jzd,raana',v,EJG;GPB;ND;VP,-aana,vB:t
 aande,jzd,raande',v,GPB,-aande,vA:i
-abi,jzd,rabi,v,"EJG, GPB, ND, VP",-abi,vCirr:a
+abi,jzd,rabi,v,EJG;GPB;ND;VP,-abi,vCirr:a
 abidiidxagidxa,jzd,rabi diidxa' guìdxa,v,GPB,-abi # diidxa gi*dxa,vCirr:t
-abi-2,jzd,rabì,v,"EJG, GPB, ND, VP",-abi*,vC:a
+abi-2,jzd,rabì,v,EJG;GPB;ND;VP,-abi*,vC:a
 abiabisi,jzd,rabì rabìsì,v,GPB,-abi* -abi* +si*,vC:a
-ache,jzd,rache,v,"EJG, GPB, ND, VP",-ache,vC:i
-achelu,jzd,rache lu,v,"EJG, GPB, ND",-ache # lu,vC:i
+ache,jzd,rache,v,EJG;GPB;ND;VP,-ache,vC:i
+achelu,jzd,rache lu,v,EJG;GPB;ND,-ache # lu,vC:i
 achereza,jzd,rache rireza,lf,GPB,-ache -reza,lf:vC:i # vB:i
-ache-2,jzd,rachè,v,"EJG, GPB, ND, VP",-ache*,vC:i
+ache-2,jzd,rachè,v,EJG;GPB;ND;VP,-ache*,vC:i
 achextiidxa,jzd,rachè xtiidxa',v,GPB,-ache* # x.tiidxa,vC:i
-achelu-2,jzd,rachelu,v,"EJG, GPB, ND, VP",-ache=lu,vC:t
-achendu,jzd,rachendu,v,"EJG, GPB, ND",-ache=ndu,vC:i
-achenisarwaa,jzd,rachenisa ruaa,v,"EJG, GPB",-ache=nisa # rwaa,vC:i
-achexki7,jzd,rachexqui',v,"EJG, GPB",-ache=x.ki7,vC:i
+achelu-2,jzd,rachelu,v,EJG;GPB;ND;VP,-ache=lu,vC:t
+achendu,jzd,rachendu,v,EJG;GPB;ND,-ache=ndu,vC:i
+achenisarwaa,jzd,rachenisa ruaa,v,EJG;GPB,-ache=nisa # rwaa,vC:i
+achexki7,jzd,rachexqui',v,EJG;GPB,-ache=x.ki7,vC:i
 achexki7xkula7,jzd,rachexqui' xculà',v,GPB,-ache=x.ki7 x.ku-la*7,vC:i
-acheyuuba,jzd,racheyuuba',v,"EJG, GPB, VP",-ache=yuuba,vC:i
-achezhniidxi,jzd,rachexniìdxì',v,"EJG, GPB",-ache=zh.nii*dxi*,vC:i
-aka,jzd,raca,v,"EJG, GPB, ND, VP",-aka,vC:i
+acheyuuba,jzd,racheyuuba',v,EJG;GPB;VP,-ache=yuuba,vC:i
+achezhniidxi,jzd,rachexniìdxì',v,EJG;GPB,-ache=zh.nii*dxi*,vC:i
+aka,jzd,raca,v,EJG;GPB;ND;VP,-aka,vC:i
 akabatayar,jzd,raca batayár,v,GPB,-aka # bata-ya!r,vC:i
 akabi,jzd,raca bi,v,GPB,-aka # bi,vC:i
 akabibu,jzd,raca bìbu,v,GPB,-aka # bi*bu,vC:i vers
-akabigu,jzd,raca bigù,v,"EJG, GPB, VP",-aka # bi-gu*,vC:i vers
+akabigu,jzd,raca bigù,v,EJG;GPB;VP,-aka # bi-gu*,vC:i vers
 akabupu,jzd,raca bupu,v,GPB,-aka # bupu,vC:i vers
 akachingiili,jzd,raca chinguiìlì',v,GPB,-aka # chi-ngii*li*,vC:i
-akade,jzd,raca de,v,"EJG, GPB, VP",-aka # de,vC:i vers
+akade,jzd,raca de,v,EJG;GPB;VP,-aka # de,vC:i vers
 akadeyu,jzd,raca de yu,v,GPB,-aka # de+ yu,vC:i
 akage7la,jzd,raca gue'la',v,GPB,-aka # ge7la,vC:i vers
-akagi,jzd,raca gui,v,"EJG, GPB",-aka # gi,vC:i
+akagi,jzd,raca gui,v,EJG;GPB,-aka # gi,vC:i
 akaike,jzd,raca ique,v,GPB,-aka # ike,vC:i
-akanabyuzhe,jzd,raca nabiùxè,v,"EJG, GPB",-aka # na-byu*zhe*,vC:i vers
-akanadipa7,jzd,raca nadipá',v,"GPB, ND",-aka # na-dipa!7,vA:i vers
-akanaduxu7,jzd,raca naduxhú',v,"GPB, VP",-aka # na-duxu!7,vC:i vers
+akanabyuzhe,jzd,raca nabiùxè,v,EJG;GPB,-aka # na-byu*zhe*,vC:i vers
+akanadipa7,jzd,raca nadipá',v,GPB;ND,-aka # na-dipa!7,vA:i vers
+akanaduxu7,jzd,raca naduxhú',v,GPB;VP,-aka # na-duxu!7,vC:i vers
 akanadxaba7,jzd,raca nadxabá',v,GPB,-aka # na-dxaba!7,vC:i vers
 akanala,jzd,raca nalà,v,GPB,-aka # na-la*,vC:i vers
 akananene,jzd,raca nanenè,v,GPB,-aka # na-nene*,vC:i vers
-akanawati,jzd,raca nahuatì,v,"EJG, GPB",-aka # na-wati*,vC:i vers
+akanawati,jzd,raca nahuatì,v,EJG;GPB,-aka # na-wati*,vC:i vers
 akaniza,jzd,raca niza,v,GPB,-aka # niza,vC:i vers
 akaposa,jzd,raca pòsa,v,GPB,-aka # po*sa,vC:i vers
-akapura,jzd,raca purá,v,"EJG, GPB, VP",-aka # pu-ra!,vC:i
-akaraya,jzd,raca ràya,v,"GPB, VP",-aka # ra*ya,vC:t
-akatira,jzd,raca tirá,v,"EJG, GPB, ND",-aka # ti-ra!,vC:i
-akatobisi,jzd,raca tobisì,v,"GPB, VP",-aka # tobi +si*,vC:i vers
+akapura,jzd,raca purá,v,EJG;GPB;VP,-aka # pu-ra!,vC:i
+akaraya,jzd,raca ràya,v,GPB;VP,-aka # ra*ya,vC:t
+akatira,jzd,raca tirá,v,EJG;GPB;ND,-aka # ti-ra!,vC:i
+akatobisi,jzd,raca tobisì,v,GPB;VP,-aka # tobi +si*,vC:i vers
 akawadxi,jzd,raca huadxi,v,GPB,-aka # wa-dxi,vC:i
-akaxkaani,jzd,raca xcaani',v,"EJG, GPB, VP",-aka # x.kaani,vC:i
+akaxkaani,jzd,raca xcaani',v,EJG;GPB;VP,-aka # x.kaani,vC:i
 akaxti7,jzd,raca xtì',v,GPB,-aka # x.ti*7,vC:i
-akalanixpido7,jzd,raca lani xpido',v,"GPB, ND",-aka la-ni x.pi-do7,vC:i
+akalanixpido7,jzd,raca lani xpido',v,GPB;ND,-aka la-ni x.pi-do7,vC:i
 akaugar,jzd,raca ugár,v,GPB,-aka u-ga!r,vC:i
 akaayar,jzd,racaayá'r,v,GPB,-aka=a-ya!r,vC:i
 akabelle,jzd,racabelle,v,GPB,-aka=belle,vC:i vers
 akabenye,jzd,racabeñe,v,GPB,-aka=benye,vC:i vers
-akabiidi,jzd,racabiidi',v,"EJG, GPB, VP",-aka=biidi,vC:i vers
-akabya7,jzd,racabia',v,"EJG, GPB, VP",-aka=bya7,vC
-akachaawi,jzd,racachaahui',v,"EJG, GPB, VP",-aka=chaawi,vC:i vers
-akachanda,jzd,racachandà,v,"EJG, GPB",-aka=chanda*,vC:i
-akaditi,jzd,racaditi,v,"EJG, GPB, ND",-aka=diti,vC:i
-akadxiinya,jzd,racadxiiña',v,"EJG, GPB",-aka=dxiinya,vC:i
-akadxita,jzd,racadxita,v,"EJG, GPB, ND",-aka=dxita,vC:i vers
+akabiidi,jzd,racabiidi',v,EJG;GPB;VP,-aka=biidi,vC:i vers
+akabya7,jzd,racabia',v,EJG;GPB;VP,-aka=bya7,vC
+akachaawi,jzd,racachaahui',v,EJG;GPB;VP,-aka=chaawi,vC:i vers
+akachanda,jzd,racachandà,v,EJG;GPB,-aka=chanda*,vC:i
+akaditi,jzd,racaditi,v,EJG;GPB;ND,-aka=diti,vC:i
+akadxiinya,jzd,racadxiiña',v,EJG;GPB,-aka=dxiinya,vC:i
+akadxita,jzd,racadxita,v,EJG;GPB;ND,-aka=dxita,vC:i vers
 akafew,jzd,racaféu,v,GPB,-aka=fe!w,vC:i vers
 akafewladxido7,jzd,racaféu ladxido',v,GPB,-aka=fe!w # ladxi=do7,vC:i vers
 akaflijir,jzd,racaflijír,v,GPB,-aka=fli-ji!r,vC:i
-akaga,jzd,racaga,v,"EJG, GPB",-aka=ga,vC:i
-akagela,jzd,racaguela,v,"EJG, GPB",-aka=gela,vC:i vers
+akaga,jzd,racaga,v,EJG;GPB,-aka=ga,vC:i
+akagela,jzd,racaguela,v,EJG;GPB,-aka=gela,vC:i vers
 akajubilar,jzd,racajubilár,v,GPB,-aka=jubi-la!r,vC:i
 akakejar,jzd,racaquejár,v,GPB,-aka=ke-ja!r,vC:i
 akakonfyar,jzd,racaconfiár,v,GPB,-aka=ko-nfya!r,vC:i
 akakurar,jzd,racacurár,v,GPB,-aka=ku-ra!r,vC:i
 akakwajar,jzd,racacuajár,v,GPB,-aka=kwa-ja!r,vC:i
-akala7dxi,jzd,racala'dxi',v,"EJG, GPB, ND, VP",-aka=la7dxi,vC:t
-akalu,jzd,racalu,v,"EJG, GPB, VP",-aka=lu,vC:i
+akala7dxi,jzd,racala'dxi',v,EJG;GPB;ND;VP,-aka=la7dxi,vC:t
+akalu,jzd,racalu,v,EJG;GPB;VP,-aka=lu,vC:i
 akalugu7,jzd,racalugú',v,GPB,-aka=lugu!7,vC:i
-akamanchar,jzd,racamanchár,v,"GPB, VP",-aka=ma-ncha!r,vC:i
+akamanchar,jzd,racamanchár,v,GPB;VP,-aka=ma-ncha!r,vC:i
 akapasar1,jzd,racapasár,v,GPB,-aka=pa-sa!r,vC:i
 akapasar2,jzd,racapasár,v,GPB,-aka=pa-sa!r,vC:i
 akaprobechar,jzd,racaprobechár,v,GPB,-aka=probe-cha!r,vC:i
 akarretirar,jzd,racarretirár,v,GPB,-aka=rreti-ra!r,vC:i
 akasigura,jzd,racasigurá,v,GPB,-aka=sigu-ra!,vC:t
-akatrasar,jzd,racatrasár,v,"GPB, ND",-aka=tra-sa!r,vC:i
-alla,jzd,ralla,v,"EJG, GPB, ND, VP",-alla,vC:i
-allazee,jzd,rallazee,v,"EJG, GPB",-alla=zee,vC:i
-anda1,jzd,randà,v,"EJG, GPB",-anda*,vC:i
-anda2,jzd,randà,v,"EJG, GPB",-anda*,vC:i
-anda3,jzd,randà,v,"EJG, GPB, ND",-anda*,vC:a
+akatrasar,jzd,racatrasár,v,GPB;ND,-aka=tra-sa!r,vC:i
+alla,jzd,ralla,v,EJG;GPB;ND;VP,-alla,vC:i
+allazee,jzd,rallazee,v,EJG;GPB,-alla=zee,vC:i
+anda1,jzd,randà,v,EJG;GPB,-anda*,vC:i
+anda2,jzd,randà,v,EJG;GPB,-anda*,vC:i
+anda3,jzd,randà,v,EJG;GPB;ND,-anda*,vC:a
 andadyaga,jzd,randàdiaga,v,GPB,-anda*=dyaga,vC:i
-apa,jzd,rapa,v,"EJG, GPB, ND, VP",-apa,vC:t
+apa,jzd,rapa,v,EJG;GPB;ND;VP,-apa,vC:t
 apabyaani,jzd,rapa biaani',v,GPB,-apa # b.yaani,vC:t
 apapaskwa,jzd,rapa pàscua,v,GPB,-apa # pa*skwa,vC:t
-apa-2,jzd,rapà,v,"EJG, GPB, ND, VP",-apa*,vC:t
-apagendabyaani,jzd,rapà guendabiaani',v,"EJG, GPB",-apa* # genda+ b.yaani,vC:t
+apa-2,jzd,rapà,v,EJG;GPB;ND;VP,-apa*,vC:t
+apagendabyaani,jzd,rapà guendabiaani',v,EJG;GPB,-apa* # genda+ b.yaani,vC:t
 apalu,jzd,rapàlu,v,EJG,-apa*=lu,vC:t
-asi,jzd,rasi,v,"EJG, GPB, ND, VP",-asi,vC:i
+asi,jzd,rasi,v,EJG;GPB;ND;VP,-asi,vC:i
 asinextobi,jzd,rasinè xtóbi,v,GPB,-asi=ne* # x.to!bi,vC:i
-ati,jzd,rati,v,"GPB, ND, RGL, VP",-ati,vC:i
-awi,jzd,rahuì,v,"EJG, GPB, ND, VP",-awi*,vC:t
-awinisa,jzd,rahuì nisa,v,"EJG, GPB",-awi* # nisa,vC:t
-axa,jzd,raxha,v,"EJG, GPB, ND, VP",-axa,vC:t
+ati,jzd,rati,v,GPB;ND;RGL;VP,-ati,vC:i
+awi,jzd,rahuì,v,EJG;GPB;ND;VP,-awi*,vC:t
+awinisa,jzd,rahuì nisa,v,EJG;GPB,-awi* # nisa,vC:t
+axa,jzd,raxha,v,EJG;GPB;ND;VP,-axa,vC:t
 axadela7dxido7,jzd,raxha de la'dxi'do',v,GPB,-axa # de+ la7dxi=do7,vC:t
 axadexku,jzd,raxha de xcu,v,GPB,-axa # de+ x.ku,vC:t
 axabelle,jzd,raxhabelle,v,GPB,-axa=belle,vC:i
 axaike,jzd,raxhaique,v,GPB,-axa=ike,vC:i
 axalu,jzd,raxhalu,v,,-axa=lu,vC:i
 axane,jzd,raxhanè,v,GPB,-axa=ne*,vC:t
-axanyee,jzd,raxhañee,v,"GPB, ND",-axa=nyee,vC:i
+axanyee,jzd,raxhañee,v,GPB;ND,-axa=nyee,vC:i
 axaxtuxu,jzd,raxhaxtuxhu,v,GPB,-axa=x.tuxu,vC:i
-aze,jzd,raze,v,"EJG, GPB, ND, VP",-aze,vC:i
-azebiga7,jzd,raze biga',v,"EJG, GPB",-aze # bi-ga7,vC:i
-ba7ki,jzd,riba'qui',v,"EJG, GPB, ND, VP",-b.a7ki,vD(p>l):t
-ba7na,jzd,riba'na',v,"EJG, GPB, ND, VP",-b.a7na,vD(p>l):t
-bagu1,jzd,ribagu,v,"EJG, GPB, VP",-b.agu,vD(p>l):t
-bagu2,jzd,ribagu,v,"EJG, GPB, VP",-b.agu,vD(p>l):t
+aze,jzd,raze,v,EJG;GPB;ND;VP,-aze,vC:i
+azebiga7,jzd,raze biga',v,EJG;GPB,-aze # bi-ga7,vC:i
+ba7ki,jzd,riba'qui',v,EJG;GPB;ND;VP,-b.a7ki,vD(p>l):t
+ba7na,jzd,riba'na',v,EJG;GPB;ND;VP,-b.a7na,vD(p>l):t
+bagu1,jzd,ribagu,v,EJG;GPB;VP,-b.agu,vD(p>l):t
+bagu2,jzd,ribagu,v,EJG;GPB;VP,-b.agu,vD(p>l):t
 beebiidxi,jzd,ribeè biidxi',v,GPB,-b.ee* # biidxi,vD(p>l):t
 beegela1,jzd,ribeè guela,v,EJG,-b.ee* # gela,vD(p>l):t
 beendu,jzd,ribeè ndu,v,GPB,-b.ee* ndu,vD(p>l):t
 beebiitu,jzd,ribeèbiitù',v,GPB,-b.ee*=biitu*,vD(p>l):t
-beeya,jzd,ribeèya',v,"EJG, GPB",-b.ee*=ya^,vD(p>l):t
-beza,jzd,ribezà,v,"EJG, GPB, VP",-b.eza*,vD(p>l):t
+beeya,jzd,ribeèya',v,EJG;GPB,-b.ee*=ya^,vD(p>l):t
+beza,jzd,ribezà,v,EJG;GPB;VP,-b.eza*,vD(p>l):t
 baa,jzd,ribaà,v,EJG,-baa*,vA:i
-baba,jzd,ribaba,v,"EJG, GPB, ND, VP",-baba,vA:i
-bana7,jzd,ribaná',v,"EJG, GPB, ND, VP",-bana!7,vA:t
-bani,jzd,ribani,v,"GPB, ND, VP",-bani,vA:i
-bani-2,jzd,ribanì,v,"EJG, GPB, VP",-bani*,vA:i
-bi7xu,jzd,ribi'xhu',v,"EJG, GPB, ND, VP",-bi7xu,vA:i
-chezalayu,jzd,richeza layu,v,"EJG, GPB, ND, VP",-cheza # la=yu,vB:caus
-du7bayu,jzd,ridu'ba'yu,v,"EJG, GPB, VP",-d.u7ba=yu,vA:i med
-di7diya,jzd,ridi'di'ya,v,"EJG, GPB",-di7di=ya,vC:i
-dinde,jzd,ridindè,v,"EJG, GPB, VP",-dinde*,vC:i
-dxaaganiza,jzd,ridxaagà' niza,v,"EJG, GPB",-dxaaga* # niza,vA:i
-dxi7ba,jzd,ridxi'ba',v,"EJG, GPB, ND, VP",-dxi7ba,vA:a
-ga7na,jzd,riga'na',v,"EJG, GPB, ND, RGL, VP",-g.a7na,vD(k>t):t
-gapa,jzd,rigapà,v,"EJG, GPB, ND, VP",-g.apa*,vD(k>t):t
+baba,jzd,ribaba,v,EJG;GPB;ND;VP,-baba,vA:i
+bana7,jzd,ribaná',v,EJG;GPB;ND;VP,-bana!7,vA:t
+bani,jzd,ribani,v,GPB;ND;VP,-bani,vA:i
+bani-2,jzd,ribanì,v,EJG;GPB;VP,-bani*,vA:i
+bi7xu,jzd,ribi'xhu',v,EJG;GPB;ND;VP,-bi7xu,vA:i
+chezalayu,jzd,richeza layu,v,EJG;GPB;ND;VP,-cheza # la=yu,vB:caus
+du7bayu,jzd,ridu'ba'yu,v,EJG;GPB;VP,-d.u7ba=yu,vA:i med
+di7diya,jzd,ridi'di'ya,v,EJG;GPB,-di7di=ya,vC:i
+dinde,jzd,ridindè,v,EJG;GPB;VP,-dinde*,vC:i
+dxaaganiza,jzd,ridxaagà' niza,v,EJG;GPB,-dxaaga* # niza,vA:i
+dxi7ba,jzd,ridxi'ba',v,EJG;GPB;ND;VP,-dxi7ba,vA:a
+ga7na,jzd,riga'na',v,EJG;GPB;ND;RGL;VP,-g.a7na,vD(k>t):t
+gapa,jzd,rigapà,v,EJG;GPB;ND;VP,-g.apa*,vD(k>t):t
 gapaxxyaa,jzd,rigapàxhiaà,v,GPB,-g.apa*=x.xyaa*,vD(k>t):i
-gapayu,jzd,rigapàyu,v,"EJG, GPB, ND",-g.apa*=yu,vD(k>t):t
-gapazha7na,jzd,rigapàxa'na',v,"EJG, GPB",-g.apa*=zha7na,vD(k>t):i
+gapayu,jzd,rigapàyu,v,EJG;GPB;ND,-g.apa*=yu,vD(k>t):t
+gapazha7na,jzd,rigapàxa'na',v,EJG;GPB,-g.apa*=zha7na,vD(k>t):i
 gapana7,jzd,rigapanà',v,GPB,-g.apa=na*7,vD(k>t)
-gi7babiidxi,jzd,rigui'ba'biidxi',v,"EJG, GPB",-g.i7ba=biidxi,vD(k>ch):i med
-gibi,jzd,riguibi,v,"EJG, GPB, VP",-g.ibi,vD(k>ch):t
-gibixxyaa,jzd,riguibi xhiaà,v,"EJG, GPB, ND, VP",-g.ibi # x.xyaa*,vD(k>ch):t
-gibilaga,jzd,riguibilaga,v,"EJG, GPB",-g.ibi=laga,vD(k>ch):i
-gichexki7,jzd,riguichexqui',v,"EJG, GPB",-g.iche=x.ki7,vD(k>t):t
+gi7babiidxi,jzd,rigui'ba'biidxi',v,EJG;GPB,-g.i7ba=biidxi,vD(k>ch):i med
+gibi,jzd,riguibi,v,EJG;GPB;VP,-g.ibi,vD(k>ch):t
+gibixxyaa,jzd,riguibi xhiaà,v,EJG;GPB;ND;VP,-g.ibi # x.xyaa*,vD(k>ch):t
+gibilaga,jzd,riguibilaga,v,EJG;GPB,-g.ibi=laga,vD(k>ch):i
+gichexki7,jzd,riguichexqui',v,EJG;GPB,-g.iche=x.ki7,vD(k>t):t
 giibizhuba7,jzd,riguiibi' xubá',v,GPB,-g.iibi # zhuba!7,vD(k>t):t
-gu7ba,jzd,rigu'ba',v,"EJG, GPB, VP",-g.u7ba,vD(k>t):t
-gu7babi,jzd,rigu'ba' bi,v,"EJG, GPB, VP",-g.u7ba # bi,vD(k>t):t
-gu7bagizhi,jzd,rigu'ba' guixi,v,"EJG, GPB",-g.u7ba # gizhi,vD(k>t):t
+gu7ba,jzd,rigu'ba',v,EJG;GPB;VP,-g.u7ba,vD(k>t):t
+gu7babi,jzd,rigu'ba' bi,v,EJG;GPB;VP,-g.u7ba # bi,vD(k>t):t
+gu7bagizhi,jzd,rigu'ba' guixi,v,EJG;GPB,-g.u7ba # gizhi,vD(k>t):t
 gu7barwaa,jzd,rigu'ba' ruaa,v,GPB,-g.u7ba # rwaa,vD(k>t):t
 gu7bayuze,jzd,rigu'ba' yùzè,v,GPB,-g.u7ba # yu*ze*,vD(k>t):t
-gu7bana7,jzd,rigu'ba'nà',v,"EJG, GPB",-g.u7ba=na*7,vD(k>t):t
-gu7bandaani,jzd,rigu'ba'ndaani',v,"EJG, GPB, ND",-g.u7ba=ndaani,vD(k>t):t
-gu7banyee,jzd,rigu'ba'ñee,v,"EJG, GPB, ND",-g.u7ba=nyee,vD(k>t):i
+gu7bana7,jzd,rigu'ba'nà',v,EJG;GPB,-g.u7ba=na*7,vD(k>t):t
+gu7bandaani,jzd,rigu'ba'ndaani',v,EJG;GPB;ND,-g.u7ba=ndaani,vD(k>t):t
+gu7banyee,jzd,rigu'ba'ñee,v,EJG;GPB;ND,-g.u7ba=nyee,vD(k>t):i
 gu7barwaa-2,jzd,rigu'ba'ruaa,v,GPB,-g.u7ba=rwaa,vD(k>t):t
-gu7bayu,jzd,rigu'ba'yu,v,"GPB, VP",-g.u7ba=yu,vD(k>t):t
+gu7bayu,jzd,rigu'ba'yu,v,GPB;VP,-g.u7ba=yu,vD(k>t):t
 gu7bazhii,jzd,rigu'ba'xii,v,GPB,-g.u7ba=zhii,vD(k>t):t
-guubini,jzd,riguu bini,v,"GPB, VP",-g.uu # bi-ni,vD(k>l):t
+guubini,jzd,riguu bini,v,GPB;VP,-g.uu # bi-ni,vD(k>l):t
 ga7,jzd,riga',v,GPB,-ga7,vA
-gu7bageza,jzd,rigu'ba' gueza,v,"EJG, GPB",-gu7ba # geza,vD(k>t):t
-guundu,jzd,riguundu',v,"EJG, GPB, ND, VP",-guundu,vA:i
-ka-2,jzd,rica,v,"EJG, GPB, ND, VP",-ka,vBirr:i
-kabe,jzd,rica be,v,"EJG, GPB",-ka # be,vBirr:i
-kabixiidi,jzd,rica bixhiidi',v,"EJG, GPB, ND",-ka # bi-xiidi,vBirr:i
-kabi7xu,jzd,rica bi'xhu',v,"EJG, GPB",-ka # bi7xu,vBirr:i
-kala7dxido7,jzd,rica la'dxi'do',v,"EJG, GPB, VP",-ka # la7dxi=do7,vBirr:i
+gu7bageza,jzd,rigu'ba' gueza,v,EJG;GPB,-gu7ba # geza,vD(k>t):t
+guundu,jzd,riguundu',v,EJG;GPB;ND;VP,-guundu,vA:i
+ka-2,jzd,rica,v,EJG;GPB;ND;VP,-ka,vBirr:i
+kabe,jzd,rica be,v,EJG;GPB,-ka # be,vBirr:i
+kabixiidi,jzd,rica bixhiidi',v,EJG;GPB;ND,-ka # bi-xiidi,vBirr:i
+kabi7xu,jzd,rica bi'xhu',v,EJG;GPB,-ka # bi7xu,vBirr:i
+kala7dxido7,jzd,rica la'dxi'do',v,EJG;GPB;VP,-ka # la7dxi=do7,vBirr:i
 kalugiiba,jzd,rica lu guiiba',v,GPB,-ka # lu giiba,vBirr:i
 kanezaike,jzd,rica neza ique,v,GPB,-ka # neza ike,vBirr:i
 kapuntal,jzd,rica puntál,v,GPB,-ka # pu-nta!l,vBirr:i
 kaxtwi,jzd,rica xtui,v,GPB,-ka # x.twi,vBirr:i
 kayuubayaa,jzd,rica yuuba' yaa,v,GPB,-ka # yuuba yaa,vBirr:i
-kabi,jzd,rica  bi,v,"EJG, GPB, VP",-ka #= bi,vBirr:i
+kabi,jzd,rica  bi,v,EJG;GPB;VP,-ka #= bi,vBirr:i
 karidxi,jzd,rica  ridxi,v,GPB,-ka #= ridxi,vBirr:i
 karayu,jzd,rica ràyu,v,GPB,-ka ra*yu,vBirr:i
-kazhibeewu,jzd,rica xì beeù',lf,"EJG, GPB",-ka zhi* beewu*,lf:vBirr:i
+kazhibeewu,jzd,rica xì beeù',lf,EJG;GPB,-ka zhi* beewu*,lf:vBirr:i
 kazhuba7,jzd,rica xubá',v,GPB,-ka zhuba!7,vBirr:i
-kabyeke,jzd,ricabieque,v,"EJG, GPB, VP",-ka=b.y.eke,vBirr:i
+kabyeke,jzd,ricabieque,v,EJG;GPB;VP,-ka=b.y.eke,vBirr:i
 kabakaanda,jzd,ricabacaanda',v,GPB,-ka=ba-kaanda,vBirr:i
 kabelu,jzd,ricabe lu,v,GPB,-ka=be # lu,vBirr:i
-kagi,jzd,ricagui,v,"EJG, GPB, VP",-ka=gi,vBirr:i
-kagye7,jzd,ricaguie',v,"EJG, GPB, VP",-ka=gye7,vBirr:i
-kaike,jzd,ricaique,v,"EJG, GPB",-ka=ike,vBirr:i
-kalu,jzd,ricalu,v,"EJG, GPB, VP",-ka=lu,vBirr:i
-kana7,jzd,ricanà',v,"EJG, GPB, VP",-ka=na*7,vBirr:i
-kanu,jzd,ricanù,v,"EJG, GPB",-ka=nu*,vBirr:t
+kagi,jzd,ricagui,v,EJG;GPB;VP,-ka=gi,vBirr:i
+kagye7,jzd,ricaguie',v,EJG;GPB;VP,-ka=gye7,vBirr:i
+kaike,jzd,ricaique,v,EJG;GPB,-ka=ike,vBirr:i
+kalu,jzd,ricalu,v,EJG;GPB;VP,-ka=lu,vBirr:i
+kana7,jzd,ricanà',v,EJG;GPB;VP,-ka=na*7,vBirr:i
+kanu,jzd,ricanù,v,EJG;GPB,-ka=nu*,vBirr:t
 kayu,jzd,ricayu,v,GPB,-ka=yu,vBirr:i
-kaa,jzd,ricaà,v,"EJG, GPB, ND, VP",-kaa*,vBirr:t
-kaanaaze,jzd,ricaà rinaaze',v,"EJG, GPB",-kaa* # -naaze,"vBirr, lf"
+kaa,jzd,ricaà,v,EJG;GPB;ND;VP,-kaa*,vBirr:t
+kaanaaze,jzd,ricaà rinaaze',v,EJG;GPB,-kaa* # -naaze,"vBirr, lf"
 kaadyuzhi,jzd,ricaà Dyú'xi,v,GPB,-kaa* # Dyu!zhi,vBirr:t
-kaabi,jzd,ricaà bi,v,"EJG, GPB, VP",-kaa* # bi,vBirr:t
+kaabi,jzd,ricaà bi,v,EJG;GPB;VP,-kaa* # bi,vBirr:t
 kaajnizhe,jzd,ricaà jnìxè,v,GPB,-kaa* # j.ni*zhe*,vBirr:t
 kaanezaike,jzd,ricaà neza ique,v,GPB,-kaa* # neza ike,vBirr
-kaasaa,jzd,ricaà saa,v,"EJG, GPB, VP",-kaa* # saa,vBirr
-kaaxtiidxa,jzd,ricaà xtiidxa',v,"EJG, GPB",-kaa* # x.tiidxa,vBirr:t
-kaaxxeela,jzd,ricaà xheela',v,"EJG, GPB",-kaa* # x.xeela,vBirr:t
-kaazhibeewu,jzd,ricaà xi beeù',v,"GPB, ND",-kaa* zhi beewu*,"vBirr, lf"
-kaala7dxi,jzd,ricaàla'dxi',v,"EJG, GPB, ND, VP",-kaa*=la7dxi,vBirr:i
+kaasaa,jzd,ricaà saa,v,EJG;GPB;VP,-kaa* # saa,vBirr
+kaaxtiidxa,jzd,ricaà xtiidxa',v,EJG;GPB,-kaa* # x.tiidxa,vBirr:t
+kaaxxeela,jzd,ricaà xheela',v,EJG;GPB,-kaa* # x.xeela,vBirr:t
+kaazhibeewu,jzd,ricaà xi beeù',v,GPB;ND,-kaa* zhi beewu*,"vBirr, lf"
+kaala7dxi,jzd,ricaàla'dxi',v,EJG;GPB;ND;VP,-kaa*=la7dxi,vBirr:i
 kaala7dxido7,jzd,ricaàla'dxi'do',v,GPB,-kaa*=la7dxi=do7,vBirr:t
 kaaxku,jzd,ricaàxcu',v,GPB,-kaa*=x.ku,vBirr:i
-kaayu,jzd,ricaàyu',v,"EJG, GPB, VP",-kaa*=yu,vBirr
+kaayu,jzd,ricaàyu',v,EJG;GPB;VP,-kaa*=yu,vBirr
 laadxi,jzd,rilaadxi',v,GPB,-laadxi,vB:i
-naaze,jzd,rinaaze',v,"GPB, RGL, VP",-naaze,vB:t
-naazebenda,jzd,rinaaze' benda,v,"GPB, VP",-naaze # benda,vB:t
+naaze,jzd,rinaaze',v,GPB;RGL;VP,-naaze,vB:t
+naazebenda,jzd,rinaaze' benda,v,GPB;VP,-naaze # benda,vB:t
 naazena7,jzd,rinaaze' nà',v,GPB,-naaze # na*7,vB:t
-naaze-2,jzd,rinaazè',v,"EJG, GPB, VP",-naaze*,vB:t
-naazeba7du,jzd,rinaazè' ba'du',v,"EJG, GPB",-naaze* # ba7du,vB:t
+naaze-2,jzd,rinaazè',v,EJG;GPB;VP,-naaze*,vB:t
+naazeba7du,jzd,rinaazè' ba'du',v,EJG;GPB,-naaze* # ba7du,vB:t
 ndaalayu,jzd,rindaà layu,v,GPB,-ndaa* # la=yu,vB:caus
-ndadi7niza,jzd,rindadí' niza,v,"EJG, GPB, VP",-ndadi!7 # niza,vB:caus
-ndani,jzd,rindani,v,"EJG, GPB, VP",-ndani,vB:i
-pandu,jzd,ripandu,v,"EJG, GPB, ND, VP",-pandu,vA:i vers
-ree,jzd,riree,v,"EJG, GPB, ND, VP",-r.ee,vA:i
+ndadi7niza,jzd,rindadí' niza,v,EJG;GPB;VP,-ndadi!7 # niza,vB:caus
+ndani,jzd,rindani,v,EJG;GPB;VP,-ndani,vB:i
+pandu,jzd,ripandu,v,EJG;GPB;ND;VP,-pandu,vA:i vers
+ree,jzd,riree,v,EJG;GPB;ND;VP,-r.ee,vA:i
 reegana,jzd,riree gàna,v,GPB,-r.ee # ga*na,vA:i
 reejneza,jzd,riree jneza,v,GPB,-r.ee # j.neza,vA:i
 reelu,jzd,riree lu,v,GPB,-r.ee # lu,vA:i
 reemedida,jzd,riree medìda,v,GPB,-r.ee # medi*da,vA:t
 reeka,jzd,rireecà',v,GPB,-r.ee +ka*,vA:i
-reeguuna,jzd,riree guuna',v,"GPB, VP",-r.ee g.uuna,vA:i
-reeguniti,jzd,riree guniti,v,"EJG, GPB",-r.ee gu-niti,vA:i
-reeguzaabi,jzd,riree guzaabi',v,"EJG, GPB",-r.ee gu-zaabi,vA:i
+reeguuna,jzd,riree guuna',v,GPB;VP,-r.ee g.uuna,vA:i
+reeguniti,jzd,riree guniti,v,EJG;GPB,-r.ee gu-niti,vA:i
+reeguzaabi,jzd,riree guzaabi',v,EJG;GPB,-r.ee gu-zaabi,vA:i
 reeguudxizhii,jzd,riree guudxì' xii,v,GPB,-r.ee guudxi* zhii,vA:i
 reenisabakaandarwaa,jzd,riree nisabacaanda' ruaa,v,GPB,-r.ee nisa=ba-kaanda rwaa,vA:i
-reebyeke,jzd,rireebieque,v,"EJG, GPB, VP",-r.ee=b.y.eke,vA:i
-reebya7,jzd,rireebia',v,"EJG, GPB",-r.ee=bya7,vA:i
-reechu,jzd,rireechù',v,"EJG, GPB, VP",-r.ee=chu*,vA:i
-reechuuchi,jzd,rireechuùchì',v,"EJG, GPB, VP",-r.ee=chuu*chi*,vA:i
-reechwi7,jzd,rireechui',v,"EJG, GPB, VP",-r.ee=chwi7,vA:i
+reebyeke,jzd,rireebieque,v,EJG;GPB;VP,-r.ee=b.y.eke,vA:i
+reebya7,jzd,rireebia',v,EJG;GPB,-r.ee=bya7,vA:i
+reechu,jzd,rireechù',v,EJG;GPB;VP,-r.ee=chu*,vA:i
+reechuuchi,jzd,rireechuùchì',v,EJG;GPB;VP,-r.ee=chuu*chi*,vA:i
+reechwi7,jzd,rireechui',v,EJG;GPB;VP,-r.ee=chwi7,vA:i
 reechwi7zha7na,jzd,rireechui' xa'na',v,GPB,-r.ee=chwi7 zha7na,vA:i
-reedaabi,jzd,rireedaàbì',v,"EJG, GPB, ND",-r.ee=daa*bi*,vA:i
-reegite,jzd,rireegui'te,v,"EJG, GPB, ND",-r.ee=g.ite,vA:i
+reedaabi,jzd,rireedaàbì',v,EJG;GPB;ND,-r.ee=daa*bi*,vA:i
+reegite,jzd,rireegui'te,v,EJG;GPB;ND,-r.ee=g.ite,vA:i
 reegi,jzd,rireegui',v,GPB,-r.ee=gi,vA:i
 reegidiladi,jzd,rireegui'di (ladi),v,GPB,-r.ee=gidi (ladi),vA:i
 reejneza-2,jzd,rireejne'za,v,GPB,-r.ee=j.neza,vA:i
-reenaa,jzd,rireenaa,v,"EJG, GPB",-r.ee=naa,vA:i
-reene,jzd,rireenè',v,"EJG, GPB",-r.ee=ne*,vA:i
-reechekwaananaxi,jzd,rireechè' cuaana'naxhi,v,"EJG, GPB",-reeche* # kwaana=naxi,vA
+reenaa,jzd,rireenaa,v,EJG;GPB,-r.ee=naa,vA:i
+reene,jzd,rireenè',v,EJG;GPB,-r.ee=ne*,vA:i
+reechekwaananaxi,jzd,rireechè' cuaana'naxhi,v,EJG;GPB,-reeche* # kwaana=naxi,vA
 uchuxiniza,jzd,ruchuxhì niza,v,GPB,-u-chuxi* # niza,vA:caus
 udxiibabini,jzd,rudxhiiba' bini,v,GPB,-u-dx.iiba # bi-ni,vA:caus
-ugu7bageza,jzd,rugu'ba' gueza,v,"EJG, GPB",-u-g.u7ba # geza,vA:caus
+ugu7bageza,jzd,rugu'ba' gueza,v,EJG;GPB,-u-g.u7ba # geza,vA:caus
 uguugu7xu,jzd,ruguu gu'xhu',v,GPB,-u-g.uu gu7xu,vA:caus
 uguuya,jzd,ruguuya',v,GPB,-u-g.uu=ya,vA:caus
-ukiiba,jzd,ruquiiba',v,"GPB, ND",-u-k.iiba,vA:caus
-ukaagizhi,jzd,rucaa guixi,v,"EJG, GPB",-u-kaa # gizhi,vA:caus
+ukiiba,jzd,ruquiiba',v,GPB;ND,-u-k.iiba,vA:caus
+ukaagizhi,jzd,rucaa guixi,v,EJG;GPB,-u-kaa # gizhi,vA:caus
 ukwigizhi,jzd,rucui guixi,v,GPB,-u-kw.i # gizhi,vA:caus
-ulaadxi,jzd,rulaadxi',v,"EJG, GPB, VP",-u-laadxi,vA:caus
-usyu7dxu,jzd,rusiu'dxu',v,"EJG, GPB, VP",-u-s.y.u7dxu,vA:caus
+ulaadxi,jzd,rulaadxi',v,EJG;GPB;VP,-u-laadxi,vA:caus
+usyu7dxu,jzd,rusiu'dxu',v,EJG;GPB;VP,-u-s.y.u7dxu,vA:caus
 usyonna,jzd,rusionna,v,,-u-s.yonna,vA:caus
 usibaa,jzd,rusibaà,v,GPB,-u-si-baa*,vA:caus
 usiga7,jzd,rusigá',v,GPB,-u-si-ga!7,vA:caus
-usiguundu,jzd,rusiguundu',v,"EJG, GPB, VP",-u-si-guundu,vA:caus
+usiguundu,jzd,rusiguundu',v,EJG;GPB;VP,-u-si-guundu,vA:caus
 usilana,jzd,rusilana,v,,-u-si-lana,vA:caus
-usiteede,jzd,rusiteedè',v,"EJG, GPB, ND",-u-si-teede*,vA:caus
-utopayaga,jzd,rutopà yaga,v,"EJG, GPB",-u-topa* # yaga,vA:caus
-uxuuba,jzd,ruxhuuba',v,"EJG, GPB, ND, VP",-u-xuuba,vA:caus
-uxuubageta,jzd,ruxhuuba' gueta,v,"EJG, GPB, ND",-u-xuuba # geta,vA:caus
-uzaande,jzd,ruzaande',v,"GPB, VP",-u-z.aande,vA:caus
-uzaandezhuba7niyaa,jzd,ruzaande' xubá' niyaà,v,"EJG, GPB",-u-z.aande # zhuba!7 ni-yaa*,vA:caus
-uzaandenyeyaa,jzd,ruzaande' ñè yaa,v,"EJG, GPB",-u-z.aande nye* yaa,vA:caus
-uzaandezhubaande,jzd,ruzaande' xubáande,v,"EJG, GPB",-u-z.aande zhub=a!ande,vA:caus
-uzaa,jzd,ruzaa,v,"EJG, GPB, ND, VP",-u-zaa,vA:caus
-uzaabeguike,jzd,ruzaa begù (ique),v,"EJG, GPB, VP",-u-zaa # begu* (ike),vA:caus
-uzaabizhuga,jzd,ruzaa bixugà,v,"EJG, GPB, ND, VP",-u-zaa # bi-zhuga*,vA:caus
-uzaafluuchi,jzd,ruzaa fluùchì',v,"EJG, GPB",-u-zaa # fluu*chi*,vA:caus
-uzaanisa,jzd,ruzaa nisa,v,"EJG, GPB, VP",-u-zaa # nisa,vA:caus
-uzaayanni,jzd,ruzaa yanni,v,"EJG, GPB",-u-zaa # yanni,vA:caus
-uzaala7dxi,jzd,ruzaa la'dxi',v,"EJG, VP",-u-zaa la7dxi,vA:caus
-uzaabinabi,jzd,ruzaabi'nabì,v,"EJG, GPB",-u-zaa=bi-nabi*,vA:caus
-uzaana7,jzd,ruzaanà',v,"EJG, GPB",-u-zaa=na*7,vA:caus
-uzaarwaa,jzd,ruzaaruaa,v,"EJG, GPB",-u-zaa=rwaa,vA:caus
-uzyaa,jzd,ruziaa,v,"EJG, GPB, VP",-u-zyaa,vA:caus
-uni,jzd,runi,v,"EJG, GPB, ND, VP",-uni,vA:t
-unidxiinya1,jzd,runi dxiiña',v,"EJG, GPB, VP",-uni # dxiinya,vA:t
+usiteede,jzd,rusiteedè',v,EJG;GPB;ND,-u-si-teede*,vA:caus
+utopayaga,jzd,rutopà yaga,v,EJG;GPB,-u-topa* # yaga,vA:caus
+uxuuba,jzd,ruxhuuba',v,EJG;GPB;ND;VP,-u-xuuba,vA:caus
+uxuubageta,jzd,ruxhuuba' gueta,v,EJG;GPB;ND,-u-xuuba # geta,vA:caus
+uzaande,jzd,ruzaande',v,GPB;VP,-u-z.aande,vA:caus
+uzaandezhuba7niyaa,jzd,ruzaande' xubá' niyaà,v,EJG;GPB,-u-z.aande # zhuba!7 ni-yaa*,vA:caus
+uzaandenyeyaa,jzd,ruzaande' ñè yaa,v,EJG;GPB,-u-z.aande nye* yaa,vA:caus
+uzaandezhubaande,jzd,ruzaande' xubáande,v,EJG;GPB,-u-z.aande zhub=a!ande,vA:caus
+uzaa,jzd,ruzaa,v,EJG;GPB;ND;VP,-u-zaa,vA:caus
+uzaabeguike,jzd,ruzaa begù (ique),v,EJG;GPB;VP,-u-zaa # begu* (ike),vA:caus
+uzaabizhuga,jzd,ruzaa bixugà,v,EJG;GPB;ND;VP,-u-zaa # bi-zhuga*,vA:caus
+uzaafluuchi,jzd,ruzaa fluùchì',v,EJG;GPB,-u-zaa # fluu*chi*,vA:caus
+uzaanisa,jzd,ruzaa nisa,v,EJG;GPB;VP,-u-zaa # nisa,vA:caus
+uzaayanni,jzd,ruzaa yanni,v,EJG;GPB,-u-zaa # yanni,vA:caus
+uzaala7dxi,jzd,ruzaa la'dxi',v,EJG;VP,-u-zaa la7dxi,vA:caus
+uzaabinabi,jzd,ruzaabi'nabì,v,EJG;GPB,-u-zaa=bi-nabi*,vA:caus
+uzaana7,jzd,ruzaanà',v,EJG;GPB,-u-zaa=na*7,vA:caus
+uzaarwaa,jzd,ruzaaruaa,v,EJG;GPB,-u-zaa=rwaa,vA:caus
+uzyaa,jzd,ruziaa,v,EJG;GPB;VP,-u-zyaa,vA:caus
+uni,jzd,runi,v,EJG;GPB;ND;VP,-uni,vA:t
+unidxiinya1,jzd,runi dxiiña',v,EJG;GPB;VP,-uni # dxiinya,vA:t
 unidxiinya2,jzd,runi dxiiña',v,GPB,-uni # dxiinya,vA:t
 uniguuze,jzd,runi guuze',v,GPB,-uni # guuze,vA:t
-unizhuba7,jzd,runi xubá',v,"EJG, GPB",-uni # zhuba!7,vA:t
-uutu,jzd,ruutu',v,"EJG, GPB, ND, VP",-uutu,vA:t
+unizhuba7,jzd,runi xubá',v,EJG;GPB,-uni # zhuba!7,vA:t
+uutu,jzd,ruutu',v,EJG;GPB;ND;VP,-uutu,vA:t
 wii,jzd,rihuii,v,,-wii,vA:i vers
-xii,jzd,rixhii,v,"EJG, GPB, ND",-xii,vA:i vers
+xii,jzd,rixhii,v,EJG;GPB;ND,-xii,vA:i vers
 yababeenda,jzd,riyababeenda',v,GPB,-y.aba=beenda,vA:i
-yababi7xu,jzd,riyababi'xhu',v,"EJG, GPB",-y.aba=bi7xu,vA:i
-yachazhuba7,jzd,riyachaxubá',v,"EJG, GPB",-y.acha=zhuba!7,vA:i
-yuudxu,jzd,riyuudxu',v,"EJG, GPB, VP",-y.uudxu,vA:i vers
+yababi7xu,jzd,riyababi'xhu',v,EJG;GPB,-y.aba=bi7xu,vA:i
+yachazhuba7,jzd,riyachaxubá',v,EJG;GPB,-y.acha=zhuba!7,vA:i
+yuudxu,jzd,riyuudxu',v,EJG;GPB;VP,-y.uudxu,vA:i vers
 yuundu,jzd,riyuundu',v,GPB,-y.uundu,vA:i
-ywi71,jzd,riyui',v,"EJG, GPB, ND, RLC, VP",-y.wi7,vA~B:i
-ywi72,jzd,riyui',v,"GPB, ND",-y.wi7,vA~B:t
-zaa,jzd,rizaa,v,"EJG, GPB, ND, VP",-zaa,vC:i
-zaaka1,jzd,rizaacà',v,"EJG, GPB, ND, VP",-zaaka*,vA~B:i
+ywi71,jzd,riyui',v,EJG;GPB;ND;RLC;VP,-y.wi7,vA~B:i
+ywi72,jzd,riyui',v,GPB;ND,-y.wi7,vA~B:t
+zaa,jzd,rizaa,v,EJG;GPB;ND;VP,-zaa,vC:i
+zaaka1,jzd,rizaacà',v,EJG;GPB;ND;VP,-zaaka*,vA~B:i
 zhalle7ndaga,jzd,rixallé' ndaga,v,GPB,-zh.alle!7 # ndaga,vA:i
-zhuubaniza,jzd,rixuuba' niza,v,"EJG, GPB, VP",-zhuuba # niza,vA~C:t
-zhuuba1,jzd,rixuuba',v,"GPB, ND",-zhuuba,vA~C:t
-zhuuba2,jzd,rixuuba',v,"GPB, ND, VP",-zhuuba,vA~C:t
+zhuubaniza,jzd,rixuuba' niza,v,EJG;GPB;VP,-zhuuba # niza,vA~C:t
+zhuuba1,jzd,rixuuba',v,GPB;ND,-zhuuba,vA~C:t
+zhuuba2,jzd,rixuuba',v,GPB;ND;VP,-zhuuba,vA~C:t
 7au7,jzd,'au',s,,7au7,smb
 nadi7dickph,jzd,<nadi'di'>,mod,ND,<na-di7di> CK PH,mod
-andchuu,jzd,richuù,v,"EJG, GPB, ND",AND+ -chuu*,v and
-andchuugu,jzd,richuugù',v,"EJG, GPB, ND",AND+ -chuugu*,v and
-andbi7,jzd,ribí',v,"EJG, GPB, VP",AND+ bi!7,v and
+andchuu,jzd,richuù,v,EJG;GPB;ND,AND+ -chuu*,v and
+andchuugu,jzd,richuugù',v,EJG;GPB;ND,AND+ -chuugu*,v and
+andbi7,jzd,ribí',v,EJG;GPB;VP,AND+ bi!7,v and
 andbi7yoo,jzd,ribí' yoo,v,GPB,AND+ bi!7 # yoo,v and
-andchaazi,jzd,richaazì',v,"EJG, GPB",AND+ chaazi*,v and
-andgaana,jzd,rigaanà',v,"EJG, GPB",AND+ g.aana*,v and
-andganna,jzd,rigannà,v,"EJG, GPB, VP",AND+ g.anna*,v and
-andgati,jzd,rigatì,v,"EJG, GPB",AND+ g.ati*,v and
-andge7,jzd,riguè',v,"EJG, GPB",AND+ g.e*7,v and
-andnanda,jzd,rinandà,v,"EJG, GPB, VP",AND+ n.anda*,v and
-andnda,jzd,rindà,v,"EJG, GPB, VP",AND+ nda*,v and
-andndee,jzd,rindeè,v,"EJG, GPB, VP",AND+ ndee*,v and
-andndeeneza,jzd,rindeè neza,v,"EJG, GPB, VP",AND+ ndee* # neza,v and
-andndeexkaanda,jzd,rindeèxcaanda',v,"EJG, GPB",AND+ ndee*=x.kaanda,v and
-andndi,jzd,rindì,v,"EJG, GPB, ND",AND+ ndi*,v and
-andne,jzd,rinè,v,"GPB, ND",AND+ ne*,v and
+andchaazi,jzd,richaazì',v,EJG;GPB,AND+ chaazi*,v and
+andgaana,jzd,rigaanà',v,EJG;GPB,AND+ g.aana*,v and
+andganna,jzd,rigannà,v,EJG;GPB;VP,AND+ g.anna*,v and
+andgati,jzd,rigatì,v,EJG;GPB,AND+ g.ati*,v and
+andge7,jzd,riguè',v,EJG;GPB,AND+ g.e*7,v and
+andnanda,jzd,rinandà,v,EJG;GPB;VP,AND+ n.anda*,v and
+andnda,jzd,rindà,v,EJG;GPB;VP,AND+ nda*,v and
+andndee,jzd,rindeè,v,EJG;GPB;VP,AND+ ndee*,v and
+andndeeneza,jzd,rindeè neza,v,EJG;GPB;VP,AND+ ndee* # neza,v and
+andndeexkaanda,jzd,rindeèxcaanda',v,EJG;GPB,AND+ ndee*=x.kaanda,v and
+andndi,jzd,rindì,v,EJG;GPB;ND,AND+ ndi*,v and
+andne,jzd,rinè,v,GPB;ND,AND+ ne*,v and
 andnebazeendu,jzd,rinè bazeendu',v,GPB,AND+ ne* ba-zeendu,v and
-andnu,jzd,rinù,v,"GPB, ND",AND+ nu*,v and
+andnu,jzd,rinù,v,GPB;ND,AND+ nu*,v and
 andsa7bi,jzd,risá'bi',v,GPB,AND+ sa!7bi,v and
-andtaabi,jzd,ritaabì',v,"EJG, GPB",AND+ t.aabi*,v and
+andtaabi,jzd,ritaabì',v,EJG;GPB,AND+ t.aabi*,v and
 andto,jzd,rito,v,GPB,AND+ t.o,v and
-andtaa,jzd,ritaà,v,"EJG, GPB, VP",AND+ taa*,v and
-andza,jzd,rizà,v,"GPB, ND, VP",AND+ za*,v and
+andtaa,jzd,ritaà,v,EJG;GPB;VP,AND+ taa*,v and
+andza,jzd,rizà,v,GPB;ND;VP,AND+ za*,v and
 7aw7,jzd,'aaau',s,,[7a:w7],smb
 r3m,jzd,rrím,s,,[R3!m],smb
 wxwx,jzd,hux hux,s,,[Wx Wx],smb
@@ -436,52 +436,52 @@ abono,jzd,abòno,s,GPB,abo*no,s
 abogadu,jzd,abogàdu,s,GPB,aboga*du,s
 abulon,jzd,abulón,s,GPB,abu-lo!n,s
 agoxto,jzd,agòxhto,s,GPB,ago*xto,s
-aguzha7,jzd,aguxá',s,"GPB, VP",aguzha!7,s
+aguzha7,jzd,aguxá',s,GPB;VP,aguzha!7,s
 aguzha7ro7,jzd,aguxá' ró',s,,aguzha!7 ro!7,s
 aguzha7tarraya,jzd,aguxá' tarràya,s,GPB,aguzha!7 tarra*ya,s
 aguzha7wiini,jzd,aguxá' huiini',s,,aguzha!7 wiini,s
 aha7,jzd,ajá',av,GPB,aha!7,av
 albanil,jzd,albaníl,s,GPB,alba-ni!l,s
 byabagi,jzd,biaba gui,s,GPB,b.y.aba gi,s
-byuzhe,jzd,biùxè,a,"EJG, GPB, ND, VP",b.y.u*zhe*,a
-ba,jzd,ba,s,"EJG, ND",ba,s
+byuzhe,jzd,biùxè,a,EJG;GPB;ND;VP,b.y.u*zhe*,a
+ba,jzd,ba,s,EJG;ND,ba,s
 ba7dxi,jzd,bá'dxi',s,GPB,ba!7dxi,s
 ba7mba,jzd,bá'mba',s,,ba!7mba,s
 bacheeza,jzd,bacheeza',s,EJG,ba-ch.eeza,s
 bachandxa,jzd,bachandxà,s,GPB,ba-chandxa*,s
 badya7,jzd,badià',s,EJG,ba-dya*7,s
-baka7nda,jzd,bacá'nda',s,"EJG, VP",ba-ka!7nda,s
-bakaanda,jzd,bacaanda',s,"EJG, GPB, VP",ba-kaanda,s
+baka7nda,jzd,bacá'nda',s,EJG;VP,ba-ka!7nda,s
+bakaanda,jzd,bacaanda',s,EJG;GPB;VP,ba-kaanda,s
 bakaandakanazasi,jzd,bacaanda' canazasì,s,GPB,ba-kaanda kana-za +si*,s
-bakana7,jzd,bacaná',s,"EJG, ND",ba-kana!7,s
-bakuzagi,jzd,bacùzà gui,s,"EJG, VP",ba-ku*za* gi,s
-bakuuza,jzd,bacuùzà',s,"ND, VP",ba-kuu*za*,s
+bakana7,jzd,bacaná',s,EJG;ND,ba-kana!7,s
+bakuzagi,jzd,bacùzà gui,s,EJG;VP,ba-ku*za* gi,s
+bakuuza,jzd,bacuùzà',s,ND;VP,ba-kuu*za*,s
 bakuuzha,jzd,bacuùxà',s,,ba-kuu*zha*,s
 bakuugu,jzd,bacuugu',s,GPB,ba-kuugu,s
-bakuzhu7,jzd,bacuxú',s,"EJG, ND",ba-kuzhu!7,s
+bakuzhu7,jzd,bacuxú',s,EJG;ND,ba-kuzhu!7,s
 bakya,jzd,baquiá,s,,ba-kya!,s
-balaaga,jzd,balaaga',s,"EJG, VP",ba-laaga,s
-balaana,jzd,balaana',s,"EJG, GPB",ba-laana,s
+balaaga,jzd,balaaga',s,EJG;VP,ba-laaga,s
+balaana,jzd,balaana',s,EJG;GPB,ba-laana,s
 balu7lu,jzd,balú'lu',s,GPB,ba-lu!7lu,s
-banda7,jzd,bandà',s,"EJG, VP",ba-nda*7,s
-bandaa1,jzd,bandaà,s,"EJG, GPB, VP",ba-ndaa*,s
+banda7,jzd,bandà',s,EJG;VP,ba-nda*7,s
+bandaa1,jzd,bandaà,s,EJG;GPB;VP,ba-ndaa*,s
 bandaa2,jzd,bandaà,s,EJG,ba-ndaa*,s
 bandaawa,jzd,bandaàhuà',s,EJG,ba-ndaa*wa*,s
 bandagabidwaa,jzd,bandaga biduaa,s,GPB,ba-ndaga bi-dwaa,s
 bandaganisa,jzd,bandaga nisa,s,,ba-ndaga nisa,s
-bandase,jzd,bandase,s,"EJG, ND, VP",ba-ndase,s
+bandase,jzd,bandase,s,EJG;ND;VP,ba-ndase,s
 basa,jzd,basa,s,EJG,ba-sa,s
-basoo,jzd,basoo,s,"ND, VP",ba-soo,s
+basoo,jzd,basoo,s,ND;VP,ba-soo,s
 baston,jzd,bastón,s,GPB,ba-sto!n,s
-bataana,jzd,bataànà',s,"EJG, GPB, ND, VP",ba-taa*na*,s
+bataana,jzd,bataànà',s,EJG;GPB;ND;VP,ba-taa*na*,s
 bataanadxita,jzd,bataànà' dxita,s,VP,ba-taa*na* dxita,s
-batee,jzd,bateè,s,"EJG, ND, VP",ba-tee*,s
+batee,jzd,bateè,s,EJG;ND;VP,ba-tee*,s
 bato7,jzd,bato',s,,ba-to7,s
 bazeendu,jzd,bazeendu',s,EJG,ba-zeendu,s
-ba7,jzd,ba',s,"EJG, GPB, ND, VP",ba7,s
-ba7yaa,jzd,ba' yaa,s,"EJG, ND, VP",ba7 yaa,s
-ba7balu,jzd,ba'ba'lu,a,"EJG, ND",ba7ba=lu,a
-ba7du1,jzd,ba'du',s,"ND, VP",ba7du,s
+ba7,jzd,ba',s,EJG;GPB;ND;VP,ba7,s
+ba7yaa,jzd,ba' yaa,s,EJG;ND;VP,ba7 yaa,s
+ba7balu,jzd,ba'ba'lu,a,EJG;ND,ba7ba=lu,a
+ba7du1,jzd,ba'du',s,ND;VP,ba7du,s
 ba7du2,jzd,ba'du',s,GPB,ba7du,s
 ba7dubazeendu,jzd,ba'du' bazeendu',s,GPB,ba7du ba-zeendu,s
 ba7dulugidxi,jzd,ba'du' lu guidxi,s,,ba7du lu gidxi,s
@@ -489,74 +489,74 @@ ba7dulugola,jzd,ba'du' lu gòla,s,GPB,ba7du lu go*la,s
 ba7duprime,jzd,ba'du' primé,s,,ba7du pri-me!,s
 ba7duridxi7,jzd,ba'du' ridxí',s,GPB,ba7du ridxi!7,s
 ba7duzhiinyigabya,jzd,ba'du' xiiñi'gabia,s,,ba7du zhiinyi=ga-bya,s
-ba7dudxaapa,jzd,ba'du'dxaapa',s,"EJG, GPB, ND, VP",ba7du=dxaapa,s
-ba7dudxaapawiini,jzd,ba'du'dxaapa'huiini',s,"GPB, ND, VP",ba7du=dxaapa=wiini,s
-ba7dungiiyu,jzd,ba'du'nguiiyu',s,"EJG, VP",ba7du=ngiiyu,s
+ba7dudxaapa,jzd,ba'du'dxaapa',s,EJG;GPB;ND;VP,ba7du=dxaapa,s
+ba7dudxaapawiini,jzd,ba'du'dxaapa'huiini',s,GPB;ND;VP,ba7du=dxaapa=wiini,s
+ba7dungiiyu,jzd,ba'du'nguiiyu',s,EJG;VP,ba7du=ngiiyu,s
 ba7dungiiyuwiini,jzd,ba'du'nguiiyu'huiini',s,VP,ba7du=ngiiyu=wiini,s
 ba7duri7ni,jzd,ba'du'rí'ni',s,GPB,ba7du=ri!7ni,s
-ba7duro7,jzd,ba'du'ró',s,"EJG, GPB, ND",ba7du=ro!7,s
+ba7duro7,jzd,ba'du'ró',s,EJG;GPB;ND,ba7du=ro!7,s
 ba7duskwella,jzd,ba'du'scuèlla,s,GPB,ba7du=skwe*lla,sms
-ba7duwiini,jzd,ba'du'huiini',s,"GPB, VP",ba7du=wiini,s
+ba7duwiini,jzd,ba'du'huiini',s,GPB;VP,ba7du=wiini,s
 ba7yistu,jzd,ba'yístu,s,GPB,ba7yi!stu,s
 baala,jzd,baàlà',s,ND,baa*la*,s
-baana,jzd,baànà',s,"EJG, GPB, ND",baa*na*,s
+baana,jzd,baànà',s,EJG;GPB;ND,baa*na*,s
 baaza,jzd,baàzà',s,GPB,baa*za*,s
-baaza-2,jzd,baazà',a,"EJG, GPB, VP",baaza*,a
-baba7,jzd,babá',s,"EJG, GPB, ND, VP",baba!7,s
+baaza-2,jzd,baazà',a,EJG;GPB;VP,baaza*,a
+baba7,jzd,babá',s,EJG;GPB;ND;VP,baba!7,s
 bakagela,jzd,bacaguela,s,VP,baka=gela,s
-bakixaba,jzd,baquixhaba,s,"EJG, GPB, ND, VP",baki=xaba,s
+bakixaba,jzd,baquixhaba,s,EJG;GPB;ND;VP,baki=xaba,s
 bakuna,jzd,bacùna,s,GPB,baku*na,s
 baldibyesu,jzd,baldibièsu,n,,baldibye*su,n:fam
-balli7,jzd,ballí',a,"EJG, GPB, VP",balli!7,a
+balli7,jzd,ballí',a,EJG;GPB;VP,balli!7,a
 bana7-2,jzd,baná',s,EJG,bana!7,s
-banda,jzd,bandà,int,"GPB, ND, VP",banda*,int
+banda,jzd,bandà,int,GPB;ND;VP,banda*,int
 bandera,jzd,bandèra,s,GPB,bande*ra,s
-bangu7,jzd,bangú',s,"EJG, GPB",bangu!7,s
-bapa,jzd,bapa,a,"EJG, ND",bapa,a
+bangu7,jzd,bangú',s,EJG;GPB,bangu!7,s
+bapa,jzd,bapa,a,EJG;ND,bapa,a
 baratu,jzd,baràtu,a,GPB,bara*tu,a
 baryable,jzd,bariàble,a,GPB,barya*ble,a
-bata,jzd,bata,a,"EJG, GPB, ND, VP",bata,a
+bata,jzd,bata,a,EJG;GPB;ND;VP,bata,a
 baterya1,jzd,bateriá,s,GPB,bate-rya!,s
 baterya2,jzd,bateriá,s,GPB,bate-rya!,s
 baterya3,jzd,bateriá,n,,bate-rya!,nn:mas
-baza,jzd,bazà,s,"EJG, ND, VP",baza*,s
+baza,jzd,bazà,s,EJG;ND;VP,baza*,s
 bazandi7,jzd,bazà ndì',s,,baza* ndi*7,sma
 be1,jzd,be,s,ND,be,s
 be2,jzd,be,s,,be,s
 be3,jzd,be,s,,be,s
-bebe,jzd,be be,a,"EJG, ND",be be,a
+bebe,jzd,be be,a,EJG;ND,be be,a
 be7lma,jzd,bé'lma',n,,be!7lma,n:fem
-be7nye,jzd,bé'ñe',s,"EJG, ND, VP",be!7nye,s
+be7nye,jzd,bé'ñe',s,EJG;ND;VP,be!7nye,s
 betubenda,jzd,bétu benda,n,,be!tu benda,nn:mas
 betubiwi,jzd,bétu bihui,n,,be!tu biwi,nn:mas
 betubolla,jzd,bétu bòlla,n,,be!tu bo*lla,nn:mas
 betugidxa,jzd,bétu guìdxa,n,,be!tu gi*dxa,nn:mas
 betulinda,jzd,bétu lìnda,n,,be!tu li*nda,nn:mas
 betupeji,jzd,bétu pèji,n,,be!tu pe*ji,nn:mas
-be7,jzd,bè',a,"EJG, GPB, ND, VP",be*7,a
+be7,jzd,bè',a,EJG;GPB;ND;VP,be*7,a
 bena,jzd,bèna,s,GPB,be*na,s
 beni,jzd,bèni,n,,be*ni,n:fem
 benijulyu,jzd,bèni jùliu,n,,be*ni ju*lyu,nn:fam
 betubere,jzd,bètu bere,n,,be*tu bere,nn:mas
 betuwiini,jzd,bètu huiini',n,,be*tu wiini,nn:mas
 beya,jzd,bèya,n,,be*ya,n:fem
-berrda,jzd,berrdá,s,"GPB, VP",be-rrda!,s
-be7te,jzd,be'te',s,"EJG, GPB, ND, VP",be7te,s
+berrda,jzd,berrdá,s,GPB;VP,be-rrda!,s
+be7te,jzd,be'te',s,EJG;GPB;ND;VP,be7te,s
 be7tegye7,jzd,be'te'guie',s,,be7te=gye7,s
 be7za1,jzd,be'za',s,ND,be7za,"s, q:med"
-be7za2,jzd,be'za',a,"EJG, ND",be7za,a
-beche7,jzd,beché',s,"GPB, ND, VP",beche!7,s
+be7za2,jzd,be'za',a,EJG;ND,be7za,a
+beche7,jzd,beché',s,GPB;ND;VP,beche!7,s
 beede,jzd,beèdè',s,,bee*de*,s
-beela,jzd,beèlà',s,"EJG, VC",bee*la*,s
-beede-2,jzd,beedè',s,"EJG, GPB, ND, VP",beede*,s
-beedxe1,jzd,beedxe',s,"EJG, GPB, ND, VP",beedxe,s
+beela,jzd,beèlà',s,EJG;VC,bee*la*,s
+beede-2,jzd,beedè',s,EJG;GPB;ND;VP,beede*,s
+beedxe1,jzd,beedxe',s,EJG;GPB;ND;VP,beedxe,s
 beedxe2,jzd,beedxe',s,,beedxe,s
 beedxe3,jzd,beedxe',s,,beedxe,s
-beedxechiinyu,jzd,beedxe' chiiñu',s,"EJG, ND, VP",beedxe chiinyu,s
-beedxelase,jzd,beedxe'lase,s,"EJG, GPB, ND",beedxe=lase,s
-beedxetapa7,jzd,beedxe'tapá',s,"EJG, GPB, ND",beedxe=tapa!7,s
-beedxeyaga,jzd,beedxe'yaga,s,"EJG, GPB, ND, VP",beedxe=yaga,s
-beela-2,jzd,beelà',s,"EJG, ND",beela*,s
+beedxechiinyu,jzd,beedxe' chiiñu',s,EJG;ND;VP,beedxe chiinyu,s
+beedxelase,jzd,beedxe'lase,s,EJG;GPB;ND,beedxe=lase,s
+beedxetapa7,jzd,beedxe'tapá',s,EJG;GPB;ND,beedxe=tapa!7,s
+beedxeyaga,jzd,beedxe'yaga,s,EJG;GPB;ND;VP,beedxe=yaga,s
+beela-2,jzd,beelà',s,EJG;ND,beela*,s
 beelabizhuzhedu,jzd,beelà' bixuxè du,s,,beela* bi-zhuzhe* du,s
 beelado7uryadu,jzd,beelà' do' uriàdu,s,,beela* do7 urya*du,s
 beeladoogubaana,jzd,beelà' doo gubaana',s,GPB,beela* doo gu-b.aana,s
@@ -564,7 +564,7 @@ beeladxita,jzd,beelà' dxita,s,GPB,beela* dxita,s
 beelagagi7lugi,jzd,beelà' gaguí' lu gui,s,GPB,beela* g.agi!7 lu gi,s
 beelakii,jzd,beelà' quiì,s,GPB,beela* kii*,s
 beelaladi,jzd,beelà' ladi,s,,beela* ladi,s
-beelalaya,jzd,beelà' laya,s,"GPB, VP",beela* laya,s
+beelalaya,jzd,beelà' laya,s,GPB;VP,beela* laya,s
 beelalu,jzd,beelà' lu,s,GPB,beela* lu,s
 beelarwaalaga,jzd,beelà' ruaa laga,s,GPB,beela* rwaa laga,s
 beelauryadu,jzd,beelà' uriàdu,s,,beela* urya*du,s
@@ -572,29 +572,29 @@ beelaya7se,jzd,beelà' yá'se',s,GPB,beela* ya!7se,s
 beelaza,jzd,beelà' za,s,GPB,beela* za,s
 beelazhidxi,jzd,beelà' xidxi,s,GPB,beela* zhidxi,s
 beelabidxu7ni,jzd,beelà'(bi)dxú'ni',s,GPB,beela*=(bi-)dxu!7ni,s
-beelabizabi1,jzd,beelà'bizabì,s,"EJG, GPB, VP",beela*=bi-zabi*,s
-beelabizabi2,jzd,beelà'bizabì,s,"EJG, GPB, VP",beela*=bi-zabi*,s
+beelabizabi1,jzd,beelà'bizabì,s,EJG;GPB;VP,beela*=bi-zabi*,s
+beelabizabi2,jzd,beelà'bizabì,s,EJG;GPB;VP,beela*=bi-zabi*,s
 beelabiwi,jzd,beelà'bihui,s,GPB,beela*=biwi,s
 beelabiwibidxu7nibidxi,jzd,beelà'bihui bidxú'ni' bidxi,s,GPB,beela*=biwi # bi-dxu!7ni bidxi,s
 beelayuze,jzd,beelà'yùzè,s,GPB,beela*=yu*ze*,s
-beelazha7na,jzd,beelà'xa'na',s,"GPB, VP",beela*=zha7na,s
-beenda,jzd,beenda',s,"EJG, GPB, VP",beenda,s
+beelazha7na,jzd,beelà'xa'na',s,GPB;VP,beela*=zha7na,s
+beenda,jzd,beenda',s,EJG;GPB;VP,beenda,s
 beendabeedxenisa,jzd,beenda' beedxe' nisa,s,,beenda beedxe nisa,s
 beendagubizigope7,jzd,beenda' gubizi gopé',s,,beenda gu-bizi go-pe!7,s
 beendangalli7,jzd,beenda' ngallí',s,VP,beenda ngalli!7,s
 beewusantyaagu,jzd,beeù' santiáagu,s,GPB,beewu* san-tya!agu,s
-begu,jzd,begù,s,"EJG, GPB, VP",begu*,s
-belle,jzd,belle,s,"EJG, GPB, ND, VP",belle,s
+begu,jzd,begù,s,EJG;GPB;VP,begu*,s
+belle,jzd,belle,s,EJG;GPB;ND;VP,belle,s
 bellegiflojo,jzd,belle (gui) flòjo,s,GPB,belle (gi) flo*jo,s
-bellegi,jzd,belle gui,s,"EJG, GPB, ND, VP",belle gi,s
+bellegi,jzd,belle gui,s,EJG;GPB;ND;VP,belle gi,s
 bellegisuplador,jzd,belle gui supladór,s,GPB,belle gi supla-do!r,s
 bellegiziyati,jzd,belle gui zíyati,s,,belle gi zi!+ y.ati,s
 bellekru,jzd,belle krú,s,GPB,belle kru!,s
 bellebelle,jzd,"belle, belle",clq,GPB,"belle, belle",clq
-benda,jzd,benda,s,"EJG, VP",benda,s
+benda,jzd,benda,s,EJG;VP,benda,s
 bendabidxu7ni,jzd,benda bidxú'ni',s,GPB,benda bi-dxu!7ni,s
 bendabidxi7,jzd,benda bidxí',s,,benda bidxi!7,s
-bendabwaa,jzd,benda buaa,s,"EJG, GPB, VP",benda bwaa,s
+bendabwaa,jzd,benda buaa,s,EJG;GPB;VP,benda bwaa,s
 bendabwaagukwadxitaladi,jzd,benda buaa ucuà dxita ladi,s,GPB,benda bwaa (g)u-kwa* dxita ladi,s
 bendabwaapulpa,jzd,benda buaa pùlpa,s,GPB,benda bwaa pu*lpa,s
 bendagalli7,jzd,benda gallí',s,EJG,benda galli!7,s
@@ -610,19 +610,19 @@ bendaxki7ra,jzd,benda xquí'ra',s,GPB,benda x.ki!7ra,s
 bendayaa1,jzd,benda yaa,s,,benda yaa,s
 bendayaa2,jzd,benda yaa,s,,benda yaa,s
 bendayollo,jzd,benda yollo,s,,benda yollo,s
-benda-2,jzd,bendà,s,"EJG, GPB, VP",benda*,s
+benda-2,jzd,bendà,s,EJG;GPB;VP,benda*,s
 bendalugola,jzd,bendà lu gòla,s,GPB,benda* lu go*la,s
 bendanawiini,jzd,bendà nahuiini',s,GPB,benda* na-wiini,s
 bendawaniisi,jzd,bendà huaniisì',s,GPB,benda* wa-niisi*,s
 bendawiini,jzd,bendà huiini',s,,benda* wiini,s
 bendxu7,jzd,bendxú',s,,bendxu!7,s
-benye,jzd,beñe,s,"EJG, ND, VP",benye,s
+benye,jzd,beñe,s,EJG;ND;VP,benye,s
 benyedo7,jzd,beñedo',s,GPB,benye=do7,s
 benyegizhi,jzd,beñeguixi,s,GPB,benye=gizhi,s
 benyenwi,jzd,beñenuì,s,GPB,benye=nwi*,s
 benyeraaya,jzd,beñeraaya',s,GPB,benye=raaya,s
 berbikin,jzd,berbiquín,s,GPB,berbi-ki!n,s
-bere,jzd,bere,s,"EJG, GPB, ND, VP",bere,s
+bere,jzd,bere,s,EJG;GPB;ND;VP,bere,s
 berelukanda,jzd,bere lu candà,s,GPB,bere lu kanda*,s
 berenucha7mayonesa,jzd,bere nuchá' mayonèsa,s,GPB,bere n.u-cha!7 mayone*sa,s
 berenikaye7ke,jzd,bere ni cayé'que',s,GPB,bere ni ka-y.e!7ke,s
@@ -634,134 +634,134 @@ bereya7se,jzd,bere yá'se',s,GPB,bere ya!7se,s
 bereyaagi,jzd,bere yaagui',s,GPB,bere yaagi,s
 berechuga,jzd,berechuga,s,GPB,bere=chuga,s
 beredxu7,jzd,beredxù',s,,bere=dxu*7,s
-beregidxa,jzd,bereguìdxa,s,"EJG, ND, VP",bere=gi*dxa,s
+beregidxa,jzd,bereguìdxa,s,EJG;ND;VP,bere=gi*dxa,s
 beregi7xi,jzd,beregui'xhi',s,,bere=gi7xi,s
 berekooko,jzd,berecooco',s,GPB,bere=kooko,s
 berekwixi7,jzd,berecuixhí',s,GPB,bere=kwixi!7,s
 berela7chi,jzd,berela'chi',s,GPB,bere=la7chi,s
 berelegu,jzd,berelégu,s,GPB,bere=le!gu,s
-berelelle,jzd,berelèllè,s,"EJG, VP",bere=le*lle*,s
-berendru7,jzd,berendrù',s,"GPB, VP",bere=ndru*7,s
+berelelle,jzd,berelèllè,s,EJG;VP,bere=le*lle*,s
+berendru7,jzd,berendrù',s,GPB;VP,bere=ndru*7,s
 berendxinga,jzd,berendxìngà,s,VP,bere=ndxi*nga*,s
-berengola,jzd,berengola,s,"EJG, GPB",bere=ngola,s
+berengola,jzd,berengola,s,EJG;GPB,bere=ngola,s
 berewala7dxi,jzd,berehualá'dxi',s,,bere=wa-la!7dxi,s
-berexiga,jzd,berexhìga,s,"EJG, GPB",bere=xi*ga,s
+berexiga,jzd,berexhìga,s,EJG;GPB,bere=xi*ga,s
 bereyanniraa,jzd,bereyanniraà,s,,bere=yanni=raa*,s
-berezhunazhi,jzd,berexunaxi,s,"EJG, GPB, ND, VP",bere=zhu-nazhi,s
-bewa,jzd,behuà,s,"GPB, VP",bewa*,s
-bewazhinya71,jzd,behuàxiñà',s,"GPB, ND",bewa*=zhi^-nya*7,s
+berezhunazhi,jzd,berexunaxi,s,EJG;GPB;ND;VP,bere=zhu-nazhi,s
+bewa,jzd,behuà,s,GPB;VP,bewa*,s
+bewazhinya71,jzd,behuàxiñà',s,GPB;ND,bewa*=zhi^-nya*7,s
 bewazhinya72,jzd,behuàxiñà',s,GPB,bewa*=zhi^-nya*7,s
-bezalu,jzd,beza lu,s,"EJG, ND, VP",beza lu,s
+bezalu,jzd,beza lu,s,EJG;ND;VP,beza lu,s
 bezalubenda,jzd,beza lu benda,s,GPB,beza lu benda,s
-bezha,jzd,bexà,s,"EJG, GPB, ND, VP",bezha*,s
-bi,jzd,bi,s,"EJG, GPB, ND, VP",bi,s
+bezha,jzd,bexà,s,EJG;GPB;ND;VP,bezha*,s
+bi,jzd,bi,s,EJG;GPB;ND;VP,bi,s
 bitalega,jzd,bi talèga,s,GPB,bi tale*ga,s
-bi7chu,jzd,bí'chu',a,"EJG, ND",bi!7chu,a
+bi7chu,jzd,bí'chu',a,EJG;ND,bi!7chu,a
 bidxi,jzd,bìdxi,a,,bi*dxi,a
 biru1,jzd,bìrù,a,,bi*ru*,a
-biru2,jzd,bìrù,s,"EJG, GPB, ND",bi*ru*,s:der
+biru2,jzd,bìrù,s,EJG;GPB;ND,bi*ru*,s:der
 bita,jzd,bìta,n,,bi*ta,n:fem
-bichuga1,jzd,bichuga,pcp,"GPB, ND",bi-chuga,pcp
+bichuga1,jzd,bichuga,pcp,GPB;ND,bi-chuga,pcp
 bichuga2,jzd,bichuga,s,GPB,bi-chuga,s:der
-bigye7,jzd,biguie',s,"GPB, ND, VP",bi-gye7,s
-bikudxe,jzd,bicùdxè,s,"EJG, VP",bi-ku*dxe*,s
+bigye7,jzd,biguie',s,GPB;ND;VP,bi-gye7,s
+bikudxe,jzd,bicùdxè,s,EJG;VP,bi-ku*dxe*,s
 binabi1,jzd,binabì,s,GPB,bi-nabi*,s
 binabi2,jzd,binabì,s,GPB,bi-nabi*,s
 bireenendaani,jzd,biree nè ndaani',clq,EJG,bi-r.ee ne* ndaani,clq
 bireexkeeke,jzd,biree xqueeque',clq,GPB,bi-r.ee x.keeke,clq
-bireexi,jzd,biree xhi,clq,"EJG, ND",bi-r.ee xi,clq
-bixawi,jzd,Bixhahuì,s,"ND, VP",bi-xawi*,s
+bireexi,jzd,biree xhi,clq,EJG;ND,bi-r.ee xi,clq
+bixawi,jzd,Bixhahuì,s,ND;VP,bi-xawi*,s
 bizhana,jzd,Bixàna,s,,bi-zha*na,s
 bizhe7,jzd,bixe',s,,bi-zhe7,s
-bizhoonye,jzd,bixooñe',s,"EJG, ND, VP",bi-zhoonye,s
-bi7ku,jzd,bi'cu',s,"EJG, ND, VP",bi7ku,s
+bizhoonye,jzd,bixooñe',s,EJG;ND;VP,bi-zhoonye,s
+bi7ku,jzd,bi'cu',s,EJG;ND;VP,bi7ku,s
 bi7kugewu7,jzd,bi'cu' gueù',s,GPB,bi7ku gewu*7,s
 bi7kula7sa,jzd,bi'cu' la'sa',n,,bi7ku la7sa,nn:mas
 bi7kulugidxi,jzd,bi'cu' luguidxi,s,GPB,bi7ku lu+ gidxi,s
 bi7kuyooxo,jzd,bi'cu'yooxho',s,GPB,bi7ku=yooxo,s
-bidi,jzd,bidi,s,"EJG, VP",bidi,s
+bidi,jzd,bidi,s,EJG;VP,bidi,s
 bidigi7xi,jzd,bidigui'xhi',s,,bidi=gi7xi,s
-bidxi-2,jzd,bidxi,a,"EJG, ND, VP",bidxi,a
-biichi,jzd,biichì',s,"EJG, GPB, ND, VP",biichi*,s
-biichido7,jzd,biichì' do',s,"EJG, GPB, ND, VP",biichi* do7,s
-biichindii,jzd,biichì' ndiì,s,"EJG, VP",biichi* ndii*,s
-binni,jzd,binnì,s,"EJG, GPB, ND, VP",binni*,s
+bidxi-2,jzd,bidxi,a,EJG;ND;VP,bidxi,a
+biichi,jzd,biichì',s,EJG;GPB;ND;VP,biichi*,s
+biichido7,jzd,biichì' do',s,EJG;GPB;ND;VP,biichi* do7,s
+biichindii,jzd,biichì' ndiì,s,EJG;VP,biichi* ndii*,s
+binni,jzd,binnì,s,EJG;GPB;ND;VP,binni*,s
 binnidedxike,jzd,binnì de dxiquè,s,,binni* de+ dxi +ke*,s
-binniguzana1,jzd,binnì guzana,s,"EJG, GPB, VP",binni* gu-zana,s
-binniguzana2,jzd,binnì guzana,s,"EJG, GPB, VP",binni* gu-zana,s
-binnikegiza7,jzd,binnì qué(gu)izá',s,"EJG, GPB",binni* ke!+ (g)i-za!7,s
+binniguzana1,jzd,binnì guzana,s,EJG;GPB;VP,binni* gu-zana,s
+binniguzana2,jzd,binnì guzana,s,EJG;GPB;VP,binni* gu-zana,s
+binnikegiza7,jzd,binnì qué(gu)izá',s,EJG;GPB,binni* ke!+ (g)i-za!7,s
 binnikegizaaka,jzd,binnì qué(gu)izaàcà',s,EJG,binni* ke!+ (g)i-zaa*ka*,s
-binnilugu7,jzd,binnì lugú',s,"EJG, GPB",binni* lugu!7,s
+binnilugu7,jzd,binnì lugú',s,EJG;GPB,binni* lugu!7,s
 binninuuxpiaani,jzd,binnì nuù xpiaani',s,GPB,binni* n.uu* x.piaani,s
 binninawatixpyaani,jzd,binnì nahuatì xpiaani',s,GPB,binni* na-wati* x.p.yaani,s
-binninazaaka,jzd,binnì nazaacà',s,"EJG, GPB",binni* na-zaaka*,s
+binninazaaka,jzd,binnì nazaacà',s,EJG;GPB,binni* na-zaaka*,s
 binnirunidxiinyazhageteyu,jzd,binnì runi dxiiña' xagueté' yu,s,,binni* r.u^ni dxiinya zha+ gete!' yu,s
 binnirunibuu,jzd,binnì runi buù,s,GPB,binni* r.uni buu*,s
 binniwati,jzd,binnì huàtì,s,GPB,binni* wa*ti*,s
 binniba7,jzd,binnìbá',s,GPB,binni*=ba7,s
-binnidxaapa,jzd,binnìdxaapa',s,"GPB, ND, VP",binni*=dxaapa,s
+binnidxaapa,jzd,binnìdxaapa',s,GPB;ND;VP,binni*=dxaapa,s
 binnidxaapayooxo,jzd,binnìdxaapa'yooxho',s,GPB,binni*=dxaapa=yooxo,s
-binnidxaba7,jzd,binnìdxabá',s,"EJG, GPB, ND, VP",binni*=dxaba!7,s
-binnigwe7,jzd,binnìgüe',s,"EJG, GPB, VP",binni*=g.we7,s
-binnigenda,jzd,binnìguenda,s,"EJG, GPB, VP",binni*=genda,s
-binnigi7xi,jzd,binnìgui'xhi',s,"EJG, VC",binni*=gi7xi,s
-binnigidxa,jzd,binnìguidxa,s,"EJG, GPB, ND, VC",binni*=gidxa,s
-binnigidxi,jzd,binnìguidxi,s,"EJG, GPB, ND, VP",binni*=gidxi,s
+binnidxaba7,jzd,binnìdxabá',s,EJG;GPB;ND;VP,binni*=dxaba!7,s
+binnigwe7,jzd,binnìgüe',s,EJG;GPB;VP,binni*=g.we7,s
+binnigenda,jzd,binnìguenda,s,EJG;GPB;VP,binni*=genda,s
+binnigi7xi,jzd,binnìgui'xhi',s,EJG;VC,binni*=gi7xi,s
+binnigidxa,jzd,binnìguidxa,s,EJG;GPB;ND;VC,binni*=gidxa,s
+binnigidxi,jzd,binnìguidxi,s,EJG;GPB;ND;VP,binni*=gidxi,s
 binnigidxilayu,jzd,binnìguidxilayu,s,GPB,binni*=gidxi=la=yu,s
-binnigola,jzd,binnìgòla,s,"EJG, GPB, VP",binni*=go*la,s
-binnigula7sa1,jzd,binnìgula'sa',s,"EJG, GPB, ND, VP",binni*=gu-la7sa,s
-binnigula7sa2,jzd,binnìgula'sa',s,"EJG, GPB, ND, VP",binni*=gu-la7sa,s
-binnilidxi,jzd,binnìlidxi,s,"GPB, VP",binni*=lidxi,s
-binnima7,jzd,binnìmá',s,"EJG, GPB",binni*=ma!7,s
-binnimani7,jzd,binnìmaní',s,"EJG, GPB",binni*=mani!7,s
+binnigola,jzd,binnìgòla,s,EJG;GPB;VP,binni*=go*la,s
+binnigula7sa1,jzd,binnìgula'sa',s,EJG;GPB;ND;VP,binni*=gu-la7sa,s
+binnigula7sa2,jzd,binnìgula'sa',s,EJG;GPB;ND;VP,binni*=gu-la7sa,s
+binnilidxi,jzd,binnìlidxi,s,GPB;VP,binni*=lidxi,s
+binnima7,jzd,binnìmá',s,EJG;GPB,binni*=ma!7,s
+binnimani7,jzd,binnìmaní',s,EJG;GPB,binni*=mani!7,s
 binninacha7wi,jzd,binnìnachá'hui',s,GPB,binni*=na-cha!7wi,s
 binninadxaba7,jzd,binnìnadxabá',s,,binni*=na-dxaba!7,s
 binnirisaka,jzd,binnìrisaca,s,GPB,binni*=ri-saka,s
 binniwala7dxi,jzd,binnìhualá'dxi',s,GPB,binni*=wa-la!7dxi,s
 binniwaniisi,jzd,binnìhuaniìsì',s,,binni*=wa-nii*si*,s
-binniwara,jzd,binnìhuara,s,"GPB, VP",binni*=wa-ra,s
+binniwara,jzd,binnìhuara,s,GPB;VP,binni*=wa-ra,s
 binniyoo,jzd,binnìyoo,s,,binni*=yoo,s
 binniza,jzd,binnìza,s,EJG,binni*=za,s
-bixi7,jzd,bixhí',s,"EJG, ND",bixi!7,s
-bizhidu71,jzd,bixidú',s,"EJG, GPB, VP",bizhidu!7,s
+bixi7,jzd,bixhí',s,EJG;ND,bixi!7,s
+bizhidu71,jzd,bixidú',s,EJG;GPB;VP,bizhidu!7,s
 bizhidu72,jzd,Bixidú',s,,bizhidu!7,s
 bo7nyo,jzd,bó'ño',a,GPB,bo!7nyo,a
 bodxongola,jzd,bódxo ngola,n,GPB,bo!dxo ngola,nn:mas
 bollalari,jzd,bòlla lari,s,GPB,bo*lla lari,s
 brutu,jzd,brùtu,av,GPB,bru*tu,av
 bu,jzd,bu,cls,GPB,bu+,cls:hum
-buka,jzd,bucà,cls,"EJG, GPB, ND, VP",bu+ +ka*,"cls:hum, dem"
-buke,jzd,buquè,cls,"EJG, GPB, VP",bu+ +ke*,"cls:hum, dem"
-bukeka,jzd,buquècà,cls,"EJG, GPB",bu+ +ke* +ka*,"cls:hum, dem"
-buri7,jzd,burì',cls,"EJG, GPB, ND, VP",bu+ ri*7,"cls:hum, dem"
-buri7ka7,jzd,burìcà,cls,"EJG, GPB, VP",bu+ ri*7 +ka!7,"cls:hum, dem"
-bumbu,jzd,bumbù,a,"EJG, ND, VP",bumbu*,a
-byadxi,jzd,biàdxì,a,"EJG, ND",bya*dxi*,a
-bya7du7,jzd,bia'du',av,"EJG, GPB",bya7 +du7,av
-bya7ka,jzd,bia'cà',av,"EJG, GPB",bya7 +ka*,av
-bya7kati7,jzd,bia'cà'tí',av,"GPB, ND",bya7 +ka* +ti!7,av
-bya7si,jzd,bia'sì',av,"EJG, GPB, ND, VP",bya7 +si*,av
-bya7ti7,jzd,bia'tí',av,"EJG, GPB, ND, VP",bya7 +ti!7,av
-bya72,jzd,bia',q,"EJG, GPB, ND, VP",bya7,q
+buka,jzd,bucà,cls,EJG;GPB;ND;VP,bu+ +ka*,"cls:hum, dem"
+buke,jzd,buquè,cls,EJG;GPB;VP,bu+ +ke*,"cls:hum, dem"
+bukeka,jzd,buquècà,cls,EJG;GPB,bu+ +ke* +ka*,"cls:hum, dem"
+buri7,jzd,burì',cls,EJG;GPB;ND;VP,bu+ ri*7,"cls:hum, dem"
+buri7ka7,jzd,burìcà,cls,EJG;GPB;VP,bu+ ri*7 +ka!7,"cls:hum, dem"
+bumbu,jzd,bumbù,a,EJG;ND;VP,bumbu*,a
+byadxi,jzd,biàdxì,a,EJG;ND,bya*dxi*,a
+bya7du7,jzd,bia'du',av,EJG;GPB,bya7 +du7,av
+bya7ka,jzd,bia'cà',av,EJG;GPB,bya7 +ka*,av
+bya7kati7,jzd,bia'cà'tí',av,GPB;ND,bya7 +ka* +ti!7,av
+bya7si,jzd,bia'sì',av,EJG;GPB;ND;VP,bya7 +si*,av
+bya7ti7,jzd,bia'tí',av,EJG;GPB;ND;VP,bya7 +ti!7,av
+bya72,jzd,bia',q,EJG;GPB;ND;VP,bya7,q
 bya7ga,jzd,bia' ga,av,GPB,bya7 ga,av
-bya7ri7,jzd,bia' rì',av,"GPB, ND",bya7 ri*7,av
-bya7tiika,jzd,bia' tiicà',av,"EJG, GPB",bya7 tii +ka*,av
-bya7tiisi,jzd,bia' tiisì',av,"EJG, GPB",bya7 tii +si*,av
-byaa1,jzd,biaà,a,"EJG, GPB, ND, VP",byaa*,a
-cha7ka1,jzd,chá'ca',s,"EJG, GPB, ND, VP",cha!7ka,s
+bya7ri7,jzd,bia' rì',av,GPB;ND,bya7 ri*7,av
+bya7tiika,jzd,bia' tiicà',av,EJG;GPB,bya7 tii +ka*,av
+bya7tiisi,jzd,bia' tiisì',av,EJG;GPB,bya7 tii +si*,av
+byaa1,jzd,biaà,a,EJG;GPB;ND;VP,byaa*,a
+cha7ka1,jzd,chá'ca',s,EJG;GPB;ND;VP,cha!7ka,s
 cha7ka2,jzd,chá'ca',mod,,cha!7ka,mod1a
 cha7wa,jzd,chá'hua',n,,cha!7wa,n:fem
-cha7wi,jzd,chá'hui',a,"EJG, GPB, ND, VP",cha!7wi,a
+cha7wi,jzd,chá'hui',a,EJG;GPB;ND;VP,cha!7wi,a
 chata,jzd,chàta,n,,cha*ta,n:fem
 chayubetu,jzd,chàyu bètu,n,,cha*yu be*tu,nn:fam
 chayumaandu,jzd,chàyu máandu,n,,cha*yu ma!andu,nn:fam
-chago7la,jzd,chago'la',s,"EJG, ND, VP",cha-go7la,s
+chago7la,jzd,chago'la',s,EJG;ND;VP,cha-go7la,s
 chamukuckph,jzd,chamúcu,n,,cha-mu!ku  CK-PH,n:ani
-chaawi,jzd,chaahui',a,"EJG, GPB, ND, VP",chaawi,a
-chacha7,jzd,chachá',mod,"EJG, GPB, VP",chacha!7,mod1a
+chaawi,jzd,chaahui',a,EJG;GPB;ND;VP,chaawi,a
+chacha7,jzd,chachá',mod,EJG;GPB;VP,chacha!7,mod1a
 chaketa,jzd,chaquèta,s,GPB,chake*ta,s
-cheri7,jzd,chérì',dem,"GPB, ND, VP",che!+ ri*7,dem
-cheri7ka7,jzd,chérì'cá',dem,"GPB, ND, VP",che!+ ri*7 +ka!7,dem
+cheri7,jzd,chérì',dem,GPB;ND;VP,che!+ ri*7,dem
+cheri7ka7,jzd,chérì'cá',dem,GPB;ND;VP,che!+ ri*7 +ka!7,dem
 che7pa,jzd,ché'pa',a,GPB,che!7pa,a
 cheenchu,jzd,chéenchu,n,,che!enchu,nn:mas
 chegiigu,jzd,Chè Guiigu',s,EJG,che*=giigu,s
@@ -771,9 +771,9 @@ chendxe,jzd,chèndxè,a,EJG,che*ndxe*,a
 chegenyu,jzd,cheguéñu,s,,che-ge!nyu,s
 cherenche,jzd,cherènchè,a,EJG,che-re*nche*,a
 chegomista,jzd,chegomìsta,s,GPB,chegomi*sta,s
-chinglom,jzd,chínglóm,s,"EJG, GPB",chi!-nglo!m,smb
+chinglom,jzd,chínglóm,s,EJG;GPB,chi!-nglo!m,smb
 chikapu7,jzd,chíca pú',n,GPB,chi!ka pu!7,nn:fem
-chin1,jzd,chín,s,"GPB, ND, VP",chi!n,s
+chin1,jzd,chín,s,GPB;ND;VP,chi!n,s
 chin2,jzd,chín,s,GPB,chi!n,smb
 chikafiryu,jzd,chìca fìriu,n,,chi*ka fi*ryu,nn:fam
 chikutina,jzd,chìcu tìna,n,,chi*ku ti*na,nn:fam
@@ -800,31 +800,31 @@ churri2,jzd,chùrri,n,,chu*rri,nn:mas
 chuxi,jzd,chùxhì,a,GPB,chu*xi*,a
 chuuchi,jzd,chuùchì',a,,chuu*chi*,a
 chuugu1,jzd,chuugu',s,EJG,chuugu,s
-chuugu2,jzd,chuugu',s,"EJG, GPB",chuugu,s
-da7gu,jzd,dá'gu',a,"EJG, GPB, VP",d.a!7gu,a
-da7,jzd,dá',a,"EJG, GPB, ND, VP",da!7,a
+chuugu2,jzd,chuugu',s,EJG;GPB,chuugu,s
+da7gu,jzd,dá'gu',a,EJG;GPB;VP,d.a!7gu,a
+da7,jzd,dá',a,EJG;GPB;ND;VP,da!7,a
 da7gunezazhii,jzd,dá'gu' neza xii,lf,GPB,da!7gu neza zhii,lf
 da,jzd,dà,a,ND,da*,a
 danidenisanda7,jzd,danì denisa ndá',s,,dani* de^+ nisa nda!7,s
 danimeryodo,jzd,danì meriòdo,s,GPB,dani* me^ryo*do,s
-de1,jzd,de,s,"EJG, ND, VP",de,s
+de1,jzd,de,s,EJG;ND;VP,de,s
 de2,jzd,de,av,GPB,de,av
 dellapyanu,jzd,dèlla piànu,n,,de*lla pya*nu,nn:fam
-de,jzd,de,adp,"EJG, GPB",de+,adp
-deche1,jzd,deche,s,"EJG, GPB, ND, VP",deche,s
+de,jzd,de,adp,EJG;GPB,de+,adp
+deche1,jzd,deche,s,EJG;GPB;ND;VP,deche,s
 dechedechelu,jzd,deche deche lu,clq,EJG,deche deche lu,clq
-dede,jzd,dede,adp,"EJG, GPB, VP",dede,adp
+dede,jzd,dede,adp,EJG;GPB;VP,dede,adp
 deete,jzd,deete',av,GPB,deete,av
 deke,jzd,deque,cnj,GPB,deke+,cnj
 delante,jzd,delànte,adp,GPB,dela*nte,adp:loc
 denayuno,jzd,denayùno,av,GPB,denayu*no,av
 dindindindin,jzd,dín dín dín dín,s,GPB,di!n di!n di!n di!n,smb
-di,jzd,dì,s,"EJG, ND, VP",di*,s
+di,jzd,dì,s,EJG;ND;VP,di*,s
 disyembre,jzd,disièmbre,s,GPB,disye*mbre,s
-diti,jzd,diti,s,"EJG, GPB",diti,s
+diti,jzd,diti,s,EJG;GPB,diti,s
 doopita,jzd,doo pita,s,GPB,doo pita,s
-dxa7nge,jzd,dxà'nguè',dem,"EJG, GPB, ND",dxa*7=nge*,dem
-dxe7dxe7,jzd,dxe' dxe',s,"EJG, GPB",dxe7 dxe7,smb
+dxa7nge,jzd,dxà'nguè',dem,EJG;GPB;ND,dxa*7=nge*,dem
+dxe7dxe7,jzd,dxe' dxe',s,EJG;GPB,dxe7 dxe7,smb
 dxu7dxu7dxu7,jzd,dxu' dxu' dxu',s,GPB,dxu7 dxu7 dxu7,smb
 emarosa,jzd,èma ròsa,n,,e*ma ro*sa,nn:fam
 ejiduchare,jzd,Ejìdu Chare,s,GPB,eji*du chare,s
@@ -837,103 +837,103 @@ fera,jzd,fèra,loc,GPB,fe*ra,loc
 febreru,jzd,febrèru,s,GPB,febre*ru,s
 felistamun,jzd,felistamún,n,GPB,felista-mu!n,nn:fem
 fu7fu7popopo,jzd,fú' fú' po po po,s,,fu!7 fu!7 po po po,smb
-gibi7,jzd,guibí',a,"EJG, VP",g.ibi!7,a
+gibi7,jzd,guibí',a,EJG;VP,g.ibi!7,a
 ga7-2,jzd,gá',a,ND,ga!7,a
 garapagarapa,jzd,garapa garapa,s,GPB,ga+rapa ga+rapa,smb
-gabya1,jzd,gabia,s,"EJG, GPB, VP",ga-bya,s
-gabya2,jzd,gabia,q,"EJG, GPB, VP",ga-bya,q:med
-galaa,jzd,galaà,loc,"EJG, GPB, ND, VP",ga-laa*,loc
-galaabato7,jzd,galaà bato',loc,"EJG, GPB",ga-laa* ba-to7,loc
+gabya1,jzd,gabia,s,EJG;GPB;VP,ga-bya,s
+gabya2,jzd,gabia,q,EJG;GPB;VP,ga-bya,q:med
+galaa,jzd,galaà,loc,EJG;GPB;ND;VP,ga-laa*,loc
+galaabato7,jzd,galaà bato',loc,EJG;GPB,ga-laa* ba-to7,loc
 galaadetibe7za,jzd,galaà de ti be'za',q,,ga-laa* de+ ti+ be7za,q
-galaadxi,jzd,galaà dxi,q,"EJG, GPB, VP",ga-laa* dxi,q
-galaageela,jzd,galaà gueela',q,"EJG, GPB, VP",ga-laa* geela,q
-galawi7,jzd,galahuí',loc,"EJG, GPB, ND, VP",ga-lawi!7,loc
-gaxa,jzd,gaxha,av,"EJG, GPB, ND, VP",gaxa,av:loc
-gendanagidxa,jzd,guenda(na)guidxa,n,"EJG, ND",genda+ (na-)gidxa,nom
+galaadxi,jzd,galaà dxi,q,EJG;GPB;VP,ga-laa* dxi,q
+galaageela,jzd,galaà gueela',q,EJG;GPB;VP,ga-laa* geela,q
+galawi7,jzd,galahuí',loc,EJG;GPB;ND;VP,ga-lawi!7,loc
+gaxa,jzd,gaxha,av,EJG;GPB;ND;VP,gaxa,av:loc
+gendanagidxa,jzd,guenda(na)guidxa,n,EJG;ND,genda+ (na-)gidxa,nom
 gendanamuzhe7,jzd,guenda(na)muxé',n,EJG,genda+ (na-)muzhe!7,nom
 gendanayooxo,jzd,guendanayooxho',n,EJG,genda+ (na-)yooxo,nom
-gendabazeendu,jzd,guendabazeendu',n,"EJG, ND",genda+ ba-zeendu,nom
-gendaba7du,jzd,guendaba'du',n,"EJG, ND",genda+ ba7du,nom
+gendabazeendu,jzd,guendabazeendu',n,EJG;ND,genda+ ba-zeendu,nom
+gendaba7du,jzd,guendaba'du',n,EJG;ND,genda+ ba7du,nom
 gendabidxaa,jzd,guendabidxaà,n,EJG,genda+ bi-dxaa*,nom
-gendadxido7,jzd,guendadxidó',n,"EJG, ND",genda+ dxi=do!7,nom
-gendadxu,jzd,guendadxù,n,"EJG, ND",genda+ dxu*,nom
-gendagibi7,jzd,guendaguibí',n,"EJG, ND",genda+ gibi!7,nom
+gendadxido7,jzd,guendadxidó',n,EJG;ND,genda+ dxi=do!7,nom
+gendadxu,jzd,guendadxù,n,EJG;ND,genda+ dxu*,nom
+gendagibi7,jzd,guendaguibí',n,EJG;ND,genda+ gibi!7,nom
 gendagola,jzd,guendagòla,n,EJG,genda+ go*la,nom
-gendagubaana,jzd,guendagubaana',n,"EJG, ND",genda+ gu-baana,nom
-gendaguti,jzd,guendaguti,n,"EJG, VP",genda+ gu.ti,nom
+gendagubaana,jzd,guendagubaana',n,EJG;ND,genda+ gu-baana,nom
+gendaguti,jzd,guendaguti,n,EJG;VP,genda+ gu.ti,nom
 gendagwe7,jzd,guendagüé',n,EJG,genda+ gwe!7,nom
 gendakeraxaike,jzd,guendaquéraxhaique,n,GPB,genda+ ke!+ r.axa=ike,nom
 gendakiritwilu,jzd,guendaquírituilu,n,GPB,genda+ ki!+ ri-twi=lu,nom
 gendalucheepa,jzd,guendalucheepa',n,EJG,genda+ lu=cheepa,nom
 gendamani7,jzd,guendamaní',n,EJG,genda+ mani!7,nom
 gendamigu,jzd,guendamìgù,n,EJG,genda+ mi*gu*,nom
-gendanabani,jzd,guendanabanì,n,"EJG, ND, VP",genda+ na-bani*,nom
+gendanabani,jzd,guendanabanì,n,EJG;ND;VP,genda+ na-bani*,nom
 gendanacha7wi,jzd,guendanachá'hui',n,ND,genda+ na-cha!7wi,nom
-gendanadxi7balu,jzd,guendanadxi'ba'lu,n,"EJG, ND",genda+ na-dx.i7ba=lu,nom
+gendanadxi7balu,jzd,guendanadxi'ba'lu,n,EJG;ND,genda+ na-dx.i7ba=lu,nom
 gendanadxi7nya,jzd,guendanadxí'ña',n,ND,genda+ na-dxi!7nya,nom
-gendanadxii,jzd,guendanadxiì,n,"EJG, ND",genda+ na-dxii*,nom
+gendanadxii,jzd,guendanadxiì,n,EJG;ND,genda+ na-dxii*,nom
 gendanana,jzd,guendanana,n,ND,genda+ na-na,nom
 gendanawati,jzd,guendanahuati,n,ND,genda+ na-wati,nom
 gendarakane,jzd,guendaracanè,n,GPB,genda+ r.aka=ne*,nom
 gendaruxuubaxinni,jzd,guendaruxhuuba'xhìnnì,n,GPB,genda+ r.u-xuuba=xi*nni*,nom
-gendarizhuuba,jzd,guendarixuuba',n,"EJG, ND",genda+ ri-zhuuba,nom
-gi7di,jzd,guí'di',mod,"GPB, VP",gi!7di,mod2
+gendarizhuuba,jzd,guendarixuuba',n,EJG;ND,genda+ ri-zhuuba,nom
+gi7di,jzd,guí'di',mod,GPB;VP,gi!7di,mod2
 gibizhu,jzd,Guibixù,s,,gi-bizhu*,s
-gi7xi,jzd,gui'xhi',s,"EJG, GPB, ND, VP",gi7xi,s
+gi7xi,jzd,gui'xhi',s,EJG;GPB;ND;VP,gi7xi,s
 gi7xibikuudxe,jzd,Gui'xhi' Bicuùdxè',s,GPB,gi7xi=bi-kuu*dxe*,s
-gidilaga,jzd,guidi laga,s,"EJG, GPB",gidi laga,s
+gidilaga,jzd,guidi laga,s,EJG;GPB,gidi laga,s
 gidxikubi,jzd,Guidxi Cùbi,s,VP,gidxi ku*bi,s
-gidxiyaza,jzd,Guidxi Yaza,s,"GPB, VP",gidxi yaza,s
+gidxiyaza,jzd,Guidxi Yaza,s,GPB;VP,gidxi yaza,s
 gidxizhadani,jzd,Guidxi Xadanì,s,GPB,gidxi zha=dani*,s
 gidxigye7,jzd,Guidxiguie',s,ND,gidxi=gye7,s
 giigubi7ku,jzd,Guiigu' Bi'cu',s,,giigu bi7ku,s
 gorryon,jzd,gorrión,n,,go-rryo!n,n:fam
 golomgolom,jzd,golom golom,s,,golom golom,smb
-gunixi7gola,jzd,gunixhí' gòla,s,"EJG, ND",gu-nixi!7 go*la,s
-guzega7na,jzd,Guze Gá'na',s,"EJG, GPB",gu.ze ga!7na,s
+gunixi7gola,jzd,gunixhí' gòla,s,EJG;ND,gu-nixi!7 go*la,s
+guzega7na,jzd,Guze Gá'na',s,EJG;GPB,gu.ze ga!7na,s
 gwa7gwa7,jzd,gwa' gwa',s,,gwa7 gwa7,smb
-gyaati,jzd,guiaati',s,"GPB, VP",gyaati,s
+gyaati,jzd,guiaati',s,GPB;VP,gyaati,s
 gyaga,jzd,Guiaga,s,,gyaga,s
 igu,jzd,Igu,s,EJG,igu,s
 ikezidibya,jzd,Ique zidi bia,s,GPB,ike zidi bya,s
 jajo7,jzd,jájo7,s,EJG,ja!jo7,smb
 jay1,jzd,jáy,s,,ja!y,s
 jay2,jzd,jáy,n,,ja!y,n:mas
-jejey7,jzd,jé jéi',s,"EJG, GPB",je! je!y7,smb
+jejey7,jzd,jé jéi',s,EJG;GPB,je! je!y7,smb
 jimene,jzd,jimène,n,,jime*ne,n:fam
 julyu,jzd,jùliu,s,GPB,ju*lyu,s
 junyu,jzd,jùñu,s,GPB,ju*nyu,s
 jwente2,jzd,juènte,n,GPB,jwe*nte,n:fam
-kadi,jzd,cádi,n,"EJG, GPB, ND, VP",ka! +di,neg
-ka7ru7,jzd,cá'ru',n,"EJG, GPB, ND, VP",ka!7 +ru7,neg
-kaa-2,jzd,cáa,n,"EJG, GPB",ka!a,neg
-ke-2,jzd,qué,n,"EJG, GPB, ND, VP",ke!+,neg
-ki,jzd,quí,n,"EJG, GPB, ND",ki!+,neg
+kadi,jzd,cádi,n,EJG;GPB;ND;VP,ka! +di,neg
+ka7ru7,jzd,cá'ru',n,EJG;GPB;ND;VP,ka!7 +ru7,neg
+kaa-2,jzd,cáa,n,EJG;GPB,ka!a,neg
+ke-2,jzd,qué,n,EJG;GPB;ND;VP,ke!+,neg
+ki,jzd,quí,n,EJG;GPB;ND,ki!+,neg
 kii,jzd,quiì,mod,ND,kii*,mod
-ko7,jzd,có',n,"EJG, GPB, ND, VP",ko!7,neg
-ko7-2,jzd,co',n,"EJG, GPB",ko7,neg
+ko7,jzd,có',n,EJG;GPB;ND;VP,ko!7,neg
+ko7-2,jzd,co',n,EJG;GPB,ko7,neg
 krus,jzd,krús,n,GPB,kru!s,n:fam
-kubi,jzd,cùbi,a,"EJG, GPB, ND, VP",ku*bi,a
-kuudxi,jzd,cuùdxì',mod,"EJG, GPB",kuu*dxi*,mod
-kuurru,jzd,cuùrrù',s,"EJG, GPB",kuu*rru*,smb:s
+kubi,jzd,cùbi,a,EJG;GPB;ND;VP,ku*bi,a
+kuudxi,jzd,cuùdxì',mod,EJG;GPB,kuu*dxi*,mod
+kuurru,jzd,cuùrrù',s,EJG;GPB,kuu*rru*,smb:s
 kuyunda,jzd,cuyùnda,s,GPB,kuyu*nda,s
 kwa7kwa7,jzd,cua' cua',s,,kwa7 kwa7,smb
 kwerda1,jzd,cuèrda,s,GPB,kwe*rda,s
 kwerda2,jzd,cuèrda,s,GPB,kwe*rda,s
 la-2,jzd,là,s,ND,la*,s
-laa,jzd,laa,prt,"EJG, GPB, ND, VP",laa,prt
-laakanu,jzd,laacà'nu,prn,"GPB, VP",laa +ka* +nu*,prn:4Irfl
-laakalaa,jzd,laacà' laa,prn,"GPB, VP",laa +ka* laa,prn:3rfl
+laa,jzd,laa,prt,EJG;GPB;ND;VP,laa,prt
+laakanu,jzd,laacà'nu,prn,GPB;VP,laa +ka* +nu*,prn:4Irfl
+laakalaa,jzd,laacà' laa,prn,GPB;VP,laa +ka* laa,prn:3rfl
 laakalii,jzd,laacà' lii,prn,GPB,laa +ka* lii,prn:2rfl
 laakanaa,jzd,laacà' naa,prn,GPB,laa +ka* naa,prn:1rfl
-lade,jzd,ladè,s,"EJG, GPB, ND, VP",lade*,s
-laga1,jzd,laga,s,"EJG, GPB, ND, VP",laga,s
-laga2,jzd,laga,av,"EJG, GPB, ND, VP",laga,av
+lade,jzd,ladè,s,EJG;GPB;ND;VP,lade*,s
+laga1,jzd,laga,s,EJG;GPB;ND;VP,laga,s
+laga2,jzd,laga,av,EJG;GPB;ND;VP,laga,av
 lagateede,jzd,laga teedè',s,GPB,laga teede*,sma
 lenyu,jzd,lèñu,s,GPB,le*nyu,s
-lii,jzd,lii,prn,"GPB, ND, VP",lii,prn:2
+lii,jzd,lii,prn,GPB;ND;VP,lii,prn:2
 luchanga,jzd,lu changà,a,,lu changa*,ams
-lula7,jzd,Lulá',s,"GPB, ND",lu-la!7,s
+lula7,jzd,Lulá',s,GPB;ND,lu-la!7,s
 marrsu,jzd,màrrsu,s,GPB,ma*rrsu,s
 mayu,jzd,màyu,s,GPB,ma*yu,s
 me7,jzd,meeè',s,GPB,me*:: :: 7,smb
@@ -942,90 +942,90 @@ miyowmiyow,jzd,míyóu míyóu,s,GPB,mi!yo!w mi!yo!w,smb
 migu,jzd,migù,s,ND,migu*,s
 mixinway,jzd,mixhinwái,s,GPB,mixin-wa!y,smb
 mun,jzd,mún,n,,mu!n,n:mas
-naga7,jzd,nagá',mod,"EJG, GPB, VP",n.aga!7,mod3
+naga7,jzd,nagá',mod,EJG;GPB;VP,n.aga!7,mod3
 naga7yanni,jzd,nagá' yanni,mod,EJG,n.aga!7 yanni,mod3
-nannala7dxi,jzd,nanna la'dxi',mod,"EJG, GPB, ND, VP",n.anna la7dxi,mod
-napa,jzd,napà,mod,"GPB, VP",n.apa*,mod1
-ndi7,jzd,ndì',dem,"GPB, ND, VP",n.di*7,dem
+nannala7dxi,jzd,nanna la'dxi',mod,EJG;GPB;ND;VP,n.anna la7dxi,mod
+napa,jzd,napà,mod,GPB;VP,n.apa*,mod1
+ndi7,jzd,ndì',dem,GPB;ND;VP,n.di*7,dem
 ndi7ka7,jzd,ndì'cá',dem,GPB,n.di*7 +ka!7,dem
-nga,jzd,ngà,dem,"EJG, GPB, ND, VP",n.ga*,dem
-ngaka7,jzd,ngàcá',dem,"EJG, GPB",n.ga* +ka!7,dem
-nge,jzd,nguè,dem,"EJG, GPB, VP",n.ge*,dem
+nga,jzd,ngà,dem,EJG;GPB;ND;VP,n.ga*,dem
+ngaka7,jzd,ngàcá',dem,EJG;GPB,n.ga* +ka!7,dem
+nge,jzd,nguè,dem,EJG;GPB;VP,n.ge*,dem
 ngenga,jzd,nguè ngà,dem,GPB,n.ge* n.ga*,dem
 nudxeela,jzd,nudxeelà',mod,GPB,n.u-dxeela*,mod1
 nulaadxi,jzd,nulaadxi',mod,VP,n.u-laadxi,mod
 nadxoda,jzd,ná dxóda,n,GPB,na! dxo!da,nn:fem
-nabaana,jzd,nabaànà',mod,"EJG, ND, VP",na-baa*na*,mod1
+nabaana,jzd,nabaànà',mod,EJG;ND;VP,na-baa*na*,mod1
 nabaanaro7,jzd,nabaànà' ró',mod,,na-baa*na* ro!7,mod1
 nababa7na7,jzd,nababá' nà',mod,GPB,na-baba!7 na*7,mod3
-nabe7dxita,jzd,nabè' dxita,mod,"EJG, ND",na-be*7 dxita,mod1
+nabe7dxita,jzd,nabè' dxita,mod,EJG;ND,na-be*7 dxita,mod1
 nabidxiguzhanabe,jzd,nabidxi guxanabe,lf,GPB,na-bidxi gu-zhana +be*,lf
-nabixi7,jzd,nabixhí',mod,"EJG, GPB, ND, VP",na-bixi!7,mod1a
+nabixi7,jzd,nabixhí',mod,EJG;GPB;ND;VP,na-bixi!7,mod1a
 nabuubu,jzd,nabuùbù',mod,,na-buu*bu*,mod1
-nacha,jzd,nachà,mod,"EJG, GPB, ND",na-cha*,mod1
+nacha,jzd,nachà,mod,EJG;GPB;ND,na-cha*,mod1
 nadiinye,jzd,nadiìñè',mod,EJG,na-d.ii*nye*,mod3a
-nadxi7balu,jzd,nadxhi'ba'lu,mod,"EJG, GPB, VP",na-dx.i7ba=lu,mod1b
-nadxii,jzd,nadxiì,mod,"EJG, GPB, ND, VP",na-dxii*,mod1
-naga7-2,jzd,nagá',mod,"EJG, GPB, VP",na-ga!7,mod1a~3a
+nadxi7balu,jzd,nadxhi'ba'lu,mod,EJG;GPB;VP,na-dx.i7ba=lu,mod1b
+nadxii,jzd,nadxiì,mod,EJG;GPB;ND;VP,na-dxii*,mod1
+naga7-2,jzd,nagá',mod,EJG;GPB;VP,na-ga!7,mod1a~3a
 nagala,jzd,nagàla,mod,VP,na-ga*la,mod
 nagarapa,jzd,nagarapa.,mod,GPB,na-ga+rapa,mod1:sim
-nagana,jzd,nagana,mod,"EJG, VP",na-gana,mod1
-nakii,jzd,naquiì,mod,"GPB, VP",na-kii*,mod1
+nagana,jzd,nagana,mod,EJG;VP,na-gana,mod1
+nakii,jzd,naquiì,mod,GPB;VP,na-kii*,mod1
 nakiinde,jzd,naquiindè',mod,EJG,na-kiinde*,mod1
 nakooko,jzd,nacooco',mod,GPB,na-kooko,mod1
 namigu,jzd,namigù,mod,EJG,na-migu*,mod1
-nareela,jzd,nareelà',mod,"EJG, GPB, RLC, VP",na-reela*,mod3a
-nayaawi,jzd,nayaàhuì',mod,"EJG, GPB, VP",na-yaa*wi*,mod1
+nareela,jzd,nareelà',mod,EJG;GPB;RLC;VP,na-reela*,mod3a
+nayaawi,jzd,nayaàhuì',mod,EJG;GPB;VP,na-yaa*wi*,mod1
 nayaasenyeelaga,jzd,nayaase' ñee laga,mod,GPB,na-yaase nyee laga,mod1
-nazaaka,jzd,nazaacà',mod,"EJG, GPB, VP",na-zaaka*,mod1
+nazaaka,jzd,nazaacà',mod,EJG;GPB;VP,na-zaaka*,mod1
 nazhii,jzd,naxiì,mod,GPB,na-zhii*,mod1
-naa,jzd,naa,prn,"EJG, GPB, ND, VP",naa,prn:1
+naa,jzd,naa,prn,EJG;GPB;ND;VP,naa,prn:1
 nazha,jzd,naxà,mod,GPB,nazha*,mod
-ndase,jzd,ndase,mod,"EJG, GPB, ND",nd.ase,mod
-ndaga1,jzd,ndaga,s,"ND, VP",ndaga,s
+ndase,jzd,ndase,mod,EJG;GPB;ND,nd.ase,mod
+ndaga1,jzd,ndaga,s,ND;VP,ndaga,s
 ndaga2,jzd,ndaga,q,,ndaga,q:med
 ndxi2,jzd,ndxí,n,,ndxi!,n:mas
-neka,jzd,nècà,cnj,"GPB, ND",ne*ka*,cnj
+neka,jzd,nècà,cnj,GPB;ND,ne*ka*,cnj
 nezagete7,jzd,neza gueté',s,GPB,neza g.ete!7,s
 nezagya7,jzd,neza guià',s,GPB,neza gya*7,s
-ngwaxi,jzd,nguaxhi,s,"EJG, GPB, ND",ngwaxi,s
-nin,jzd,nin,cnj,"EJG, GPB, VP",nin,cnj
+ngwaxi,jzd,nguaxhi,s,EJG;GPB;ND,ngwaxi,s
+nin,jzd,nin,cnj,EJG;GPB;VP,nin,cnj
 nisadu7ga,jzd,nisa dú'ga',s,,nisa du!7ga,s
 nisandadxinya,jzd,nisa ndà dxiña,s,,nisa nda* dxinya,s
-nisado7yati,jzd,nisado'yatì,s,"EJG, GPB, ND",nisa=do7 y.ati*,s
+nisado7yati,jzd,nisado'yatì,s,EJG;GPB;ND,nisa=do7 y.ati*,s
 nizawayachi,jzd,niza huayachi,s,GPB,niza wa-yachi,sma
 nobyembre,jzd,nobièmbre,s,GPB,nobye*mbre,s
-nyee,jzd,ñée,int,"GPB, VP",nye!e,int
+nyee,jzd,ñée,int,GPB;VP,nye!e,int
 o,jzd,o,cnj,GPB,o,cnj
-ora,jzd,òra,int,"EJG, GPB, VP",o*ra,int
+ora,jzd,òra,int,EJG;GPB;VP,o*ra,int
 otubre,jzd,otùbre,s,GPB,otu*bre,s
-pa,jzd,pà,int,"EJG, GPB, ND, VP",pa*+,int
+pa,jzd,pà,int,EJG;GPB;ND;VP,pa*+,int
 palomagi7xi,jzd,palòmagui'xhi',s,,palo*ma=gi7xi,sms
-para,jzd,para,adp,"GPB, VP",para,adp
+para,jzd,para,adp,GPB;VP,para,adp
 peere,jzd,péere,n,,pe!ere,n:fam
 peru,jzd,pèru,cnj,GPB,pe*ru,cnj
 plakplakplak,jzd,plac plac plac,s,GPB,plak plak plak,smb
 pum,jzd,púm,s,GPB,pu!m,smb
-purti7,jzd,purtí',cnj,"GPB, VP",pur +ti!7,cnj
+purti7,jzd,purtí',cnj,GPB;VP,pur +ti!7,cnj
 pur,jzd,pur,adp,GPB,pur+,adp
 raw7raw7,jzd,ràu' ràu',s,,ra*w7 ra*w7,smb
-ra,jzd,ra,adp,"EJG, GPB, ND, VP",ra+,adp:loc
+ra,jzd,ra,adp,EJG;GPB;ND;VP,ra+,adp:loc
 raa,jzd,raa,loc,GPB,raa,loc
-ri7,jzd,rì',dem,"EJG, GPB, ND, VP",ri*7,dem
-ri7ka7,jzd,rì'cá',dem,"GPB, VP",ri*7 +ka!7,dem
+ri7,jzd,rì',dem,EJG;GPB;ND;VP,ri*7,dem
+ri7ka7,jzd,rì'cá',dem,GPB;VP,ri*7 +ka!7,dem
 rrarra,jzd,rrá rrá,s,GPB,rra! rra!,smb
 rraw7rraw7,jzd,rrau' rrau',s,GPB,rraw7 rraw7,smb
 rrerre,jzd,rre rre,s,,rre rre,smb
-rre7rre7,jzd,rré' rré',s,"EJG, GPB",rre!7 rre!7,smb
+rre7rre7,jzd,rré' rré',s,EJG;GPB,rre!7 rre!7,smb
 rrukurruku,jzd,rrucu rrucu,s,,rruku rruku,smb
-rwaa1,jzd,ruaa,s,"EJG, GPB, ND, VP",rwaa,s
-rwaa2,jzd,ruaa,s,"EJG, GPB, ND, VP",rwaa,sr
+rwaa1,jzd,ruaa,s,EJG;GPB;ND;VP,rwaa,s
+rwaa2,jzd,ruaa,s,EJG;GPB;ND;VP,rwaa,sr
 rwaa3,jzd,ruaa,s,GPB,rwaa,s
 setyembre,jzd,setièmbre,s,GPB,setye*mbre,s
 sigun,jzd,sigún,adp,GPB,si-gu!n,adp
 sin,jzd,sin,adp,GPB,sin+,adp
 takumbya,jzd,tá cúmbia,n,GPB,ta! ku!mbya,nn:mas
-ta7,jzd,ta',s,"EJG, GPB, ND",ta7,smb
+ta7,jzd,ta',s,EJG;GPB;ND,ta7,smb
 takatakatakataka,jzd,taca taca taca taca,s,,taka taka taka taka,smb
 toutou7,jzd,tou tou',s,,tou tou7,smb
 tulou7,jzd,tù lou',n,,tu* lo.u7,n:ani
@@ -1034,7 +1034,7 @@ tyempudyawa,jzd,tiempu diàhua,n,,tyempu dya*wa,n:ani
 wa7lli,jzd,huá'li',s,ND,wa!7lli,s
 wawwaw,jzd,huáu huáu,s,,wa!w wa!w,smb
 xpi7kubinnidxaba7,jzd,xpi'cu' binnìdxabá',s,,x.pi7ku binni*=dxaba!7,s:pos
-yangakaa,jzd,ya ngà caa,lf,"EJG, VP",ya nga* kaa,lf:av
+yangakaa,jzd,ya ngà caa,lf,EJG;VP,ya nga* kaa,lf:av
 yaanke,jzd,yáanque,n,,ya!anke,n:mas
 yan,jzd,yán,n,,ya!n,n:mas
 yanu1,jzd,yànu,s,GPB,ya*nu,s
@@ -1045,19 +1045,19 @@ yenchu,jzd,yènchu,n,,ye*nchu,n:mas
 yin,jzd,yín,n,,yi!n,n:mas
 yooka,jzd,yóoca,n,,yo!oka,n:mas
 yoomo,jzd,yóomo,n,,yo!omo,n:mas
-zyuulla,jzd,ziuulla',a,"EJG, GPB, ND, VP",z.yuulla,a
+zyuulla,jzd,ziuulla',a,EJG;GPB;ND;VP,z.yuulla,a
 za7,jzd,zá',mod,GPB,za!7,mod2
 za1,jzd,zà,s,GPB,za*,s
-za2,jzd,zà,mod,"GPB, ND, VP",za*,mod2
+za2,jzd,zà,mod,GPB;ND;VP,za*,mod2
 za3,jzd,zà,mod,,za*,mod2
-zha-2,jzd,xá,dem,"GPB, ND",zha!+,dem
+zha-2,jzd,xá,dem,GPB;ND,zha!+,dem
 zha7zha7,jzd,xá' xá',s,,zha!7 zha!7,smb
-zhagiba7,jzd,xa(gu)iba',loc,"EJG, GPB, VP",zha+ (g)i-ba7,loc
-zhade,jzd,xade,loc,"EJG, GPB, ND",zha+ de,loc
-zhagete7,jzd,xagueté',loc,"EJG, GPB, VP",zha+ g.ete!7,loc
-zhaike1,jzd,xaique,s,"EJG, GPB",zha+ ike,s
-zha7chaani,jzd,xa' chaani',s,"EJG, GPB, ND, VP",zha7 chaani,sma
-zha7na1,jzd,xa'na',s,"EJG, GPB, ND, VP",zha7na,s
+zhagiba7,jzd,xa(gu)iba',loc,EJG;GPB;VP,zha+ (g)i-ba7,loc
+zhade,jzd,xade,loc,EJG;GPB;ND,zha+ de,loc
+zhagete7,jzd,xagueté',loc,EJG;GPB;VP,zha+ g.ete!7,loc
+zhaike1,jzd,xaique,s,EJG;GPB,zha+ ike,s
+zha7chaani,jzd,xa' chaani',s,EJG;GPB;ND;VP,zha7 chaani,sma
+zha7na1,jzd,xa'na',s,EJG;GPB;ND;VP,zha7na,s
 zha7na2,jzd,xa'na',s,GPB,zha7na,sr
 zha7naaguzha7,jzd,xa'na' aguxá',s,GPB,zha7na aguzha!7,s
 zha7nabikwinina7,jzd,xa'na' bicuini nà',s,GPB,zha7na bi-kwini na*7,s
@@ -1068,11 +1068,11 @@ zha7nagidirwaa,jzd,xa'na' guidi ruaa,s,GPB,zha7na gidi rwaa,s
 zha7nangola,jzd,xa'na' ngola,s,GPB,zha7na ngola,sma
 zha7nawiini,jzd,xa'na' huiini',s,GPB,zha7na wiini,sma
 zha7nazhidxi,jzd,xa'na' xidxi,s,GPB,zha7na zhidxi,s
-zhezhe,jzd,xe xe,s,"EJG, GPB, ND",zhe zhe,smb
+zhezhe,jzd,xe xe,s,EJG;GPB;ND,zhe zhe,smb
 zhegezhegezhegezhege,jzd,xegue xegue xegue xegue,s,GPB,zhege zhege zhege zhege,smb
 zhi,jzd,xì,int,,zhi*,int
-zhiinyigi7xi,jzd,xiiñi'gui'xhi',s,"EJG, GPB, ND, VP",zhiinyi=gi7xi,sms
+zhiinyigi7xi,jzd,xiiñi'gui'xhi',s,EJG;GPB;ND;VP,zhiinyi=gi7xi,sms
 zhuuba1-2,jzd,xuuba',s,,zhuuba,s
-zhuuba2-2,jzd,xuuba',mod,"EJG, GPB, ND",zhuuba,mod5
+zhuuba2-2,jzd,xuuba',mod,EJG;GPB;ND,zhuuba,mod5
 zhya1,jzd,xià,a,GPB,zhya*,a
-zhyana,jzd,xiana,s,"GPB, ND",zhyana,s
+zhyana,jzd,xiana,s,GPB;ND,zhyana,s
