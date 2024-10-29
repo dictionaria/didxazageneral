@@ -529,7 +529,7 @@ class Dataset(BaseDataset):
              'required': False,
              'datatype': 'string',
              'dc:extent': 'multivalued',
-             'separator': ', '})
+             'separator': ';'})
         args.writer.cldf.add_columns(
             'SenseTable',
             {'name': 'Attribution',
