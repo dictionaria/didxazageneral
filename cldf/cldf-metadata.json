@@ -15,7 +15,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/juchitanzapotec",
             "rdf:type": "prov:Entity",
-            "dc:created": "2c67186",
+            "dc:created": "4838129",
             "dc:title": "Repository"
         },
         {
@@ -73,6 +73,13 @@
                         "name": "Part_Of_Speech"
                     },
                     {
+                        "dc:extent": "multivalued",
+                        "datatype": "string",
+                        "required": false,
+                        "separator": ", ",
+                        "name": "Attribution"
+                    },
+                    {
                         "datatype": "string",
                         "name": "PDLMA"
                     },
@@ -89,6 +96,17 @@
                         ],
                         "reference": {
                             "resource": "languages.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
+                    {
+                        "columnReference": [
+                            "Attribution"
+                        ],
+                        "reference": {
+                            "resource": "contributors.csv",
                             "columnReference": [
                                 "ID"
                             ]
@@ -126,6 +144,13 @@
                         "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#entryReference",
                         "required": true,
                         "name": "Entry_ID"
+                    },
+                    {
+                        "dc:extent": "multivalued",
+                        "datatype": "string",
+                        "required": false,
+                        "separator": ";",
+                        "name": "Attribution"
                     },
                     {
                         "datatype": "string",
@@ -223,6 +248,17 @@
                                 "ID"
                             ]
                         }
+                    },
+                    {
+                        "columnReference": [
+                            "Attribution"
+                        ],
+                        "reference": {
+                            "resource": "contributors.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
                     }
                 ],
                 "primaryKey": [
@@ -310,6 +346,13 @@
                         "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#comment",
                         "required": false,
                         "name": "Comment"
+                    },
+                    {
+                        "dc:extent": "multivalued",
+                        "datatype": "string",
+                        "required": false,
+                        "separator": ";",
+                        "name": "Attribution"
                     },
                     {
                         "datatype": "string",
@@ -517,6 +560,34 @@
                 ]
             },
             "url": "languages.csv"
+        },
+        {
+            "dc:extent": 9,
+            "tableSchema": {
+                "columns": [
+                    {
+                        "datatype": {
+                            "base": "string",
+                            "format": "[a-zA-Z0-9_\\-]+"
+                        },
+                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#id",
+                        "name": "ID"
+                    },
+                    {
+                        "datatype": "string",
+                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#name",
+                        "name": "Name"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Location"
+                    }
+                ],
+                "primaryKey": [
+                    "ID"
+                ]
+            },
+            "url": "contributors.csv"
         }
     ]
 }
