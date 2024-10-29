@@ -20,6 +20,20 @@ def collect_text_values(sql_textvalues):
     return text
 
 
+def collect_text_attribution(sql_text_attribution):
+    text_attribution = defaultdict(set)
+    for text_id, contributor_id in sql_text_attribution:
+        text_attribution[text_id].add(contributor_id)
+    return text_attribution
+
+
+def collect_entry_attribution(sql_entry_attribution):
+    entry_attribution = defaultdict(set)
+    for entry_id, contributor_id in sql_entry_attribution:
+        entry_attribution[entry_id].add(contributor_id)
+    return entry_attribution
+
+
 def get_pos_descriptions(text, sql_pos_tags, log):
     def _get_pos_text(pos_id, text_id):
         pos = text.get(text_id, {}).get('en')
@@ -63,7 +77,9 @@ class EntryIDMaker:
         return new_id
 
 
-def collect_entries(sql_entries, text, language_id, pos_graph, log):
+def collect_entries(
+    sql_entries, text, language_id, pos_graph, entry_attribution, log
+):
     entries = []
     entry_id_map = {}
     id_maker = EntryIDMaker()
@@ -85,6 +101,7 @@ def collect_entries(sql_entries, text, language_id, pos_graph, log):
         entry_id_map[entry_id] = new_id
         pdlmas = text[headword_text_id]['jz_pdlma']
         assert len(pdlmas) == 1
+        attrib = sorted(entry_attribution.get(entry_id) or ())
         entries.append({
             'ID': new_id,
             'Language_ID': language_id,
@@ -92,6 +109,7 @@ def collect_entries(sql_entries, text, language_id, pos_graph, log):
             'Part_Of_Speech': pos_root_id,
             'PDLMA': pdlmas[0],
             'PoS_Narrow': pos_id,
+            'Attribution': attrib,
         })
     return entries, entry_id_map
 
@@ -192,7 +210,9 @@ versive = partial(translated_field, 'Versive')
 subordinator = partial(simple_field, 'Subordinator', 'jz_pdlma')
 
 
-def collect_senses(sql_senses, sql_sense_fields, entry_id_map, text, log):
+def collect_senses(
+    sql_senses, sql_sense_fields, entry_id_map, text, text_attribution, log
+):
     # no values in current sample:
     #   'CMTSX_DIRTY': 'Comments'
     #   'PPGXX_DIRTY': 'Untreated_PPGXX_Non_3rd_Person_Form'
@@ -231,8 +251,10 @@ def collect_senses(sql_senses, sql_sense_fields, entry_id_map, text, log):
         'SBDXX': subordinator,
     }
 
+    attribution = set()
     sense_fields = defaultdict(dict)
     for sense_id, field_id, text_id in sql_sense_fields:
+        attribution.update(text_attribution.get(text_id) or ())
         converter = field_converters.get(field_id, field_noop)
         for column, value in converter(text, text_id):
             if column in sense_fields[sense_id]:
@@ -251,7 +273,11 @@ def collect_senses(sql_senses, sql_sense_fields, entry_id_map, text, log):
 
     return [
         ChainMap(
-            {'ID': sense_id, 'Entry_ID': new_entry_id},
+            {
+                'ID': sense_id,
+                'Entry_ID': new_entry_id,
+                'Attribution': sorted(attribution),
+            },
             sense_fields.get(sense_id) or {})
         for sense_id, entry_id in sql_senses
         if (new_entry_id := entry_id_map.get(entry_id))
@@ -299,7 +325,7 @@ FIELD_COLUMNS = {
 ExampleAssoc = namedtuple('ExampleAssoc', 'example_id sense_ids field_ids')
 
 
-def make_example(example_assoc, textvalues):
+def make_example(example_assoc, textvalues, attribution):
     # XXX: multiple values for the same language might mean different things...
     #  * example_id 3 has two alternative phrasings for the same Spanish
     #    translation.
@@ -311,6 +337,7 @@ def make_example(example_assoc, textvalues):
     spanish = '; '.join(textvalues.get('sp', ()))
     alfabeto_popular = '; '.join(textvalues.get('jz_ap', ()))
     primary = alfabeto_popular
+    attribution = sorted(attribution or ())
 
     example = [
         ('ID', example_assoc.example_id),
@@ -323,11 +350,14 @@ def make_example(example_assoc, textvalues):
         ('Associated_Grammatical_Features', '; '.join(sorted(
             FIELD_COLUMNS[fid] for fid in example_assoc.field_ids))),
         ('PDLMA', pdlma),
+        ('Attribution', attribution),
     ]
     return {k: v for k, v in example if v}
 
 
-def collect_examples(sql_examples, sql_example_assocs, text, log):
+def collect_examples(
+    sql_examples, sql_example_assocs, text, text_attribution, log,
+):
     # This function assumes that `sql_examples` is sorted by example ID.
     grouped_rows = (
         (example_id, list(rows))
@@ -353,10 +383,33 @@ def collect_examples(sql_examples, sql_example_assocs, text, log):
             return True
 
     examples = (
-        make_example(example_senses[example_id], textvalues)
+        make_example(
+            example_senses[example_id],
+            textvalues,
+            text_attribution.get(text_id) or ())
         for example_id, text_id in sql_examples
         if (textvalues := text.get(text_id)))
     return list(filter(_valid_example, examples))
+
+
+def collect_contributors(sql_contributors, entries, senses, examples):
+    referenced_contributors = {
+        contributor_id
+        for entry in entries
+        for contributor_id in entry.get('Attribution', ())}
+    referenced_contributors.update(
+        contributor_id
+        for sense in senses
+        for contributor_id in sense.get('Attribution', ()))
+    referenced_contributors.update(
+        contributor_id
+        for example in examples
+        for contributor_id in example.get('Attribution', ()))
+    return [
+        # TODO: location
+        {'ID': contributor_id, 'Name': full_name}
+        for contributor_id, full_name in sql_contributors
+        if contributor_id in referenced_contributors]
 
 
 class Dataset(BaseDataset):
@@ -419,6 +472,14 @@ class Dataset(BaseDataset):
             'SELECT text_id, language_id, content FROM textvalue')
         text = collect_text_values(sql_text_values)
 
+        sql_text_attribution = self.query(
+            'SELECT text_value_id, contributor_id FROM textvalue_contributor')
+        text_attribution = collect_text_attribution(sql_text_attribution)
+
+        sql_entry_attribution = self.query(
+            'SELECT entry_id, contributor_id FROM entry_contributor')
+        entry_attribution = collect_entry_attribution(sql_entry_attribution)
+
         sql_pos_tags = self.query('SELECT pos_id, pos_text_id FROM pos')
         pos_tags = get_pos_descriptions(text, sql_pos_tags, args.log)
         sql_pos_parents = self.query('SELECT pos_id, parent_pos_id FROM pos')
@@ -428,13 +489,15 @@ class Dataset(BaseDataset):
             'SELECT entry_id, headword_text_id, pos_id, HEX(uuid_toolbox)'
             ' FROM entry')
         entries, entry_id_map = collect_entries(
-            sql_entries, text, juchitan_zapotec_id, pos_graph, args.log)
+            sql_entries, text, juchitan_zapotec_id, pos_graph,
+            entry_attribution, args.log)
 
         sql_sense_fields = self.query(
             'SELECT sense_id, field_id, text_id FROM sense_field')
         sql_senses = self.query('SELECT sense_id, entry_id FROM sense')
         senses = collect_senses(
-            sql_senses, sql_sense_fields, entry_id_map, text, args.log)
+            sql_senses, sql_sense_fields, entry_id_map, text, text_attribution,
+            args.log)
 
         # XXX: The `sense_field_example` table lets you tie the examples
         # directly to sense fields.  This is more granular than what we
@@ -446,16 +509,41 @@ class Dataset(BaseDataset):
             ' ORDER BY example_id')
         sql_examples = self.query('SELECT example_id, text_id FROM example')
         examples = collect_examples(
-            sql_examples, sql_example_assocs, text, args.log)
+            sql_examples, sql_example_assocs, text, text_attribution, args.log)
 
-        sql_contributors = list(self.query(
+        sql_contributors = self.query(
             'SELECT contributor_id, full_name'
             ' FROM contributor'
-            ' ORDER BY contributor_id'))
+            ' ORDER BY contributor_id')
+        contributors = collect_contributors(
+            sql_contributors, entries, senses, examples)
 
         media = []
 
         # cldf schema
+
+        # NOTE: This relies on pydictionaria ignoring existing columns
+        args.writer.cldf.add_columns(
+            'EntryTable',
+            {'name': 'Attribution',
+             'required': False,
+             'datatype': 'string',
+             'dc:extent': 'multivalued',
+             'separator': ', '})
+        args.writer.cldf.add_columns(
+            'SenseTable',
+            {'name': 'Attribution',
+             'required': False,
+             'datatype': 'string',
+             'dc:extent': 'multivalued',
+             'separator': ';'})
+        args.writer.cldf.add_component(
+            'ExampleTable',
+            {'name': 'Attribution',
+             'required': False,
+             'datatype': 'string',
+             'dc:extent': 'multivalued',
+             'separator': ';'})
 
         sfm2cldf.make_cldf_schema(
             args.writer.cldf, properties,
@@ -463,6 +551,17 @@ class Dataset(BaseDataset):
         args.writer.cldf['EntryTable', 'PoS_Narrow'].titles = 'PoS (Narrow)'
 
         sfm2cldf.attach_column_titles(args.writer.cldf, properties)
+
+        # XXX: Add column for the role (e.g. 'Knowledge Contributor')?
+        args.writer.cldf.add_table(
+            'contributors.csv',
+            'http://cldf.clld.org/v1.0/terms.rdf#id',
+            'http://cldf.clld.org/v1.0/terms.rdf#name',
+            'Location')
+        args.writer.cldf.add_foreign_key(
+            'EntryTable', 'Attribution', 'contributors.csv', 'ID')
+        args.writer.cldf.add_foreign_key(
+            'SenseTable', 'Attribution', 'contributors.csv', 'ID')
 
         entries = sfm2cldf.ensure_required_columns(
             args.writer.cldf, 'EntryTable', entries, args.log)
@@ -508,8 +607,8 @@ class Dataset(BaseDataset):
                 if re.match('a(?:$|m)', pos)),
             'contributors': '<table class="table table-nonfluid table-bordered">\n{}\n</table>'.format(
                 '\n'.join(
-                    '  <tr>{}</tr>'.format(''.join(f'<td>{c}</td>' for c in row))
-                    for row in sql_contributors)),
+                    '  <tr><td>{}</td><td>{}</td></tr>'.format(row['ID'], row['Name'])
+                    for row in contributors)),
         }
         # hand-written values from the original pdf
         default_params = {
@@ -540,3 +639,4 @@ class Dataset(BaseDataset):
         args.writer.objects['SenseTable'] = senses
         args.writer.objects['ExampleTable'] = examples
         args.writer.objects['MediaTable'] = media
+        args.writer.objects['contributors.csv'] = contributors
