@@ -251,10 +251,10 @@ def collect_senses(
         'SBDXX': subordinator,
     }
 
-    attribution = set()
+    attribution = defaultdict(set)
     sense_fields = defaultdict(dict)
     for sense_id, field_id, text_id in sql_sense_fields:
-        attribution.update(text_attribution.get(text_id) or ())
+        attribution[sense_id].update(text_attribution.get(text_id) or ())
         converter = field_converters.get(field_id, field_noop)
         for column, value in converter(text, text_id):
             if column in sense_fields[sense_id]:
@@ -276,7 +276,7 @@ def collect_senses(
             {
                 'ID': sense_id,
                 'Entry_ID': new_entry_id,
-                'Attribution': sorted(attribution),
+                'Attribution': sorted(attribution.get(sense_id) or ()),
             },
             sense_fields.get(sense_id) or {})
         for sense_id, entry_id in sql_senses
