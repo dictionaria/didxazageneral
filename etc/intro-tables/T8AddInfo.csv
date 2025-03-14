@@ -1,0 +1,73 @@
+Part of speech,sp,en
+a:dv1a,,deverbalized adjective derived from a verbal root and marked by a rising tone
+a:dv1b,,deverbalized adjective derived from a verbal root and marked by a high tone and vowel glottalization
+a:dv1sim,,"deverbalized adjective derived from a verbal root, marked by a high tone, and prefixed by na-"
+a:dv2,,deverbalized adjective derived by prefixation of na-
+a:sim,,similitive adjective
+adp:lf,lexema de frase con función de adposición,phrasal lexeme with adpositional function
+adp:loc,adposición con función locativa,adposition with locative function
+ama,adjetivo que modifica un adjetivo,adjective modifying an adjective
+ams,adjetivo que modifica un sustantivo,adjective modifying a noun
+av:lf,lexema de frase con función de adverbio,phrasal lexeme with adverbial function
+dem:dir,,demonstrative with directional function
+dem:hum,,demonstrative with exclusively human referent
+dem:lf,demostrativo con estructura de frase,demonstrative with phrasal structure
+int:lf,lexema de frase con función interrogativa,phrasal lexeme with interrogative function
+lf,lexema de frase,phrasal lexeme
+loc:lf,locativo con estructura de frase,locative with phrasal structure
+n:ani,nombre propio de animal,proper name of an animal
+n:fam,apellido,"surname, last name"
+n:fem,nombre de mujer,female name
+n:mas,nombre de hombre,male name
+nn:fam,"apodo, sobrenombre de familia",family nickname
+nn:fem,apodo de mujer,female nickname
+nn:mas,apodo de hombre,male nickname
+nom:lf,lexema de frase con base en una nominalización,phrasal lexeme based on a nominalization
+num:lf,numeral con estructura de frase,phrasal lexeme with numeral function
+num:ord,número ordinal,ordinal number
+pcp:num:ord,participio que genera un número ordinal,participle that generates an ordinal number
+prfp:lf,lexema de frase con base en un participio perfecto,phrasal lexeme based on a perfective particple
+prn:1,pronombre de primera persona,pronoun first person
+prn:1rfl,pronombre reflexivo de primera persona,pronoun first person reflexive
+prn:2,pronombre de segunda persona,pronoun second person
+prn:2rfl,pronombre reflexivo de segunda persona,pronoun second person reflexive
+prn:3ch,pronombre de tercera persona específico para niños,pronoun third person specific for children
+prn:3i,pronombre de tercera persona inanimado,pronoun third person inanimate
+prn:3m,pronombre de tercera persona masculino,pronoun third person male
+prn:3n,pronombre de tercera persona específico para alguien a quien se le tiene lástima,pronoun third person specific for someone who one pities
+prn:3n-r,pronombre de tercera persona no racional/animal no humano,pronoun third person nonrational/non-human animal
+prn:3r,pronombre de tercera persona racional/humano,pronoun third person rational/human
+prn:3rfl,pronombre de tercera persona reflexivo,pronoun third person reflexivo
+prn:4I,pronombre de primera persona plural inclusiva,pronoun first person plural inclusive
+prn:4Irfl,pronombre reflexivo de primera persona plural inclusiva,pronoun first person plural inclusive reflexive
+prn:4X,pronombre de primera persona plural exclusiva,pronoun first person plural exclusive
+prn:5,pronombre de segunda persona plural,pronoun second person plural
+prn:ndf,pronombre indefinido,pronoun indefinite
+prn:ndf-a,pronombre indefinido animado,pronoun indefinite animate
+prn:ndf-i,pronombre indefinido inanimado,pronoun indefinite inanimate
+prn:pos,pronombre posesivo,pronoun possessive
+prn:rel,pronombre relativo,pronoun relative
+prn:ri-a,pronombre relativo interrogativo,pronoun relative interrogative
+q:int,cuantificador con función interrogativa,quantifier with interrogative function
+q:med,cuantificador que describe una medida,quantifier describing a measurement
+q:set,cuantificador que denota un conjunto,quantifier denoting a set
+q:tmp,cuantificador de tiempo,quantifier of time
+rlc:lf,lexema de frase con construcción de cláusula relativa,phrasal lexeme with relative clause construction
+s:der,sustantivo derivado,derived noun
+s:lf,sustantivo con estructura de frase,noun with phrasal structure
+s:med,sustantivo que denota una medida,noun denoting a measurement
+s:pos,sustantivo poseído,possessed noun
+s:rel,sustantivo relacional,relational noun
+sm,sustantivo modificado por otro lexema,noun modified by another lexeme
+sma,sustantivo modificado por un adjetivo,noun modified by an adjective
+smb:s,simbolismo fonológico adaptado y con función nominal,sound symbolism tamed and with nominal function
+smn,sustantivo modificado por numeral,noun modified by numeral
+smp,sustantivo modificado por una frase preposicional,noun modified by a prepositional phrase
+sms,sustantivo modificado por sustantivo o por una frase nominal,noun modified by a noun or noun phrase
+smv,sustantivo modificado por un verbo,noun modified by a verb
+v:and,verbo en su forma andativa,verb in andative form
+v:caus,verbo causativo,smp
+v:i,verbo intransitivo,intransitive verb
+v:med,verbo mediopasivo,mediopassive verb
+v:t,verbo transitivo,transitive verb
+v:vers,verbo versivo,versive verb

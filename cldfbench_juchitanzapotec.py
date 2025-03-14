@@ -1,14 +1,13 @@
-from collections import ChainMap, Counter, defaultdict, namedtuple
-from functools import partial
-from itertools import groupby
 import pathlib
 import re
 import sqlite3
+from collections import ChainMap, Counter, defaultdict, namedtuple
+from functools import partial
+from itertools import groupby, islice
 from string import Template
 
 from cldfbench import CLDFSpec, Dataset as BaseDataset
 from csvw.utils import slug
-
 from pybtex.database import parse_string
 from pydictionaria import sfm2cldf
 
@@ -78,7 +77,7 @@ class EntryIDMaker:
 
 
 def collect_entries(
-    sql_entries, text, language_id, pos_graph, entry_attribution, log
+    sql_entries, text, language_id, pos_graph, entry_attribution, log,
 ):
     entries = []
     entry_id_map = {}
@@ -108,13 +107,13 @@ def collect_entries(
             'Headword': alfabetos_populares[0],
             'Part_Of_Speech': pos_root_id,
             'PDLMA': pdlmas[0],
-            'PoS_Narrow': pos_id,
+            'Additional_Information': pos_id if pos_id != pos_root_id else '',
             'Attribution': attrib,
         })
     return entries, entry_id_map
 
 
-def field_noop(text, text_id):
+def field_noop(_text, _text_id):
     # function intentionally left blank
     return ()
 
@@ -162,12 +161,11 @@ def cultural_notes(log, text, text_id):
             text_id, ', '.join(textvalues))
         yield 'Cultural_Notes', '; '.join(textvalues['sp'])
     else:
-        log.warn('CULTX: text_id {}: missing values'.format(text_id))
+        log.warn(f'CULTX: text_id {text_id}: missing values')
 
 
 def simple_field(column_name, language_id, text, text_id):
-    assert text[text_id], '{}: text_id {}: missing value'.format(
-        column_name, text_id)
+    assert text[text_id], f'{column_name}: text_id {text_id}: missing value'
     assert len(text[text_id]) == 1, '{}: text_id {}: multiple values {}'.format(
         column_name, text_id, ', '.join(text[text_id]))
     yield column_name, '; '.join(text[text_id][language_id])
@@ -211,7 +209,7 @@ subordinator = partial(simple_field, 'Subordinator', 'jz_pdlma')
 
 
 def collect_senses(
-    sql_senses, sql_sense_fields, entry_id_map, text, text_attribution, log
+    sql_senses, sql_sense_fields, entry_id_map, text, text_attribution, log,
 ):
     # no values in current sample:
     #   'CMTSX_DIRTY': 'Comments'
@@ -412,6 +410,129 @@ def collect_contributors(sql_contributors, entries, senses, examples):
         if contributor_id in referenced_contributors]
 
 
+def render_consonants(table):
+    header = ''.join(f'<th>{cell}</th>' for cell in table[0])
+    multirow = {'Plosive', 'Fricative', 'Affricate', 'kʷ', 'f', 'cu = kw'}
+    formatted_rows = []
+    multirow_indexes = set()
+    prev_multirow_indexes = set()
+    for row in islice(table, 1, None):
+        multirow_indexes = {i for i, cell in enumerate(row) if cell in multirow}
+        formatted_rows.append(''.join(
+            f'<td rowspan="2">{cell}</td>' if i in multirow_indexes else f'<td>{cell}</td>'
+            for i, cell in enumerate(row)
+            if i not in prev_multirow_indexes))
+        prev_multirow_indexes = multirow_indexes
+    return '<table class="table table-bordered">\n<tr>{}</tr>\n{}\n</table>'.format(
+        header,
+        '\n'.join(f'<tr>{row}</tr>' for row in formatted_rows))
+
+
+def render_symbols(symbols, language):
+    header = '<tr><th>{}</th><th>{}</th></tr>'.format(
+        'Símbolo' if language == 'sp' else 'Symbol',
+        'Descripción' if language == 'sp' else 'Description')
+    formatted_rows = []
+    multirow = False
+    for row in symbols:
+        desc = row['Spanish'] if language == 'sp' else row['English']
+        if row['Symbol'] == '()':
+            multirow = True
+            formatted_rows.append(f'<tr><td rowspan="2">()</td><td>{desc}</td></tr>')
+        elif multirow:
+            multirow = False
+            formatted_rows.append(f'<tr><td>{desc}</td></tr>')
+        else:
+            symb = row['Symbol']
+            formatted_rows.append(f'<tr><td>{symb}</td><td>{desc}</td></tr>')
+    return '<table class="table table-bordered">\n{}\n{}\n</table>'.format(
+        header,
+        '\n'.join(formatted_rows))
+
+
+def render_pos_table(pos_descriptions, language):
+    header = '<tr><th>{}</th><th>{}</th></tr>'.format(
+        'Parte de la Oración' if language == 'sp' else 'Part of Speech',
+        'Descripción' if language == 'sp' else 'Description')
+    rows = '\n'.join(
+        '<tr><td>{}</td><td>{}</td></tr>'.format(
+            row['Part of speech'],
+            row['sp'] if language == 'sp' else row['en'])
+        for row in pos_descriptions)
+    return f'<table class="table table-bordered">\n{header}\n{rows}\n</table>'
+
+
+def render_addinfo_table(pos_descriptions, language):
+    header = '<tr><th>{}</th><th>{}</th></tr>'.format(
+        'Parte de la Oración' if language == 'sp' else 'Part of Speech',
+        'Descripción' if language == 'sp' else 'Description')
+    rows = '\n'.join(
+        '<tr><td>{}</td><td>{}</td></tr>'.format(
+            row['Part of speech'],
+            row['sp'] if language == 'sp' else row['en'])
+        for row in pos_descriptions)
+    return f'<table class="table table-bordered">\n{header}\n{rows}\n</table>'
+
+
+def render_semdom_table(rows):
+    it = iter(rows)
+    header = '<tr>{}</tr>'.format(''.join(
+        f'<th>{cell.strip()}</th>' for cell in next(it)))
+    rows = '\n'.join(
+        '<tr>{}</tr>'.format(''.join(
+            f'<td>{cell.strip()}</td>' for cell in row))
+        for row in it)
+    return f'<table class="table table-bordered">\n{header}\n{rows}\n</table>'
+
+
+def get_parameters_for_intro_template(
+    entries, contributors, consonant_inventory, orthography, symbols,
+    pos_descriptions, additional_info, intro_semdoms,
+):
+    used_pos_tags = {
+        tag
+        for entry in entries
+        for tag in (entry.get('Part_Of_Speech'), entry.get('Additional_Information'))
+        if tag}
+    intro_addinfo_used = [
+        row
+        for row in additional_info
+        if row['Part of speech'] in used_pos_tags]
+    pos_counts = Counter(
+        pos
+        for row in entries
+        for pos in re.split(r'\s*,\s*', row.get('Part_Of_Speech') or ''))
+    return {
+        'entries': len(entries),
+        'nouns': sum(
+            count
+            for pos, count in pos_counts.items()
+            if re.match('s|nn?:', pos)),
+        'verbs': sum(
+            count
+            for pos, count in pos_counts.items()
+            if re.match('v(?:$|[A-Z:])', pos)),
+        'modifiers': sum(
+            count
+            for pos, count in pos_counts.items()
+            if pos.startswith('mod')),
+        'adjectives': sum(
+            count
+            for pos, count in pos_counts.items()
+            if re.match('a(?:$|m)', pos)),
+        'contributors': '<table class="table table-nonfluid table-bordered">\n{}\n</table>'.format(
+            '\n'.join(
+                '  <tr><td>{}</td><td>{}</td></tr>'.format(row['ID'], row['Name'])
+                for row in contributors)),
+        'consonants': render_consonants(consonant_inventory),
+        'orthography': render_consonants(orthography),
+        'symbols_en': render_symbols(symbols, 'en'),
+        'pos_en': render_pos_table(pos_descriptions, 'en'),
+        'additional_info': render_addinfo_table(intro_addinfo_used, 'en'),
+        'semantic_domains': render_semdom_table(intro_semdoms),
+    }
+
+
 class Dataset(BaseDataset):
     dir = pathlib.Path(__file__).parent
     id = "juchitanzapotec"
@@ -422,13 +543,12 @@ class Dataset(BaseDataset):
             module='Dictionary',
             metadata_fname='cldf-metadata.json')
 
-    def cmd_download(self, args):
-        """
-        Download files to the raw/ directory. You can use helpers methods of `self.raw_dir`, e.g.
+    def cmd_download(self, _args):
+        """Download files to the raw/ directory. You can use helpers methods of `self.raw_dir`, e.g.
 
         >>> self.raw_dir.download(url, fname)
         """
-        pass
+        self.etc_dir.xlsx2csv('intro-tables.xlsx', self.etc_dir / 'intro-tables')
 
     def query(self, query):
         db = sqlite3.connect(self.raw_dir / 'jzd.dictionaria.sqlite')
@@ -439,12 +559,10 @@ class Dataset(BaseDataset):
             db.close()
 
     def cmd_makecldf(self, args):
-        """
-        Convert the raw data to a CLDF dataset.
+        """Convert the raw data to a CLDF dataset.
 
         >>> args.writer.objects['LanguageTable'].append(...)
         """
-
         # read data
 
         md = self.etc_dir.read_json('md.json')
@@ -459,14 +577,30 @@ class Dataset(BaseDataset):
         else:
             sources = None
 
-        if (self.etc_dir / 'cdstar.json').exists():
-            media_catalog = self.etc_dir.read_json('cdstar.json')
-        else:
-            media_catalog = {}
+        # # reenable should we get media files
+        # if (self.etc_dir / 'cdstar.json').exists():
+        #     media_catalog = self.etc_dir.read_json('cdstar.json')
+        # else:
+        #     media_catalog = {}
 
         intro_template = Template(
             self.etc_dir.joinpath('intro-template.md')
             .read_text(encoding='utf-8'))
+
+        table_dir = self.etc_dir / 'intro-tables'
+        consonant_inventory = [
+            row
+            for row in table_dir.read_csv('T3ConsonantalInventory.csv')
+            if any(row)]
+        orthography = [
+            row
+            for row in table_dir.read_csv('T4Orthography.csv')
+            if any(row)]
+        symbols = list(table_dir.read_csv('T6Symbols.csv', dicts=True))
+        pos_descriptions = list(table_dir.read_csv(
+            'T7PartofSpeechcategories.csv', dicts=True))
+        intro_addinfo = list(table_dir.read_csv('T8AddInfo.csv', dicts=True))
+        intro_semdoms = list(table_dir.read_csv('T12Semantic.csv'))
 
         sql_text_values = self.query(
             'SELECT text_id, language_id, content FROM textvalue')
@@ -480,8 +614,9 @@ class Dataset(BaseDataset):
             'SELECT entry_id, contributor_id FROM entry_contributor')
         entry_attribution = collect_entry_attribution(sql_entry_attribution)
 
-        sql_pos_tags = self.query('SELECT pos_id, pos_text_id FROM pos')
-        pos_tags = get_pos_descriptions(text, sql_pos_tags, args.log)
+        # # might need that again
+        # sql_pos_tags = self.query('SELECT pos_id, pos_text_id FROM pos')
+        # pos_tags = get_pos_descriptions(text, sql_pos_tags, args.log)
         sql_pos_parents = self.query('SELECT pos_id, parent_pos_id FROM pos')
         pos_graph = get_pos_graph(sql_pos_parents)
 
@@ -548,7 +683,6 @@ class Dataset(BaseDataset):
         sfm2cldf.make_cldf_schema(
             args.writer.cldf, properties,
             entries, senses, examples, media)
-        args.writer.cldf['EntryTable', 'PoS_Narrow'].titles = 'PoS (Narrow)'
 
         sfm2cldf.attach_column_titles(args.writer.cldf, properties)
 
@@ -583,33 +717,9 @@ class Dataset(BaseDataset):
 
         # output
 
-        pos_counts = Counter(
-            pos
-            for row in entries
-            for pos in re.split(r'\s*,\s*', row.get('Part_Of_Speech') or ''))
-        intro_params = {
-            'entries': len(entries),
-            'nouns': sum(
-                count
-                for pos, count in pos_counts.items()
-                if re.match('s|nn?:', pos)),
-            'verbs': sum(
-                count
-                for pos, count in pos_counts.items()
-                if re.match('v(?:$|[A-Z:])', pos)),
-            'modifiers': sum(
-                count
-                for pos, count in pos_counts.items()
-                if pos.startswith('mod')),
-            'adjectives': sum(
-                count
-                for pos, count in pos_counts.items()
-                if re.match('a(?:$|m)', pos)),
-            'contributors': '<table class="table table-nonfluid table-bordered">\n{}\n</table>'.format(
-                '\n'.join(
-                    '  <tr><td>{}</td><td>{}</td></tr>'.format(row['ID'], row['Name'])
-                    for row in contributors)),
-        }
+        intro_params = get_parameters_for_intro_template(
+            entries, contributors, consonant_inventory, orthography, symbols,
+            pos_descriptions, intro_addinfo, intro_semdoms)
         # hand-written values from the original pdf
         default_params = {
             'entries': 9602,

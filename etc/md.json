@@ -1,12 +1,12 @@
 {
-    "title": "Diidxazá–Spanish–English Dictionary",
+    "title": "Diidxaza–Spanish–English Dictionary",
     "authors": [
         "Gabriela Pérez Báez",
         "Terrence Kaufman",
         "Christian Brendel"
     ],
     "language": {
-        "name": "Juchitán Zapotec",
+        "name": "Diidxaza",
         "glottocode": "isth1244",
         "isocode": "zai"
     },
@@ -17,6 +17,6 @@
             "gxx": "Spanish"
         },
         "custom_fields": ["Spanish"],
-        "second_tab": [ "PoS (Narrow)", "PDLMA"]
+        "second_tab": [ "Additional Information", "PDLMA"]
     }
 }
