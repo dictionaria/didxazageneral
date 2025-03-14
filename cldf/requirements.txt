@@ -5,8 +5,9 @@ bibtexparser==2.0.0b7
 bs4==0.0.2
 cdstarcat==1.4.0
 certifi==2024.8.30
+-e git+ssh://git@github.com/dictionaria/cldf2lift.git@e5bbb7c17abf06c03133e8aaa9bca255efb8acdb#egg=cldf2lift
 cldfbench==1.14.0
--e git+https://github.com/dictionaria/juchitanzapotec@f8b1f929b9091d17df1b17e3a904b16469d2a60d#egg=cldfbench_juchitanzapotec
+-e git+https://github.com/dictionaria/juchitanzapotec@21cc8b467f13bd587ea2a39fe1bc024b450394be#egg=cldfbench_juchitanzapotec
 cldfcatalog==1.5.1
 cldfzenodo==2.1.1
 clldutils==3.22.2
@@ -26,6 +27,7 @@ lxml==5.3.0
 Markdown==3.7
 nameparser==1.1.3
 newick==1.9.0
+openpyxl==3.1.5
 packaging==24.1
 pluggy==1.5.0
 pybtex==0.24.0
@@ -55,5 +57,6 @@ Unidecode==1.3.8
 uritemplate==4.1.1
 urllib3==2.2.3
 webencodings==0.5.1
+xlrd==2.0.1
 zenodoclient==0.5.1
 zipp==3.20.2

@@ -378,7 +378,7 @@ Entries are also coded for a variety of properties of the particular part of spe
 <tr><td>v:i</td><td>intransitive verb</td></tr>
 </table>
 
-*Table 8. Additional information categories
+*Table 8. Additional information categories*
 
 ## Verb classes
 
@@ -487,6 +487,70 @@ proposed:
 ## Semantic domains
 
 Entries have been coded for one or more semantic domain. Table 12 lists the codes used.
+
+<table class="table table-bordered">
+<tr><th>Broad category</th><th>Semantic Codes</th></tr>
+<tr><td>activity</td><td>actions</td></tr>
+<tr><td></td><td>travel and transportation</td></tr>
+<tr><td>environment</td><td>animals</td></tr>
+<tr><td></td><td>bodies of water</td></tr>
+<tr><td></td><td>fungi</td></tr>
+<tr><td></td><td>insects</td></tr>
+<tr><td></td><td>phenomena</td></tr>
+<tr><td></td><td>plants</td></tr>
+<tr><td></td><td>sky</td></tr>
+<tr><td></td><td>topography</td></tr>
+<tr><td>household</td><td>construction</td></tr>
+<tr><td></td><td>furnishings</td></tr>
+<tr><td></td><td>processes</td></tr>
+<tr><td></td><td>tools and implements</td></tr>
+<tr><td>person</td><td>behavior</td></tr>
+<tr><td></td><td>body parts</td></tr>
+<tr><td></td><td>character attributes</td></tr>
+<tr><td></td><td>clothing and adornment</td></tr>
+<tr><td></td><td>cognition</td></tr>
+<tr><td></td><td>emotion</td></tr>
+<tr><td></td><td>perception</td></tr>
+<tr><td></td><td>physical attributes</td></tr>
+<tr><td></td><td>spirituality</td></tr>
+<tr><td></td><td>wellness</td></tr>
+<tr><td>quantification</td><td>measure and quantity</td></tr>
+<tr><td></td><td>numerals</td></tr>
+<tr><td>reference</td><td>demonym</td></tr>
+<tr><td></td><td>meronym</td></tr>
+<tr><td></td><td>metaphor</td></tr>
+<tr><td></td><td>name</td></tr>
+<tr><td></td><td>toponym</td></tr>
+<tr><td>social life</td><td>communication</td></tr>
+<tr><td></td><td>cultural practices</td></tr>
+<tr><td></td><td>experience</td></tr>
+<tr><td></td><td>games and toys</td></tr>
+<tr><td></td><td>government</td></tr>
+<tr><td></td><td>kinship</td></tr>
+<tr><td></td><td>life stages</td></tr>
+<tr><td></td><td>music and dance</td></tr>
+<tr><td></td><td>names and designations</td></tr>
+<tr><td></td><td>social categories</td></tr>
+<tr><td></td><td>speech acts</td></tr>
+<tr><td></td><td>values</td></tr>
+<tr><td>states</td><td>change of state</td></tr>
+<tr><td></td><td>color</td></tr>
+<tr><td></td><td>location</td></tr>
+<tr><td></td><td>manner</td></tr>
+<tr><td></td><td>motion</td></tr>
+<tr><td></td><td>position</td></tr>
+<tr><td></td><td>shape</td></tr>
+<tr><td></td><td>size</td></tr>
+<tr><td></td><td>state</td></tr>
+<tr><td></td><td>time</td></tr>
+<tr><td>sustenance</td><td>beverages</td></tr>
+<tr><td></td><td>commerce</td></tr>
+<tr><td></td><td>cultivation</td></tr>
+<tr><td></td><td>food</td></tr>
+<tr><td></td><td>occupations</td></tr>
+<tr><td></td><td>subsistence</td></tr>
+<tr><td>other</td><td>sound symbolism</td></tr>
+</table>
 
 *Table 12. Semantic domains*
 

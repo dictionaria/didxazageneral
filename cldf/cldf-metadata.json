@@ -9,13 +9,13 @@
     "dc:creator": "Gabriela P\u00e9rez B\u00e1ez and Terrence Kaufman and Christian Brendel",
     "dc:identifier": "https://dictionaria.clld.org/contributions/juchitanzapotec",
     "dc:license": "https://creativecommons.org/licenses/by/4.0/",
-    "dc:title": "Diidxaz\u00e1\u2013Spanish\u2013English Dictionary",
+    "dc:title": "Diidxaza\u2013Spanish\u2013English Dictionary",
     "dcat:accessURL": "https://github.com/dictionaria/juchitanzapotec",
     "prov:wasDerivedFrom": [
         {
             "rdf:about": "https://github.com/dictionaria/juchitanzapotec",
             "rdf:type": "prov:Entity",
-            "dc:created": "f8b1f92",
+            "dc:created": "21cc8b4",
             "dc:title": "Repository"
         },
         {
@@ -81,12 +81,11 @@
                     },
                     {
                         "datatype": "string",
-                        "name": "PDLMA"
+                        "name": "Additional_Information"
                     },
                     {
                         "datatype": "string",
-                        "name": "PoS_Narrow",
-                        "titles": "PoS (Narrow)"
+                        "name": "PDLMA"
                     }
                 ],
                 "foreignKeys": [
