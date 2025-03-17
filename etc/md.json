@@ -1,5 +1,4 @@
 {
-    "title": "Diidxaza–Spanish–English Dictionary",
     "authors": [
         "Gabriela Pérez Báez",
         "Terrence Kaufman",
@@ -11,6 +10,7 @@
         "isocode": "zai"
     },
     "properties": {
+        "title": "Diidxaza–Spanish–English Dictionary",
         "labels": {
         },
         "metalanguages": {
