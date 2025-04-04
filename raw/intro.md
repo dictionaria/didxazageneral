@@ -4,17 +4,17 @@ This Diidxazá – Spanish – English Dictionary aims to provide the most exten
 documentation of the lexicon of Diidxaza to date.  This dictionary is the result
 of efforts over decades to document Diidxaza as spoken in the communities of La
 Ventosa, Santa María Xadani and Juchitán de Zaragoza in the Isthmus of
-Tehuantepec, Oaxaca, Mexico.  The dictionary has 1077 lexical entries with
+Tehuantepec, Oaxaca, Mexico.  The dictionary has 4297 lexical entries with
 meaning descriptions in Mexican Spanish and US English.  Among other categories,
 the dictionary includes:
 
- * **412** nouns
- * **311** verbs, most with at least three inflectional forms in the
+ * **2635** nouns
+ * **484** verbs, most with at least three inflectional forms in the
    habitual, potential and completive which are used to code each verb for one
    of four verb classes recognized for Zapotec languages (cf. Pérez Báez
    & Kaufman 2016); many entries have additional inflectional forms.
- * **42** underived adjectives
- * **74** derived adjectives, each coded for any one of four
+ * **514** underived adjectives
+ * **0** derived adjectives, each coded for any one of four
    derivational patterns in addition to other grammatical categories as well as
    demonyms, toponyms, proper names, and sound symbolic forms.
 
@@ -71,13 +71,14 @@ the language data was provided.
 
 <table class="table table-nonfluid table-bordered">
   <tr><td>EJG</td><td>Eustaquio Jiménez Girón</td></tr>
-  <tr><td>GPB</td><td>Gabriela Pérez Báez</td></tr>
+  <tr><td>JAR</td><td>Javier Aragón Ríos</td></tr>
   <tr><td>JLC</td><td>Javier López Cartas</td></tr>
   <tr><td>ND</td><td>Jiménez Jiménez & Marcial Cerqueda</td></tr>
   <tr><td>RGL</td><td>Rosalino Gallegos Luis</td></tr>
   <tr><td>RLC</td><td>Rosaura López Cartas</td></tr>
   <tr><td>RLL</td><td>Reyna Guadalupe López López</td></tr>
   <tr><td>VC</td><td>Víctor Cata</td></tr>
+  <tr><td>VOT</td><td>Velma Orozco Trujillo</td></tr>
   <tr><td>VP</td><td>Velma Pickett</td></tr>
 </table>
 
@@ -344,9 +345,15 @@ Entries are also coded for a variety of properties of the particular part of spe
 
 <table class="table table-bordered">
 <tr><th>Part of Speech</th><th>Description</th></tr>
-<tr><td>adp:loc</td><td>adposition with locative function</td></tr>
-<tr><td>ams</td><td>adjective modifying a noun</td></tr>
+<tr><td>a:dv1a</td><td>deverbalized adjective derived from a verbal root and marked by a rising tone that is fully realized</td></tr>
+<tr><td>a:dv1b</td><td>deverbalized adjective derived from a verbal root and marked by a rising tone that splits and surfaces as a high tone and vowel glottalization</td></tr>
+<tr><td>a:dv1sim</td><td>deverbalized adjective derived from a verbal root, marked by a high tone, and prefixed by na-</td></tr>
+<tr><td>a:dvsim</td><td>deverbalized adjective derived by prefixation of na-</td></tr>
+<tr><td>a:sim</td><td>similitive adjective derived from a noun or a basic adjective</td></tr>
+<tr><td>dem:dir</td><td>demonstrative with directional function</td></tr>
+<tr><td>dem:hum</td><td>demonstrative with exclusively human referent</td></tr>
 <tr><td>lf</td><td>phrasal lexeme</td></tr>
+<tr><td>loc:lf</td><td>locative with phrasal structure</td></tr>
 <tr><td>n:ani</td><td>proper name of an animal</td></tr>
 <tr><td>n:fam</td><td>surname, last name</td></tr>
 <tr><td>n:fem</td><td>female name</td></tr>
@@ -354,6 +361,7 @@ Entries are also coded for a variety of properties of the particular part of spe
 <tr><td>nn:fam</td><td>family nickname</td></tr>
 <tr><td>nn:fem</td><td>female nickname</td></tr>
 <tr><td>nn:mas</td><td>male nickname</td></tr>
+<tr><td>pcp:num:ord</td><td>participle that generates an ordinal number</td></tr>
 <tr><td>prn:1</td><td>pronoun first person</td></tr>
 <tr><td>prn:1rfl</td><td>pronoun first person reflexive</td></tr>
 <tr><td>prn:2</td><td>pronoun second person</td></tr>
@@ -369,12 +377,15 @@ Entries are also coded for a variety of properties of the particular part of spe
 <tr><td>prn:4Irfl</td><td>pronoun first person plural inclusive reflexive</td></tr>
 <tr><td>prn:4X</td><td>pronoun first person plural exclusive</td></tr>
 <tr><td>prn:5</td><td>pronoun second person plural</td></tr>
+<tr><td>prn:ndf</td><td>pronoun indefinite</td></tr>
 <tr><td>q:med</td><td>quantifier describing a measurement</td></tr>
+<tr><td>rlc:lf</td><td>phrasal lexeme with relative clause construction</td></tr>
 <tr><td>s:der</td><td>derived noun</td></tr>
+<tr><td>s:lf</td><td>noun with phrasal structure</td></tr>
+<tr><td>s:med</td><td>noun denoting a measurement</td></tr>
 <tr><td>s:pos</td><td>possessed noun</td></tr>
-<tr><td>sma</td><td>noun modified by an adjective</td></tr>
-<tr><td>smb:s</td><td>sound symbolism tamed and with nominal function</td></tr>
-<tr><td>sms</td><td>noun modified by a noun or noun phrase</td></tr>
+<tr><td>s:rel</td><td>relational noun</td></tr>
+<tr><td>v:and</td><td>verb in andative form</td></tr>
 <tr><td>v:i</td><td>intransitive verb</td></tr>
 </table>
 

@@ -15,7 +15,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/juchitanzapotec",
             "rdf:type": "prov:Entity",
-            "dc:created": "21cc8b4",
+            "dc:created": "49dc766",
             "dc:title": "Repository"
         },
         {
@@ -40,7 +40,7 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#EntryTable",
-            "dc:extent": 1077,
+            "dc:extent": 4297,
             "tableSchema": {
                 "columns": [
                     {
@@ -120,7 +120,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#SenseTable",
-            "dc:extent": 1077,
+            "dc:extent": 4297,
             "tableSchema": {
                 "columns": [
                     {
@@ -268,7 +268,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ExampleTable",
-            "dc:extent": 484,
+            "dc:extent": 922,
             "tableSchema": {
                 "columns": [
                     {
@@ -561,7 +561,7 @@
             "url": "languages.csv"
         },
         {
-            "dc:extent": 9,
+            "dc:extent": 10,
             "tableSchema": {
                 "columns": [
                     {
