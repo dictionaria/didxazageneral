@@ -1,18 +1,11 @@
 Part of speech,sp,en
-a:dv1a,,deverbalized adjective derived from a verbal root and marked by a rising tone
-a:dv1b,,deverbalized adjective derived from a verbal root and marked by a high tone and vowel glottalization
+a:dv1a,,deverbalized adjective derived from a verbal root and marked by a rising tone that is fully realized
+a:dv1b,,deverbalized adjective derived from a verbal root and marked by a rising tone that splits and surfaces as a high tone and vowel glottalization
 a:dv1sim,,"deverbalized adjective derived from a verbal root, marked by a high tone, and prefixed by na-"
-a:dv2,,deverbalized adjective derived by prefixation of na-
-a:sim,,similitive adjective
-adp:lf,lexema de frase con función de adposición,phrasal lexeme with adpositional function
-adp:loc,adposición con función locativa,adposition with locative function
-ama,adjetivo que modifica un adjetivo,adjective modifying an adjective
-ams,adjetivo que modifica un sustantivo,adjective modifying a noun
-av:lf,lexema de frase con función de adverbio,phrasal lexeme with adverbial function
+a:dvsim,,deverbalized adjective derived by prefixation of na-
+a:sim,,similitive adjective derived from a noun or a basic adjective
 dem:dir,,demonstrative with directional function
 dem:hum,,demonstrative with exclusively human referent
-dem:lf,demostrativo con estructura de frase,demonstrative with phrasal structure
-int:lf,lexema de frase con función interrogativa,phrasal lexeme with interrogative function
 lf,lexema de frase,phrasal lexeme
 loc:lf,locativo con estructura de frase,locative with phrasal structure
 n:ani,nombre propio de animal,proper name of an animal
@@ -22,11 +15,8 @@ n:mas,nombre de hombre,male name
 nn:fam,"apodo, sobrenombre de familia",family nickname
 nn:fem,apodo de mujer,female nickname
 nn:mas,apodo de hombre,male nickname
-nom:lf,lexema de frase con base en una nominalización,phrasal lexeme based on a nominalization
-num:lf,numeral con estructura de frase,phrasal lexeme with numeral function
 num:ord,número ordinal,ordinal number
 pcp:num:ord,participio que genera un número ordinal,participle that generates an ordinal number
-prfp:lf,lexema de frase con base en un participio perfecto,phrasal lexeme based on a perfective particple
 prn:1,pronombre de primera persona,pronoun first person
 prn:1rfl,pronombre reflexivo de primera persona,pronoun first person reflexive
 prn:2,pronombre de segunda persona,pronoun second person
@@ -58,13 +48,7 @@ s:lf,sustantivo con estructura de frase,noun with phrasal structure
 s:med,sustantivo que denota una medida,noun denoting a measurement
 s:pos,sustantivo poseído,possessed noun
 s:rel,sustantivo relacional,relational noun
-sm,sustantivo modificado por otro lexema,noun modified by another lexeme
-sma,sustantivo modificado por un adjetivo,noun modified by an adjective
 smb:s,simbolismo fonológico adaptado y con función nominal,sound symbolism tamed and with nominal function
-smn,sustantivo modificado por numeral,noun modified by numeral
-smp,sustantivo modificado por una frase preposicional,noun modified by a prepositional phrase
-sms,sustantivo modificado por sustantivo o por una frase nominal,noun modified by a noun or noun phrase
-smv,sustantivo modificado por un verbo,noun modified by a verb
 v:and,verbo en su forma andativa,verb in andative form
 v:caus,verbo causativo,smp
 v:i,verbo intransitivo,intransitive verb
