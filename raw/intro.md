@@ -13,10 +13,12 @@ the dictionary includes:
    habitual, potential and completive which are used to code each verb for one
    of four verb classes recognized for Zapotec languages (cf. Pérez Báez
    & Kaufman 2016); many entries have additional inflectional forms.
- * **514** underived adjectives
- * **0** derived adjectives, each coded for any one of four
-   derivational patterns in addition to other grammatical categories as well as
-   demonyms, toponyms, proper names, and sound symbolic forms.
+ * **514** adjectives, each coded for whether they are basic, or for the
+   derivational pattern that generates them.
+ * Additional grammatical categories such as demonyms, toponyms, and sound
+   symbolic forms. Proper names, family names and nicknames are included as they
+   hold important cultural information and are also of interest to the analysis
+   of the phonology of Diidxaza.
 
 This dictionary complements the specialized La Ventosa Diidxaza Lexico-Botanical
 Dictionary which contains **952** ethnobotanical entries
