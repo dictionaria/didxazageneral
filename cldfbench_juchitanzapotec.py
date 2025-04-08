@@ -508,18 +508,8 @@ def get_parameters_for_intro_template(
             count
             for pos, count in pos_counts.items()
             if re.match('s|nn?:', pos)),
-        'verbs': sum(
-            count
-            for pos, count in pos_counts.items()
-            if re.match('v(?:$|[A-Z:])', pos)),
-        'modifiers': sum(
-            count
-            for pos, count in pos_counts.items()
-            if pos.startswith('mod')),
-        'adjectives': sum(
-            count
-            for pos, count in pos_counts.items()
-            if re.match('a(?:$|m)', pos)),
+        'verbs': pos_counts['v'],
+        'adjectives': pos_counts['a'],
         'contributors': '<table class="table table-nonfluid table-bordered">\n{}\n</table>'.format(
             '\n'.join(
                 '  <tr><td>{}</td><td>{}</td></tr>'.format(row['ID'], row['Name'])
@@ -725,7 +715,6 @@ class Dataset(BaseDataset):
             'entries': 9602,
             'nouns': 2908,
             'verbs': 2669,
-            'modifiers': 664,
             'adjectives': 251,
         }
         with open(self.raw_dir / 'intro.md', 'w', encoding='utf-8') as f:
