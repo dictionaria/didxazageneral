@@ -6,7 +6,7 @@ bs4==0.0.2
 cdstarcat==1.5.0
 certifi==2025.1.31
 cldfbench==1.14.1
--e git+https://github.com/dictionaria/juchitanzapotec@d98bd783387812619545bbd492efb9999dc0f989#egg=cldfbench_juchitanzapotec
+-e git+https://github.com/dictionaria/juchitanzapotec@ea1624962695e1023844370c435c1aeb9d79873c#egg=cldfbench_juchitanzapotec
 cldfcatalog==1.6.0
 cldfzenodo==2.1.2
 clldutils==3.24.2
@@ -22,7 +22,7 @@ importlib_resources==6.4.5
 iniconfig==2.1.0
 isodate==0.7.2
 jsonschema==4.23.0
-lxml==5.3.1
+lxml==5.3.2
 Markdown==3.7
 nameparser==1.1.3
 newick==1.10.0
@@ -31,7 +31,7 @@ platformdirs==4.3.6
 pluggy==1.5.0
 pybtex==0.24.0
 pycdstar==1.1.0
-pycldf==1.41.0
+pycldf==1.42.0
 pyconcepticon==3.1.0
 pycountry==24.6.1
 pydictionaria==2.2
