@@ -126,33 +126,17 @@ def meaning_description(text, text_id):
 
 
 def etymology(log, text, text_id):
-    if len(text[text_id].get('jz_pdlma', ())) == 0:
-        log.warn(
-            f'ETYMX: text_id {text_id}: missing text value for jz_pdlma')
-    elif len(text[text_id].get('jz_pdlma', ())) > 1:
-        log.warn(
-            'ETYMX: text_id {}:'
-            ' expecting exactly one text value for jz_pdlma: {}'.format(
-                text_id,
-                text[text_id]['jz_pdlma']))
-    elif len(text[text_id].get('sp', ())) == 0:
-        log.warn(
-            f'ETYMX: text_id {text_id}: missing text value for sp')
-    elif len(text[text_id].get('sp', ())) > 1:
-        log.warn(
-            'ETYMX: text_id {}:'
-            ' expecting exactly one text value for sp: {}'.format(
-                text_id,
-                text[text_id]['sp']))
+    jz_pdlma = text[text_id].get('jz_pdlma', ())
+    sp = text[text_id].get('sp', ())
+    if jz_pdlma and sp:
+        yield 'Etymology', '{}; {}'.format('; '.join(jz_pdlma), '; '.join(sp))
+    elif jz_pdlma:
+        yield 'Etymology', '; '.join(jz_pdlma)
+    elif sp:
+        yield 'Etymology', '; '.join(sp)
     else:
-        assert len(text[text_id]) == 2, 'text_id {}: {}'.format(
-            text_id, ', '.join(text[text_id]))
-        val = '; '.join(
-            f'{old_form} ‘{description}’'
-            for old_form, description in zip(
-                text[text_id]['jz_pdlma'],
-                text[text_id]['sp']))
-        yield 'Etymology', val
+        log.warn(
+            f'ETYMX: text_id {text_id}: expected text value for jz_pdlma or sp')
 
 
 def cultural_notes(log, text, text_id):
