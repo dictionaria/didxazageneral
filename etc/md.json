@@ -17,6 +17,7 @@
             "gxx": "Spanish"
         },
         "custom_fields": ["Spanish"],
-        "second_tab": [ "Additional Information", "PDLMA"]
+        "second_tab": [ "Additional Information", "PDLMA"],
+        "custom_example_fields": ["Spanish"]
     }
 }
