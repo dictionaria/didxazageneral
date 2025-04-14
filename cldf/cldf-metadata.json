@@ -15,7 +15,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/juchitanzapotec",
             "rdf:type": "prov:Entity",
-            "dc:created": "ea16249",
+            "dc:created": "ab941ed",
             "dc:title": "Repository"
         },
         {
@@ -40,7 +40,7 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#EntryTable",
-            "dc:extent": 4297,
+            "dc:extent": 4825,
             "tableSchema": {
                 "columns": [
                     {
@@ -120,7 +120,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#SenseTable",
-            "dc:extent": 4297,
+            "dc:extent": 4825,
             "tableSchema": {
                 "columns": [
                     {
@@ -157,23 +157,11 @@
                     },
                     {
                         "datatype": "string",
-                        "name": "Causative"
-                    },
-                    {
-                        "datatype": "string",
                         "name": "Completive"
                     },
                     {
                         "datatype": "string",
-                        "name": "Conversive"
-                    },
-                    {
-                        "datatype": "string",
                         "name": "Counterfactual"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Cultural_Notes"
                     },
                     {
                         "datatype": "string",
@@ -189,23 +177,7 @@
                     },
                     {
                         "datatype": "string",
-                        "name": "Less_Active"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "More_Active"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Participle"
-                    },
-                    {
-                        "datatype": "string",
                         "name": "Perfect"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Phonetic"
                     },
                     {
                         "datatype": "string",
@@ -217,19 +189,7 @@
                     },
                     {
                         "datatype": "string",
-                        "name": "Pseudo_Participle"
-                    },
-                    {
-                        "datatype": "string",
                         "name": "Semantic_Domain"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Similative"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Versive"
                     },
                     {
                         "datatype": "string",
@@ -268,7 +228,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ExampleTable",
-            "dc:extent": 922,
+            "dc:extent": 939,
             "tableSchema": {
                 "columns": [
                     {
@@ -355,16 +315,8 @@
                     },
                     {
                         "datatype": "string",
-                        "name": "PDLMA"
-                    },
-                    {
-                        "datatype": "string",
                         "separator": " ; ",
                         "name": "Sense_IDs"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "Surface_Form_PDLMA"
                     },
                     {
                         "datatype": "string",
@@ -561,7 +513,7 @@
             "url": "languages.csv"
         },
         {
-            "dc:extent": 10,
+            "dc:extent": 12,
             "tableSchema": {
                 "columns": [
                     {
