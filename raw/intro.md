@@ -4,16 +4,16 @@ This Diidxazá – Spanish – English Dictionary aims to provide the most exten
 documentation of the lexicon of Diidxaza to date.  This dictionary is the result
 of efforts over decades to document Diidxaza as spoken in the communities of La
 Ventosa, Santa María Xadani and Juchitán de Zaragoza in the Isthmus of
-Tehuantepec, Oaxaca, Mexico.  The dictionary has 4297 lexical entries with
+Tehuantepec, Oaxaca, Mexico.  The dictionary has 4825 lexical entries with
 meaning descriptions in Mexican Spanish and US English.  Among other categories,
 the dictionary includes:
 
- * **2635** nouns
- * **484** verbs, most with at least three inflectional forms in the
+ * **2685** nouns
+ * **488** verbs, most with at least three inflectional forms in the
    habitual, potential and completive which are used to code each verb for one
    of four verb classes recognized for Zapotec languages (cf. Pérez Báez
    & Kaufman 2016); many entries have additional inflectional forms.
- * **514** adjectives, each coded for whether they are basic, or for the
+ * **799** adjectives, each coded for whether they are basic, or for the
    derivational pattern that generates them.
  * Additional grammatical categories such as demonyms, toponyms, and sound
    symbolic forms. Proper names, family names and nicknames are included as they
@@ -73,6 +73,8 @@ the language data was provided.
 
 <table class="table table-nonfluid table-bordered">
   <tr><td>EJG</td><td>Eustaquio Jiménez Girón</td></tr>
+  <tr><td>FSL</td><td>Fernando Sánchez López</td></tr>
+  <tr><td>GB</td><td>Gabina Vásquez Luis</td></tr>
   <tr><td>JAR</td><td>Javier Aragón Ríos</td></tr>
   <tr><td>JLC</td><td>Javier López Cartas</td></tr>
   <tr><td>ND</td><td>Jiménez Jiménez & Marcial Cerqueda</td></tr>
@@ -387,6 +389,7 @@ Entries are also coded for a variety of properties of the particular part of spe
 <tr><td>s:med</td><td>noun denoting a measurement</td></tr>
 <tr><td>s:pos</td><td>possessed noun</td></tr>
 <tr><td>s:rel</td><td>relational noun</td></tr>
+<tr><td>smb:s</td><td>sound symbolism tamed and with nominal function</td></tr>
 <tr><td>v:and</td><td>verb in andative form</td></tr>
 <tr><td>v:i</td><td>intransitive verb</td></tr>
 </table>
