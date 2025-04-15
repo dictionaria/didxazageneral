@@ -15,7 +15,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/juchitanzapotec",
             "rdf:type": "prov:Entity",
-            "dc:created": "ab941ed",
+            "dc:created": "95d310e",
             "dc:title": "Repository"
         },
         {
@@ -40,7 +40,7 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#EntryTable",
-            "dc:extent": 4825,
+            "dc:extent": 4913,
             "tableSchema": {
                 "columns": [
                     {
@@ -120,7 +120,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#SenseTable",
-            "dc:extent": 4825,
+            "dc:extent": 4913,
             "tableSchema": {
                 "columns": [
                     {
@@ -157,7 +157,15 @@
                     },
                     {
                         "datatype": "string",
+                        "name": "Causative"
+                    },
+                    {
+                        "datatype": "string",
                         "name": "Completive"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Conversive"
                     },
                     {
                         "datatype": "string",
@@ -177,6 +185,18 @@
                     },
                     {
                         "datatype": "string",
+                        "name": "Less_Active"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "More_Active"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Participle"
+                    },
+                    {
+                        "datatype": "string",
                         "name": "Perfect"
                     },
                     {
@@ -189,7 +209,19 @@
                     },
                     {
                         "datatype": "string",
+                        "name": "Pseudo_Participle"
+                    },
+                    {
+                        "datatype": "string",
                         "name": "Semantic_Domain"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Similative"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Versive"
                     },
                     {
                         "datatype": "string",

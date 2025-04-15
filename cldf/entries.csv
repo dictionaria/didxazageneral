@@ -4,7 +4,7 @@ guchachi7orkidi,jzd,((g)(u)chachí') orquìdi,s,JLC,,((g)(u)-chachi!7) orki*di
 bendalutapa7,jzd,(benda lu) tapá',s,JLC,,(benda lu) tapa!7
 berezhiga,jzd,(bere)xìga,s,EJG;JLC;ND;RLC;VC;VP,,(bere=)zhi*ga
 bigosebuubu,jzd,(bigosè) buùbù',s,EJG;JLC;ND;VC;VP,,(bi-gose*) buu*bu*
-genda,jzd,(gu)(e)nda,n,EJG;ND;VP,nmr,(g)(e)nda+
+genda,jzd,(gu)(e)nda,nmr,EJG;ND;VP,,(g)(e)nda+
 gendabyaani,jzd,(gu)(e)ndabiaani',nom,EJG;JLC;ND;RGL;RLC;VP,,(g)(e)nda+ b.yaani
 gendabinnigwe7,jzd,(gu)(e)ndabinni güé',nom,EJG;RGL;RLC,,(g)(e)nda+ binni gwe!7
 gendagorrda,jzd,(gu)(e)ndagòrrda,nom,RLC,,(g)(e)nda+ go*rrda
@@ -116,7 +116,7 @@ gendarigitetrompo,jzd,(genda)riguitebe tròmpo,s,RGL;RLC,,(genda+) ri-gite tro*
 gichazhayannimani7,jzd,(gui)cha (xa)yanni maní',s,JLC;RGL;RLC,,(gi)cha (zha+) yanni mani!7
 giza7,jzd,(gui)zá',q,JLC;RGL;VC;VP,,(gi-)za!7
 gichaikelaga,jzd,(guicha) ique laga,s,EJG;ND,,(gicha) ike laga
-granpendeju,jzd,(grán) pendèju,a,JLC,,(gra!n) pende*ju
+granpendeju,jzd,(grán) pendèju,a,JLC;RLC,,(gra!n) pende*ju
 guzhaaya,jzd,(gu)xaàyà',s,VP,,(gu-)zhaa*ya*
 nacha7wi,jzd,(na)chá'hui',a,EJG;ND;RGL;RLC;VP,a:sim,(na)-cha!7wi
 nageenda,jzd,(na)rigueèndà',a,EJG;RLC;VP,a:sim,(na)-gee*nda*
@@ -237,6 +237,7 @@ napaaparwaa,jzd,(na)paapa' ruaa,a,EJG;JLC;ND;RGL;VP,a:sim,(na-)paapa rwaa
 napaaxu,jzd,(na)paaxhù',a,EJG;JLC;ND;RGL;RLC;VP,a:sim,(na-)paaxu*
 napandu,jzd,(na)pandu,a,EJG;JLC;ND;RGL;RLC;VP,a:sim,(na-)pandu
 napiirri,jzd,napiìrrì',a,JLC;RGL,a:sim,(na-)pii*rri*
+napiixku,jzd,napiìxhcù',a,EJG,a:sim,(na-)pii*xku*
 napiizi,jzd,(na)piìzì',a,JLC;ND;VP,a:sim,(na-)pii*zi*
 napiipi,jzd,(na)piipì',a,EJG;JLC;ND;VP,a:sim,(na-)piipi*
 napiiru,jzd,napiiru',a,EJG;VP,a:sim,(na-)piiru
@@ -259,28 +260,42 @@ naro7ba,jzd,(na)ró'ba',a,EJG;JLC;RGL;RLC;VP,a:dv1sim,(na-)ro!7ba
 narolla,jzd,(na)rollà,a,EJG,a:sim,(na-)rolla*
 naroo,jzd,(na)roo,a,EJG;ND;RGL,a:sim,(na-)roo
 narrechu,jzd,(na)rrèchu,a,EJG;VC,a:sim,(na-)rre*chu
+narreempa,jzd,narrémpà,a,EJG;JLC;RLC,a:sim,(na-)rree*mpa*
 narruzaa,jzd,(na)ruzaà,a,EJG;RLC;VP,a:sim,(na-)rru-zaa*
 naruku,jzd,(na)rucu,a,EJG;JLC;ND;RGL;RLC,a:sim,(na-)ruku
 narungu,jzd,(na)rungù,a,JLC;RGL;VC,a:sim,(na-)rungu*
 naruuzhe,jzd,(na)ruùxè',a,EJG;JLC;RGL,a:dv1sim,(na-)ruu*zhe*
 naruxi,jzd,(na)ruxhì,a,EJG;RLC,a:sim,(na-)ruxi*
+nasa,jzd,(na)sa,a,EJG;JLC;ND;RGL;RLC;VP,"a:sim, dsp",(na-)sa
+nasa7mpa,jzd,(na)sá'mpa',a,JLC;RLC,a:sim,(na-)sa!7mpa
+nasapi,jzd,nasàpi,a,JLC;RLC,a:sim,(na-)sa*pi
 nasee,jzd,(na)see,a,JLC;RGL;VC,a:sim,(na-)see
+nasisi,jzd,(na)sisi,a,EJG;JLC;ND;RGL;RLC;VP,a:sim,(na-)sisi
+nasu,jzd,nasu,a,EJG;RLC;VC;VP,a:sim,(na-)su
+nataaba,jzd,nataaba',a,EJG;JLC;ND;RGL;RLC;VP,a:sim,(na-)taaba
+nataadxi,jzd,(na)taadxi',a,EJG;ND;RLC;VP,a:sim,(na-)taadxi
 nataaka,jzd,(na)taacà',a,EJG;JLC;ND;RLC;VC,a:sim,(na-)taaka*
+nataala,jzd,(na)taalà',a,EJG;JLC;ND;RGL;VP,a:sim,(na-)taala*
+nataata,jzd,(na)taata',a,EJG;JLC;ND;RGL;VC;VP,a:sim,(na-)taata
 natiki,jzd,(na)tiqui,a,FSL;VC,a:sim,(na-)tiki
 natunku,jzd,(na)tùncu,a,JLC;RLC,a:sim,(na-)tu*nku
 natuumbu,jzd,(na)tuumbu',a,EJG;JLC;ND;RLC;VP,a:sim,(na-)tuumbu
+nawati,jzd,(na)huatì,a,EJG;ND;RGL;RLC;VP,a:sim,(na-)wati*
 naxeembe,jzd,(na)xheembe',a,EJG,a:sim,(na-)xeembe
 naxuuni,jzd,naxhuuni',a,VP,a:sim,(na-)xuuni
 naxuxu,jzd,naxhuxhù,a,EJG;ND;RLC;VP,a:sim,(na-)xuxu*
 nayaandelu,jzd,(na)yaandè' lu,a,EJG;VP,a:dv1sim,(na-)y.aande* lu
 nayuudxu,jzd,(na)yuudxu',a,EJG;JLC;ND;RGL;VP,a:sim,(na-)y.uudxu
+naya7ni,jzd,(na)yá'ni',a,EJG;ND;RGL;VP,a:dv1sim,(na-)ya!7ni
 nayaawi,jzd,nayaàhuì',a,EJG;RGL;RLC;VC;VP,a:sim,(na-)yaa*wi*
 nayaabi,jzd,(na)yaabi',a,EJG;ND;RGL;RLC;VP,a:sim,(na-)yaabi
 nayaalla,jzd,(na)yaallà',a,EJG;FSL;VP,a:sim,(na-)yaalla*
+nayana7,jzd,(na)yaná',a,EJG;RGL;VP,a:dv1sim,(na-)yana!7
 nayuu,jzd,(na)yuù,a,EJG;ND;RGL;VP,a:sim,(na-)yuu*
 nayuxu7,jzd,(na)yuxhú',a,EJG;ND;VC;VP,a:sim,(na-)yuxu!7
 nazanda,jzd,(na)zandà,a,EJG,a:sim,(na-)z.anda*
 nazhada,jzd,(na)xáda,a,EJG;JLC;ND;RLC;VP,a:sim,(na-)zha!da
+nazhebe7,jzd,(na)xebé',a,EJG;JLC;ND,a:dv1sim,(na-)zhebe!7
 nazhi,jzd,(na)xi,a,EJG;RGL;VP,a:sim,(na-)zhi
 nazhyela,jzd,(na)xiéla,a,JLC;RGL;RLC,a:sim,(na-)zhye!la
 nisabenyeyuudxu,jzd,(nisa) beñe yuudxu',s,JLC;RLC;VC,,(nisa) benye yuudxu
@@ -673,6 +688,12 @@ ruku,jzd,rirucu,v,EJG;JLC,vA:i vers,-ruku
 rungu,jzd,rirungù,v,EJG;JLC,vA:i vers,-rungu*
 ruuzhe,jzd,riruuxè',v,EJG;JLC;ND;VP,vA:i,-ruuzhe*
 ruxi,jzd,riruxhì,v,EJG;JLC;ND;VP,vA:i vers,-ruxi*
+sisi,jzd,risisi,v,EJG;JLC;VP,vA:i vers,-sisi
+soo,jzd,risoo,v,EJG;JLC;ND;RGL;VP,vA:i vers,-soo
+taaba,jzd,ritaaba',v,EJG;JLC;ND;VP,vA:i vers,-taaba
+taadxi,jzd,ritaadxi',v,ND;RGL;RLC,vA:i,-taadxi
+taala,jzd,ritaalà',v,EJG;ND,vA:i,-taala*
+taata,jzd,ritaata',v,EJG;JLC;ND;RLC;VP,vA:i vers,-taata
 uchaaga1,jzd,ruchaagà',v,EJG;JLC;ND;VP,vA:caus,-u-chaaga*
 uchaaga2,jzd,ruchaagà',v,EJG;JLC;ND;VP,vA:caus,-u-chaaga*
 uchaaze,jzd,ruchaaze',v,EJG;JLC;ND;RGL;RLC;VP,vA:caus,-u-chaaze
@@ -755,6 +776,7 @@ zaabi,jzd,rizaabi',v,EJG;JLC;ND,vA:i,-zaabi
 zaaka1,jzd,rizaacà',v,EJG;JLC;ND;RLC;VP,vA~B:i,-zaaka*
 zhalle7ndaga,jzd,rixallé' ndaga,v,JLC;RLC,vA:i,-zh.alle!7 # ndaga
 zhya,jzd,rixia,v,JLC;ND;RLC;VP,vA:i,-zh.y.a
+zheebe,jzd,rixeebe',v,EJG;VC,vA:i vers,-zheebe
 zhundxi,jzd,rixundxì,v,JLC;RLC,vA:i,-zhundxi*
 zhuubaniza,jzd,rixuuba' niza,v,EJG;JLC;RGL;RLC;VP,vA~C:t,-zhuuba # niza
 zhuuba1,jzd,rixuuba',v,JAR;JLC;ND;VP,vA~C:t,-zhuuba
@@ -2004,6 +2026,7 @@ dxa7giintestinu,jzd,dxà' gui intestìnu,a,RLC,a:dv1a,dxa*7 gi intesti*nu
 dxa7girinyon,jzd,dxà' gui riñón,a,RLC,a:dv1a,dxa*7 gi ri-nyo!n
 dxa7giyannibe,jzd,dxà' gui yannibe,a,RLC,a:dv1a,dxa*7 gi yanni +be*
 dxa7ladxido7,jzd,dxà' ladxido',a,RLC,a:dv1a,dxa*7 ladxi=do7
+dxa7tipa,jzd,dxà' tipa,a,EJG;JLC;ND;VP,a:dv1a,dxa*7 tipa
 dxa7waawa,jzd,guidxa huaahua',a,EJG,a:dv1a,dxa*7 waawa
 dxa7ndi7,jzd,dxà'ndì',a,EJG;RLC,a:dv1a,dxa*7=ndi*7
 dxa7nge,jzd,dxà'nguè',dem,EJG;ND;RLC,,dxa*7=nge*
@@ -2734,10 +2757,10 @@ jwente2,jzd,juènte,n,JLC,n:fam,jwe*nte
 jyor,jzd,jiór,n,JLC,n:fem,jyo!r
 kite,jzd,quitè,s,ND,,k.ite*
 ka-3,jzd,cá,n,JLC,n:mas,ka!
-kadi,jzd,cádi,n,EJG;ND;RLC;VP,neg,ka! +di
+kadi,jzd,cádi,neg,EJG;ND;RLC;VP,,ka! +di
 kandidolucho,jzd,Cándido Lucho,n,RLC,n:mas,ka!+ndido Lucho
-ka7ru7,jzd,cá'ru',n,EJG;JLC;ND;RLC;VP,neg,ka!7 +ru7
-kaa-2,jzd,cáa,n,EJG;VC,neg,ka!a
+ka7ru7,jzd,cá'ru',neg,EJG;JLC;ND;RLC;VP,,ka!7 +ru7
+kaa-2,jzd,cáa,neg,EJG;VC,,ka!a
 kaando,jzd,cáando,n,JLC,n:mas,ka!ando
 ka-4,jzd,cà,a,EJG;JLC;ND;RLC;VP,a:dv1a,ka*
 kabixiidi-2,jzd,cà bixhiidi',a,EJG;JLC;VP,a:dv1a,ka* # bi-xiidi
@@ -2851,7 +2874,7 @@ kartuchu,jzd,cartùchu,s,JLC,,kartu*chu
 kasetin,jzd,casetín,s,RGL,,kase-ti!n
 kawi,jzd,cahuì,a,EJG;JLC;ND;RGL;RLC;VP,,kawi*
 kaxtiyu,jzd,caxhtìyu,n,JLC,n:fam,kaxti*yu
-ke-2,jzd,qué,n,EJG;ND;RLC;VP,neg,ke!+
+ke-2,jzd,qué,neg,EJG;ND;RLC;VP,,ke!+
 kecha,jzd,quécha,n,RLC,n:fem,ke!cha
 keeyya,jzd,quéeyia,n,JLC,n:fem,ke!eyya
 kel,jzd,quél,n,JLC,n:fem,ke!l
@@ -2869,7 +2892,7 @@ keenyu,jzd,queeñu',n,JLC,n:mas,keenyu
 kejada,jzd,quejàda,s,JLC,,keja*da
 kiapaniidxi,jzd,quí gapà(be) niidxì',lf,RLC,,ki! -apa* # ni^idxi*
 kigapabixoze,jzd,quí gapà(be) bixhoze,lf,JLC,,ki! g.apa* bi^-xoze
-ki,jzd,quí,n,EJG;ND,neg,ki!+
+ki,jzd,quí,neg,EJG;ND,,ki!+
 kiinyu,jzd,quíiñu,n,JLC,n:mas,ki!inyu
 kiiyu,jzd,quíiyu,n,JLC,n:mas,ki!iyu
 kilu,jzd,quìlu,s,RGL;RLC,,ki*lu
@@ -2882,7 +2905,7 @@ klabu,jzd,klàbu,s,JAR,,kla*bu
 klara,jzd,klàra,s,RLC,,kla*ra
 klase,jzd,klàse,s,RGL,,kla*se
 klasebinni,jzd,klàse binnì,s,RGL;RLC,,kla*se binni*
-ko7,jzd,có',n,EJG;JLC;ND;RLC;VP,neg,ko!7
+ko7,jzd,có',neg,EJG;JLC;ND;RLC;VP,,ko!7
 koke,jzd,cóque,n,JLC,n:mas,ko!ke
 kooke,jzd,cóoque,n,JLC,n:mas,ko!oke
 kobre,jzd,còbre,s,RGL,,ko*bre
@@ -2899,7 +2922,7 @@ kosa,jzd,còsa,s,RLC,,ko*sa
 kondon,jzd,condón,s,RLC,,ko-ndo!n
 konjunto,jzd,conjùnto,s,RGL,,ko-nju*nto
 kosey,jzd,coséy,s,JLC;RLC,,ko-se!y
-ko7-2,jzd,co',n,EJG,neg,ko7
+ko7-2,jzd,co',neg,EJG,,ko7
 ko7re,jzd,co're',s,EJG;JLC;ND;RGL;RLC;VP,,ko7re
 kobeta,jzd,cobèta,s,JLC;RGL,,kobe*ta
 koladu,jzd,colàdu,s,RGL;RLC,,kola*du
@@ -2941,6 +2964,8 @@ kunkunya,jzd,cùncùña,s,JLC;RLC,s:pos,ku*n-ku*nya
 kunkunyu,jzd,cùncùñu,s,JLC;RGL;RLC,s:pos,ku*n-ku*nyu
 kunya,jzd,cùña,s,JAR;JLC;RGL;RLC,,ku*nya
 kunyo,jzd,cùño,s,RGL;RLC,,ku*nyo
+kura1,jzd,cùra,s,VP,,ku*ra
+kura2,jzd,cùra,s,VP,,ku*ra
 kuchya,jzd,cuchiá,s,JLC;ND;VP,,ku-chya!
 kulmiwlaya,jzd,culmíu (laya),s,,,ku-lmi!w (laya)
 kunyadu,jzd,cuñàdu,s,JLC;RGL;RLC,,ku-nya*du
@@ -3266,6 +3291,7 @@ mariwanu,jzd,marihuànu,a,JLC;RGL,,mariwa*nu
 marraso,jzd,marràso,s,RGL,,marra*so
 marrchante,jzd,marrchànte,s,RGL;RLC,,marrcha*nte
 maseta,jzd,masèta,s,RGL;RLC,,mase*ta
+masisu,jzd,masìsu,a,RGL;RLC,,masi*su
 maskada,jzd,mascàda,s,RGL,,maska*da
 mayordomya,jzd,mayordomiá,s,JLC,,mayordo-mya!
 mbyo7xo,jzd,mbió'xho',s,JLC;RLC;VC,,mb.yo!7xo
@@ -3277,8 +3303,10 @@ mbalenemalleginya,jzd,mbàle nè màle guiña,s,EJG;RLC,,mba*le ne* ma*lle g
 mbaaya,jzd,mbaàyà',a,JLC,,mbaa*ya*
 mbaara,jzd,mbaara',a,EJG;JLC;ND;RGL,,mbaara
 mbiiki,jzd,mbiìquì',s,EJG;JLC;ND;RGL;RLC;VP,,mbii*ki*
+mbo7dxi,jzd,mbó'dxi',a,VC,,mbo!7dxi
 mbo7,jzd,mbò',a,VC,"a, s",mbo*7
 mbo7ko,jzd,mbo'co',s,RLC,,mbo7ko
+mboota,jzd,mboòtà',a,EJG;JLC;ND;VP,,mboo*ta*
 mboolo-2,jzd,mbo'lo',a,JLC,,mboolo
 mbora,jzd,mbora,s,JLC,,mbora
 mbu7,jzd,mbú',a,JLC,,mbu!7
@@ -3294,6 +3322,7 @@ mella7,jzd,mélla',n,JLC,n:fem,me!lla7
 melli7,jzd,mélli',n,JLC,n:fem,me!lli7
 me7-2,jzd,meeè',smb,RGL;RLC,,me*:: :: 7
 mecha,jzd,mècha,s,,,me*cha
+meku,jzd,mècu,a,JLC,,me*ku
 mella7-2,jzd,mèlla',n,JLC,n:fem,me*lla7
 melli,jzd,mèlli,n,JLC,n:fem,me*lli
 menyo,jzd,mèño,s,RGL,,me*nyo
@@ -3307,6 +3336,7 @@ medyaluna,jzd,media lùna,s,JLC;RGL,,medya lu*na
 mejangu,jzd,mejàngu,n,JLC,n:fam,meja*ngu
 meme7,jzd,memé',s,EJG;JLC;ND;RLC;VP,,meme!7
 menudensyawiini,jzd,menudènsia huiini',s,RLC,,menude*nsya wiini
+meskinu,jzd,mesquìnu,a,RLC,,meski*nu
 meuzhubi,jzd,meúxúbi,s,JLC;ND;RGL,,meu!-zhu!bi
 mezhabido7,jzd,mexá' bido',s,JLC,,mezha!' bi-do7
 mezha7,jzd,mexá',s,EJG;JLC;ND;RGL;VP,,mezha!7
@@ -3341,6 +3371,7 @@ mizha7ga7gubidxa,jzd,mixá' ga' (g)ubidxa,s,RGL,,mizha!7 ga7 (g)u-bidxa
 mizha7ge7tu,jzd,mixá' gue'tu',s,RGL,,mizha!7 ge7tu
 mizha7kwarentadya,jzd,mixá' cuarèntadia,s,RGL,,mizha!7 kware*nta-dya
 mocha,jzd,mòcha,s,JLC;RLC,,mo*cha
+mocha7,jzd,mòcha',a,JLC;VC,,mo*cha7
 mode1,jzd,mòde,n,JLC,n:fem,mo*de
 mode2,jzd,mòde,n,JLC,n:mas,mo*de
 modu,jzd,mòdu,s,RGL,,mo*du
@@ -3349,6 +3380,7 @@ mole,jzd,mòle,s,RGL;RLC,,mo*le
 momo,jzd,mòmo,n,JLC,n:mas,mo*mo
 mona,jzd,mòna,a,JLC;ND;RGL;RLC;VP,,mo*na
 mono,jzd,mòno,a,EJG;JLC;ND;RGL;VP,,mo*no
+mosa,jzd,mòsa,a,JLC;ND;VP,,mo*sa
 moxka,jzd,mòxhca,s,EJG;JLC;RGL,,mo*xka
 modular,jzd,modulár,s,RGL,,modula!r
 moleniw,jzd,moleníu,s,RGL,,mole-ni!w
@@ -3375,6 +3407,8 @@ mulinuwiini,jzd,mulìnu huiini',s,RLC,,muli*nu wiini
 mulla7,jzd,mullá',s,JLC;RGL;RLC,,mulla!7
 munyeka,jzd,muñèca,n,JLC,n:ani,munye*ka
 munyega7,jzd,muñegá',s,JLC,,munyega!7
+muxterangola,jzd,muxhtèra (ngola),a,RGL;RLC,,muxte*ra (ngola)
+muxterungola,jzd,muxhtèru (ngola),a,RGL;RLC,,muxte*ru (ngola)
 muzhe7,jzd,muxé',s,EJG;JLC;ND;RLC;VP,,muzhe!7
 myati7,jzd,miatí',prn,EJG;JLC;ND;RLC;VP,prn:ndf,mya.ti!7
 myati7-2,jzd,miatí',s,RLC,,myati!7
@@ -3437,6 +3471,8 @@ nuzaabilu,jzd,nuzaabi' lu,a,EJG,a:dvsim,n.u-zaabi=lu
 nuzaabina7,jzd,nuzaabi' nà',a,EJG,a:dvsim,n.u-zaabi=na*7
 nucha7,jzd,nuchá',a,JLC;ND;RGL;RLC;VP,a:dv1b,n.ucha!7
 nucha7naaze,jzd,nuchá' naàzè',a,EJG;JLC,a:dv1b,n.ucha!7 naa*ze*
+nuu,jzd,nuù,a,EJG;JLC;ND;RLC;VP,a:dv1sim,n.uu*
+nwa7,jzd,nuà',a,EJG;VP,a:dv1sim,n.wa*7
 nasisimple,jzd,nasì símple,clq,VC,,na +si* si!mple
 na2,jzd,na,s,,,na
 naana,jzd,Na Àna,n,JLC,n:fem,na a*na
@@ -3616,14 +3652,19 @@ nariga,jzd,nariga,a,EJG;RLC;VP,a:sim,na-riga
 nariki7,jzd,nariquí',a,JLC;RGL,a:dvsim,na-riki!7
 naroolo,jzd,roòlò',a,RLC,a:sim,na-roo*lo*
 naroonde,jzd,naroondè',a,EJG;RLC;VP,a:sim,na-roonde*
+narwango,jzd,naruángo,a,JLC;RLC,a:sim,na-rwa!ngo
 nasinye,jzd,nasìñè,a,VP,a:sim,na-si*nye*
 nasinya,jzd,nasiñà,a,EJG;ND;VC,a:sim,na-sinya*
+nasoo,jzd,nasoo,a,EJG;RGL;RLC;VP,a:sim,na-soo
+nasoombaaya,jzd,nasoo mbaàyà',a,EJG;RLC;VP,a:sim,na-soo mbaa*ya*
 nateede,jzd,nateedè',a,EJG;JLC;ND;RGL;RLC;VC;VP,a:dvsim,na-teede*
 natibita,jzd,natíbita,s,JLC;ND;VP,,na-ti!bi+ta
 natigalu,jzd,natiga lu,a,EJG;ND;VC,a:sim,na-tiga lu
 natigu7yu,jzd,natigú' yu,a,EJG,a:dv1sim,na-tigu!7 yu
 natoope,jzd,natoopè',a,EJG;VP,a:dvsim,na-toope*
 natubi,jzd,natubi,a,VC,a:sim,na-tubi
+natwi,jzd,natuì,a,RLC;VP,a:dv1sim,na-twi*
+natwilu,jzd,natuì lu,a,EJG,a:dv1sim,na-twi* lu
 nawaachi,jzd,nahuaàchì',a,RLC,a:sim,na-waa*chi*
 naxkezhi7,jzd,naxquexí',a,RLC,a:sim,na-x.kezhi!7
 naxtrooko,jzd,naxtroocò',a,EJG;VP,a:sim,na-x.trooko*
@@ -3635,15 +3676,20 @@ naxyarwaa,jzd,naxhià ruaa,a,EJG;JLC;ND;RGL;VP,a:dvsim,na-xya* rwaa
 nayaba7du,jzd,naya ba'du',a,RLC,a:dvsim,na-y.a ba7du
 naya7ki,jzd,naya'qui',a,EJG;RLC;VP,a:dvsim,na-y.a7ki
 nayaagi,jzd,nayaagui',a,EJG;JLC;ND;RGL;RLC;VP,a:dvsim,na-y.aagi
+nayana7bizu,jzd,nayaná' bizu,a,EJG,a:dv1sim,na-y.ana!7 bizu
 nayanda,jzd,nayanda,a,EJG;VP,a:dvsim,na-y.anda
 nayasa,jzd,nayasà,a,RLC,a:dv1sim,na-y.asa*
 naye7ke,jzd,nayé'que',a,EJG;VP,a:dv1sim,na-y.e!7ke
 nayuzhe,jzd,nayuxe,a,EJG;VP,a:dvsim,na-y.uzhe
+naya7ndaike,jzd,nayá'nda' ique,a,EJG;JLC;RGL;VP,a:dv1sim,na-ya!7nda ike
+naya7nidxindxi,jzd,nayá'ni' dxindxì,a,EJG;VP,a:dv1sim,na-ya!7ni dxindxi*
+naya7niike,jzd,nayá'ni'ique',a,RLC,a:dv1sim,na-ya!7ni=ike
 nayaase,jzd,nayaase',a,EJG;RGL;RLC;VP,a:dv1sim,na-yaase
 nayaasenyeelaga,jzd,nayaase' ñee laga,a,RGL,a:dv1sim,na-yaase nyee laga
 nayaawi-2,jzd,nayaahui',a,EJG,a:dvsim,na-yaawi
 nayatilu,jzd,nayatì lu,a,RLC,a:dv1sim,na-yati* lu
 nayeche7,jzd,nayeché',a,EJG;RGL;RLC;VP,a:dvsim,na-yeche!7
+nayonde7,jzd,nayondé',a,EJG,a:dv1sim,na-yonde!7
 nayuzhi,jzd,nayuxi,a,EJG;VP,a:sim,na-yu=zhi
 nazawi,jzd,nazahuì,a,VC;VP,a:sim,na-z.awi*
 naza,jzd,naza,a,EJG;RLC;VP,a:sim,na-za
@@ -3671,6 +3717,7 @@ naxi,jzd,naxhi,a,JLC;RGL,,naxi
 nazha,jzd,naxà,a,RLC,,nazha*
 ndase,jzd,ndase,a,EJG;FSL;JLC;ND;RGL;RLC,,nd.ase
 nda7,jzd,ndá',a,EJG;JLC;ND;RGL;RLC;VP,,nda!7
+nda7-2,jzd,ndà',a,EJG;JLC;ND,,nda*7
 ndani-2,jzd,ndàni,s,EJG,,nda*ni
 ndani-3,jzd,ndànì,a,JLC,a:dv1a,nda*ni*
 ndaza,jzd,ndàzà,s,EJG,,nda*za*
@@ -3693,6 +3740,7 @@ ndapi7,jzd,ndapí',s,EJG;ND;VC,,ndapi!7
 nde,jzd,nde,s,EJG;JLC;ND;RLC,,nde
 ndenaadi,jzd,nde naadi',s,RLC,,nde naadi
 ndeyu,jzd,nde yu,s,VC,,nde yu
+ndiga7,jzd,ndigá',a,EJG;VC,,ndiga!7
 ndo7pa1,jzd,ndó'pa',s,JLC;ND;RLC;VC,,ndo!7pa
 ndo7pa2,jzd,ndó'pa',s,JLC;ND;RLC;VC,,ndo!7pa
 ndu,jzd,ndu,s,EJG;VC,,ndu
@@ -3852,6 +3900,7 @@ nisadu7ga,jzd,nisa dú'ga',s,JLC,,nisa du!7ga
 nisagiinyabichooxe,jzd,nisa guiiña' bichooxhè',s,VC,,nisa giinya bi-chooxe*
 nisanda7,jzd,nisa ndá',s,EJG;JLC;ND;RGL,,nisa nda!7
 nisandadxinya,jzd,nisa ndà dxiña,s,JLC,,nisa nda* dxinya
+nisayana7,jzd,nisa yaná',s,JLC,,nisa yana!7
 nisado7yati,jzd,nisado'yatì,s,EJG;JLC;ND;RGL;RLC,,nisa=do7 y.ati*
 nisanda7-2,jzd,Nisanda,s,JLC,,nisa=nda!7
 nizawayachi,jzd,niza huayachi,s,RLC;VC,,niza wa-yachi
@@ -3986,6 +4035,7 @@ pisu,jzd,písu,s,JLC,,pi!su
 piku,jzd,pìcu,s,RGL;RLC,,pi*ku
 pimpu,jzd,pìmpu,s,JLC;RLC,,pi*mpu
 pinsa,jzd,pìnsa,s,RGL;RLC,,pi*nsa
+pintu,jzd,pìntu,a,JLC;RGL;RLC,,pi*ntu
 pita,jzd,pìta,s,RGL;RLC,,pi*ta
 pitu,jzd,pìtu,s,RGL;RLC,,pi*tu
 pituyu,jzd,pìtù yu,s,RGL;RLC;VC,,pi*tu* yu
@@ -3994,8 +4044,10 @@ pilon,jzd,pilón,s,RGL,,pi-lo!n
 pixixi,jzd,pixhìxhì,s,JLC;VC,,pi-xi*xi*
 piingu,jzd,piìngù',s,RGL;VC,,pii*ngu*
 piirri,jzd,piìrrì',a,EJG;JLC;RLC,,pii*rri*
+piirru,jzd,piìrrù',a,EJG,,pii*rru*
 piisu,jzd,piìsù',s,EJG;JLC;ND;RLC;VP,,pii*su*
 piisubeenda,jzd,piìsù' beenda',s,JLC;RLC,,pii*su* beenda
+piixku,jzd,piìxhcù',a,EJG,,pii*xku*
 piizi-2,jzd,piìzì',a,RLC;VP,,pii*zi*
 piipido7,jzd,piipì'do',a,EJG;JLC;RLC;VC,,piipi*=do7
 piiru-2,jzd,piiru',a,EJG;JLC;ND;RLC,,piiru
@@ -4032,12 +4084,14 @@ pulsu,jzd,pùlsu,s,RLC,,pu*lsu
 punta,jzd,pùnta,s,JAR;RGL,,pu*nta
 punyu,jzd,pùñu,s,JLC,,pu*nyu
 purga,jzd,pùrga,s,RGL;RLC,,pu*rga
+puru,jzd,pùru,a,RLC,,pu*ru
 puta,jzd,pùta,s,RLC,,pu*ta
 puya,jzd,pùya,s,JAR;RLC,,pu*ya
 puder,jzd,pudér,s,RGL;RLC,,pu-de!r
 pulmundeche,jzd,pulmún (deche),s,RGL;RLC,,pu-lmu!n (deche)
 pulullu,jzd,pululu,s,RGL,,pu-lullu
 puntal,jzd,puntál,s,JLC;RLC,,pu-nta!l
+puntwal,jzd,puntuál,a,RLC,,pu-ntwa!l
 pure,jzd,puré,s,RGL;RLC,,pu-re!
 pusentu7,jzd,pusentú',s,JLC;ND;RLC;VP,,pu-sentu!7
 pulgada,jzd,pulgàda,s,RGL,,pulga*da
@@ -4059,6 +4113,8 @@ pwente,jzd,puènte,s,JLC;RGL;RLC,,pwe*nte
 pwerta7,jzd,puertá',s,JLC;RGL;RLC;VP,,pwe-rta!7
 pyesa,jzd,pièsa,s,RGL;RLC,,pye*sa
 pyon,jzd,pión,s,RGL;RLC,,pyo!n
+pyor,jzd,piór,a,JLC;RLC,,pyo!r
+ri7sisi,jzd,rì' sisì,a,JLC;VC;VP,,r.i*7 sisi*
 ridxi,jzd,ridxi,s,EJG;JLC;ND;RGL;RLC;VP,,r.idxi
 ridxi7,jzd,ridxí',a,EJG;VC,,r.idxi!7
 ryetekaryete,jzd,rietecà riete,clq,EJG;ND;RLC,,r.yete +ka* r.yete
@@ -4156,6 +4212,7 @@ rayu7duwiinixti7pasyonkalero,jzd,ra yu'du' huiini' xtì' Pasiòn Calèro,loc,
 rayu7duxti7santacrustresdemayu,jzd,ra yu'du' xtì' Sànta Crús Trés de Màyu,loc,RLC,loc:lf,ra yu7du x.ti*7 sa*nta cru!s tre!s de ma*yu
 razhi,jzd,ra xi,loc,EJG;RLC,loc:lf,ra zhi
 razhii,jzd,ra xii,loc,RGL;RLC,loc:lf,ra zhii
+ralu,jzd,ràlu,a,RGL;RLC,,ra*lu
 rama,jzd,ràma,s,JLC;RLC,,ra*ma
 ramu,jzd,ràmu,s,RLC,,ra*mu
 rasa1,jzd,ràsa,s,RGL;RLC,,ra*sa
@@ -4179,13 +4236,17 @@ ranchera,jzd,ranchèra,s,RGL;RLC,,ranche*ra
 ranchugubinya,jzd,Ranchu gubìña,s,JLC;VP,,ranchu (gu-)bi*nya
 rangu,jzd,rangù,a,EJG;VC;VP,,rangu*
 raxtrojo,jzd,raxhtròjo,s,JLC,,raxtro*jo
+rayadu,jzd,rayàdu,a,JLC,,raya*du
 razhi-2,jzd,raxi,a,EJG;JLC;ND,,razhi
 rew,jzd,réu,s,JLC,,re!w
 reja,jzd,rèja,s,RLC,,re*ja
 relle,jzd,rèllè,s,JLC;RLC,,re*lle*
 renda,jzd,rèndà,a,JLC;RLC;VP,a:dv1a,re*nda*
+renku,jzd,rèncu,a,JLC;RLC,,re*nku
+resyu,jzd,rèsiu,a,JLC;RLC,,re*syu
 resa,jzd,resá,s,RLC,,re-sa!
 rebyata,jzd,rebiàta,s,RGL;RLC,,rebya*ta
+redondo,jzd,redòndò,s,RGL;RLC,,redo*ndo*
 redxe7,jzd,redxé',a,EJG;JLC;ND;RGL;RLC,,redxe!7
 reeche-2,jzd,reèchè',a,EJG;JLC;ND;RGL;RLC;VP,a:dv1a,ree*che*
 reechendase,jzd,reèchè' ndase,a,EJG;JLC;ND;RLC;VP,a:dv1a,ree*che* ndase
@@ -4203,6 +4264,8 @@ resadora,jzd,resadòra,s,RLC,,resado*ra
 resistol,jzd,resistól,s,JAR;RLC,,resis-to!l
 rexe,jzd,rexhe,s,JLC,,rexe
 reyenu,jzd,reyènu,s,RLC,,reye*nu
+rigola,jzd,rí gola,a,EJG;JLC;RLC;VC;VP,,ri! gola
+riryaku,jzd,rí riàcu,a,JLC;RLC;VC,,ri! r.ya*ku
 ri7ni,jzd,rí'ni',a,EJG;JLC;ND;RGL;RLC;VP,,ri!7ni
 riwu,jzd,ríu,n,JLC,n:fam,ri!wu
 ri7,jzd,rì',dem,EJG;ND;RLC;VC;VP,,ri*7
@@ -4224,9 +4287,14 @@ ronda2,jzd,rònda,s,RLC,,ro*nda
 roska,jzd,ròsca,s,RGL;RLC,,ro*ska
 royu,jzd,ròyu,s,RLC,,ro*yu
 roballu,jzd,robàlu,s,JLC,,roba*llu
+rolla,jzd,rollà,a,EJG;RLC,,rolla*
 roo-2,jzd,roo,a,EJG;ND;RGL,,roo
 roolo,jzd,roòlò',s,RLC,,roo*lo*
-roonde,jzd,roondè',s,EJG;JLC;RLC,,roonde*
+roonde,jzd,roòndè',a,EJG,,roo*nde*
+roonde-2,jzd,roondè',s,EJG;JLC;RLC,,roonde*
+roote,jzd,rootè',a,RLC,,roote*
+rosadu1,jzd,rosàdu,a,JLC,,rosa*du
+rosadu2,jzd,Rosàdu,n,JLC,n:fam,rosa*du
 rrarra,jzd,rrá rrá,smb,EJG;JLC;RLC,,rra! rra!
 rramon,jzd,ramón,s,,,rramo!n
 rramonera,jzd,ramonèra,s,,,rramone*ra
@@ -4235,8 +4303,11 @@ rraw7rraw7,jzd,rrau' rrau',smb,RGL;RLC,,rraw7 rraw7
 rrerre,jzd,rre rre,smb,JLC,,rre rre
 rre7rre7,jzd,rré' rré',smb,EJG;JLC;RGL;RLC,,rre!7 rre!7
 rrechu,jzd,rrèchu,a,EJG;VC,,rre*chu
+rreempa,jzd,rrémpà,a,EJG;JLC;RLC,,rree*mpa*
 rreenke,jzd,reènquè',s,EJG;JLC;RGL;RLC;VP,,rree*nke*
 rrenkin,jzd,renquín,s,EJG,,rrenki!n
+rruku,jzd,rùcu,a,RGL;RLC,,rru*ku
+rruzaa,jzd,ruzaà,a,JLC,,rru-zaa*
 rrukurruku,jzd,rrucu rrucu,smb,VC,,rruku rruku
 rruuchi1,jzd,ruùchì',s,EJG;JLC,,rruu*chi*
 rruuchi2,jzd,ruùchì',s,EJG;VP,,rruu*chi*
@@ -4251,6 +4322,7 @@ rungu-3,jzd,rungù,a,JLC;RGL;VC,,rungu*
 ruperu,jzd,rupèru,s,RGL;RLC,,rupe*ru
 ruuzhe-2,jzd,ruùxè',a,EJG;JLC;RGL,a:dv1a,ruu*zhe*
 ruxi-2,jzd,ruxhì,a,JLC,,ruxi*
+rwango,jzd,ruángo,a,JLC;RLC,,rwa!ngo
 rwaaritiiba,jzd,ruaa (rí) tiiba',s,EJG;ND;RLC;VC,s:lf,rwaa (ri!) tiiba
 rwaa1,jzd,ruaa,s,EJG;JLC;ND;RGL;RLC;VP,,rwaa
 rwaa2,jzd,ruaa,s,EJG;ND;RGL;RLC;VP,s:rel,rwaa
@@ -4259,13 +4331,16 @@ rwaarinayeche7,jzd,ruaa rí nayeché',s,JLC;RLC,s:lf,rwaa ri! na-yeche!7
 rweeda,jzd,rueèdà',s,JLC;RGL;RLC;VP,,rwee*da*
 rwidu,jzd,ruìdu,s,RLC;VP,,rwi*du
 ssuudi,jzd,ssuudì',s,EJG;RLC;VP,,s.suudi*
+stubi,jzd,stubì,a,ND;VP,,s.tubi*
 sa1,jzd,sa,a,EJG;ND;VC,"a, dsp",sa
+sa7mpa,jzd,sá'mpa',a,JLC;RLC,,sa!7mpa
 sanjamayorckph,jzd,Sánja mayór,s,JLC,,sa!nja mayo!r  CK-PH
 sabadu,jzd,sàbadu,s,JLC;RGL;RLC,,sa*ba+du
 saku,jzd,sàcu,s,JLC;RGL;RLC,,sa*ku
 sanja,jzd,sànja,s,JLC;RLC,,sa*nja
 sanjaro7,jzd,sànja ró',s,JLC;RLC,,sa*nja ro!7
 sanjaxkurrgi7,jzd,sànja xcurrgui',s,RGL;RLC,,sa*nja x.kurr=gi7
+sapi,jzd,sàpi,a,JLC;RLC,,sa*pi
 sabor,jzd,sabór,s,RGL,,sa-bo!r
 samboko,jzd,samboco,s,EJG;JLC;ND;RGL;RLC;VP,,sa-mboko
 sanfan,jzd,sanfán,s,JLC;RLC;VP,,sa-nfa!n
@@ -4303,8 +4378,12 @@ sebu-2,jzd,sebú,s,JLC;VC,,se-bu!
 sepiw,jzd,sepíu,s,JAR;JLC;RGL;RLC,,se-pi!w
 see,jzd,see,a,RLC,,see
 segeta,jzd,seguèta,s,RGL,,sege*ta
+seguru1,jzd,segùru,s,RGL;RLC;VP,,segu*ru
+seguru2,jzd,segùru,a,RGL;RLC;VP,,segu*ru
 selebru,jzd,selèbru,s,RGL;RLC,,sele*bru
+seloso,jzd,selòso,a,RGL;RLC,,selo*so
 semana,jzd,semàna,s,RGL;RLC;VP,,sema*na
+sensiw,jzd,sensíu,a,JLC;RLC,,sen-si!w
 sendedor,jzd,sendedór,s,RGL;RLC,,sende-do!r
 sentabu,jzd,sentàbu,s,JLC,,senta*bu
 sentenaryu,jzd,sentenàriu,s,RGL;RLC,,sentena*ryu
@@ -4332,6 +4411,7 @@ simentu,jzd,simèntu,s,RGL;RLC,,sime*ntu
 sin,jzd,sin,adp,,,sin+
 sinturon,jzd,sinturón,s,RGL;RLC,,sintu-ro!n
 sisaya,jzd,sisàya,s,RGL,,sisa*ya
+sisi-2,jzd,sisi,a,EJG;JLC;ND;RGL;RLC;VP,,sisi
 sisisisilu,jzd,sisi sisi lu,clq,RLC,,sisi sisi lu
 skalera,jzd,scalèra,s,JLC;RGL;RLC,,skale*ra
 skalerawiini,jzd,scalèra huiini',s,RGL;RLC,,skale*ra wiini
@@ -4360,7 +4440,9 @@ speju,jzd,spèju,s,EJG;JLC;ND;RGL;RLC;VP,,spe*ju
 spwela,jzd,spuèla,s,RGL;RLC,,spwe*la
 stanyu,jzd,stàñu,s,JAR;RGL;RLC,,sta*nyu
 steru,jzd,stèru,s,RGL;RLC,,ste*ru
+stojadu,jzd,stojàdu,a,JLC;RLC,,stoja*du
 stya,jzd,stiá,s,JLC,,stya!
+su,jzd,su,a,JLC;RLC;VC;VP,,su
 sumbidxi,jzd,súrimbìdxi,s,EJG;JLC;ND;RGL;VP,,su!-mbi*dxi
 sunda,jzd,sùnda,s,EJG;RLC,,su*nda
 sufon,jzd,sufón,s,JLC,,su-fo!n
@@ -4383,7 +4465,7 @@ tabagu,jzd,tá bagu,s,VC,,ta! b.agu
 takumbya,jzd,tá cúmbia,n,RLC,nn:mas,ta! ku!mbya
 ta7ba,jzd,tá'ba',a,EJG;JLC;ND,a:dv1b,ta!7ba
 ta7dxi,jzd,tá'dxi',a,EJG;ND;RLC,a:dv1b,ta!7dxi
-taala,jzd,táala,n,RLC,n:fem,ta!ala
+taala-2,jzd,táala,n,RLC,n:fem,ta!ala
 tay,jzd,táy,s,JLC;RLC,,ta!y
 tabanu,jzd,tàbanu,s,VC,,ta*ba+nu
 tabla,jzd,tàbla,s,JLC;RGL;RLC,,ta*bla
@@ -4409,7 +4491,11 @@ ta7,jzd,ta',smb,EJG;ND;RLC,,ta7
 taaka,jzd,taàcà',s,EJG;JLC;ND;RLC;VC,,taa*ka*
 taangu,jzd,taàngù',s,JLC;RLC,,taa*ngu*
 taanguyu,jzd,taàngù' yu,s,JLC;ND;RLC;VP,,taa*ngu* yu
+taaba-2,jzd,taaba',a,EJG;JLC;ND;RGL;RLC;VP,,taaba
+taadxi-2,jzd,taadxi',a,EJG;ND;RLC;VP,,taadxi
 taaka-2,jzd,taacà',a,EJG;JLC;ND;RLC;VC,,taaka*
+taala-3,jzd,taalà',a,EJG;JLC;ND;RGL;VP,,taala*
+taata-2,jzd,taata',a,EJG;JLC;ND;RGL;VC;VP,,taata
 taburete,jzd,taburète,s,JLC;RGL;RLC;VP,,tabure*te
 taganeru,jzd,taganèru,s,RGL;RLC,,tagane*ru
 takatakatakataka,jzd,taca taca taca taca,smb,JLC;RGL,,taka taka taka taka
@@ -4467,8 +4553,8 @@ tini1,jzd,tini,s,ND;RLC;VC,,tini
 tini2,jzd,tini,s,JAR;ND;RGL;RLC;VP,,tini
 tipa,jzd,tipa,s,EJG;JLC;ND;RGL;RLC,,tipa
 tlayuda,jzd,tlayùda,s,RLC,,tlayu*da
-ton1,jzd,tón,n,JLC,n:mas,to!n
-ton2,jzd,tón,n,JLC,n:fem,to!n
+ton1,jzd,tón,n,JLC,n:fem,to!n
+ton2,jzd,tón,n,JLC,n:mas,to!n
 toke,jzd,tòque,s,JLC;RLC,,to*ke
 tonya,jzd,tòña,n,JLC,n:fem,to*nya
 tope,jzd,tòpe,s,JLC,,to*pe
@@ -4550,6 +4636,7 @@ waga,jzd,huaga,s,EJG;JLC;ND;RGL;VP,,waga
 wagu,jzd,huagu,s,EJG;ND,,wagu
 wajaka,jzd,Huajàca,s,VP,,waja*ka
 watemala,jzd,Huatemàla,s,RLC,,watema*la
+wati-2,jzd,huatì,a,EJG;ND;RGL;RLC;VP,,wati*
 weba,jzd,huèba,s,JLC;RLC,,we*ba
 weku,jzd,huècu,s,JAR;JLC;RLC,,we*ku
 wekusilindru,jzd,huècu silìndru,s,RGL;RLC,,we*ku sili*ndru
@@ -4561,7 +4648,7 @@ wela7,jzd,huelá',s,EJG;ND;VC,,wela!7
 wi,jzd,huí,n,RLC,n:mas,wi!
 wicha,jzd,huícha,n,JLC,n:fem,wi!cha
 wicho1,jzd,huícho,n,RLC,n:mas,wi!cho
-wicho2,jzd,huícho,n,RLC,n:mas,wi!cho
+wicho2,jzd,huícho,n,JLC;RLC,n:mas,wi!cho
 wicha-2,jzd,huìcha,n,JLC,n:fem,wi*cha
 widxyaa,jzd,huidxiaà,s,EJG;ND;VC,,wi-dxyaa*
 widu7,jzd,huidú',s,EJG;ND,,widu!7
@@ -4739,6 +4826,7 @@ zhandye,jzd,xandié,s,EJG,,zhan-dye!
 zhandu7,jzd,xandú',s,EJG;JLC;RLC;VC;VP,,zhandu!7
 zhezhe,jzd,xe xe,smb,EJG;JLC;ND;RGL;RLC,,zhe zhe
 zhe7xe,jzd,xé'xhe',a,EJG;RLC,a:dv1b,zhe!7xe
+zhebe7,jzd,xebé',a,EJG;JLC;ND,a:dv1sim,zhebe!7
 zhegezhegezhegezhege,jzd,xegue xegue xegue xegue,smb,RGL;RLC,,zhege zhege zhege zhege
 zhi2,jzd,xi,s,EJG;RLC,,zhi
 zhi7,jzd,xí',a,EJG;JLC;ND;RLC;VP,a:dv1b,zhi!7
