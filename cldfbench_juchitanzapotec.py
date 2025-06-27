@@ -8,7 +8,6 @@ from string import Template
 
 from cldfbench import CLDFSpec, Dataset as BaseDataset
 from csvw.utils import slug
-from pybtex.database import parse_string
 from pydictionaria import sfm2cldf
 
 
@@ -557,11 +556,6 @@ class Dataset(BaseDataset):
         isocode = md['language']['isocode']
         glottocode = md['language']['glottocode']
 
-        if (self.raw_dir / 'sources.bib').exists():
-            sources = parse_string(self.raw_dir.read('sources.bib'), 'bibtex')
-        else:
-            sources = None
-
         # # reenable should we get media files
         # if (self.etc_dir / 'cdstar.json').exists():
         #     media_catalog = self.etc_dir.read_json('cdstar.json')
@@ -716,8 +710,6 @@ class Dataset(BaseDataset):
             f.write(intro_template.substitute(
                 ChainMap(intro_params, default_params)))
 
-        if sources:
-            args.writer.cldf.add_sources(sources)
         args.writer.cldf.properties['dc:creator'] = sfm2cldf.format_authors(
             md.get('authors') or ())
 
