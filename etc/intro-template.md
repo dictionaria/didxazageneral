@@ -13,12 +13,10 @@ the dictionary includes:
    habitual, potential and completive which are used to code each verb for one
    of four verb classes recognized for Zapotec languages (cf. Pérez Báez
    & Kaufman 2016); many entries have additional inflectional forms.
- * **$adjectives** adjectives, each coded for whether they are basic, or for the
-   derivational pattern that generates them.
- * Additional grammatical categories such as demonyms, toponyms, and sound
-   symbolic forms. Proper names, family names and nicknames are included as they
-   hold important cultural information and are also of interest to the analysis
-   of the phonology of Diidxaza.
+ * **$underived_adjectives** underived adjectives
+ * **$derived_adjectives** derived adjectives, each coded for any one of four
+   derivational patterns in addition to other grammatical categories as well as
+   demonyms, toponyms, proper names, and sound symbolic forms.
 
 This dictionary complements the specialized La Ventosa Diidxaza Lexico-Botanical
 Dictionary which contains **952** ethnobotanical entries
@@ -34,14 +32,15 @@ reconstruction of proto-languages that would facilitate the decipherment of
 epigraphic systems.  Terence Kaufman† began the Diidxaza lexical documentation
 with Javier López Cartas in 1995 and 1996 relying on elicitation tasks and text
 collection.  Marilyn Feke carried out elicitation with Rosalino Gallegos Luis
-in 2000.  Data from published sources was digitized and entered into the
-database with corresponding attributions.  Mark Sicoli contributed to this
-effort.  Gabriela Pérez Báez joined the PDLMA in 2003 and became the sole
-compiler for Diidxaza from then on.  Within the PDLMA, she worked with Rosalino
-Gallegos Luis in 2003 and with Rosaura López Cartas from 2004 onwards, carrying
-out elicitation tasks, collecting and analyzing texts, and doing data
-verification.  Kaufman† remained active in the supervision of the dictionary
-through the last summer of the PDLMA in 2010.  He passed away on March 3, 2022.
+in 2000 yielding most of the sound symbolic entries.  Data from published
+sources was digitized and entered into the database with corresponding
+attributions.  Mark Sicoli contributed to this effort.  Gabriela Pérez Báez
+joined the PDLMA in 2003 and became the sole compiler for Diidxaza from then on.
+Within the PDLMA, she worked with Rosalino Gallegos Luis in 2003 and with
+Rosaura López Cartas from 2004 onwards, carrying out elicitation tasks,
+collecting and analyzing texts, and doing data verification.  Kaufman† remained
+active in the supervision of the dictionary through the last summer of the PDLMA
+in 2010.  He passed away on March 3, 2022.
 
 Pérez Báez carried out additional field research under the auspices of two
 projects.  The first is the
@@ -138,7 +137,8 @@ of roots.
 
 ## Phonology and orthographic representations
 
-The consonantal inventory of Diidxazá using relevant International Phonetic Alphabet symbols is given in Table 2.
+The consonantal inventory of Diidxazá using relevant International Phonetic
+Alphabet symbols is given in Table 3.
 
 $consonants
 
@@ -151,12 +151,12 @@ on the *Alfabeto popular del zapoteco del Istmo* (henceforth *Alfabeto Popular*,
 Anonymous 1956).  In addition, the dictionary includes a field labeled PDLMA
 under the tab Words Extra with the orthographic representation used in the PDLMA
 which is more faithful to the phonology of Diidxaza in avoiding idiosyncracies
-of the Spanish orthography. It also documents stress and morphological
-composition. Further, it is compatible with some 30 other Mesoamerican language
+of the Spanish orthography.  It also documents stress and morphological
+composition.  Further, it is compatible with some 30 other Mesoamerican language
 databases produced by by the PDLMA and therefore allows for comparative analysis
 across databases.
 
-The two representation systems are given in Table 4. When the graphemes of the
+The two representation systems are given in Table 4.  When the graphemes of the
 Norma and the PDLMA systems are identical, only one grapheme is given.  When
 they differ, the grapheme from the *Norma* appears first on the left of the
 equals symbol, while the grapheme from the PDLMA appears second and to the right
@@ -232,22 +232,23 @@ different audiences in mind.
 
 ## Grammatical categories
 
-Entries are coded for any of the parts of speech listed in Table 6. The
-following sections provide concise descriptions of the most relevant aspects of
-the grammar of Diidxaza as they relate to this dictionary. However, these notes
-are not intended as a full descriptive grammar.
+The following sections provide concise descriptions of the most relevant aspects
+of the grammar of Diidxaza as they relate to this dictionary.  However, these
+notes are not intended as a full descriptive grammar.
 
-$pos_en
+Entries are coded for any of the parts of speech listed in Table 7.  Entries are
+also coded for a variety of properties of the particular part of speech
+category.  For instance, verbs are coded for valence and class and adjectives
+are coded for the derivational paradigm in which they participate.  These codes
+are presented after a colon following the part of speech code and they are
+listed in the Additional Information column under Words Extra.  Table 8 lists
+all Additional Information codes used.
 
-*Table 7. Parts of speech*
+Diidxaza is a language that frequently lexicalizes sequences of more than one
+phonological word.  Thus, the dictionary includes numerous multi-word entries
+defined as follows:
 
-A clarification is warranted for a couple of these codes.  Diidxaza is
-a language that frequently lexicalizes sequences of more than one phonological
-word.  Thus, the dictionary includes numerous entries that are compounds,
-collocations, coloquial expressions and phrasal lexemes.  These are defined as
-follows:
-
- * compound: sequence of two phonological words that from a lexeme that cannot
+ * compound: sequence of two phonological words that form a lexeme that cannot
    be split by any linguistic material such as pronouns or negation particles.
  * collocation: sequence of two phonological words, mostly nouns and verbs, that
    cooccur with frequency but that allow for linguistic material such as
@@ -255,12 +256,14 @@ follows:
  * phrasal lexeme (lf): phrase that denotes a culturally relevant referent and
    often exhibits the structure of a relative clause headed by the relative
    pronoun ni, or a prepositional phrases headed by the locative preposition ra.
- * coloquial expression (clq): fixed or mostly fixed utterance, whether small
-   and sound symbolic or more extensive and with phrasal structure, sometimes
-   deviating from canonical word or phrase structure, and often with
-   non-denotational and/or non-compositional pragmatic functions.
+ * unclassified coloquial expression (clq): fixed or mostly fixed utterance,
+   whether small and sound symbolic or more extensive and with phrasal
+   structure, sometimes deviating from canonical word or phrase structure, and
+   often with non-denotational and/or non-compositional pragmatic functions.
 
-Entries are also coded for a variety of properties of the particular part of speech category. For instance, verbs are coded for valence and class and adjectives are coded for the derivational paradigm in which they participate. These codes are presented after a colon following the part of speech code and they are listed in the Additional Information column under Words Extra. Table 8 lists all Additional Information codes used.
+$pos_en
+
+*Table 7. Parts of speech*
 
 $additional_info
 
@@ -271,7 +274,7 @@ $additional_info
 Verbs are listed in the dictionary in their habitual form, prefixed by the
 habitual marker ri-.  This is one of seven inflectional categories of verbs in
 the language and the standard used as the citation form of verbs in Zapotec
-lexicography. Table 6 lists the 7 inflectional categories documented in the
+lexicography.  Table 9 lists the inflectional categories documented in the
 language, mainly aspectual and mood categories.  Diidxaza has one of the largest
 inventories of verbal inflection categories among Zapotec languages.  A detailed
 morphophonological analysis about Diidxaza verb classes can be found in Pérez
@@ -339,7 +342,7 @@ Words Extra.  Table 11 lists the codes used in the documentation of verb class.
 Diidxaza has a class of adjectives defined based on distributional properties:
 as part of a noun phrase adjacent (whether preceding or following) to the head
 noun which it modifies by encoding the properties of the referent of the noun.
-In Diidxaza, two types of adjectives can be discerned: basic and derived. Basic
+In Diidxaza, two types of adjectives can be discerned: basic and derived.  Basic
 adjectives are those that are not derived from any other root or stem.  This is
 in contrast with derived modifiers.  Some modifiers are derived from verb roots,
 do not take any inflectional prefixes, and are formally marked by a change in
@@ -368,11 +371,12 @@ proposed:
  * Deverbalized adjective (A:DV): this includes adjectives derived from verbal
    roots by way of changes to tonal patters on the root.  Some of these
    adjectives may also take the na- prefix (possibly as part of a regularization
-   process). These adjectives tend to have a versive meaning.
+   process).  These adjectives tend to have a versive meaning.
 
 ## Semantic domains
 
-Entries have been coded for one or more semantic domain. Table 12 lists the codes used.
+Entries have been coded for one or more semantic domain.  Table 12 lists the
+codes used.
 
 $semantic_domains
 
@@ -424,7 +428,8 @@ Many undergraduate students have assisted on various tasks.  Chiara Tornabene
 and Devin Shiple coded entries corresponding to Spanish loanwords.  Anne Musica
 conducted numerous editing tasks aimed at ensuring consistency in notation and
 structure of data presentation.  Olivia Garral Pérez implemented the coding for
-semantic domains.  [GET OTHERS]
+semantic domains and drafted meaning descriptions for personal names and sound
+symbolic forms.
 
 A few words of gratitude are due to my husband and my daughter.  Much of my time
 documenting Diidxaza also implied time and attention away from them, and I thank
@@ -435,6 +440,7 @@ is.
 
  * Alsehri, A., J. Bohnemeyer, R. Moore and G. Pérez Báez. 2018. The principle of canonical orientation: a cross-linguistic study. *Language and Cognition* 10:3, pp. 494–513, DOI:10.1017/langcog.2018.12.
  * Anónimo, 1956. Alfabeto popular para la escritura del zapoteco del Istmo. Mexico City: La Sociedad Pro-Planeación Integral del Istmo, el Consejo de Lenguas Indígenas, and the Summer Institute of Linguistics.
+ * Bohnemeyer, Jürgen & Brown, Penelope. 2007. Standing divided: Dispositional verbs and locative predications in two Mayan languages. Linguistics 45(5). 1105–1151.
  * Bohnemeyer, J., K. T. Donelson, R. E. Tucker, E. Benedicto, A. Eggleston, C. K. O’Meara, A. Capistrán Garza, N. Hernández Green, M. de J. S. Hernández Gómez, S. Herrera Castro, E. Palancar, G. Pérez Báez, G. Polian, R. Romero Méndez. 2015. The contact diffusion of linguistic practices. *Language Dynamics and Change* 5, pp. 169–201. Campbell, E. W. (2017). Otomanguean historical linguistics: Exploring the subgroups. Language and Linguistics Compass, 11(7). <https://doi.org/10.1111/lnc3.12244>
  * Cata, V. with C. Cabrera Cartas, A. Carrasco, V. de la Cruz Pérez, V. Fuentes, P. Girón Alonso, N. Guerra, U. Hernández Luna, F. Luis Orozco, J. Magariño, V. Marcial Cerqueda, A. Morales, M. F. Peña Santos, I. Pineda, G. Ramírez Martinez, V. Ramírez Santiago, H. H. Rodríguez Toledo, A. Rosado Santiago, C. Sánchez, A. Santos Cisneros, V. Terán, N. Toledo, A. Toledo Matus, G. Valdivieso Parada, T. Villalobos Aquino. 2016 ms. *Norma del sistema de escritura de la lengua zapoteca.*
  * Instituto Nacional de Lenguas Indígenas (INALI). 2008. Catálogo de las Lenguas Indígenas Nacionales: Variantes Lingüísticas de México con sus autodenominaciones y referencias geoestadísticas. Mexico: INALI.
@@ -449,6 +455,5 @@ is.
  * Pérez Báez, G. 2011. Spatial frames of reference preferences in Juchitán Zapotec. In C. K. O’Meara and G. Pérez Báez (Eds.) *Spatial frames of reference in languages of Mesoamerica.* *Language Sciences 33*, pp. 943–960.
  * Pérez Báez, G. and T. Kaufman (compilers), with V. Cata, K. Velasco Gutierrez, R. López Cartas, F. Sánchez López, H. de Korne, R. G. López López, G. Morales Carranza, V. Orozco Trujillo, K. Riestenberg, P. Trujillo Vera, A. J. Reyes García and K. Riestenberg and D. E. Vicente Jiménez. 2019. La Ventosa Diidxazá Lexico-Botanical Dictionary. *Dictionaria* 9. 1-952. DOI: 10.5281/zenodo.3451857 (Available online at <https://dictionaria.clld.org/contributions/diidxaza>).
  * Pérez Báez, Gabriela y Terrence Kaufman. 2016. Verbal classification in Juchitán Zapotec. *Anthropological Linguistics* 58:3, pp. 217–257
- * Pickett, Velma, Cheryl Black, and Vicente Marcial Cerqueda. 2001. Gramática popular del zapoteco del Istmo. Juchitán, Oaxaca, México: Centro de Investigación y Desarrollo
- * Binnizá A.C.; Tucson, Arizona, E.U.A.: Instituto Lingüístico de Verano A.C. <http://www.sil.org/mexico/zapoteca/istmo/> G023a-GramaticaZapIstmo-ZAI.htm accesada por última vez en January 2018.
+ * Pickett, Velma, Cheryl Black, and Vicente Marcial Cerqueda. 2001. Gramática popular del zapoteco del Istmo. Juchitán, Oaxaca, México: Centro de Investigación y Desarrollo Binnizá A.C.; Tucson, Arizona, E.U.A.: Instituto Lingüístico de Verano A.C. <http://www.sil.org/mexico/zapoteca/istmo/> G023a-GramaticaZapIstmo-ZAI.htm accesada por última vez en January 2018.
  * Smith Stark, T. C. (2007). Algunas isoglosas zapotecas. In C. Buenrostro, S. Herrera Castro, Y. Lastra, F. Nava, J. J. Rendón, O. Schumann, et al. (Eds.), Memorias del III Coloquio Internacional de Lingüística Mauricio Swadesh (pp. 69–133). México, D.F.: Universidad Nacional Autónoma de México and Instituto Nacional de Lenguas Indígenas.

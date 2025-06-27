@@ -1,17 +1,14 @@
 Part of speech,sp,en
 a,adjetivo,adjective
-adp,adposición,adposition
-and,andativo,andative
 av,adverbio,adverb
-clq,expresión coloquial,colloquial expression
+clq,expresión coloquial sin clasificación,unclassified colloquial expression
 cnj,conjunción,conjunction
 dem,demostrativo,demonstrative
-dsp,descriptor de (dis)posición,(dis)positional
+dsp,raíz o base (dis)posicional que predica sobre la relación entre una figura y un fondo (Bohnemeyer & Brown 2007),(dis)positional root/stem that predicates on the relation between a figure and a ground (Bohnemeyer & Brown 2007)
 enf,enfatizador,emphasis marker
 int,marcador de interrogación,interrogative
 itj,interjección,interjection
-loc,locativo,locative
-n,nombre propio,proper name
+n,nombre propio ,proper name
 ndf,artículo indefinido,indefinite article
 neg,marca de negación,marker of negation
 nmr,nominalizador,nominalizer
@@ -21,7 +18,8 @@ num,número,numeral
 pcp,participio,participle
 pl,marcador de plural,plural marker
 prfp,participio perfecto,perfective particple
-prn,pronombre,pronoun
+prn,pronombre ,pronoun
+prp,preposición,preposition
 prt,partícula,particle
 q,cuantificador,quantifier
 rlc,cláusula relativa,relative clause

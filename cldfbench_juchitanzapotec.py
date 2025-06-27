@@ -486,6 +486,16 @@ def get_parameters_for_intro_template(
         pos
         for row in entries
         for pos in re.split(r'\s*,\s*', row.get('Part_Of_Speech') or ''))
+    underived_adj = sum(
+        1
+        for row in entries
+        for pos in re.split(r'\s*,\s*', row.get('Part_Of_Speech'))
+        if not row.get('Additional_Information'))
+    derived_adj = sum(
+        1
+        for row in entries
+        for pos in re.split(r'\s*,\s*', row.get('Additional_Information'))
+        if pos.startswith('a:'))
     return {
         'entries': len(entries),
         'nouns': sum(
@@ -493,7 +503,8 @@ def get_parameters_for_intro_template(
             for pos, count in pos_counts.items()
             if re.match('s|nn?:', pos)),
         'verbs': pos_counts['v'],
-        'adjectives': pos_counts['a'],
+        'underived_adjectives': underived_adj,
+        'derived_adjectives': derived_adj,
         'contributors': '<table class="table table-nonfluid table-bordered">\n{}\n</table>'.format(
             '\n'.join(
                 '  <tr><td>{}</td><td>{}</td></tr>'.format(row['ID'], row['Name'])

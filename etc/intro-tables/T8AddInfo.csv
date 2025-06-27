@@ -1,4 +1,5 @@
 Part of speech,sp,en
+a:ctf,,counterfactual form of a verb used as an adjective
 a:dv1a,,deverbalized adjective derived from a verbal root and marked by a rising tone that is fully realized
 a:dv1b,,deverbalized adjective derived from a verbal root and marked by a rising tone that splits and surfaces as a high tone and vowel glottalization
 a:dv1sim,,"deverbalized adjective derived from a verbal root, marked by a high tone, and prefixed by na-"
@@ -6,8 +7,9 @@ a:dvsim,,deverbalized adjective derived by prefixation of na-
 a:sim,,similitive adjective derived from a noun or a basic adjective
 dem:dir,,demonstrative with directional function
 dem:hum,,demonstrative with exclusively human referent
-lf,lexema de frase,phrasal lexeme
-loc:lf,locativo con estructura de frase,locative with phrasal structure
+lf,lexema de frase,phrasal lexeme 
+loc,proporciona información locativa con estructura de frase,provides locative information
+loc:lf,proporciona información locativa con estructura de frase,provides locative information within a phrasal structure
 n:ani,nombre propio de animal,proper name of an animal
 n:fam,apellido,"surname, last name"
 n:fem,nombre de mujer,female name
@@ -42,7 +44,7 @@ q:int,cuantificador con función interrogativa,quantifier with interrogative fun
 q:med,cuantificador que describe una medida,quantifier describing a measurement
 q:set,cuantificador que denota un conjunto,quantifier denoting a set
 q:tmp,cuantificador de tiempo,quantifier of time
-rlc:lf,lexema de frase con construcción de cláusula relativa,phrasal lexeme with relative clause construction
+rlc:lf, lexema de frase con construcción de cláusula relativa,phrasal lexeme with relative clause construction
 s:der,sustantivo derivado,derived noun
 s:lf,sustantivo con estructura de frase,noun with phrasal structure
 s:med,sustantivo que denota una medida,noun denoting a measurement
