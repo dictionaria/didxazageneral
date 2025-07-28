@@ -4,17 +4,17 @@ This Diidxazá – Spanish – English Dictionary aims to provide the most exten
 documentation of the lexicon of Diidxaza to date.  This dictionary is the result
 of efforts over decades to document Diidxaza as spoken in the communities of La
 Ventosa, Santa María Xadani and Juchitán de Zaragoza in the Isthmus of
-Tehuantepec, Oaxaca, Mexico.  The dictionary has 4913 lexical entries with
+Tehuantepec, Oaxaca, Mexico.  The dictionary has 7721 lexical entries with
 meaning descriptions in Mexican Spanish and US English.  Among other categories,
 the dictionary includes:
 
- * **2690** nouns
- * **495** verbs, most with at least three inflectional forms in the
+ * **3507** nouns
+ * **1697** verbs, most with at least three inflectional forms in the
    habitual, potential and completive which are used to code each verb for one
    of four verb classes recognized for Zapotec languages (cf. Pérez Báez
    & Kaufman 2016); many entries have additional inflectional forms.
- * **3362** underived adjectives
- * **618** derived adjectives, each coded for any one of four
+ * **4540** underived adjectives
+ * **684** derived adjectives, each coded for any one of four
    derivational patterns in addition to other grammatical categories as well as
    demonyms, toponyms, proper names, and sound symbolic forms.
 
@@ -358,9 +358,6 @@ defined as follows:
 <tr><td>a:sim</td><td>similitive adjective derived from a noun or a basic adjective</td></tr>
 <tr><td>dem:dir</td><td>demonstrative with directional function</td></tr>
 <tr><td>dem:hum</td><td>demonstrative with exclusively human referent</td></tr>
-<tr><td>lf</td><td>phrasal lexeme </td></tr>
-<tr><td>loc</td><td>provides locative information</td></tr>
-<tr><td>loc:lf</td><td>provides locative information within a phrasal structure</td></tr>
 <tr><td>n:ani</td><td>proper name of an animal</td></tr>
 <tr><td>n:fam</td><td>surname, last name</td></tr>
 <tr><td>n:fem</td><td>female name</td></tr>
@@ -368,7 +365,7 @@ defined as follows:
 <tr><td>nn:fam</td><td>family nickname</td></tr>
 <tr><td>nn:fem</td><td>female nickname</td></tr>
 <tr><td>nn:mas</td><td>male nickname</td></tr>
-<tr><td>pcp:num:ord</td><td>participle that generates an ordinal number</td></tr>
+<tr><td>num:ord</td><td>ordinal number</td></tr>
 <tr><td>prn:1</td><td>pronoun first person</td></tr>
 <tr><td>prn:1rfl</td><td>pronoun first person reflexive</td></tr>
 <tr><td>prn:2</td><td>pronoun second person</td></tr>
@@ -385,7 +382,15 @@ defined as follows:
 <tr><td>prn:4X</td><td>pronoun first person plural exclusive</td></tr>
 <tr><td>prn:5</td><td>pronoun second person plural</td></tr>
 <tr><td>prn:ndf</td><td>pronoun indefinite</td></tr>
+<tr><td>prn:ndf-a</td><td>pronoun indefinite animate</td></tr>
+<tr><td>prn:ndf-i</td><td>pronoun indefinite inanimate</td></tr>
+<tr><td>prn:pos</td><td>pronoun possessive</td></tr>
+<tr><td>prn:rel</td><td>pronoun relative</td></tr>
+<tr><td>prn:ri-a</td><td>pronoun relative interrogative</td></tr>
+<tr><td>q:int</td><td>quantifier with interrogative function</td></tr>
 <tr><td>q:med</td><td>quantifier describing a measurement</td></tr>
+<tr><td>q:set</td><td>quantifier denoting a set</td></tr>
+<tr><td>q:tmp</td><td>quantifier of time</td></tr>
 <tr><td>rlc:lf</td><td>phrasal lexeme with relative clause construction</td></tr>
 <tr><td>s:der</td><td>derived noun</td></tr>
 <tr><td>s:lf</td><td>noun with phrasal structure</td></tr>
@@ -394,7 +399,6 @@ defined as follows:
 <tr><td>s:rel</td><td>relational noun</td></tr>
 <tr><td>smb:s</td><td>sound symbolism tamed and with nominal function</td></tr>
 <tr><td>v:and</td><td>verb in andative form</td></tr>
-<tr><td>v:i</td><td>intransitive verb</td></tr>
 </table>
 
 *Table 8. Additional information categories*
