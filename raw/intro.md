@@ -4,17 +4,17 @@ This Diidxazá – Spanish – English Dictionary aims to provide the most exten
 documentation of the lexicon of Diidxaza to date.  This dictionary is the result
 of efforts over decades to document Diidxaza as spoken in the communities of La
 Ventosa, Santa María Xadani and Juchitán de Zaragoza in the Isthmus of
-Tehuantepec, Oaxaca, Mexico.  The dictionary has 7721 lexical entries with
+Tehuantepec, Oaxaca, Mexico.  The dictionary has 8895 lexical entries with
 meaning descriptions in Mexican Spanish and US English.  Among other categories,
 the dictionary includes:
 
- * **3507** nouns
- * **1697** verbs, most with at least three inflectional forms in the
+ * **3923** nouns
+ * **2386** verbs, most with at least three inflectional forms in the
    habitual, potential and completive which are used to code each verb for one
    of four verb classes recognized for Zapotec languages (cf. Pérez Báez
    & Kaufman 2016); many entries have additional inflectional forms.
- * **4540** underived adjectives
- * **684** derived adjectives, each coded for any one of four
+ * **4889** underived adjectives
+ * **693** derived adjectives, each coded for any one of four
    derivational patterns in addition to other grammatical categories as well as
    demonyms, toponyms, proper names, and sound symbolic forms.
 
