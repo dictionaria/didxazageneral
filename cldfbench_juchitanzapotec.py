@@ -480,7 +480,7 @@ def render_semdom_table(rows):
     return f'<table class="table table-bordered">\n{header}\n{rows}\n</table>'
 
 
-def render_notation_conventions(rows, language):
+def render_sound_symbolism_table(rows, language):
     next_is_header = True
     Notation = namedtuple('Notation', 'description pdlma ipa')
     categories = {}
@@ -562,7 +562,7 @@ def get_parameters_for_intro_template(
         'additional_info': render_addinfo_table(intro_addinfo_used, language),
         'verb_classes': render_verb_classes_table(verb_classes, language),
         'semantic_domains': render_semdom_table(intro_semdoms),
-        'notation_conventions': render_notation_conventions(intro_notations, language),
+        'sound_symbolism': render_sound_symbolism_table(intro_notations, language),
     }
 
 
@@ -600,8 +600,8 @@ class Dataset(BaseDataset):
 
         md = self.etc_dir.read_json('md.json')
         properties = md.get('properties') or {}
-        juchitan_zapotec_name = md['language']['name']
-        juchitan_zapotec_id = 'jzd'
+        language_name = md['language']['name']
+        language_id = 'jzd'
         isocode = md['language']['isocode']
         glottocode = md['language']['glottocode']
 
@@ -654,7 +654,7 @@ class Dataset(BaseDataset):
             'SELECT entry_id, headword_text_id, pos_id, HEX(uuid_toolbox)'
             ' FROM entry')
         entries, entry_id_map = collect_entries(
-            sql_entries, text, juchitan_zapotec_id, pos_graph,
+            sql_entries, text, language_id, pos_graph,
             entry_attribution, args.log)
 
         sql_sense_fields = self.query(
@@ -766,8 +766,8 @@ class Dataset(BaseDataset):
             md.get('authors') or ())
 
         language = {
-            'ID': juchitan_zapotec_id,
-            'Name': juchitan_zapotec_name,
+            'ID': language_id,
+            'Name': language_name,
             'ISO639P3code': isocode,
             'Glottocode': glottocode,
         }

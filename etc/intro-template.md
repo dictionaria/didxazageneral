@@ -372,7 +372,7 @@ The documentation carried out by the PDLMA sought a scope of documentation that 
 
 The fact that sound symbolism forms are not often documented probably owes to how challenging it is to represent them orthographically. The PDLMA developed conventions for their representation which are followed in this dictionary. Table 13 lists PDLMA notation conventions relevant to Diidxaza sound symbolic forms as they appear in the dictionary’s PDLMA field of the Words Extra screen. In addition to these, it should be noted that long consonants are written in capital letters, voiceless consonants are followed by an h, and voiceless vowels are written in capital letters. Table 13 also lists these notation equivalents in the International Phonetic Alphabet (IPA, International Phonetic Association 2018) as well as in the Extensions to the International Phonetic Alphabet (ExtIPA, Ball et al 2018). These are used in the Headword field of the Words screen to complement the conventions of the *Norma*.  It should be noted that despite the fact that the ExtIPA characters included in Diidxaza sound symbolic forms are considered by the International Phonetic Association as belonging to disordered speech, they do not at all represent disordered speech in Diidxaza.
 
-$notation_conventions
+$sound_symbolism
 
 *Table 13. Notation conventions for sound symbolic forms*
 
