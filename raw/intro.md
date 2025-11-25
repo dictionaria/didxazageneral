@@ -582,6 +582,27 @@ The documentation carried out by the PDLMA sought a scope of documentation that 
 
 The fact that sound symbolism forms are not often documented probably owes to how challenging it is to represent them orthographically. The PDLMA developed conventions for their representation which are followed in this dictionary. Table 13 lists PDLMA notation conventions relevant to Diidxaza sound symbolic forms as they appear in the dictionary’s PDLMA field of the Words Extra screen. In addition to these, it should be noted that long consonants are written in capital letters, voiceless consonants are followed by an h, and voiceless vowels are written in capital letters. Table 13 also lists these notation equivalents in the International Phonetic Alphabet (IPA, International Phonetic Association 2018) as well as in the Extensions to the International Phonetic Alphabet (ExtIPA, Ball et al 2018). These are used in the Headword field of the Words screen to complement the conventions of the *Norma*.  It should be noted that despite the fact that the ExtIPA characters included in Diidxaza sound symbolic forms are considered by the International Phonetic Association as belonging to disordered speech, they do not at all represent disordered speech in Diidxaza.
 
+<table class="table table-bordered">
+<tr><th>Category</th><th>Description</th><th>PDLMA</th><th>IPA, ExtIPA</th></tr>
+<tr><td>Consonants</td><td>velar nasal</td><td>9</td><td>ŋ</td></tr>
+<tr><td></td><td>voiced bilabial trill</td><td>b~</td><td>ʙ</td></tr>
+<tr><td>Vowels</td><td>high/closed central unrounded</td><td>3</td><td>ɨ</td></tr>
+<tr><td></td><td>mid central</td><td>6</td><td>ə</td></tr>
+<tr><td></td><td>low/open front</td><td>4</td><td>a</td></tr>
+<tr><td>Pitch</td><td>low pitch (resulting from a drop after a high pitched phone)</td><td>`</td><td>◌̀</td></tr>
+<tr><td></td><td>falling pitch</td><td>^</td><td>◌̂</td></tr>
+<tr><td>Other</td><td>syllabic consonant</td><td>|</td><td>◌̩</td></tr>
+<tr><td></td><td>ingressive air flow</td><td>J!</td><td>↓</td></tr>
+<tr><td></td><td>egressive air flow (whistle)</td><td>F!</td><td>w͎</td></tr>
+<tr><td></td><td>breathy voice</td><td>H</td><td>◌̤</td></tr>
+<tr><td></td><td>nasalization</td><td>&</td><td>◌̃</td></tr>
+<tr><td></td><td>lip rounding</td><td>W</td><td>◌̹</td></tr>
+<tr><td></td><td>smack, or kissing sound</td><td>Wp!</td><td>ʘ</td></tr>
+<tr><td></td><td>creaky voice</td><td>'</td><td>◌̰</td></tr>
+<tr><td></td><td>pharyngeal/laryngeal stricture</td><td>:</td><td>◌ˤ</td></tr>
+<tr><td></td><td>overlength</td><td>::</td><td>ːː</td></tr>
+</table>
+
 *Table 13. Notation conventions for sound symbolic forms*
 
 ## Acknowledgements
