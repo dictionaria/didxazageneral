@@ -1,6 +1,6 @@
 ## Aim and scope
 
-This Diidxazá – Spanish – English Dictionary aims to provide the most extensive
+This Diidxazá – Spanish – English Dictionary (Xquiaapà' ró' diidxa' xtì' diidxaza) aims to provide the most extensive
 documentation of the lexicon of Diidxaza to date.  This dictionary is the result
 of efforts over decades to document Diidxaza as spoken in the communities of La
 Ventosa, Santa María Xadani and Juchitán de Zaragoza in the Isthmus of
@@ -13,20 +13,20 @@ the dictionary includes:
    habitual, potential and completive which are used to code each verb for one
    of four verb classes recognized for Zapotec languages (cf. Pérez Báez
    & Kaufman 2016); many entries have additional inflectional forms.
- * **4889** underived adjectives
- * **693** derived adjectives, each coded for any one of four
+ * **349** underived adjectives
+ * **692** derived adjectives, each coded for any one of four
    derivational patterns in addition to other grammatical categories as well as
    demonyms, toponyms, proper names, and sound symbolic forms.
 
 This dictionary complements the specialized La Ventosa Diidxaza Lexico-Botanical
 Dictionary which contains **952** ethnobotanical entries
-([Pérez Báez et al 2019](https://dictionaria.clld.org/contributions/diidxaza)).
+([Pérez Báez et al 2019](https://dictionaria.clld.org/contributions/diidxaza)). It also includes some entries from the ethnobotanical dictionary that would be expected in a general dictionary.
 
 ## Project history and contributors
 
 The research for this dictionary began in the context of the Project for the
 Documentation of the Languages of Mesoamerica (PDLMA).  Its aim was to document
-the lexicon of languages whose cultures had developed an epigraphic system.
+the lexicon of languages whose cultures developed an epigraphic system.
 Over 30 languages were documented for the purposes of comparative analysis and
 reconstruction of proto-languages that would facilitate the decipherment of
 epigraphic systems.  Terence Kaufman† began the Diidxaza lexical documentation
@@ -38,7 +38,7 @@ attributions.  Mark Sicoli contributed to this effort.  Gabriela Pérez Báez
 joined the PDLMA in 2003 and became the sole compiler for Diidxaza from then on.
 Within the PDLMA, she worked with Rosalino Gallegos Luis in 2003 and with
 Rosaura López Cartas from 2004 onwards, carrying out elicitation tasks,
-collecting and analyzing texts, and doing data verification.  Kaufman† remained
+collecting and analyzing texts, and doing data verification.  Kaufman remained
 active in the supervision of the dictionary through the last summer of the PDLMA
 in 2010.  He passed away on March 3, 2022.
 
@@ -51,7 +51,7 @@ metaphor and metonymy.  Results were published in Pérez Báez (2011, 2018, 2019
 Bohnemeyer et al (2015), Alsehri et al (2018), inter alia.  The second is an
 extensive ethnobotanical documentation project funded by the Smithsonian
 Institution, and which Pérez Báez directed from 2012 to 2019.  This project
-focused on botanical data collection (collecting, photographing and processing
+focused on botanical research (collecting, photographing and processing
 plant samples) and linguistic and cultural data collection in the form of brief
 oral descriptions of plants.  The results were published as the
 [*La Ventosa Diidxaza Lexico-Botanical*](https://dictionaria.clld.org/contributions/diidxaza)
@@ -66,7 +66,7 @@ collaborations.  Word of mouth facilitated the participation of numerous other
 contributors.  Thus, this dictionary encompasses knowledge about Diidxaza shared
 over the years by more than 20 speakers of the language.  Table 1 lists the
 names of all the contributors of Diidxaza knowledge, along with the
-corresponding codes used to credit them, and their community of origin.  In the
+corresponding codes used in the dictionary to credit them, and their community of origin.  In the
 dictionary, each of these codes is followed by two digits for the year in which
 the language data was provided.
 
@@ -126,14 +126,14 @@ children growing up as speakers of the language (Marcial Cerqueda 2014).  In the
 town of La Ventosa, where most of the documentation has been carried out, the
 youngest speakers tend to be in their thirties.  According to the 2000 census,
 in Tehuantepec which was once the capital of Zapotec communities in the Isthmus,
-only some 4,ooo speakers remain in a population of over 50,000.  Given the
+only some 4,000 speakers remain in a population of over 50,000.  Given the
 advanced language shift, there are local efforts underway to reclaim domains of
 language use for Diidxaza.  It is the hope that the this dictionary will become
 a resource that supports such efforts.
 
 ## Typology
 
-Juchitán Zapotec is a verb-subject-object (VSO) and head marking language.  Its
+Diidxaza is a verb-subject-object (VSO) and head marking language.  Its
 complex phonology includes contrastive tone and three different types of
 syllabic nuclei which interact with stress.  Tones can be low, rising, or high,
 and have both lexical and grammatical functions.  The vowel inventory consists
@@ -342,7 +342,6 @@ defined as follows:
 <tr><td>sr</td><td>relational noun</td></tr>
 <tr><td>v</td><td>verb</td></tr>
 <tr><td>voc</td><td>vocative</td></tr>
-<tr><td>xcl</td><td>exclamation</td></tr>
 <tr><td>xpl</td><td>expletive</td></tr>
 </table>
 
@@ -453,20 +452,20 @@ belongs to.  The verb class is coded in the Additional information column under
 Words Extra.  Table 11 lists the codes used in the documentation of verb class.
 
 <table class="table table-bordered">
-  <tr><td>Verb class</td><td>English</td><td>Spanish</td></tr>
-  <tr><td>vA</td><td>class A verb</td><td>verbo de clase A</td></tr>
-  <tr><td>vA irr</td><td>class A verb with irregular inflection</td><td>verbo de clase A con inflección irregular</td></tr>
-  <tr><td>vA~C</td><td>verb that alternates between class A and C verbo que alterna entre inflecciones de inflection</td><td>clase A y clase C</td></tr>
-  <tr><td>vB</td><td>class B verb</td><td>verbo de clase B</td></tr>
-  <tr><td>vB irr</td><td>class B verb with irregular inflection</td><td>verbo de clase B irregular con inflección irregular</td></tr>
-  <tr><td>vC</td><td>class C verb</td><td>verbo de clase C</td></tr>
-  <tr><td>vC irr</td><td>class C verb with irregular inflection</td><td>verbo de clase C con inflección irregular</td></tr>
-  <tr><td>vD (k > ch)</td><td>class D verb with consonantal replacement (k > ch) in the completive</td><td>verbo de clase D con remplazo de consonante (k > ch) en el completivo</td></tr>
-  <tr><td>vD (k > l)</td><td>class D verb with consonantal replacement (k > l) in the completive</td><td>verbo de clase D con remplazo de consonante (k > l) en el completivo</td></tr>
-  <tr><td>vD (k > t)</td><td>class D verb with consonantal replacement (k > t) in the completive</td><td>verbo de clase D con remplazo de consonante (k > t) en el completivo</td></tr>
-  <tr><td>vD (p > l)</td><td>class D verb with consonantal replacement (p > l) in the completive</td><td>verbo de clase D con remplazo de consonante (p > l) en el completivo</td></tr>
-  <tr><td>vD (p > r)</td><td>class D verb with consonantal replacement (p > r) in the completive</td><td>verbo de clase D con remplazo de consonante (p > r) en el completivo</td></tr>
-  <tr><td>vD (0 > t)</td><td>class D verb with consonantal replacement (0 > t) in the completive</td><td>verbo de clase D con remplazo de consonante (0 > t) en el completivo</td></tr>
+<tr><th>Verb Class</th><th>Description</th></tr>
+<tr><td>vA</td><td>class A verb</td></tr>
+<tr><td>vA irr</td><td>class A verb with irregular inflection</td></tr>
+<tr><td>vA~C</td><td>verb that alternates between class A and C verbo que alterna entre inflecciones de inflection</td></tr>
+<tr><td>vB</td><td>class B verb</td></tr>
+<tr><td>vB irr</td><td>class B verb with irregular inflection</td></tr>
+<tr><td>vC</td><td>class C verb</td></tr>
+<tr><td>vC irr</td><td>class C verb with irregular inflection</td></tr>
+<tr><td>vD (k > ch)</td><td>class D verb with consonantal replacement (k > ch) in the completive</td></tr>
+<tr><td>vD (k > l)</td><td>class D verb with consonantal replacement (k > l) in the completive</td></tr>
+<tr><td>vD (k > t)</td><td>class D verb with consonantal replacement (k > t) in the completive</td></tr>
+<tr><td>vD (p > l)</td><td>class D verb with consonantal replacement (p > l) in the completive</td></tr>
+<tr><td>vD (p > r)</td><td>class D verb with consonantal replacement (p > r) in the completive</td></tr>
+<tr><td>vD (0 > t)</td><td>class D verb with consonantal replacement (0 > t) in the completive</td></tr>
 </table>
 
 *Table 11. Verb classes*
@@ -497,23 +496,23 @@ are marked by the fact that they do not exhibit any changes to the tonal pattern
 of the stem.  To capture this complexity, the following classification is
 proposed:
 
- * Adjective (A): This is the broad adjective category.  By itself, this code
+ * Adjective (a): This is the broad adjective category.  By itself, this code
    refers to basic adjectives.  An Additional Information code is assigned to
    adjectives with other morphosemantic properties as described below.
- * Similitive adjective (A:SIM): this includes adjectives derived through the
+ * Similitive adjective (a:sim): this includes adjectives derived through the
    prefixation of na- to nouns and to basic adjectives.
- * Deverbalized adjective (A:DV): this includes adjectives derived from verbal
+ * Deverbalized adjective (a:dv): this includes adjectives derived from verbal
    roots by way of changes to tonal patters on the root.  Some of these
    adjectives may also take the na- prefix (possibly as part of a regularization
    process).  These adjectives tend to have a versive meaning.
 
 ## Semantic domains
 
-Entries have been coded for one or more semantic domain.  Table 12 lists the
+Entries have been coded for one or more semantic domain.  Table 13 lists the
 codes used.
 
 <table class="table table-bordered">
-<tr><th>Broad category</th><th>Semantic Codes</th></tr>
+<tr><th>Category</th><th>Semantic Field</th></tr>
 <tr><td>activity</td><td>actions</td></tr>
 <tr><td></td><td>travel and transportation</td></tr>
 <tr><td>environment</td><td>animals</td></tr>
@@ -578,6 +577,13 @@ codes used.
 
 *Table 12. Semantic domains*
 
+## Unusual semantic domains
+The documentation carried out by the PDLMA sought a scope of documentation that goes well beyond what most efforts would aim for. Two domains included in this dictionary that the reader might find unusual are personal names and nicknames, and sound symbolic forms. These domains are worthy of documentation for a couple of reasons. First, names and nicknames reflect aspects of social relations such as kinship, profession, experiences, and individual characteristics –whether positive or negative. Second, names and nicknames as well as sound symbolic forms exhibit aspects of the phonology of the language that may be missed entirely if these domains are not documented. Third, it is the hope that the more than 600 sound symbolic forms included in this dictionary will motivate their analysis. The value of documenting and studying sound symbolic forms has been stated since Hinton et al 1994. Nevertheless, it remains an understudied domain, and no works have been published on sound symbolism in Diidxaza.
+
+The fact that sound symbolism forms are not often documented probably owes to how challenging it is to represent them orthographically. The PDLMA developed conventions for their representation which are followed in this dictionary. Table 13 lists PDLMA notation conventions relevant to Diidxaza sound symbolic forms as they appear in the dictionary’s PDLMA field of the Words Extra screen. In addition to these, it should be noted that long consonants are written in capital letters, voiceless consonants are followed by an h, and voiceless vowels are written in capital letters. Table 13 also lists these notation equivalents in the International Phonetic Alphabet (IPA, International Phonetic Association 2018) as well as in the Extensions to the International Phonetic Alphabet (ExtIPA, Ball et al 2018). These are used in the Headword field of the Words screen to complement the conventions of the *Norma*.  It should be noted that despite the fact that the ExtIPA characters included in Diidxaza sound symbolic forms are considered by the International Phonetic Association as belonging to disordered speech, they do not at all represent disordered speech in Diidxaza.
+
+*Table 13. Notation conventions for sound symbolic forms*
+
 ## Acknowledgements
 
 Pérez Báez would like to acknowledge the many people and entities that have made
@@ -595,12 +601,10 @@ Oregon Humanities Center Diversity, Equity, Inclusion, and Accessibility Faculty
 Research Fellowship.  The final editing and publication of this dictionary was
 supported by a University of Oregon sabbatical year and a 2024 National
 Endowment for the Humanities Documenting Endangered Languages fellowship
-(award # FN-298418).
+(award # FN-298418, although terminated in April 2025 by the US Department of Government Efficiency).
 
-Christopher Brendel worked tirelessly to overcome the data legacy issues
-stemming from the long history of documentation behind this dictionary and has
-been a dedicated partner in bringing this dictionary to light through expert
-data management.
+This mostly digital borne dictionary was developed alongside the evolution of digital tools for language documentation. As a result, it is witness and a reflection of innumerable and rapid changes over the course of 30 years. Dr. Christopher Brendel worked tirelessly to overcome the countless data legacy issues
+stemming from this long history. He has been a dedicated partner in bringing this dictionary to light through expert data management.
 
 Numerous members of the Diidxaza community have shared knowledge of their
 language and culture for this dictionary.  Special acknowledgement is due to
@@ -620,12 +624,12 @@ Developing Spanish and English meaning descriptions required at times expertise
 in these two languages that went above my own.  Víctor Cata and Olivia Garral
 Pérez consulted with me on especially challenging entries.
 
-Many undergraduate students have assisted on various tasks.  Chiara Tornabene
+Many undergraduate students have assisted on research, coding and editing tasks.  Chiara Tornabene
 and Devin Shiple coded entries corresponding to Spanish loanwords.  Anne Musica
 conducted numerous editing tasks aimed at ensuring consistency in notation and
-structure of data presentation.  Olivia Garral Pérez implemented the coding for
-semantic domains and drafted meaning descriptions for personal names and sound
-symbolic forms.
+structure of data presentation. Olivia Garral Pérez contributed to the development of the semantic field categories, and implemented the coding for
+throughout the dictionary. Further, she drafted meaning descriptions for personal names and sound
+symbolic forms. She also proofread the entire dictionary with the aim to correct typographic errors and improve translations as needed.
 
 A few words of gratitude are due to my husband and my daughter.  Much of my time
 documenting Diidxaza also implied time and attention away from them, and I thank
@@ -636,10 +640,13 @@ is.
 
  * Alsehri, A., J. Bohnemeyer, R. Moore and G. Pérez Báez. 2018. The principle of canonical orientation: a cross-linguistic study. *Language and Cognition* 10:3, pp. 494–513, DOI:10.1017/langcog.2018.12.
  * Anónimo, 1956. Alfabeto popular para la escritura del zapoteco del Istmo. Mexico City: La Sociedad Pro-Planeación Integral del Istmo, el Consejo de Lenguas Indígenas, and the Summer Institute of Linguistics.
+ * Ball, M. J., Howard, S. J., & Miller, K. (2018). Revisions to the extIPA chart. Journal of the International Phonetic Association, 48(2), 155–164. doi:10.1017/S0025100317000147
  * Bohnemeyer, Jürgen & Brown, Penelope. 2007. Standing divided: Dispositional verbs and locative predications in two Mayan languages. Linguistics 45(5). 1105–1151.
  * Bohnemeyer, J., K. T. Donelson, R. E. Tucker, E. Benedicto, A. Eggleston, C. K. O’Meara, A. Capistrán Garza, N. Hernández Green, M. de J. S. Hernández Gómez, S. Herrera Castro, E. Palancar, G. Pérez Báez, G. Polian, R. Romero Méndez. 2015. The contact diffusion of linguistic practices. *Language Dynamics and Change* 5, pp. 169–201. Campbell, E. W. (2017). Otomanguean historical linguistics: Exploring the subgroups. Language and Linguistics Compass, 11(7). <https://doi.org/10.1111/lnc3.12244>
  * Cata, V. with C. Cabrera Cartas, A. Carrasco, V. de la Cruz Pérez, V. Fuentes, P. Girón Alonso, N. Guerra, U. Hernández Luna, F. Luis Orozco, J. Magariño, V. Marcial Cerqueda, A. Morales, M. F. Peña Santos, I. Pineda, G. Ramírez Martinez, V. Ramírez Santiago, H. H. Rodríguez Toledo, A. Rosado Santiago, C. Sánchez, A. Santos Cisneros, V. Terán, N. Toledo, A. Toledo Matus, G. Valdivieso Parada, T. Villalobos Aquino. 2016 ms. *Norma del sistema de escritura de la lengua zapoteca.*
+ * Hinton, L., Nichols, J., & Ohala, J. J. (1994). Sound symbolism. Cambridge University Press.
  * Instituto Nacional de Lenguas Indígenas (INALI). 2008. Catálogo de las Lenguas Indígenas Nacionales: Variantes Lingüísticas de México con sus autodenominaciones y referencias geoestadísticas. Mexico: INALI.
+ * International Phonetic Association. 2018. IPA Chart, http://www.internationalphoneticassociation.org/content/ipa-chart, available under a Creative Commons Attribution-Sharealike 3.0 Unported License.
  * Jiménez Girón, Eustaquio. 1979. Pa sicca rica Diidxaza sti Guidiguie’. Cómo se escribe el Zapoteco de Juchitán. Juchitán de Zaragoza.
  * Jiménez Jiménez, Enedino & Vicente Marcial Cerqueda. 2000. Neza diidxa': ni gacané binnihuaniisi gu'nda', gucaa ne güi' diidxazá (Vocabulario zapoteco: auxiliar del modelo pedagógico de diálogo cultural y alfabetización). Juchitán, Oaxaca: Centro de Investigación y Desarrollo Binnizá.
  * Kaufman, Terrence. 2016 (Manuscript). Proto-Sapotek(an) Reconstructions.
