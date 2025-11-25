@@ -1,0 +1,14 @@
+Verb Class,sp,en
+vA,verbo de clase A,class A verb
+vA irr,verbo de clase A con inflección irregular,class A verb with irregular inflection
+vA~C,clase A y clase C,verb that alternates between class A and C verbo que alterna entre inflecciones de inflection
+vB,verbo de clase B,class B verb
+vB irr,verbo de clase B irregular con inflección irregular,class B verb with irregular inflection
+vC,verbo de clase C,class C verb
+vC irr,verbo de clase C con inflección irregular,class C verb with irregular inflection
+vD (k > ch),verbo de clase D con remplazo de consonante (k > ch) en el completivo,class D verb with consonantal replacement (k > ch) in the completive
+vD (k > l),verbo de clase D con remplazo de consonante (k > l) en el completivo,class D verb with consonantal replacement (k > l) in the completive
+vD (k > t),verbo de clase D con remplazo de consonante (k > t) en el completivo,class D verb with consonantal replacement (k > t) in the completive
+vD (p > l),verbo de clase D con remplazo de consonante (p > l) en el completivo,class D verb with consonantal replacement (p > l) in the completive
+vD (p > r),verbo de clase D con remplazo de consonante (p > r) en el completivo,class D verb with consonantal replacement (p > r) in the completive
+vD (0 > t),verbo de clase D con remplazo de consonante (0 > t) en el completivo,class D verb with consonantal replacement (0 > t) in the completive

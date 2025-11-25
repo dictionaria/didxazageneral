@@ -1,12 +1,12 @@
 Part of speech,sp,en
-a:ctf,,counterfactual form of a verb used as an adjective
-a:dv1a,,deverbalized adjective derived from a verbal root and marked by a rising tone that is fully realized
-a:dv1b,,deverbalized adjective derived from a verbal root and marked by a rising tone that splits and surfaces as a high tone and vowel glottalization
-a:dv1sim,,"deverbalized adjective derived from a verbal root, marked by a high tone, and prefixed by na-"
-a:dvsim,,deverbalized adjective derived by prefixation of na-
-a:sim,,similitive adjective derived from a noun or a basic adjective
-dem:dir,,demonstrative with directional function
-dem:hum,,demonstrative with exclusively human referent
+a:ctf,forma contrafactual de un verbo utilizada como adjetivo,counterfactual form of a verb used as an adjective
+a:dv1a,adjetivo deverbalizado derivado de una raíz verbal y marcado mediante un tono ascendente fonéticamente realizado,deverbalized adjective derived from a verbal root and marked by a rising tone that is fully realized
+a:dv1b,adjetivo deverbalizado derivado de una raíz verbal y marcado mediante un tono ascendente que se surge fonéticamente como un tono alto en una vocal cortada,deverbalized adjective derived from a verbal root and marked by a rising tone that splits and surfaces as a high tone and vowel glottalization
+a:dv1sim,adjetivo deverbalizado derivado de una raíz verbal y marcado mediante un tono alto y el prefijo -na,"deverbalized adjective derived from a verbal root, marked by a high tone, and prefixed by na-"
+a:dvsim,adjetivo deverbalizado derivado mediante el prefijo -na,deverbalized adjective derived by prefixation of na-
+a:sim,adjetivo similitivo derivado de un sustantivo o de un adjetivo básico,similitive adjective derived from a noun or a basic adjective
+dem:dir,demostrativo con función direccional,demonstrative with directional function
+dem:hum,demostrativo cuyo referente es estríctamente humano,demonstrative with exclusively human referent
 lf,lexema de frase,phrasal lexeme 
 loc,proporciona información locativa con estructura de frase,provides locative information
 loc:lf,proporciona información locativa con estructura de frase,provides locative information within a phrasal structure

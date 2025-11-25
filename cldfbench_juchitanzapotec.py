@@ -457,6 +457,18 @@ def render_addinfo_table(pos_descriptions, language):
     return f'<table class="table table-bordered">\n{header}\n{rows}\n</table>'
 
 
+def render_verb_classes_table(verb_classes, language):
+    header = '<tr><th>{}</th><th>{}</th></tr>'.format(
+        'Clase Verbale' if language == 'sp' else 'Verb Class',
+        'Descripción' if language == 'sp' else 'Description')
+    rows = '\n'.join(
+        '<tr><td>{}</td><td>{}</td></tr>'.format(
+            row['Verb Class'],
+            row['sp'] if language == 'sp' else row['en'])
+        for row in verb_classes)
+    return f'<table class="table table-bordered">\n{header}\n{rows}\n</table>'
+
+
 def render_semdom_table(rows):
     it = iter(rows)
     header = '<tr>{}</tr>'.format(''.join(
@@ -470,7 +482,8 @@ def render_semdom_table(rows):
 
 def get_parameters_for_intro_template(
     entries, contributors, consonant_inventory, orthography, symbols,
-    pos_descriptions, additional_info, intro_semdoms,
+    pos_descriptions, verb_classes, additional_info, intro_semdoms,
+    language='en',
 ):
     used_pos_tags = {
         tag
@@ -489,12 +502,14 @@ def get_parameters_for_intro_template(
         1
         for row in entries
         for pos in re.split(r'\s*,\s*', row.get('Part_Of_Speech'))
-        if not row.get('Additional_Information'))
+        if pos == 'a'
+        and (not (narrow := row.get('Additional_Information')) or narrow == 'a:ctf'))
     derived_adj = sum(
         1
         for row in entries
         for pos in re.split(r'\s*,\s*', row.get('Additional_Information'))
-        if pos.startswith('a:'))
+        if pos != 'a:ctf' and pos.startswith('a:'))
+    # TODO: verb classes
     return {
         'entries': len(entries),
         'nouns': sum(
@@ -510,9 +525,10 @@ def get_parameters_for_intro_template(
                 for row in contributors)),
         'consonants': render_consonants(consonant_inventory),
         'orthography': render_consonants(orthography),
-        'symbols_en': render_symbols(symbols, 'en'),
-        'pos_en': render_pos_table(pos_descriptions, 'en'),
-        'additional_info': render_addinfo_table(intro_addinfo_used, 'en'),
+        'symbols_en': render_symbols(symbols, language),
+        'pos_en': render_pos_table(pos_descriptions, language),
+        'additional_info': render_addinfo_table(intro_addinfo_used, language),
+        'verb_classes': render_verb_classes_table(verb_classes, language),
         'semantic_domains': render_semdom_table(intro_semdoms),
     }
 
@@ -567,19 +583,20 @@ class Dataset(BaseDataset):
             .read_text(encoding='utf-8'))
 
         table_dir = self.etc_dir / 'intro-tables'
-        consonant_inventory = [
+        consonant_inventory_en = [
             row
-            for row in table_dir.read_csv('T3ConsonantalInventory.csv')
+            for row in table_dir.read_csv('T03ConsonantalInventory-en.csv')
             if any(row)]
-        orthography = [
+        orthography_en = [
             row
-            for row in table_dir.read_csv('T4Orthography.csv')
+            for row in table_dir.read_csv('T04Orthography-en.csv')
             if any(row)]
-        symbols = list(table_dir.read_csv('T6Symbols.csv', dicts=True))
+        symbols = list(table_dir.read_csv('T06Symbols.csv', dicts=True))
         pos_descriptions = list(table_dir.read_csv(
-            'T7PartofSpeechcategories.csv', dicts=True))
-        intro_addinfo = list(table_dir.read_csv('T8AddInfo.csv', dicts=True))
-        intro_semdoms = list(table_dir.read_csv('T12Semantic.csv'))
+            'T07PartofSpeechcategories.csv', dicts=True))
+        verb_classes = list(table_dir.read_csv('T11VerbClasses.csv', dicts=True))
+        intro_addinfo = list(table_dir.read_csv('T08AddInfo.csv', dicts=True))
+        intro_semdoms = list(table_dir.read_csv('T12Semantic-en.csv'))
 
         sql_text_values = self.query(
             'SELECT text_id, language_id, content FROM textvalue')
@@ -697,8 +714,8 @@ class Dataset(BaseDataset):
         # output
 
         intro_params = get_parameters_for_intro_template(
-            entries, contributors, consonant_inventory, orthography, symbols,
-            pos_descriptions, intro_addinfo, intro_semdoms)
+            entries, contributors, consonant_inventory_en, orthography_en, symbols,
+            pos_descriptions, verb_classes, intro_addinfo, intro_semdoms, 'en')
         # hand-written values from the original pdf
         default_params = {
             'entries': 9602,
