@@ -480,10 +480,43 @@ def render_semdom_table(rows):
     return f'<table class="table table-bordered">\n{header}\n{rows}\n</table>'
 
 
+def render_notation_conventions(rows, language):
+    next_is_header = True
+    Notation = namedtuple('Notation', 'description pdlma ipa')
+    categories = {}
+    category = None
+    for row in rows:
+        if next_is_header:
+            assert row[1] == 'PDLMA'
+            assert 'IPA' in row[2]
+            next_is_header = False
+            category = row[0]
+            categories[category] = []
+        elif not row[0].strip():
+            next_is_header = True
+        else:
+            categories[category].append(Notation(
+                description=' '.join(row[0].strip().split()),
+                pdlma=' '.join(row[1].strip().split()),
+                ipa=' '.join(row[2].strip().split())))
+    header = '<tr><th>{}</th><th>{}</th><th>PDLMA</th><th>IPA, ExtIPA</th></tr>'.format(
+        'Categoría' if language == 'sp' else 'Category',
+        'Descripción' if language == 'sp' else 'Description')
+    rows = '\n'.join(
+        '<tr><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>'.format(
+            category if i == 0 else '',
+            elem.description,
+            elem.pdlma,
+            elem.ipa)
+        for category, elems in categories.items()
+        for i, elem in enumerate(elems))
+    return f'<table class="table table-bordered">\n{header}\n{rows}\n</table>'
+
+
 def get_parameters_for_intro_template(
     entries, contributors, consonant_inventory, orthography, symbols,
     pos_descriptions, verb_classes, additional_info, intro_semdoms,
-    language='en',
+    intro_notations, language='en',
 ):
     used_pos_tags = {
         tag
@@ -509,7 +542,6 @@ def get_parameters_for_intro_template(
         for row in entries
         for pos in re.split(r'\s*,\s*', row.get('Additional_Information'))
         if pos != 'a:ctf' and pos.startswith('a:'))
-    # TODO: verb classes
     return {
         'entries': len(entries),
         'nouns': sum(
@@ -530,6 +562,7 @@ def get_parameters_for_intro_template(
         'additional_info': render_addinfo_table(intro_addinfo_used, language),
         'verb_classes': render_verb_classes_table(verb_classes, language),
         'semantic_domains': render_semdom_table(intro_semdoms),
+        'notation_conventions': render_notation_conventions(intro_notations, language),
     }
 
 
@@ -596,7 +629,8 @@ class Dataset(BaseDataset):
             'T07PartofSpeechcategories.csv', dicts=True))
         verb_classes = list(table_dir.read_csv('T11VerbClasses.csv', dicts=True))
         intro_addinfo = list(table_dir.read_csv('T08AddInfo.csv', dicts=True))
-        intro_semdoms = list(table_dir.read_csv('T12Semantic-en.csv'))
+        intro_semdoms_en = list(table_dir.read_csv('T12Semantic-en.csv'))
+        intro_notations_en = list(table_dir.read_csv('T13SoundSymb-en.csv'))
 
         sql_text_values = self.query(
             'SELECT text_id, language_id, content FROM textvalue')
@@ -714,8 +748,9 @@ class Dataset(BaseDataset):
         # output
 
         intro_params = get_parameters_for_intro_template(
-            entries, contributors, consonant_inventory_en, orthography_en, symbols,
-            pos_descriptions, verb_classes, intro_addinfo, intro_semdoms, 'en')
+            entries, contributors, consonant_inventory_en, orthography_en,
+            symbols, pos_descriptions, verb_classes, intro_addinfo,
+            intro_semdoms_en, intro_notations_en, 'en')
         # hand-written values from the original pdf
         default_params = {
             'entries': 9602,

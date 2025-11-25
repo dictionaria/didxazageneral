@@ -1,0 +1,24 @@
+Consonants,PDLMA,IPA
+velar nasal            ,9,ŋ
+voiced bilabial trill,b~,ʙ
+,,
+Vowels,PDLMA,IPA
+high/closed central unrounded                    ,3,ɨ
+mid central ,6,ə
+low/open front ,4,a
+,,
+Pitch,PDLMA,IPA
+low pitch (resulting from a drop after a high pitched phone),`,◌̀
+falling pitch,^,◌̂
+,,
+Other,PDLMA,"IPA, ExtIPA"
+syllabic consonant,|,◌̩
+ingressive air flow,J!,↓
+egressive air flow (whistle),F!, w͎
+breathy voice  ,H,◌̤ 
+nasalization ,&,◌̃
+lip rounding      ,W,◌̹
+"smack, or kissing sound         ",Wp!,ʘ
+creaky voice       ,',◌̰ 
+pharyngeal/laryngeal stricture,:,◌ˤ
+overlength  ,::,ːː
