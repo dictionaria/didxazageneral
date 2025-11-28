@@ -557,8 +557,8 @@ def get_parameters_for_intro_template(
                 for row in contributors)),
         'consonants': render_consonants(consonant_inventory),
         'orthography': render_consonants(orthography),
-        'symbols_en': render_symbols(symbols, language),
-        'pos_en': render_pos_table(pos_descriptions, language),
+        'symbols': render_symbols(symbols, language),
+        'part_of_speech': render_pos_table(pos_descriptions, language),
         'additional_info': render_addinfo_table(intro_addinfo_used, language),
         'verb_classes': render_verb_classes_table(verb_classes, language),
         'semantic_domains': render_semdom_table(intro_semdoms),
@@ -611,8 +611,11 @@ class Dataset(BaseDataset):
         # else:
         #     media_catalog = {}
 
-        intro_template = Template(
-            self.etc_dir.joinpath('intro-template.md')
+        intro_template_en = Template(
+            self.etc_dir.joinpath('intro-template-en.md')
+            .read_text(encoding='utf-8'))
+        intro_template_sp = Template(
+            self.etc_dir.joinpath('intro-template-sp.md')
             .read_text(encoding='utf-8'))
 
         table_dir = self.etc_dir / 'intro-tables'
@@ -620,9 +623,17 @@ class Dataset(BaseDataset):
             row
             for row in table_dir.read_csv('T03ConsonantalInventory-en.csv')
             if any(row)]
+        consonant_inventory_sp = [
+            row
+            for row in table_dir.read_csv('T03ConsonantalInventory-sp.csv')
+            if any(row)]
         orthography_en = [
             row
             for row in table_dir.read_csv('T04Orthography-en.csv')
+            if any(row)]
+        orthography_sp = [
+            row
+            for row in table_dir.read_csv('T04Orthography-sp.csv')
             if any(row)]
         symbols = list(table_dir.read_csv('T06Symbols.csv', dicts=True))
         pos_descriptions = list(table_dir.read_csv(
@@ -630,7 +641,9 @@ class Dataset(BaseDataset):
         verb_classes = list(table_dir.read_csv('T11VerbClasses.csv', dicts=True))
         intro_addinfo = list(table_dir.read_csv('T08AddInfo.csv', dicts=True))
         intro_semdoms_en = list(table_dir.read_csv('T12Semantic-en.csv'))
+        intro_semdoms_sp = list(table_dir.read_csv('T12Semantic-sp.csv'))
         intro_notations_en = list(table_dir.read_csv('T13SoundSymb-en.csv'))
+        intro_notations_sp = list(table_dir.read_csv('T13SoundSymb-sp.csv'))
 
         sql_text_values = self.query(
             'SELECT text_id, language_id, content FROM textvalue')
@@ -747,10 +760,14 @@ class Dataset(BaseDataset):
 
         # output
 
-        intro_params = get_parameters_for_intro_template(
+        intro_params_en = get_parameters_for_intro_template(
             entries, contributors, consonant_inventory_en, orthography_en,
             symbols, pos_descriptions, verb_classes, intro_addinfo,
             intro_semdoms_en, intro_notations_en, 'en')
+        intro_params_sp = get_parameters_for_intro_template(
+            entries, contributors, consonant_inventory_sp, orthography_sp,
+            symbols, pos_descriptions, verb_classes, intro_addinfo,
+            intro_semdoms_sp, intro_notations_sp, 'sp')
         # hand-written values from the original pdf
         default_params = {
             'entries': 9602,
@@ -759,8 +776,15 @@ class Dataset(BaseDataset):
             'adjectives': 251,
         }
         with open(self.raw_dir / 'intro.md', 'w', encoding='utf-8') as f:
-            f.write(intro_template.substitute(
-                ChainMap(intro_params, default_params)))
+            f.write('## Diidxaza–Spanish–English Dictionary\n\n')
+            f.write('Para la introducción en su versión en español, pulse ')
+            f.write('[aquí](#diccionario-diidxaza-castellano-ingles).\n\n')
+            f.write(intro_template_en.substitute(
+                ChainMap(intro_params_en, default_params)))
+            f.write('\n<a id="diccionario-diidxaza-castellano-ingles"></a>\n')
+            f.write('## Diccionario Diidxaza–Castellano–Inglés\n\n')
+            f.write(intro_template_sp.substitute(
+                ChainMap(intro_params_sp, default_params)))
 
         args.writer.cldf.properties['dc:creator'] = sfm2cldf.format_authors(
             md.get('authors') or ())

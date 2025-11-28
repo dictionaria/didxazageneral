@@ -1,12 +1,12 @@
-## Aim and scope
+### Aim and scope
 
-This Diidxazá – Spanish – English Dictionary (Xquiaapà' ró' diidxa' xtì' diidxaza) aims to provide the most extensive
-documentation of the lexicon of Diidxaza to date.  This dictionary is the result
-of efforts over decades to document Diidxaza as spoken in the communities of La
-Ventosa, Santa María Xadani and Juchitán de Zaragoza in the Isthmus of
-Tehuantepec, Oaxaca, Mexico.  The dictionary has $entries lexical entries with
-meaning descriptions in Mexican Spanish and US English.  Among other categories,
-the dictionary includes:
+This Diidxazá – Spanish – English Dictionary (Xquiaapà' ró' diidxa' xtì'
+diidxaza) aims to provide the most extensive documentation of the lexicon of
+Diidxaza to date.  This dictionary is the result of efforts over decades to
+document Diidxaza as spoken in the communities of La Ventosa, Santa María Xadani
+and Juchitán de Zaragoza in the Isthmus of Tehuantepec, Oaxaca, Mexico.  The
+dictionary has $entries lexical entries with meaning descriptions in Mexican
+Spanish and US English.  Among other categories, the dictionary includes:
 
  * **$nouns** nouns
  * **$verbs** verbs, most with at least three inflectional forms in the
@@ -20,9 +20,11 @@ the dictionary includes:
 
 This dictionary complements the specialized La Ventosa Diidxaza Lexico-Botanical
 Dictionary which contains **952** ethnobotanical entries
-([Pérez Báez et al 2019](https://dictionaria.clld.org/contributions/diidxaza)). It also includes some entries from the ethnobotanical dictionary that would be expected in a general dictionary.
+([Pérez Báez et al 2019](https://dictionaria.clld.org/contributions/diidxaza)).
+It also includes some entries from the ethnobotanical dictionary that would be
+expected in a general dictionary.
 
-## Project history and contributors
+### Project history and contributors
 
 The research for this dictionary began in the context of the Project for the
 Documentation of the Languages of Mesoamerica (PDLMA).  Its aim was to document
@@ -51,11 +53,11 @@ metaphor and metonymy.  Results were published in Pérez Báez (2011, 2018, 2019
 Bohnemeyer et al (2015), Alsehri et al (2018), inter alia.  The second is an
 extensive ethnobotanical documentation project funded by the Smithsonian
 Institution, and which Pérez Báez directed from 2012 to 2019.  This project
-focused on botanical research (collecting, photographing and processing
-plant samples) and linguistic and cultural data collection in the form of brief
-oral descriptions of plants.  The results were published as the
-[*La Ventosa Diidxaza Lexico-Botanical*](https://dictionaria.clld.org/contributions/diidxaza)
-and in pedagogical materials disseminated free of charge within the
+focused on botanical research (collecting, photographing and processing plant
+samples) and linguistic and cultural data collection in the form of brief oral
+descriptions of plants.  The results were published as the
+[*La Ventosa Diidxaza Lexico-Botanical Dictionary*](https://dictionaria.clld.org/contributions/diidxaza)
+ and in pedagogical materials disseminated free of charge within the
 Diidxaza-speaking communities.
 
 The collaborations with contributors to the dictionary emerged in a variety of
@@ -81,7 +83,7 @@ corresponding attribution.  In particular, Jiménez Girón 1979 provides valuabl
 language use and cultural information not available otherwise.  When
 appropriate, it is quoted with the appropriate citation.
 
-## The Diidxaza language and its speakers
+### The Diidxaza language and its speakers
 
 <table class="table table-nonfluid table-bordered">
   <tr><th>ISO 639-3</th>
@@ -98,7 +100,7 @@ appropriate, it is quoted with the appropriate citation.
 
 *Table 2. Basic information on Diidxaza*
 
-## Vitality and conservation
+### Vitality and conservation
 
 Diidxaza is spoken on the southern coast of the Isthmus of Tehuantepec in
 southern Mexico, and it is endangered.  Marcial Cerqueda (2014) based on the
@@ -118,7 +120,7 @@ advanced language shift, there are local efforts underway to reclaim domains of
 language use for Diidxaza.  It is the hope that the this dictionary will become
 a resource that supports such efforts.
 
-## Typology
+### Typology
 
 Diidxaza is a verb-subject-object (VSO) and head marking language.  Its
 complex phonology includes contrastive tone and three different types of
@@ -135,7 +137,7 @@ as those in the Central Valleys of Oaxaca (see Campbell 2017 and Smith-Stark
 languages).  In Diidxaza, stress is consistently assigned to the first syllable
 of roots.
 
-## Phonology and orthographic representations
+### Phonology and orthographic representations
 
 The consonantal inventory of Diidxazá using relevant International Phonetic
 Alphabet symbols is given in Table 3.
@@ -209,11 +211,11 @@ affixes.  A plus sign marks a clitic.  A period marks a morpheme boundary within
 a single CV(CV) syllable or prosodic unit.  These and other symbols used in the
 dictionary are listed in Table 6.
 
-$symbols_en
+$symbols
 
 *Table 6. Symbols used*
 
-## Meaning descriptions
+### Meaning descriptions
 
 Definitions were drafted with different audiences in mind.  The primary audience
 of the Spanish meaning descriptions is the language community including the full
@@ -230,7 +232,7 @@ needed.  It should be clarified that the Spanish and English meaning
 descriptions are not translations of each other but are written with the
 different audiences in mind.
 
-## Grammatical categories
+### Grammatical categories
 
 The following sections provide concise descriptions of the most relevant aspects
 of the grammar of Diidxaza as they relate to this dictionary.  However, these
@@ -261,7 +263,7 @@ defined as follows:
    structure, sometimes deviating from canonical word or phrase structure, and
    often with non-denotational and/or non-compositional pragmatic functions.
 
-$pos_en
+$part_of_speech
 
 *Table 7. Parts of speech*
 
@@ -269,7 +271,7 @@ $additional_info
 
 *Table 8. Additional information categories*
 
-## Verb classes
+### Verb classes
 
 Verbs are listed in the dictionary in their habitual form, prefixed by the
 habitual marker ri-.  This is one of seven inflectional categories of verbs in
@@ -322,7 +324,7 @@ $verb_classes
 
 *Table 11. Verb classes*
 
-## Modifiers
+### Modifiers
 
 Diidxaza has a class of adjectives defined based on distributional properties:
 as part of a noun phrase adjacent (whether preceding or following) to the head
@@ -358,25 +360,52 @@ proposed:
    adjectives may also take the na- prefix (possibly as part of a regularization
    process).  These adjectives tend to have a versive meaning.
 
-## Semantic domains
+### Semantic domains
 
-Entries have been coded for one or more semantic domain.  Table 13 lists the
+Entries have been coded for one or more semantic domain.  Table 12 lists the
 codes used.
 
 $semantic_domains
 
 *Table 12. Semantic domains*
 
-## Unusual semantic domains
-The documentation carried out by the PDLMA sought a scope of documentation that goes well beyond what most efforts would aim for. Two domains included in this dictionary that the reader might find unusual are personal names and nicknames, and sound symbolic forms. These domains are worthy of documentation for a couple of reasons. First, names and nicknames reflect aspects of social relations such as kinship, profession, experiences, and individual characteristics –whether positive or negative. Second, names and nicknames as well as sound symbolic forms exhibit aspects of the phonology of the language that may be missed entirely if these domains are not documented. Third, it is the hope that the more than 600 sound symbolic forms included in this dictionary will motivate their analysis. The value of documenting and studying sound symbolic forms has been stated since Hinton et al 1994. Nevertheless, it remains an understudied domain, and no works have been published on sound symbolism in Diidxaza.
+### Unusual semantic domains
 
-The fact that sound symbolism forms are not often documented probably owes to how challenging it is to represent them orthographically. The PDLMA developed conventions for their representation which are followed in this dictionary. Table 13 lists PDLMA notation conventions relevant to Diidxaza sound symbolic forms as they appear in the dictionary’s PDLMA field of the Words Extra screen. In addition to these, it should be noted that long consonants are written in capital letters, voiceless consonants are followed by an h, and voiceless vowels are written in capital letters. Table 13 also lists these notation equivalents in the International Phonetic Alphabet (IPA, International Phonetic Association 2018) as well as in the Extensions to the International Phonetic Alphabet (ExtIPA, Ball et al 2018). These are used in the Headword field of the Words screen to complement the conventions of the *Norma*.  It should be noted that despite the fact that the ExtIPA characters included in Diidxaza sound symbolic forms are considered by the International Phonetic Association as belonging to disordered speech, they do not at all represent disordered speech in Diidxaza.
+The documentation carried out by the PDLMA sought a scope of documentation that
+goes well beyond what most efforts would aim for. Two domains included in this
+dictionary that the reader might find unusual are personal names and nicknames,
+and sound symbolic forms. These domains are worthy of documentation for a couple
+of reasons. First, names and nicknames reflect aspects of social relations such
+as kinship, profession, experiences, and individual characteristics –whether
+positive or negative. Second, names and nicknames as well as sound symbolic
+forms exhibit aspects of the phonology of the language that may be missed
+entirely if these domains are not documented. Third, it is the hope that the
+more than 600 sound symbolic forms included in this dictionary will motivate
+their analysis. The value of documenting and studying sound symbolic forms has
+been stated since Hinton et al 1994. Nevertheless, it remains an understudied
+domain, and no works have been published on sound symbolism in Diidxaza.
+
+The fact that sound symbolism forms are not often documented probably owes to
+how challenging it is to represent them orthographically. The PDLMA developed
+conventions for their representation which are followed in this dictionary.
+Table 13 lists PDLMA notation conventions relevant to Diidxaza sound symbolic
+forms as they appear in the dictionary’s PDLMA field of the Words Extra screen.
+In addition to these, it should be noted that long consonants are written in
+capital letters, voiceless consonants are followed by an h, and voiceless vowels
+are written in capital letters. Table 13 also lists these notation equivalents
+in the International Phonetic Alphabet (IPA, International Phonetic Association
+2018) as well as in the Extensions to the International Phonetic Alphabet
+(ExtIPA, Ball et al 2018). These are used in the Headword field of the Words
+screen to complement the conventions of the *Norma*.  It should be noted that
+despite the fact that the ExtIPA characters included in Diidxaza sound symbolic
+forms are considered by the International Phonetic Association as belonging to
+disordered speech, they do not at all represent disordered speech in Diidxaza.
 
 $sound_symbolism
 
 *Table 13. Notation conventions for sound symbolic forms*
 
-## Acknowledgements
+### Acknowledgements
 
 Pérez Báez would like to acknowledge the many people and entities that have made
 this work possible.
@@ -393,10 +422,15 @@ Oregon Humanities Center Diversity, Equity, Inclusion, and Accessibility Faculty
 Research Fellowship.  The final editing and publication of this dictionary was
 supported by a University of Oregon sabbatical year and a 2024 National
 Endowment for the Humanities Documenting Endangered Languages fellowship
-(award # FN-298418, although terminated in April 2025 by the US Department of Government Efficiency).
+(award # FN-298418, although terminated in April 2025 by the US Department of
+Government Efficiency).
 
-This mostly digital borne dictionary was developed alongside the evolution of digital tools for language documentation. As a result, it is witness and a reflection of innumerable and rapid changes over the course of 30 years. Dr. Christopher Brendel worked tirelessly to overcome the countless data legacy issues
-stemming from this long history. He has been a dedicated partner in bringing this dictionary to light through expert data management.
+This mostly digital borne dictionary was developed alongside the evolution of
+digital tools for language documentation. As a result, it is witness and
+a reflection of innumerable and rapid changes over the course of 30 years. Dr.
+Christopher Brendel worked tirelessly to overcome the countless data legacy
+issues stemming from this long history. He has been a dedicated partner in
+bringing this dictionary to light through expert data management.
 
 Numerous members of the Diidxaza community have shared knowledge of their
 language and culture for this dictionary.  Special acknowledgement is due to
@@ -416,19 +450,22 @@ Developing Spanish and English meaning descriptions required at times expertise
 in these two languages that went above my own.  Víctor Cata and Olivia Garral
 Pérez consulted with me on especially challenging entries.
 
-Many undergraduate students have assisted on research, coding and editing tasks.  Chiara Tornabene
-and Devin Shiple coded entries corresponding to Spanish loanwords.  Anne Musica
-conducted numerous editing tasks aimed at ensuring consistency in notation and
-structure of data presentation. Olivia Garral Pérez contributed to the development of the semantic field categories, and implemented the coding for
-throughout the dictionary. Further, she drafted meaning descriptions for personal names and sound
-symbolic forms. She also proofread the entire dictionary with the aim to correct typographic errors and improve translations as needed.
+Many undergraduate students have assisted on research, coding and editing tasks.
+Chiara Tornabene and Devin Shiple coded entries corresponding to Spanish
+loanwords.  Anne Musica conducted numerous editing tasks aimed at ensuring
+consistency in notation and structure of data presentation. Olivia Garral Pérez
+contributed to the development of the semantic field categories, and implemented
+the coding for throughout the dictionary. Further, she drafted meaning
+descriptions for personal names and sound symbolic forms. She also proofread the
+entire dictionary with the aim to correct typographic errors and improve
+translations as needed.
 
 A few words of gratitude are due to my husband and my daughter.  Much of my time
 documenting Diidxaza also implied time and attention away from them, and I thank
 them for their patience and for considering this work as important as I think it
 is.
 
-## Bibliography
+### Bibliography
 
  * Alsehri, A., J. Bohnemeyer, R. Moore and G. Pérez Báez. 2018. The principle of canonical orientation: a cross-linguistic study. *Language and Cognition* 10:3, pp. 494–513, DOI:10.1017/langcog.2018.12.
  * Anónimo, 1956. Alfabeto popular para la escritura del zapoteco del Istmo. Mexico City: La Sociedad Pro-Planeación Integral del Istmo, el Consejo de Lenguas Indígenas, and the Summer Institute of Linguistics.
@@ -450,5 +487,5 @@ is.
  * Pérez Báez, G. 2011. Spatial frames of reference preferences in Juchitán Zapotec. In C. K. O’Meara and G. Pérez Báez (Eds.) *Spatial frames of reference in languages of Mesoamerica.* *Language Sciences 33*, pp. 943–960.
  * Pérez Báez, G. and T. Kaufman (compilers), with V. Cata, K. Velasco Gutierrez, R. López Cartas, F. Sánchez López, H. de Korne, R. G. López López, G. Morales Carranza, V. Orozco Trujillo, K. Riestenberg, P. Trujillo Vera, A. J. Reyes García and K. Riestenberg and D. E. Vicente Jiménez. 2019. La Ventosa Diidxazá Lexico-Botanical Dictionary. *Dictionaria* 9. 1-952. DOI: 10.5281/zenodo.3451857 (Available online at <https://dictionaria.clld.org/contributions/diidxaza>).
  * Pérez Báez, Gabriela y Terrence Kaufman. 2016. Verbal classification in Juchitán Zapotec. *Anthropological Linguistics* 58:3, pp. 217–257
- * Pickett, Velma, Cheryl Black, and Vicente Marcial Cerqueda. 2001. Gramática popular del zapoteco del Istmo. Juchitán, Oaxaca, México: Centro de Investigación y Desarrollo Binnizá A.C.; Tucson, Arizona, E.U.A.: Instituto Lingüístico de Verano A.C. <http://www.sil.org/mexico/zapoteca/istmo/> G023a-GramaticaZapIstmo-ZAI.htm accesada por última vez en January 2018.
+ * Pickett, Velma, Cheryl Black, and Vicente Marcial Cerqueda. 2001. Gramática popular del zapoteco del Istmo. Juchitán, Oaxaca, México: Centro de Investigación y Desarrollo Binnizá A.C.; Tucson, Arizona, E.U.A.: Instituto Lingüístico de Verano A.C. <http://www.sil.org/mexico/zapoteca/istmo/G023a-GramaticaZapIstmo-ZAI.htm> accesada por última vez en January 2018.
  * Smith Stark, T. C. (2007). Algunas isoglosas zapotecas. In C. Buenrostro, S. Herrera Castro, Y. Lastra, F. Nava, J. J. Rendón, O. Schumann, et al. (Eds.), Memorias del III Coloquio Internacional de Lingüística Mauricio Swadesh (pp. 69–133). México, D.F.: Universidad Nacional Autónoma de México and Instituto Nacional de Lenguas Indígenas.
