@@ -153,7 +153,7 @@ internacional (AFI) se presenta en el Cuadro 3.
 
 $consonants
 
-*Tabla 3. Inventario de consonantes*
+*Cuadro 3. Inventario de consonantes*
 
 Todo lema en el diccionario están escritos en el campo Headword según las *Norma
 del sistema de escritura de la lengua zapoteca* de 2016 (*Norma*, Cata et al
@@ -326,7 +326,7 @@ las formas morfológicas asociadas con cada clase verbal.
   <tr><td>Potencial</td><td>gǐ=</td><td>gǐ=</td><td>gˇ=<br>donde gˇ+C>#CC</td><td>gˇ=<br>donde gˇ+C>#CC</td></tr>
 </table>
 
-*Tabla 10. Morfología de clases verbales (basado en Pérez Báez and Kaufman 2016)*
+*Cuadro 10. Morfología de clases verbales (basado en Pérez Báez and Kaufman 2016)*
 
 Las entradas verbales en el diccionario incluyen documentación sobre las formas
 potenciales, habituales, y completivas para determinar la clase de cada verbo.
