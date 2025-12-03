@@ -6,7 +6,7 @@ bs4==0.0.2
 cdstarcat==1.5.0
 certifi==2025.11.12
 cldfbench==1.14.2
--e git+https://github.com/dictionaria/juchitanzapotec@67dc6ffae461c172d3ec09021c1ccb7397d2f129#egg=cldfbench_juchitanzapotec
+-e git+https://github.com/dictionaria/juchitanzapotec@29b7b8f84f46c35f8f05990004f318cccdcc53e3#egg=cldfbench_juchitanzapotec
 cldfcatalog==1.6.0
 cldfzenodo==2.2.0
 clldutils==3.24.2
