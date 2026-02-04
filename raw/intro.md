@@ -9,10 +9,10 @@ diidxaza) aims to provide the most extensive documentation of the lexicon of
 Diidxaza to date.  This dictionary is the result of efforts over decades to
 document Diidxaza as spoken in the communities of La Ventosa, Santa María Xadani
 and Juchitán de Zaragoza in the Isthmus of Tehuantepec, Oaxaca, Mexico.  The
-dictionary has 8891 lexical entries with meaning descriptions in Mexican
+dictionary has 9011 lexical entries with meaning descriptions in Mexican
 Spanish and US English.  Among other categories, the dictionary includes:
 
- * **3924** nouns
+ * **4044** nouns
  * **2386** verbs, most with at least three inflectional forms in the
    habitual, potential and completive which are used to code each verb for one
    of four verb classes recognized for Zapotec languages (cf. Pérez Báez
@@ -737,7 +737,7 @@ Oaxaca, México. El diccionario tiene entradas léxicas con descripciones de
 significado en castellano de México e inglés estadounidense. Entre otras
 categorías, el diccionario incluye:
 
- * **3924** sustantivos
+ * **4044** sustantivos
  * **2386** verbos, la mayor parte teniendo por lo menos tres formas
    inflexionales en el habitual, potential y completivo que son utilizados para
    codificar cada verbo en una de las cuatro clases verbales reconocidas para las
