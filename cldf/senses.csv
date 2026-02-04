@@ -3542,7 +3542,7 @@ ID,Description,Entry_ID,Attribution,Andative,Completive,Counterfactual,Etymology
 3539,Mountain tick.,bidigi7xi,,,,,,,,,,,insects,Talaje de monte.
 3540,Flirty or sensual person.,bidu7,,,,,,,,,,,character attributes,Persona coqueta y/o sensual.
 3541,Stab or stabbing pain.,bidu,,,,,,,,,,,wellness,Puñalada o punzón.
-3542,"Dry, dried.",bidxi-5,,,,,,,,,,,states,Seco.
+3542,"Dry, dried.",bidxi-6,,,,,,,,,,,states,Seco.
 3543,Frog or toad.,bidxi7,,,,,,,,,,,animals,Rana o sapo.
 3544,Toad with a pointy but flat head.,bidxi7ikerungu,,,,,,,,,,,animals,Tipo de sapo que tiene la cabeza en punta y aplastada.
 3545,Toad.,bidxi7mbo7ko,,,,,,,,,,,animals,Sapo.
@@ -3743,7 +3743,7 @@ ID,Description,Entry_ID,Attribution,Andative,Completive,Counterfactual,Etymology
 3740,Seafood cocktail known in Spanish as 'vuelve a la vida'.,bwelbelabida,,,,,,,,,,,food,Coctél de mariscos conocido en castellano como vuelve a la vida.
 3741,Train track.,bya-2,JLC,,,,vía,,,,,,travel and transportation,Vía de tren.
 3742,Corn flour drink.,byazee,,,,,,,,,,,beverages,Atole de elote.
-3743,Frequently drunk.,byadxi,,,,,,,,,,,character attributes,Que está borracho con frecuencia.
+3743,Frequently drunk.,byadxi-2,,,,,,,,,,,character attributes,Que está borracho con frecuencia.
 3744,"Time, occasion.",byaje,,,,,viaje,,,,,,time,"Vez, ocasión."
 3745,Household food container.,byanda,,,,,vianda,,,,,,tools and implements,Recipiente para guardar la comida.
 3746,Alligator trap that has stakes with sharp ends and a rope from which the bait hangs.,byarrda,,,,,,,,,,,tools and implements,Trampa para lagarto que tiene estacas con puntas afiladas y una soga de la cual cuelga la carnada.
@@ -6965,7 +6965,7 @@ procreación de animales -",,,,,,animals,Conejo macho.
 6971,Name given to Paula and Antonio as a couple.,pawlatoyo,,,,,,,,,,,names,Pareja formada por Paula y Antonio.
 6972,Wall.,pader,RLC,,,,pared,,,,,,meronym,Pared.
 6973,Hoe designed to uproot and remove grass.,palin,,,,,palín,,,,,,tools and implements,Azadón para remover zacate.
-6974,"Darling, sweatie, to endearingly address a boy.",papa-3,,,,,papá,,,,,,kinship,"Papi, dirigido a un niño para demostrarle cariño."
+6974,"Darling, sweatie, to endearingly address a boy.",papa-4,,,,,papá,,,,,,kinship,"Papi, dirigido a un niño para demostrarle cariño."
 6975,The cross of Christ.,pasyon,JLC,,,,pasión,,,,,,spirituality,La cruz de Cristo.
 6976,Boss.,patron,JLC;RGL;RLC;VC,,,,patrón,,,,,,occupations,"Patrón, jefe."
 6977,Sideburn.,patya,,,,,patilla,,,,,,body parts,Patilla.
@@ -8681,7 +8681,7 @@ procreación de animales -",,,,,,animals,Conejo macho.
 8688,Sound of hands rubbing together.,zhagazhaga,,,,,,,,,,,sound symbolism,Sonido de manos frotándose.
 8689,"Sound of rapid and endless typing, ex. someone writing a dictionary.",zhagazhigizhogozhugu,,,,,,,,,,,sound symbolism,"Sonido de alguien tecleando rápidamente y sin cesar, ej. alguien escribiendo un diccionario."
 8690,Sound of a person scratching their skin.,zhakuzhakuzhaku,,,,,,,,,,,sound symbolism,Sonido de una persona rascándose la piel.
-8691,Watermelon.,zhandye,,,,,sandía /5andía/,,,,,,food,Sandía.
+8691,Watermelon.,zhandye-2,,,,,sandía /5andía/,,,,,,food,Sandía.
 8692,"All Saints festivities observed on October 30th and 31st in Juchitán de Zaragoza, or on November 1st and 2nd in other communities such as La Ventosa and Ciudad Ixtepec.",zhandu7,,,,,santo(s),,,,,,cultural practices,"Celebración de Todos Santos el 30 y 31 de octubre en ciertas comunidades como Juchitán de Zaragoza, o el 1 y 2 de noviembre en otras comunidades como La Ventosa y Ciudad Ixtepec."
 8693,Second year in which a departed loved one is honored during All Saints Days.,zhandu7biropa,,,,,,,,,,,cultural practices,Segundo año en que se honra a un difunto en Todos Santos.
 8694,First observance of All Saints remembrance in honor of someone who was recently deceased.,zhandu7yaa,,,,,,,,,,,cultural practices,Primera celebración de Todos Santos de un difunto reciente.
@@ -8895,3 +8895,157 @@ procreación de animales -",,,,,,animals,Conejo macho.
 8902,Rattlesnake rattle.,zunubeenda,,,,,,,,,,,animals,Cascabel de la víbora de cascabel.
 8903,"Abundant, in reference especially to water in deep or large bodies of water, but also to food or money.",zya7,,,,,*se7ya,,,,,,measure and quantity,"Abundante, dicho sobre todo del agua en cuerpos de agua profundos o caudalosos aunque también de la comida o el dinero."
 8904,Sound of a dying flower.,zzzzzas,,,,,,,,,,,sound symbolism,Sonido de una flor muriendo.
+8905,Garlic. It is considered to have various medicinal properties.,aju,,,,,,,,,,,,El ajo. Se considera que tiene numerosas propiedades medicinales.
+8906,Camphor. It is considered to have medicinal properties for combatting children's cough and flu. When used for this purpose it is boiled in water then cooled and used to wash the child.,alkanfor,,,,,,,,,,,,"El alcanfor. Se considera que tiene propiedades medicinales contra la tos y la gripa de los niños. Para esto, se hierve, se deja enfriar y se lava al niño con el agua."
+8907,Arum lily.,alkatras,,,,,,,,,,,,El alcatraz.
+8908,Almond. Almond tree.,almendra,,,,,,,,,,,,La almendra. La fruta del almendro. El almendro.
+8909,Star anise. It is used to help children expel gas and also to help them fall asleep.,anisestreya,,,,,,,,,,,,El anís estrella. Se utiliza para sacarle el aire a los niños y ayudarlos a dormir.
+8910,"Fermented drink based on corn. It is generally produced by women from San Blas and sold in the Juchitán market. It used to be consumed as an alcoholic beverage. It has been used to cure fright, in enemas and for the removal of blackheads.",anisaduzhuba7,,,,,,,,,,,,"El anisado de maíz. Generalmente lo producen señoras de San Blas mediante la fermentación del maíz y lo venden en el Mercado de Juchitán. Anteriormente se consumía como bebida embriagante. Se ha utilizado en la cura de susto, para lavativas y para quitar espinillas negras de la piel."
+8911,Celery.,apyu,,,,,,,,,,,,El apio.
+8912,Arnica. This term refers to <Tithonia diversifolia> belonging to the Asteraceae family. Its leaves are considered to have medicinal properties that help to alleviate pain from bumps or bruises. Its flower resembles a daisy and is not considered to have any particular use.,arrnika,,,,,,,,,,,,El árnica. Nombre con el que se designa a <Tithonia diversifolia> de la familia Asteraceae. Se considera que su hoja tiene propiedades medicinales que ayudan a aliviar los golpes. La flor es similar a una margarita y no se le da ningún uso.
+8913,Rice.,arros,,,,,,,,,,,,Arroz.
+8914,"Corn husk. The dry leaves that surround an ear of corn. They are considered to have a variety of uses, in particular for wrapping tamales.",bakwellaniza,,,,,,,,,,,,El totomoxtle. Las hojas secas que envuelven la mazorca de maíz y que se utilizan de maneras diversas y en particular para envolver tamales.
+8915,Pod.,bayna,,,,,,,,,,,,Vaina.
+8916,Plant known in Spanish as <quelite> that is found abundantly during the corn harvest season. It was once eaten by humans but nowadays is used as pig and cattle feed.,baladxi7,,,,,,,,,,,,Quelite. Abunda durante la época de la cosecha del maíz. Actualmente se usa para alimentar a los marranos y al ganado aunque con anterioridad se utilizaba para consumo humano.
+8917,"Small pieces of wood such as tinder, splinters, strips of tree bark (although not the bark itself), or any material that breaks off after splitting or cutting wood.",bandadi7,,,,,,,,,,,,"Corteza de árbol. Pedacitos pequeños de madera como lo sería la yesca, las astillas, tiras de corteza, o la pedacería que queda después de cortar leña."
+8918,Plant leaf. Eustaquio Jiménez Girón in his<Guía Gráfico-Fonémica para la Escritura y Lectura del Zapoteco> indicates that this term can also refer metaphorically to a weapon with a very sharp blade. This meaning is no longer attested nowadays among speakers from Juchitán de Zaragoza or La Ventosa.,bandaga,,,,,,,,,,,,"Hoja de una planta. Eustaquio Jiménez Girón indica en su <Guía Gráfico-Fonémica para la Escritura y Lectura del Zapoteco> que también se puede hacer referencia con este término, de manera figurada, a una arma punzocortante muy filosa. Este sentido ya no se reconoce entre hablantes de las localidades de Juchitán de Zaragoza y La Ventosa."
+8919,Flower petal.,bandagagye7,,,,,,,,,,,,Pétalo de una flor.
+8920,Leaf sprout.,bandagamudu,,,,,,,,,,,,Brote de una hoja.
+8921,Fern.,bandagayuwa,,,,,,,,,,,,El helecho.
+8922,"Slime, moss.",bandwi7,,,,,,,,,,,,Lama. Musgo.
+8923,Stick.,bara,,,,,,,,,,,,Vara.
+8924,The top part of the crown of a tree.,bato7yaga,,,,,,,,,,,,La parte alta de la copa de un árbol.
+8925,"Types of grass that reach a height of 30 centimeters, grow in clumps and do not produce a noticeable flower or fruit.",batuuza,,,,,,,,,,,,"Este término se refiere a los zacates que alcanzan una altura de 30 centímetros, crecen amacollados o por montón y no se ha observado que produzcan flor o fruto."
+8926,"Mold, mildew.",be-2,VC,,,,,,,,,,,El moho.
+8927,Verbena.,berbena,VC,,,,,,,,,,,La verbena.
+8928,"Cherry tree. This name corresponds to the species <Vitex mollis>. It reaches a height of 10 meters. It has a small, lilac-colored flower and produces an edible fruit in the dry season.",bewu7,,,,,,,,,,,,"El cerezo, la cereza. Nombre con el que se designa a la especie <Vitex mollis>. Árbol que alcanza una altura de 10 metros. Su flor es pequeña y de color lila. Con este nombre se denomina a su fruto el cual es comestible y se desarrolla en época de sequía."
+8929,Fruit or flower in a bunch. Objects in a bunch.,be7za,,,,,,,,,,,,Racimo de flores o de frutos. Penca. Conjunto de objetos.
+8930,"Long and wide leaf, similar to a palm or banana leaf, or the leaves of a cornstalk.",biya,,,,,,,,,,,,"Hoja ancha y larga como la del maíz, la palma o el plátano."
+8931,"Achiote, annatto.",biya,JLC,,,,,,,,,,,El achiote.
+8932,Prickly pear.,byaa-3,,,,,,,,,,,,El nopal.
+8933,"Name given to <Diospyros digyna>. This is a scarce tree that reaches a height of 10 meters. The fruit has a black shell and green, edible pulp.",byaawi,,,,,,,,,,,,El zapote negro. Nombre que se le da a <Diospyros digyna>. Árbol escaso en La Ventosa que alcanza una altura de 10 metros. Su fruto tiene cáscara verde y pulpa negra la cual es comestible.
+8934,"Name given to any type of plum such as that produced by the tree <Spondias purpurea>. A month after the tree loses its leaves, the buds of the flower form and the fruit begins to appear during the dry season. Generally, once the fruit ripens, the leaves appear once again. There are exceptions, such as the <biadxi tustla>, on which the plums and the leaves can be found at the same time.",byadxi,,,,,,,,,,,,"Nombre que se le da a cualquier ciruela como la que produce el árbol <Spondias purpurea>. Un mes después de que el árbol pierde sus hojas, se forman los botones de la flor, florece y después comienza a brotar el fruto, esto en época de sequía. Generalmente después de que madura el fruto, salen de nuevo las hojas, aunque hay excepciones como en el caso de <biadxi tustla> en el que se pueden encontrar las ciruelas y la hojas al mismo tiempo."
+8935,Tomato.,bichooxe-2,,,,,,,,,,,,El tomate.
+8936,Banana.,bidwaa,,,,,,,,,,,,El plátano.
+8937,This term refers to a number of species belonging to the Cactaceae  family. Isthmus Zapotec distinguishes different types of cactus and each name can refer to a distinct species.,bidxi-5,,,,,,,,,,,,Con este término se conoce a un número de especies pertenecientes a la familia de las cactáceas. En zapoteco se distinguen diferentes tipos de cactus y cada nombre puede también referirse a distintas especies.
+8938,Pitaya.,bidxicha7wi,,,,,,,,,,,,La pitahaya.
+8939,"Type of barrel cactus known in Spanish as <biznaga>. It was once commonly found at the foot of the plant known as <xcuaana bi'cu>, but today it is scarce. It is cooked with limestone to prevent the fruit from disintegrating and then boiled in sugar water. It can be prepared as dry or juicy.",bidxidxinya,,,,,,,,,,,,La biznaga. Actualmente es escaso. Anteriormente se encontraba frecuentemente en la base de los <xcuaana bi'cu>. Se cuece con cal para que no se desintegre el fruto y posteriormente se hierve en agua con azúcar. Se puede preparar seco o blando.
+8940,The fruit of the mesquite tree which is used to prepare a dessert known as <dxiña de bii>.,bii-2,RLC,,,,,,,,,,,La fruta del mezquite que se utiliza para preparar el dulce conocido como <dxiña de bii>.
+8941,Seed.,biidxi,RLC;VC,,,,,,,,,,,Semilla.
+8942,"Plant bud, shoot or sprout (excluding flowers). Young leaf.",biitu-2,,,,,,,,,,,,"Yema, retoño o cogollo de una planta (excluyendo flores). Hoja tierna de cualquier planta."
+8943,Sowing seeds. A seed chosen for sowing.,bini-2,,,,,,,,,,,,La siembra. Semilla seleccionada para sembrar.
+8944,Slice of fruit.,bini-2,,,,,,,,,,,,Un gajo de fruta.
+8945,"Branch, sprig.",bikiiri,,,,,,,,,,,,"Rama, vara, brote."
+8946,Trunk.,birungu,,,,,,,,,,,,Tronco.
+8947,"Dense, tangled weed.",bixiidi,,,,,,,,,,,,Maleza tupida y enredada.
+8948,Bean.,bizaa,,,,,,,,,,,,El frijol.
+8949,Type of plant that produces a green bean that turns black as it matures. It is used to prepare bean tamales.,bizaari7ni-2,EJG;RLC,,,,,,,,,,,El ejote. Produce un frijol criollo que al madurarse se hace negro y se prepara para hacer tamalito de frijol.
+8950,Yellow corn.,bizachi,EJG;RLC,,,,,,,,,,,Maíz amarillo.
+8951,Cacao.,bizyaa,,,,,,,,,,,,El cacao.
+8952,Coffee.,bizyaanda,,,,,,,,,,,,El café.
+8953,Peanut.,bizyaayu,,,,,,,,,,,,El cacahuate.
+8954,"Bunch or cluster of fruit. A stack of objects, such as a stack of tortillas.",bizunu,,,,,,,,,,,,"Racimo de fruta, manojo de fruta, penca. Pila de objetos como por ejemplo pila de tortillas."
+8955,"Generic name given to guava trees (<Psidium guajava> of the Myrtaceae family) and their fruit. These trees reach a height of 7 meters. When ripe, the fruit can be yellow, pinkish on the inside or pear-shaped, depending on the particular variety. The soft leaves are believed to have medicinal properties for treating coughs by boiling the leaves together with seeds from mesquite and from the tree known in Spanish as <caulote> (likely <Guazuma ulmifolia>), then adding sugar and drinking as a tea.",bwi7,,,,,,,,,,,,"Nombre genérico que se le da a los árboles de guayaba (<Psidium guajava>, de la familia Myrtaceae) y a sus frutos. Estos árboles alcanzan una altura de 7 metros. Los frutos al madurar pueden ser amarillos, rosados en el interior o en forma de pera, según la variedad de guayaba. Se considera que las hojas tiernas tienen propiedades curativas contra la tos. Para tratarla se preparan las hojas con semilla de mezquite y de caulote, se hierve, se le agrega azúcar y se toma como té."
+8956,Peanut.,kakawate,RLC,,,,,,,,,,,El cacahuate.
+8957,Coffee.,kafe,RLC,,,,,,,,,,,El café.
+8958,Liquid used by healers for blessings. It is also used as an enema to reduce fevers.,katalan,,,,,,,,,,,,Líquido que las curanderas usan para santiguar. También se utiliza en lavativa y para aliviar la calentura.
+8959,Clove.,klabu,,,,,,,,,,,,El clavo.
+8960,Seedling such as those produced from corn seeds.,klabuwiini,,,,,,,,,,,,Brote de una semilla como lo sería la del maíz.
+8961,Coconut.,koko,,,,,,,,,,,,El coco.
+8962,Almond pulp.,kokowiini,,,,,,,,,,,,Pulpa de la almendra.
+8963,Cultivated edible fruit.,kwaananaxi,,,,,,,,,,,,La fruta comestible cultivada.
+8964,Pollen.,degye7,,,,,,,,,,,,Polen.
+8965,Corn tassel (male inflorescence).,du-3,EJG;JLC;RGL;RLC,,,,,,,,,,,El jilote.
+8966,Corn seedling that is three to five days old.,duuza,RLC,,,,,,,,,,,Brote de maíz de tan sólo 3 a 5 días.
+8967,Strawberry.,fresa,,,,,,,,,,,,Fresa.
+8968,Pomegranate (<Punica granatum>). Edible fruit with a red-orange color produced by a shrub that reaches a height of 3 meters. The flower of the shrub is orange.,granada,,,,,,,,,,,,La granada (<Punica granatum>). Fruto comestible producido por un arbusto que alcanza una altura de tres metros. El fruto es de color naranja a rojo. La flor es de color naranja.
+8969,Edible tuber.,gu,,,,,,,,,,,,El camote.
+8970,Yucca.,guyaga,,,,,,,,,,,,Yuca.
+8971,Potato.,guyu,,,,,,,,,,,,La papa.
+8972,Reed grass.,gubagi,,,,,,,,,,,,El carrizo.
+8973,Powder made primarily of ground dried corn. It can be eaten as a snack or used for baking bread.,geeze,,,,,,,,,,,,Pinole.
+8974,Cornfield.,gela,,,,,,,,,,,,La milpa.
+8975,Yellow sapote.,gendabedxe,,,,,,,,,,,,Zapote amarillo.
+8976,Annona that is smooth to the touch unlike the annona known in Spanish as <papause>. Its fruit is edible and has a reddish yellow color.,gendabidxucha7wi,,,,,,,,,,,,"Anona que es lisa, en contraste con el papause, y cuyo fruto es de color amarillo rojizo. Es comestible."
+8977,Fruit of the tree <Manilkara sapota> of the Sapotaceae family. It is edible and appears during the dry season.,gendadxinya,,,,,,,,,,,,El chicozapote. Fruto del árbol <Manilkara sapota> perteneciente a la familia Sapotaceae. Es comestible y se da en época de sequía.
+8978,Sowing.,gendaruguubini,,,,,,,,,,,,La siembra.
+8979,Mamey.,gendazhunu,,,,,,,,,,,,El mamey.
+8980,Tobacco. Cigar or cigarette.,geza,,,,,,,,,,,,El tabaco. Cigarro.
+8981,Young corn.,gichu,,,,,,,,,,,,El jilote.
+8982,Flower.,gye7,RLC,,,,,,,,,,,La flor.
+8983,Verbena.,gye7moraduwiini,,,,,,,,,,,,La verbena.
+8984,The word <guiichi> means 'thorn' or 'spine' and is used to indicate a category of thorny plants including vines as well as trees and shrubs.,giichi-2,,,,,,,,,,,,"La palabra <guiichi> significa 'espina'. Además, este sustantivo designa a una categoría de plantas espinosas que incluye tanto bejucos como árboles y arbustos."
+8985,"Thorn, prickle.",giichiyonde7,,,,,,,,,,,,"Espina, ahuate."
+8986,"Chili. Notably the fruits of the species <Capsicum annuum>. They grow on a shrub that reaches a height of 50 centimeters and can be yellow, orange, or red.",giinya,,,,,,,,,,,,"Chile. Así se designa en particular a los frutos de la especie <Capsicum annuum>. Se trata de los frutos de color amarillo, naranja o rojo de un arbusto que alcanza una altura de medio metro."
+8987,Pine resin from the tree known in Spanish as <ocote>.,gi7ribidxi,,,,,,,,,,,,La resina de pino conocida como ocote.
+8988,Squash.,gitu,,,,,,,,,,,,La calabaza.
+8989,"Mountain, hills, forest.",gi7xi,,,,,,,,,,,,Monte.
+8990,"Herb or grass. This term is used to refer a variety of species belonging to the Poaceae family. In Juchitán de Zaragoza, this term is also used to refer to marijuana.",gizhi,,,,,,,,,,,,"Hierba o zacate. Se refiere a una variedad de especies de la familia Poaceae. En Juchitán de Zaragoza, también significa 'marihuana'."
+8991,"Herb, grass.",gizhiga7,,,,,,,,,,,,"La hierba, el pasto."
+8992,Hay.,gizhininyu,,,,,,,,,,,,Heno.
+8993,Aquatic plants.,gizhinisa,,,,,,,,,,,,Plantas acuáticas.
+8994,"Herb, grass.",gizhiyaa,,,,,,,,,,,,"La hierba, el pasto."
+8995,Incense.,gu7xubido7,,,,,,,,,,,,Incienso.
+8996,Guava.,wayaba,,,,,,,,,,,,Guayaba.
+8997,Fig. Not to be confused with the fruit known as <du'ga>.,igu7,,,,,,,,,,,,"El higo, a no confundirse con el fruto que se conoce como <du'ga>."
+8998,"Pulp or interior of a fruit or hard seed such as the inside of an almond, coyol fruit, or coconut.",la7dxi,,,,,,,,,,,,"Pulpa de una fruta o el interior de una semilla dura como en el caso de la almendra, el coyol y el coco."
+8999,Liana. Strip of bark or fiber extracted from vines and other plants such as bananas that can be used for cordage.,la7sa-2,,,,,,,,,,,,Liana. Hebra que se extrae de los bejucos y otras plantas como el plátano. Estas hebras sirven para hacer distintos tipos de amarres y cordeles.
+9000,Lentil.,lenteja,,,,,,,,,,,,Lenteja.
+9001,"Lemon, lime.",lima,,,,,,,,,,,,La lima.
+9002,Lime tree (<Citrus limon>). Aromatic tree with white flowers and green fruit that reaches a height of 5 meters. It is considered to have curative properties for treating coughs. Lime juice is used as a condiment for cooking and to remove smells from dishware and kitchen utensils.,limun,JLC,,,,,,,,,,,El limón (<Citrus limon>). Árbol aromático que alcanza una altura de 5 metros. Sus flores son blancas y sus frutos son verdes. Se le atribuyen propiedades curativas contra la tos. El jugo del limón se utiliza como condimento en la preparación de los alimentos y para eliminar olores de los platos y utensilios de cocina.
+9003,Woody vine.,luba7,,,,,,,,,,,,Bejuco.
+9004,Mandarin.,mandarina,,,,,,,,,,,,La mandarina.
+9005,"Mango. This tree reaches a height of 10 meters and produces red and green fruits that are edible and sweet. There are various types including manila mango, gold mango, heirloom mango, apple mango, ataulfo mango, and pineapple mango.",mango,,,,,,,,,,,,"El mango. Árbol que alcanza una altura de 10 metros. Sus frutos son color rojo y verde, dulces y comestibles. Existen varios tipos incluyendo el mango manila, el mango oro, el mango criollo, el mango manzana, el mango ataúlfo y el mango piña."
+9006,Apple.,mansana,,,,,,,,,,,,La manzana.
+9007,Chamomile.,mansanya,EJG;JLC,,,,,,,,,,,La manzanilla.
+9008,Melon.,melon,,,,,,,,,,,,El melón.
+9009,Marijuana.,mota,,,,,,,,,,,,La marihuana.
+9010,Flower bud.,mudu-3,,,,,,,,,,,,Botón de una flor.
+9011,"Branch of a tree, shrub, or cactus.",na7yaga,,,,,,,,,,,,"Rama de un árbol, arbusto o cactus."
+9012,Cornfield.,nyaa,,,,,,,,,,,,La milpa.
+9013,"Name for the species <Byrsonima crassifolia> of the Malpighiaceae family, a very abundant tree that reaches a height of 6 meters. Its flowers are  yellow and orange, and its fruit is edible and yellow when ripe.",nanchi,JLC,,,,,,,,,,,El nanche. Con este termino se nombra a <Byrsonima crassifolia> de la familia Malpighiaceae. Árbol muy abundante que alcanza una altura de 6 metros. Sus flores son amarillas y anaranjadas y sus frutos comestibles son amarillos al madurar.
+9014,Orange.,naranja,,,,,,,,,,,,La naranja.
+9015,The seedling of any plant.,ndu,,,,,,,,,,,,El brote de cualquier planta.
+9016,Latex.,niidxi,,,,,,,,,,,,Látex.
+9017,Ear of corn.,niza,,,,,,,,,,,,Mazorca.
+9018,Oregano.,oregano,,,,,,,,,,,,El orégano.
+9019,Potato.,papa-3,,,,,,,,,,,,La papa.
+9020,Papaya.,papaya,,,,,,,,,,,,La papaya.
+9021,"Name for <Karwinskia humboldtiana> of the Rhamnaceae family, an abundant tree that reaches a height of 2.5 meters. The back side of its leaves have distinctive brown lines over the veins. It produces yellow flowers. Despite the Spanish name <pimienta> meaning 'pepper', this species does not produce the familiar edible black pepper used as a spice (<Pimienta dioica> of the Myrtaceae family). In fact, some structures of this species are toxic, in particular the seeds.",pimyenta,,,,,,,,,,,,"La pimienta. Se nombra así a <Karwinskia humboldtiana>, de la familia Rhamnaceae. Árbol abundante que alcanza 2 metros y medio de altura. Distintivamente, presenta unas líneas cafés sobre los nervios en la parte de atrás de las hojas. Sus flores son amarillas. A pesar de su nombre en castellano, esta especie no corresponde a la pimienta que se usa como condimento (<Pimienta dioica>, familia Myrtaceae) e incluso varias estructuras de esta especie son tóxicas, en particular sus semillas."
+9022,Sprout.,rramawiini,,,,,,,,,,,,Retoño.
+9023,Radish.,rrabano,,,,,,,,,,,,El rábano.
+9024,Branch or stick.,rrama,,,,,,,,,,,,Rama.
+9025,Cabbage.,rrepoyo,,,,,,,,,,,,El repollo.
+9026,Rosemary.,rromeru,,,,,,,,,,,,El romero.
+9027,Onion.,seboya,,,,,,,,,,,,La cebolla.
+9028,Seed selected for planting.,semya,JLC;VC,,,,,,,,,,,Semilla seleccionada para sembrar.
+9029,"Tree of the genus <Calyptranthes> that is found only in homes. It reaches a height of 15 meters. It has cream-colored flowers and green fruit with red and black tones when ripe. The name <seresa>, which is borrowed from the Spanish word for 'cherry', could lead to confusion with the name <beu'>, which also means cherry or cherry tree. However, <beu'> refers to <Vitex mollis> of the Lamiaceae family, while <seresa> refers to a species of the Myrtaceae family.",seresa,,,,,,,,,,,,"El cerezo. Árbol del género <Calyptranthes> que se encuentra únicamente en domicilios particulares. Alcanza una altura de 15 metros. Sus flores son color crema y sus frutos son de color verde con tonos rojos y negros al madurar. Éste nombre podría prestarse a confusión puesto que existe el nombre <beu'> que se traduce al castellano como cerezo o cereza. Sin embargo, <beu'> se refiere a <Vitex mollis> de la familia Lamiaceae mientras que <seresa> se refiere a una especie de la familia Myrtaceae."
+9030,Cilantro.,silantru,,,,,,,,,,,,El cilantro.
+9031,Tamarind fruit.,tamarindu,,,,,,,,,,,,La fruta del tamarindo.
+9032,Resin.,tini,,,,,,,,,,,,Resina.
+9033,"Name for <Cucumis anguria>, a vine of the Cucurbitaceae family that grows abundantly along highways and in disturbed sites. It has yellow flowers and green fruit.",zhandye,JLC;RLC,,,,,,,,,,,"La sandía de monte. Con este nombre se reconoce a <Cucumis anguria>, bejuco de la familia Cucurbitaceae que crece de manera abundante a la orilla de las carreteras y zonas perturbadas. Su flor es amarilla y su fruto es verde."
+9034,Root.,xku,EJG;JLC;ND;RLC,,,,,,,,,,,Raíz.
+9035,"Remedy, treatment, or medicine. In the case of plants, this term refers to a specific strategy used to promote the production of fruit or flowers.",xkwana7-2,EJG,,,,,,,,,,,"Remedio, tratamiento o medicina, en el caso de las plantas se refiere a una estrategia específica para hacer que produzcan flores o frutos."
+9036,"Peel, shell, bark.",xkwi,,,,,,,,,,,,"Pellejo, piel, corteza, cáscara"
+9037,"Peduncle. Stem of a leaf, flower, or fruit.",xkuuchi,,,,,,,,,,,,"Pedúnculo, rabillo de una hoja, flor o fruto."
+9038,"This name is used to refer to at least two species of abundant herbs belonging to two different families. The <Portulaca oleracea> has yellow flowers, while the <Trianthema portulacastrum> has pink flowers. The leaves of the <Portulaca oleracea> are edible, but they are not usually eaten in this region and are only used as fodder.",zheedxezheedxewiini,,,,,,,,,,,,La verdolaga. Con este nombre se denomina a por lo menos dos especies pertenecientes a dos familias distintas. Se trata de hierbas abundantes de flores amarillas en el caso de <Portulaca oleracea> o de color rosa en el caso de <Trianthema portulacastrum>. Las hojas de <Portulaca oleracea> son comestibles pero en la región no se acostumbra comerlas y sólo se consideran como forraje.
+9039,"This name is used to refer to at least two species of the genus <Gossypium> of the Malvaceae family. The first, <Gossypium aridum>, is a tree that reaches a height of 10 meters. Its flowers come in different shades of pink and purple and its fruit is green with black or red dots. The second, <Gossypium hirsutum>, is a shrub that reaches a height of 1 or 2 meters. It has pale yellow flowers that sometimes have a purple splotch.",zhyaa,,,,,,,,,,,,"El algodón. Con este nombre se denomina a dos especies del género <Gossypium> de la familia Malvaceae. La primera, <Gossypium aridum>, es un árbol que alcanza una altura de 10 metros. Sus flores se presentan en tonos de rosa y púrpura y sus frutos son verdes con puntos negros o rojos. La segunda, <Gossypium hirsutum>, es un arbusto de 1 a 2 metros de altura. Presenta flores de color amarillo pálido que a veces tienen una mancha morada."
+9040,Cup or bowl made from the fruit of the calabash tree.,zhiga,,,,,,,,,,,,Jícara.
+9041,Bowl known as a <jicalpextle> that was used for selling tortillas or shopping at the market. Nowadays its use is mostly decorative.,zhigageta,,,,,,,,,,,,Jicalpextle. Recipiente que se usaba para vender tortilla o para ir de compras al mercado. Actualmente tiene un uso mayormente decorativo.
+9042,"Pieces of skin such as the exterior of beans or corn kernels. Scales, such as those of a fish.",jlaza,,,,,,,,,,,,Pedazos de cáscara como del frijol y del maíz. Escama de pescado o de la piel.
+9043,Fibers that can be extracted from palm leaves. They can be used to form a ball for scrubbing dishes.,jluzhu,,,,,,,,,,,,Hebras que se pueden extraer de las hojas de la palma y con las que se puede formar una bola que sirve para tallar los trastes.
+9044,Main rib.,xpata,,,,,,,,,,,,La penca.
+9045,"Corn, maize.",zhuba7,,,,,,,,,,,,Maíz.
+9046,Incense.,yaallabido7,,,,,,,,,,,,Incienso.
+9047,"Resin, amber, gum of the <chicozapote> tree, copal, chewing gum.",yaalla-2,,,,,,,,,,,,"Resina, ámbar, goma de chicozapote, copal, chicle."
+9048,"Tree, wood, stick.",yaga,,,,,,,,,,,,"Árbol, madera, vara, leña, palo."
+9049,Nopal. Edible cactus sometimes called prickly pear in English.,yagabyaagetacha7wibyaagetachaawibyaawiini,,,,,,,,,,,,El nopal. Cactácea comestible.
+9050,Stake.,yagatuxu-2,,,,,,,,,,,,Estaca.
+9051,Chayote.,yape,,,,,,,,,,,,El chayote.
+9052,Avocado.,yaxu,,,,,,,,,,,,El aguacate.
+9053,"Corn leaf. By extension, sheets of paper and pages of books and notebooks.",yaza,,,,,,,,,,,,"Hoja de maíz y por extensión, hoja de cuadernos y libros así como pliegos de papel."
+9054,Spearmint.,yerbabwena,JLC;RLC,,,,,,,,,,,La hierbabuena.
+9055,"Name for the species <Piper auritum> of the Piperaceae family, a shrub that reaches a height of 2 meters. It has smooth, thin, green stems. The leaves are aromatic and are green on both sides, thin, and egg-shaped, with one side longer than the other and a heart shape at the bottom. The flowers are distributed in white sprigs. The leaves are believed to have medicinal properties to treat inflammation in both animals and humans, as well as constipation and other intestinal disorders. When used for this purpose, it is prepared as a milky drink with cinnamon, rose buds and rue.",yerbasanta,JLC;RLC,,,,,,,,,,,"La hierba santa. Con este nombre se reconoce a la especie <Piper auritum>, perteneciente a la familia Piperaceae. Se trata de un arbusto que alcanza una altura de 2 metros, de tallos verdes, delgados y lisos. Las hojas son verdes en ambas caras, delgadas, en forma de huevo, con un lado más largo que el otro y la base en forma de corazón. Además, las hojas son aromáticas. Las flores se presentan en espigas blancas. A sus hojas se les atribuyen propiedades medicinales contra la inflamación tanto en animales como en la gente así como el estreñimiento y otras aflicciones del intestino. Para su tratamiento, se prepara a manera de horchata con canela, rosa de castilla y ruda."
+9056,Prickles and very fine thorns.,yonde7,,,,,,,,,,,,"Espina, ahuate y otras espinas muy finas."
+9057,Corn.,zee-2,,,,,,,,,,,,El elote.
+9058,Hat made from palm leaves.,zinyabanda7,,,,,,,,,,,,Sombrero de palma.
