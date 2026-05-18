@@ -1,9 +1,9 @@
 ### Objetivos
 
-Este diccionario Diidxaza – Castellano – Inglés (Xquiaapà' ró' diidxa' xtì'
-diidxaza) tiene como objetivo de proveer la documentación más extensa del lexico
-del diidxaza a la fecha. Este diccionario es el resultado de esfuerzos durante
-décadas para documentar diidxaza como es hablado en las comunidades de La
+Este diccionario Didxazá – Castellano – Inglés (Xquiaapà' ró' diidxa' xtì'
+didxazá) tiene como objetivo de proveer la documentación más extensa del lexico
+del didxazá a la fecha. Este diccionario es el resultado de esfuerzos durante
+décadas para documentar didxazá como es hablado en las comunidades de La
 Ventosa, Santa María Xadani y Juchitán de Zaragoza en el Istmo de Tehuantepec,
 Oaxaca, México. El diccionario tiene entradas léxicas con descripciones de
 significado en castellano de México e inglés estadounidense. Entre otras
@@ -37,7 +37,7 @@ un sistema de epigrafía. Más de 30 lenguas fueron documentadas con el propósi
 de llevar a cabo un análisis comparativo y de reconstrucción de las
 proto-lenguas correspondientes que pudieran facilitar el desciframiento de los
 sistemas de epígrafía. Terence Kaufman† inició la documentación del léxico del
-diidxaza con Javier López Cartas en 1995 y 1996 apoyándose en trabajos de
+didxazá con Javier López Cartas en 1995 y 1996 apoyándose en trabajos de
 elicitación y de recolección de textos. Marilyn Feke se encargó de la
 elicitación con Rosalino Gallegos Luis en 2000, consiguiendo el material para la
 mayor parte de las entradas de simbolismo fonológico. Los datos de las fuentes
@@ -52,7 +52,7 @@ en 2010. Falleció el 3 de marzo de 2022.
 
 Pérez Báez se encargó de la investigación de campo adicional bajo el patrocinio
 de dos proyectos. El primero es el proyecto
-[Spatial Language and Cognition in Mesoamerica](https://www.acsu.buffalo.edu/~jb77/Mesospace.htm)
+[*Spatial Language and Cognition in Mesoamerica*](https://www.acsu.buffalo.edu/~jb77/Mesospace.htm)
  (NSF Award No.  BCS-0723694, PI J. Bohnemeyer), que involucró trabajos
 experimentales de comunicación explorando términos para las partes del cuerpo,
 lenguaje espacial, metáforas y metonimia. Los resultados fueron publicados en
@@ -65,17 +65,17 @@ y lingüísticos en la forma de descripciones orales de plantas. Los resultados
 fueron publicados bajo el nombre
 [Diccionario léxico-botánico del diidxazá en La Ventosa](https://dictionaria.clld.org/contributions/diidxaza)
 y los materiales pedagógicos fueron diseminados de manera gratuita dentro de las
-comunidades de hablantes del diidxaza.
+comunidades de hablantes del didxazá.
 
 Las colaboraciones con los contribuidores al diccionario emergieron de varias
 maneras. Un representante de PDLMA, Benigno Robles, acompañado en una ocasión
 por Pérez Báez, visitó La Ventosa y Santa María Xadani buscando interesados.
 Algunas contribuciones resultaron de otras colaboraciones pre-existentes. La
 información de boca en boca facilitó la participación de numerosos otros
-contribuidores. Así, el diccionario engloba conocimientos de diidxaza
+contribuidores. Así, el diccionario engloba conocimientos de didxazá
 compartidos a través de los años por más de 20 hablantes de la lengua. El Cuadro
 1 contiene una lista de todos los nombres de los contribuidores de conocimientos
-en diidxaza, así como los códigos correspondientes usados para reconocerlos
+en didxazá, así como los códigos correspondientes usados para reconocerlos
 a ellos y a sus comunidades de origen. Cada uno de estos códigos están seguidos
 por dos números para representar el año en cual los datos fueron proporcionados.
 
@@ -91,13 +91,13 @@ proporciona información cultural y sobre el uso de la lengua que resulta de gra
 valor y que estaría inaccessible sin su contribución. Cuando es apropiado, se
 cita a Jiménez Girón con las convenciones de reconocimiento adecuadas.
 
-### Diidxaza y sus hablantes
+### Didxazá y sus hablantes
 
 <table class="table table-nonfluid table-bordered">
   <tr><th>ISO 639-3</th>
   <td>zai</td></tr>
   <tr><th>Nombres</th>
-  <td>diidxaza, zapoteco del Istmo, zapoteco de Juchitán, juchiteco</td></tr>
+  <td>didxazá, zapoteco del Istmo, zapoteco de Juchitán, juchiteco</td></tr>
   <tr><th>Classificación</th>
   <td>Otomangue > Zapoteco > Zapoteco</td></tr>
   <tr><th>Ubicación</th>
@@ -106,18 +106,18 @@ cita a Jiménez Girón con las convenciones de reconocimiento adecuadas.
   <td>La Ventosa, Juchitán de Zaragoza and Santa María Xadani</td></tr>
 </table>
 
-*Cuadro 2. Información básica sobre el diidxaza*
+*Cuadro 2. Información básica sobre el didxazá*
 
 ### Vitalidad y conservación
 
-El diidxaza se habla en la costa sur del Istmo de Tehuantepec en el sur de
+El didxazá se habla en la costa sur del Istmo de Tehuantepec en el sur de
 México y se considera que está en riesgo. Marcial Cerqueda (2014) demostró que,
 con base el Índice de Remplazo Etnolingüístico (Orodica 2009), el diixaza se
 encuentra en un proceso de *extinción lenta* a *extinción acelerada*. El
-Endangered Languages Project clasifica el diidxaza como lengua vulnerable con
+Endangered Languages Project clasifica el didxazá como lengua vulnerable con
 una población de hablantes de 80,000 personas. El Instituto Nacional de Lenguas
 Indígenas (INALI) clasifica al diidxaxa en situación de  *mediano riesgo de
-desaparición*. De las 22 municipalidades donde se habla diidxaza, solo en Santa
+desaparición*. De las 22 municipalidades donde se habla didxazá, solo en Santa
 María Xadani y en San Blas Atempa crecen los niños hablando la lengua (Marcial
 Cerqueda 2014). En la comunidad de La Ventosa, donde se ha llevado a cabo la
 mayor parte de la investigación, los hablantes más jóvenes tienen alrededor de
@@ -125,12 +125,12 @@ mayor parte de la investigación, los hablantes más jóvenes tienen alrededor d
 las comunidades zapotecas en el Istmo, solo quedan alrededor de 4,000 hablantes
 de una población de más de 50,000. Dada la progresión avanzada del remplazo
 lingüístico, existen esfuerzos locales para retomar dominios para el uso del
-diidxaza. Esperamos que este diccionario sea una fuente de información sobre la
+didxazá. Esperamos que este diccionario sea una fuente de información sobre la
 lengua para apoyar estos esfuerzos.
 
 ### Tipología
 
-El diidxaza es una lengua de verbo-sujeto-objeto (VSO) y marcaje de núcleo. Su
+El didxazá es una lengua de verbo-sujeto-objeto (VSO) y marcaje de núcleo. Su
 fonología compleja incluye tono contrastivo y tres tipos distintos de núcleos
 silábicos que interactúan con patrones prosódicos. Los tonos pueden ser bajos,
 ascendentes o altos, y tienen a la vez funciones léxicas y gramaticales. El
@@ -138,17 +138,17 @@ inventario de vocales consiste de cinco vocales cardinales /i, e, a, o, u/ que
 pueden ser modales (V), glotalizadas (Vʔ), o rearticuladas (VV), con esta última
 opción ocurriendo únicamente en las sílabas tónicas de las raíces. Las raíces de
 las palabras son canónicamente monosilábicas o bisilábicas, la mayoría teniendo
-una estructura CV(CV). Diidxaza se considera como una variante conservadora de
+una estructura CV(CV). Didxazá se considera como una variante conservadora de
 la rama central porque conserva las vocales que preceden o le siguen a las
 sílabas tónicas, las cuales se han elidido en muchas otras lenguas de la rama
 central como las de los valles centrales de Oaxaca  (see Campbell 2017 and
 Smith-Stark 2007 *inter alia* para detalles sobre la complejidad de la
-diversificación dentro de las lenguas zapotecas). En diidxaza, la primera sílaba
+diversificación dentro de las lenguas zapotecas). En didxazá, la primera sílaba
 de una raíz es consistentemente prosódica.
 
 ### Fonología y representación ortográfica
 
-El inventario de consonantes del diidxaza representado con el Alfabeto fonético
+El inventario de consonantes del didxazá representado con el Alfabeto fonético
 internacional (AFI) se presenta en el Cuadro 3.
 
 $consonants
@@ -160,7 +160,7 @@ del sistema de escritura de la lengua zapoteca* de 2016 (*Norma*, Cata et al
 2016 ms), que en sí se basa en el *Alfabeto popular del zapoteco del Istmo*
 (*Alfabeto Popular*, Anonymous 1956). Adicionalmente, el diccionario incluye un
 campo etiquetado PDLMA bajo la cejilla de Words Extra con la representación
-ortográfica del PLDMA que es más fiel a la fonología del diidxaza en cuanto
+ortográfica del PLDMA que es más fiel a la fonología del didxazá en cuanto
 a que evita las idiosincrasias de la ortografía del castellano y documenta la
 composición morfológica y prosódica de cada lema. Además, es compatible con unas
 30 bases de datos sobre lenguas mesoamericanas producidas por el PDLMA y permite
@@ -170,16 +170,9 @@ $orthography
 
 *Cuadro 4. Representación ortográfica de las consonantes*
 
-En el *Alfabeto Popular*, los tonos no son representados sistemáticamente. En
-vez de eso, un acento agudo se usa para marcar la prominencia fonética de un
-segmento vocálico que es a veces el resultado de un tono agudo o del
-alargamiento predecible de una vocal. Sin embargo, la *Norma* (Cata et al 2016
-ms) hace una propuesta para la representación de tono que es compatible con la
-ortografía del PDLMA. En los dos sistemas ortográficos, un tono bajo no tiene
-marca por ser el tono más frecuente. Un tono alto es marcado con acento agudo en
-la *Norma* y con un punto de exclamación en el PDLMA. Un tono ascendente es
-marcado con un acento grave en la *Norma* y con un asterisco en el PDLMA. Esto
-se muestra en el Cuadro 5.
+En el *Alfabeto Popular*, los tonos no son representados sistemáticamente pues se argumenta que los hablantes de la lengua pueden desambiguar sin necesidad de la representación tonal. En vez de representar cada tono, un acento agudo se usa para marcar la prominencia fonética de un segmento vocálico la cual es a veces el resultado de un tono agudo y a veces del alargamiento predecible de una vocal. Por consecuencia, el uso del acento agudo en el *Alfabeto Popular* resulta en un uso que no es consistente con una representación de una característica fonológica única. 
+
+La *Norma* (Cata et al 2016 ms) hace una propuesta para la representación de los tonos que sigue el principio de función única de los diacríticos. Esto es consistente con la recomendación que hace el *Alfabeto Popular* sobre el uso de diacríticos para efectos de una documentación completa de la lengua. Además, es compatible con la ortografía del PDLMA. Tanto en la *Norma* como en la ortografía del PDLMA, un tono bajo no tiene marca por ser el tono más frecuente. Un tono alto es marcado con acento agudo en la *Norma* y con un punto de exclamación en el PDLMA. Un tono ascendente es marcado con un acento grave en la *Norma* y con un asterisco en el PDLMA. Esto se muestra en el Cuadro 5. 
 
 <table class="table table-bordered">
   <tr><th>Tono</th><th colspan="2"><em>Norma</em></th><th colspan="2">PDLMA</th></tr>
@@ -190,34 +183,27 @@ se muestra en el Cuadro 5.
 
 *Cuadro 5. Representación ortográfica de los tonos
 
-La ortografía del PDLMA se diferencia de la *Norma* de otras maneras. Las
-vocales glotalizadas son representadas con un número 7 después de la vocal como
-en *gye7* ‘flor’ mientras que la *Norma* usa un apóstrofe como en *guie’*
-‘flor’. Hay que aclarar que la mayor parte de los datos en el diccionario fueron
-proporcionados por miembros de la comunidad de La Ventosa. En su variante del
-diidxaza, la laringealización en la primera sílaba de una raíz bisilábica
-predice la laringealización en la siguiente sílaba. Esto fue documentado en la
-ortografía PDLMA a manera de evitar la repetición de la marca del cierre glotal
-predecible. Sin embargo, la *Norma* (Cata et al 2016 ms) no usa esa convención
-porque no todas las variantes del diidxaza presentan las misma fonotáctica.
-Esto resulta en una discrepancia aparente entre las representaciones
-ortográficas de la *Norma* y del PDLMA, como en el caso de *gui’xhi’* ‘montaña,
-monte, bosque’ según la *Norma* y *gi7xi* en el PDLMA.
+La ortografía del PDLMA se diferencia de la *Norma* de varias maneras. Las vocales glotalizadas son representadas con un número 7 después de la vocal como en *gye7* ‘flor’ mientras que la *Norma* usa un apóstrofe como en *guie’* ‘flor’. Hay que aclarar que la mayor parte de los datos en el diccionario fueron proporcionados por miembros de la comunidad de La Ventosa. En su variante del didxazá, la laringización en la primera sílaba de una raíz bisilábica predice la laringización en la vocal de la siguiente sílaba. Esto fue documentado en la ortografía PDLMA a manera de evitar la repetición de la marca del cierre glotal predecible. Sin embargo, la *Norma* (Cata et al 2016 ms) no usa esa convención porque no todas las variantes del didxazá presentan las misma fonotáctica. Esto resulta en lo que podría aparecer como una discrepancia entre las representaciones ortográficas de la *Norma* y del PDLMA, como en el caso de *gui’xhi’* ‘montaña, monte, bosque’ según la *Norma* y *gi7xi* en el PDLMA.
 
-Con respecto a la estructura morfológica de una palabra y del acento prosódico,
-la ortografía PDLMA documenta los dos rigurosamente. El acento prosódico es
-predecible con base en la estructura de la raíz. Sin embargo, es representado en
-la ortografía PDLMA para proporcionar la cantidad más grande de documentación
-explícita sobre la estructura de las palabras ya que esto puede ser necesario
-para una diversidad de intereses entre hablantes, estudiantes y analistas de la
-lengua. Un guión marca un límite entre una raíz y otros afijos extramétricos. Un
-signo de más marca un clítico. Un punto marca un límite entre morfemas entre una
-misma sílaba CV(CV) o unidad prosódica. Estos y otros símbolos usados en el
-diccionario se encuentran en el Cuadro 6.
+Un reto considerable para la lexicografía del didxazá es la representación de los compuestos léxicos. Esto se debe a que no se han encontrado propiedades segmentales ni fonológicas, ni tampoco reglas fonológicas que marquen una distinción formal entre los compuestos léxicos y cualquier otra secuencia de lexemas (Pérez Báez et al 2015). En este diccionario se han llevado a cabo extensas pruebas sintácticas (idem) para determinar si una secuencia de lexemas constituye un compuesto léxico que deba representarse como una sola palabra ortográfica, si constituye un lexema de frase con dos o más palabras ortográficas, o simplemente una secuencia de lexemas de carácter composicional que no requiera de una entrada léxica. No todas las pruebas dieron resultados claros, y no todas las secuencias se pudieron someter a este diagnóstico. 
+
+En la medida en que dichas pruebas dejaron en claro aquellas entradas léxicas constituidas por compuestos léxicos, estas representaron un reto adicional. En el habla rápida, la laringización de las vocales suele reducirse por lo cual, cualquier compuesto con vocales laringizadas así como cualquier secuencia de lexemas con las mismas, tienen la misma realización que resulta en una laringización simplificada. El *Alfabeto Popular* y la *Norma* estipulan que dicha simplificación debe representarse en los compuestos léxicos resultando en la representación de vocales glotalizadas y rearticuladas como vocales modales. Sin embargo, esto representa una dificultad considerable para la lexicografía de la lengua. 
+
+En primer lugar, la distinción ortográfica estipulada por el *Alfabeto Popular* y la *Norma* sugiere una distinción en la realización fonética de las secuencias de palabras en comparación con los compuestos la cual, como ya se ha establecido, no parece existir (Pérez Báez et al 2015). En segundo lugar, dicha estipulación no se apega a las distintas estructuras de lexemas que la evidencia empírica ha arrojado. En tercer lugar, y considerando la situación de desplazo lingüístico al que se enfrenta la lengua, el presentar dos representaciones ortográficas de una misma raíz sin tener una regla fonológica que la avale complica considerablemente cualquier proceso de enseñanza de la lectoescritura a hablantes de herencia. 
+
+Considerando todo esto, y de manera compatible con el principio de documentar la lengua de manera completa como se menciona en el *Alfabeto Popular*, Pérez Báez se ha permitido proponer una representación ortográfica de los compuestos que se apega a la evidencia empírica disponible hasta el momento, aún si difiere del *Alfabeto Popular* y la *Norma*. Pérez Báez ha tomado la decisión, consciente de que la última palabra la tiene la comunidad de lengua. Por lo tanto, anticipando la adopción formal de la *Norma* en un futuro, los datos presentados en el diccionario han sido preparados con la mayor consistencia posible de manera que de ser necesario, se puedan hacer modificaciones automatizadas si la *Norma*, una vez adoptada formalmente, así lo estipulara. 
+
+Con respecto a la estructura morfológica de una palabra y del acento prosódico, la ortografía del PDLMA documenta los dos rigurosamente. El acento prosódico es predecible con base en la estructura de la raíz. Sin embargo, se representa en la ortografía PDLMA para proporcionar la documentación más completa posible sobre la estructura de las palabras ya que esto puede ser necesario para una diversidad de intereses entre hablantes, estudiantes y analistas de la lengua. Un guión marca un límite entre una raíz y otros afijos extramétricos. Un signo de más marca un clítico. Un punto marca un límite entre morfemas entre una misma sílaba CV(CV) o unidad prosódica. Estos y otros símbolos usados en el diccionario se encuentran en el Cuadro 6.
 
 $symbols
 
 *Cuadro 6. Símbolos utilizados*
+
+Ahora bien, la autodenominación de la lengua tradicionalmente y en la *Norma* está estipulada como didxazá. Esta representación contiene dos elementos analíticos que la evidencia empírica no respalda. El primero es el ya mencionado proceso de simplificación vocálica de los compuestos. Didxazá es un compuesto que comprende *diidxa* ‘palabra’ y *za*, un morfema cuya glosa representa un reto analítico. En la actualidad, *za* puede representar dos sustantivos homófonos, ‘nube’ y ‘manteca’. Sin embargo, como lo explica Oudijk (2012), el morfema tiene una posible etimología que no confirma las glosas ‘nube’ ni mucho menos ‘manteca’, y que abre la posibilidad de glosas que apuntan hacia conceptos de reciprocidad y relación social. Independientemente de este análisis inconcluso hasta hoy, el morfema es monosilábico, de vocal modal con tono bajo. En una sílaba de esta estructura al final de la palabra, la resonancia de la vocal genera la percepción de duración alargada. En el *Alfabeto Popular*, dicha realización fonética remite al punto “j) Para la acentuación de las palabras del zapoteco se usará el acento ortográfico tal como se emplea en español, cuando el caso lo requiera”. Sin embargo, no se detallan reglas fonológicas u ortográficas para determinar cuándo se requeriría tal uso, además que como ya se ha establecido, el acento prosódico del didxazá y el del castellano obedecen a una serie de aspectos fonotácticos y léxico que no son compatibles entre ellos en lo absoluto. Dado que cualquier vocal modal a final de palabra tiene una resonancia extendida, la prominencia de dicha vocal es predecible y no requiere de representación ortográfica alguna, además de que el uso del acento agudo competiría en este caso con la representación del tono alto el cual no es predecible y requiere de representación ortográfica consistente. 
+
+Dado lo explicado, este diccionario hubiera preferido representar la autodenominación de la lengua como *diidxaza*. Sin embargo, aunque la evidencia empírica que se presenta en este diccionario no es compatible con la representación ortográfica *didxazá*, ésta última se favorece para respetar las décadas que lleva en uso entre las comunidades de lengua y el hecho de que es la representación que estipulan tanto el *Alfabeto Popular* como la *Norma*.
+
+Un último tema a tratar en este apartado es el de la representación de los préstamos, sobre todo aquellos de reciente inserción a partir del castellano. La *Norma* estipula que aquellos préstamos que se han zapotequizado deberán escribirse como palabras del didxazá mientras que los préstamos que no se hayan zapotequizado aún deberán escribirse según las normas ortográficas del idioma de origen. La documentación que se ha realizado para este diccionario muestra que todo préstamo del castellano, sea reciente o de siglos atrás, ha sido zapotequizado de una u otra manera. Los préstamos contemporáneos suelen incluir consonantes que no está presentes en el inventario fonológico del didxazá e incluso conservan estructuras silábicas del castellano y que no forman parte de la fonotáctica del didxazá. Es por esto que los préstamos más recientes pueden dar la impresión de no estar zapotequizados. Sin embargo, en dichos préstamos el acento prosódico del castellano se adapta consistentemente al sistema tonal del didxazá: a la sílaba tónica se le asigna un tono ascendente. Esto demuestra un proceso de adaptación fonológica o de zapotequización, por lo cual en este diccionario se ha optado por adaptar todo préstamo a la ortografía del didxazá, salvo en los casos de nombres oficiales de personas o lugares.
 
 ### Descripciones de significado
 
@@ -240,7 +226,7 @@ a la otra, sino que fueron escritas con públicos distintos en mente.
 ### Categorías gramaticales
 
 Las siguientes secciones proporcionan descripciones concisas de los aspectos más
-relevantes de la gramática del diidxaza según sean relevantes al diccionario.
+relevantes de la gramática del didxazá según sean relevantes al diccionario.
 Sin embargo, estas notas no tienen la intención de ser una gramática descriptiva
 completa.
 
@@ -254,7 +240,7 @@ la columna de Additional Information (‘información adicional’) bajo la ceji
 Words Extra. El Cuadro 8 enumera todos los códigos usados en la columna de
 Additional Information.
 
-Diidxaza es una lengua que frecuentemente lexicaliza frases con más de una
+Didxazá es una lengua que frecuentemente lexicaliza frases con más de una
 palabra fonológica. Por esta razón, el diccionario incluye numerosas entradas de
 varias palabras que se definen de esta manera:
 
@@ -290,10 +276,10 @@ con el prefijo marcador habitual *ri-*. Esta es una de las siete categorías de
 inflexión verbal en la lengua y el estándar que se utiliza para citar los verbos
 en la lexicografía zapoteca. El Cuadro 9 enumera las categorías de inflexión
 verbal documentadas en la lengua, principalmente las categorías de aspecto
-y modo. El diidxaza tiene uno de los inventarios de categorías de inflexión
+y modo. El didxazá tiene uno de los inventarios de categorías de inflexión
 verbal más grandes entre las lenguas zapotecas. Un análisis morfofonológico
-detallado sobre las clases verbales en diidxaza se puede consultar en Pérez Báez
-and Kaufman 201. Un análisis de valencia en diidxaza se puede consultar en Pérez
+detallado sobre las clases verbales en didxazá se puede consultar en Pérez Báez
+and Kaufman 201. Un análisis de valencia en didxazá se puede consultar en Pérez
 Báez 2015 y también en Pérez Báez and Kaufman 2016.
 
 <table class="table table-bordered">
@@ -309,7 +295,7 @@ Báez 2015 y también en Pérez Báez and Kaufman 2016.
 
 *Cuadro 9. Marcadores de Tiempo-Aspecto-Modo (TAM) (basado en Pérez Báez and Kaufman 2016)*
 
-Los verbos en diidxaza se pueden dividir en cuatro clases verbales basados en
+Los verbos en didxazá se pueden dividir en cuatro clases verbales basados en
 sus aspectos habitual y completivo, y en el modo potencial. La forma habitual
 permite el aislamiento de la raíz. Los alomorfos en el completivo permiten la
 clasificación de los verbos de clase A. Una consonante de reemplazo en el tema
@@ -340,10 +326,10 @@ $verb_classes
 
 ### Modificadores
 
-El diidxaza tiene una clase de adjetivos definidos según sus propiedades de
+El didxazá tiene una clase de adjetivos definidos según sus propiedades de
 distribución: como parte de una frase nominal que sigue o precede al núcleo
 nominal al que modifica al codificar las propiedades del referente del
-sustantivo. En diidxaza, se pueden ver dos tipos de adjetivos: básicos
+sustantivo. En didxazá, se pueden ver dos tipos de adjetivos: básicos
 y derivados. Los adjetivos básicos son los que no son derivados de raíces o de
 bases. Esto es en contraste con los modificadores derivados. Algunos
 modificadores se derivan de las raíces de verbos, no toman prefijos de
@@ -356,7 +342,7 @@ el diccionario y son codificados de esa manera. Un patrón derivacional adiciona
 genera modificadores marcados por el prefijo *na-*. Este proceso ha sido
 documentado en varias otras lenguas zapotecas y las formas *na-* generalmente se
 han descrito como verbos de estado, o sea como formas de inflección verbal. Sin
-embargo, los datos del diidxaza han demostrado que las formas *na-* no tienen
+embargo, los datos del didxazá han demostrado que las formas *na-* no tienen
 los mismos patrones de distribución que los verbos, sino que siguen los patrones
 de los adjetivos básicos y derivados. Además, mientras que el prefijo *na-*
 puede agregarse a una base verbal para derivar un modificador versivo, también
@@ -410,12 +396,12 @@ predominancia de la relación arbitraria entre forma y significado, sobre todo
 cuando se estudia el simbolismo fonológico dentro de un marco comparativo.
 
 A pesar de esto, el simbolismo fonológico sigue siendo un tema poco estudiado,
-y ninguna publicación existe sobre el simbolismo fonológico en diidxaza. El
+y ninguna publicación existe sobre el simbolismo fonológico en didxazá. El
 hecho de que este tema rara vez sea documentado probablemente viene del hecho
 que la representación ortográfica de las formas en cuestión es un reto. PDLMA ha
 creado convenciones para su representación que se siguen en este diccionario. El
 Cuadro 13 enumera las convenciones del PDLMA relevantes para el simbolismo
-fonológico en diidxaza como aparecen en el campo PDLMA de la cejilla Words Extra
+fonológico en didxazá como aparecen en el campo PDLMA de la cejilla Words Extra
 del diccionario. Adicionalmente, se debería notar que las consonantes largas se
 han escrito en mayúsculas, las consonantes sordas son seguidas de una h, y las
 vocales sordas se representan con mayúsculas. El Cuadro 13 enumera también las
@@ -424,9 +410,9 @@ International Phonetic Association 2018) así como en las Extensiones del
 Alfabeto Fonético Internacional (ExtIPA, Ball et al 2018).  Estos se usan en el
 campo Headword de la cejilla Words de manera complementaria a las convenciones
 de la *Norma*. Cabe aclarar que aunque los caracteres ExtIPA incluidos en la
-documentación del simbolismo fonológico en diidxaza están considerados por la
+documentación del simbolismo fonológico en didxazá están considerados por la
 Asociación Fonética Internacional como caracteres que representan trastornos del
-habla. Sin embargo, ese no es el caso en lo absoluto en el diidxaza.
+habla. Sin embargo, ese no es el caso en lo absoluto en el didxazá.
 
 $sound_symbolism
 
@@ -437,19 +423,7 @@ $sound_symbolism
 Pérez Báez quisiera reconocer las muchas personas y entidades que hicieron
 posible este trabajo.
 
-Esta investigación se inició como parte del PDLMA. En varios tiempos distinto se
-agregaron datos adicionales generados dentro del proyecto
-[Spatial Language and Cognition in Mesoamerica](https://www.acsu.buffalo.edu/~jb77/Mesospace.htm)
-(NSF Award No. BCS-0723694, PI J. Bohnemeyer). La limpieza de los datos fue un
-proceso de varios años que empezó en 2010 y fue financiado por la Institución
-Smithsonian y su iniciativa Recovering Voices, el Summer Stipend for Humanities
-and Creative Arts Faculty de la University of Oregon y la 2023 Oregon Humanities
-Center Diversity, Equity, Inclusion, and Accessibility Faculty Research
-Fellowship. La edición final y la publicacion de este diccionario fue posible
-gracias a un año de sabático de la University of Oregon y una 2024 National
-Endowment for the Humanities Documenting Endangered Languages Fellowship
-(award # FN-298418, la cual fue cancelada ilegalmente en abril de 2025 por el
-Department of Government Efficiency del gobierno de los Estados Unidos).
+Esta investigación se inició como parte del PDLMA. En momentos distintos se agregaron datos adicionales generados dentro del proyecto *Spatial Language and Cognition in Mesoamerica* (<https://www.acsu.buffalo.edu/~jb77/Mesospace.htm>) (NSF Award No. BCS-0723694, PI J. Bohnemeyer). La limpieza de los datos fue un proceso de muchos años que empezó en 2010 y fue financiado por la Institución Smithsonian y su iniciativa Recovering Voices, el Summer Stipend for Humanities and Creative Arts Faculty de la University of Oregon y la 2023 Oregon Humanities Center Diversity, Equity, Inclusion, and Accessibility Faculty Research Fellowship. La edición de las descripciones de significado tanto en castellano como en inglés fue posible gracias a un año sabático de la University of Oregon y una beca del programa National Endowment for the Humanities Documenting Endangered Languages Fellowship (award # FN-298418). Lamentablemente, la beca fue cancelada ilegalmente el 3 de abril de 2025 por el Department of Government Efficiency del gobierno de los Estados Unidos. Esto eliminó los fondos destinados a entablar una colaboración con miembros de la comunidad de lengua para realizar la corrección de estilo de alrededor de 10,000 ejemplos. Ante la situación, el Instituto de Lenguas Originarias de Oaxaca (ILEO) bajo la dirección del maestro Víctor Cata otorgó el apoyo necesario para la participación del maestro Nelson Guerra quien hizo posible la mayor parte de la corrección de estilo de los ejemplos tanto en didxazá como en castellano.  
 
 Este diccionario desarrollado mayormente en formato digital evolucionó al mismo
 tiempo que las herramientas digitales para la documentación de lenguas de
@@ -460,7 +434,7 @@ representó el legado de datos producto de la larga historia de este proyecto. E
 Dr. Brendel ha sido un colega dedicado en el proceso de abrir el diccionario al
 mundo a través de su manejo experto de los datos.
 
-Numerosos miembros de la comunidad de lengua del diidxaza han compartido sus
+Numerosos miembros de la comunidad de lengua del didxazá han compartido sus
 conocimientos sobre la lengua y cultura para este diccionario. Entre ellos,
 merecen un reconocimiento especial Rosaura López Cartas, Javier López Cartas,
 y Rosalino Gallegos Luis quienes pasaron 9 semanas cada verano durante dos años
@@ -468,7 +442,7 @@ en el caso de Javier y Rosalino, e innumerables veranos en el caso de Rosaura.
 Estos periodos frecuentemente significaban tiempo lejos de su familia y amigos,
 largas sesiones de trabajo en condiciones sedentarias y en ambientes
 desconocidos. Sin embargo, los tres dieron su mejor esfuerzo para que la
-documentación del diidxaza fuera de la más alta calidad.
+documentación del didxazá fuera de la más alta calidad.
 
 A través de los años, Víctor Cata ha compartido sus gran acervo cultural
 y filológico sobre la lengua proveniente de su propia labor de documentación de
@@ -479,6 +453,8 @@ en ciertos momentos de una especialización en las dos lenguas que sobrepasaba
 mis conocimientos. Víctor Cata y Olivia Garral consultaron conmigo en entradas
 particularmente difíciles. También se le agradece a Olivia Garral por esta
 traducción al castellano de la introducción al diccionario.
+
+Este diccionario cuenta con unos 10,000 ejemplos con traducciones al castellano redactadas con base en traducciones proporcionadas por los colaboradores que contribuyeron los ejemplos mismos. Los ejemplos en didxazá fueron minuciosamente revisados junto con sus traducciones al castellano además de que para el diccionario se tradujeron también al inglés. La labor de revisión de estilo de los ejemplos en didxazá y su versión en castellano fue realizada en su gran mayoría por el Maestro Nelson Guerra, así como por Pérez Báez. La mayoría de las traducciones de los ejemplos al inglés fue realizada por Olivia Garral a partir de la traducción de los ejemplos en castellano, y revisada posteriormente por Pérez Báez para asegurar la compatibilidad con los ejemplos en didxazá.
 
 Varios estudiantes de licenciatura han asistido en la investigación,
 codificación, y trabajos de edición. Chiara Tornabene y Devin Shiple codificaron
@@ -492,7 +468,7 @@ entero con el propósito de corregir errores tipográficos y mejorar las
 traducciones si fuese necesario.
 
 Y de manera muy personal, deseo expresar mi agradecimiento a mi esposo y mi
-hija. Mucho de mi tiempo documentando el diidxaza significaba atención desviada
+hija. Mucho de mi tiempo documentando el didxazá significaba atención desviada
 y tiempo lejos de ellos. Por esto mismo, les agradezco su paciencia y el que le
 hayan dado a este trabajo la importancia que pienso que merece.
 
@@ -507,16 +483,18 @@ hayan dado a este trabajo la importancia que pienso que merece.
  * Hinton, L., Nichols, J., & Ohala, J. J. (1994). Sound symbolism. Cambridge University Press.
  * Instituto Nacional de Lenguas Indígenas (INALI). 2008. Catálogo de las Lenguas Indígenas Nacionales: Variantes Lingüísticas de México con sus autodenominaciones y referencias geoestadísticas. Mexico: INALI.
  * International Phonetic Association. 2018. IPA Chart, http://www.internationalphoneticassociation.org/content/ipa-chart, available under a Creative Commons Attribution-Sharealike 3.0 Unported License.
- * Jiménez Girón, Eustaquio. 1979. Pa sicca rica Diidxaza sti Guidiguie’. Cómo se escribe el Zapoteco de Juchitán. Juchitán de Zaragoza.
+ * Jiménez Girón, Eustaquio. 1979. Pa sicca rica Didxazá sti Guidiguie’. Cómo se escribe el Zapoteco de Juchitán. Juchitán de Zaragoza.
  * Jiménez Jiménez, Enedino & Vicente Marcial Cerqueda. 2000. Neza diidxa': ni gacané binnihuaniisi gu'nda', gucaa ne güi' diidxazá (Vocabulario zapoteco: auxiliar del modelo pedagógico de diálogo cultural y alfabetización). Juchitán, Oaxaca: Centro de Investigación y Desarrollo Binnizá.
  * Kaufman, Terrence. 2016 (Manuscript). Proto-Sapotek(an) Reconstructions.
  * Marcial Cerqueda, Vicente. 2014 ms. Plan de acción para el impulso de la lengua zapoteca en el Programa de Gobierno Municipal 2014-2016.
  * Ordorica, M., C. Rodríguez, B. Velázquez, and I. Maldonado. 2009. El índice de reemplazo etnolingüístico entre la población indígena de México, *Desacatos*, núm. 29, enero-abril 2009, pp. 123-140.
- * Pérez Báez, G. 2019. Comparison types in the semantic extension of Diidxazá body part terms. *Cognitive Science* 43. ISSN: 1551-6709 online, DOI: 10.1111/cogs.12764.
+ * Oudijk, M. 2012. ¿Eran los binnizá gente de las nubes?. Ponencia presentada en el  V Coloquio sobre Lengua Otomangues y Vecinas. Centro Académico y Cultural San Pablo, Oaxaca.Pérez Báez, G. 2019. Comparison types in the semantic extension of Diidxazá body part terms. *Cognitive Science* 43. ISSN: 1551-6709 online, DOI: 10.1111/cogs.12764.
+ * Pérez Báez, G. 2019. Comparison types in the semantic extension of Didxazá body part terms. *Cognitive Science* 43. ISSN: 1551-6709 online, DOI: 10.1111/cogs.12764.
  * Pérez Báez, G. 2018. Linguistic diversity, language vitality and the advancement of Linguistics as a science. *Acta Linguistica Hafniensia*, pp. 180–207. DOI: 10.1080/03740463.2018.1434730.
  * Pérez Báez, G. 2015. Morphological valence-changing processes in Juchitán Zapotec. In N. Operstein and A. H. Sonnenschein (Eds.) *Valence Changes in Zapotec: Synchrony, diachrony, typology*, pp. 93–116. *Typological Studies in Language*, 110. Amsterdam: John Benjamins.
  * Pérez Báez, G. 2011. Spatial frames of reference preferences in Juchitán Zapotec. In C. K. O’Meara and G. Pérez Báez (Eds.) *Spatial frames of reference in languages of Mesoamerica.* *Language Sciences 33*, pp. 943–960.
- * Pérez Báez, G. and T. Kaufman (compilers), with V. Cata, K. Velasco Gutierrez, R. López Cartas, F. Sánchez López, H. de Korne, R. G. López López, G. Morales Carranza, V. Orozco Trujillo, K. Riestenberg, P. Trujillo Vera, A. J. Reyes García and K. Riestenberg and D. E. Vicente Jiménez. 2019. La Ventosa Diidxazá Lexico-Botanical Dictionary. *Dictionaria* 9. 1-952. DOI: 10.5281/zenodo.3451857 (Available online at <https://dictionaria.clld.org/contributions/diidxaza>).
+ * Pérez Báez, G. and T. Kaufman (compilers), with V. Cata, K. Velasco Gutierrez, R. López Cartas, F. Sánchez López, H. de Korne, R. G. López López, G. Morales Carranza, V. Orozco Trujillo, K. Riestenberg, P. Trujillo Vera, A. J. Reyes García and K. Riestenberg and D. E. Vicente Jiménez. 2019. La Ventosa Didxazá Lexico-Botanical Dictionary. *Dictionaria* 9. 1-952. DOI: 10.5281/zenodo.3451857 (Available online at <https://dictionaria.clld.org/contributions/diidxaza>).
+ * Pérez Báez, G., V. Cata and J. J. Bueno Holle. 2015. Xneza Didxazá: Retos en la escritura del zapoteco del Istmo vistos desde el texto Teria. Tlalocan XX, pp. 135–172. <https://revistas-filologicas.unam.mx/tlalocan/index.php/tl/article/view/241>.
  * Pérez Báez, Gabriela y Terrence Kaufman. 2016. Verbal classification in Juchitán Zapotec. *Anthropological Linguistics* 58:3, pp. 217–257
  * Pickett, Velma, Cheryl Black, and Vicente Marcial Cerqueda. 2001. Gramática popular del zapoteco del Istmo. Juchitán, Oaxaca, México: Centro de Investigación y Desarrollo Binnizá A.C.; Tucson, Arizona, E.U.A.: Instituto Lingüístico de Verano A.C. <http://www.sil.org/mexico/zapoteca/istmo/G023a-GramaticaZapIstmo-ZAI.htm> accesada por última vez en January 2018.
  * Smith Stark, T. C. (2007). Algunas isoglosas zapotecas. In C. Buenrostro, S. Herrera Castro, Y. Lastra, F. Nava, J. J. Rendón, O. Schumann, et al. (Eds.), Memorias del III Coloquio Internacional de Lingüística Mauricio Swadesh (pp. 69–133). México, D.F.: Universidad Nacional Autónoma de México and Instituto Nacional de Lenguas Indígenas.

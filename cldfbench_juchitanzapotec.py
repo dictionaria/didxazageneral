@@ -776,13 +776,13 @@ class Dataset(BaseDataset):
             'adjectives': 251,
         }
         with open(self.raw_dir / 'intro.md', 'w', encoding='utf-8') as f:
-            f.write('## Diidxaza–Spanish–English Dictionary\n\n')
+            f.write('## Didxazá–Spanish–English Dictionary\n\n')
             f.write('Para la introducción en su versión en español, pulse ')
             f.write('[aquí](#diccionario-diidxaza-castellano-ingles).\n\n')
             f.write(intro_template_en.substitute(
                 ChainMap(intro_params_en, default_params)))
             f.write('\n<a id="diccionario-diidxaza-castellano-ingles"></a>\n')
-            f.write('## Diccionario Diidxaza–Castellano–Inglés\n\n')
+            f.write('## Diccionario Didxazá–Castellano–Inglés\n\n')
             f.write(intro_template_sp.substitute(
                 ChainMap(intro_params_sp, default_params)))
 
