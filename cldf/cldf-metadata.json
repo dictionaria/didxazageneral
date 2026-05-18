@@ -9,26 +9,26 @@
     "dc:creator": "Gabriela P\u00e9rez B\u00e1ez and Terrence Kaufman and Christian Brendel",
     "dc:identifier": "https://dictionaria.clld.org/contributions/juchitanzapotec",
     "dc:license": "https://creativecommons.org/licenses/by/4.0/",
-    "dc:title": "Diidxaza\u2013Spanish\u2013English Dictionary",
+    "dc:title": "Didxaz\u00e1\u2013Spanish\u2013English Dictionary",
     "dcat:accessURL": "https://github.com/dictionaria/juchitanzapotec",
     "prov:wasDerivedFrom": [
         {
             "rdf:about": "https://github.com/dictionaria/juchitanzapotec",
             "rdf:type": "prov:Entity",
-            "dc:created": "9ac14c7",
+            "dc:created": "9dadac3",
             "dc:title": "Repository"
         },
         {
             "rdf:about": "https://github.com/glottolog/glottolog",
             "rdf:type": "prov:Entity",
-            "dc:created": "v5.2",
+            "dc:created": "v5.3",
             "dc:title": "Glottolog"
         }
     ],
     "prov:wasGeneratedBy": [
         {
             "dc:title": "python",
-            "dc:description": "3.10.19"
+            "dc:description": "3.10.20"
         },
         {
             "dc:title": "python-packages",
