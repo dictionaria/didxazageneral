@@ -168,9 +168,23 @@ $orthography
 
 *Table 4. Orthographic representation of consonants*
 
-In the *Alfabeto Popular*, tones are not systematically represented because it is argued that speakers of the language can disambiguate without the need for tonal representation. Instead, an acute accent is used to mark the phonetic prominence of a vowel segment, which is sometimes the result of a high tone and sometimes of the predictable lengthening of a vowel. Consequently, the use of the acute accent in the *Alfabeto Popular* compromises the principle of use of a diacritic to represent one and only one phonological feature.
+In the *Alfabeto Popular*, tones are not systematically represented because it
+is argued that speakers of the language can disambiguate without the need for
+tonal representation. Instead, an acute accent is used to mark the phonetic
+prominence of a vowel segment, which is sometimes the result of a high tone and
+sometimes of the predictable lengthening of a vowel. Consequently, the use of
+the acute accent in the *Alfabeto Popular* compromises the principle of use of
+a diacritic to represent one and only one phonological feature.
 
-The *Norma* (Cata et al 2016 ms) proposes a way to represent tones that follows the aforementioned principle. This is consistent with the recommendation of the *Alfabeto Popular* regarding the use of diacritics for the purpose of comprehensive language documentation. Furthermore, it is compatible with the PDLMA orthography. In both the *Norma* and the PDLMA orthography, a low tone is unmarked because it is the most frequent tone. A high tone is marked with an acute accent in the *Norma* and with an exclamation point in the PDLMA. A rising tone is marked with a grave accent in the *Norma* and with an asterisk in the PDLMA. This is shown in Table 5.
+The *Norma* (Cata et al 2016 ms) proposes a way to represent tones that follows
+the aforementioned principle. This is consistent with the recommendation of the
+*Alfabeto Popular* regarding the use of diacritics for the purpose of
+comprehensive language documentation. Furthermore, it is compatible with the
+PDLMA orthography. In both the *Norma* and the PDLMA orthography, a low tone is
+unmarked because it is the most frequent tone. A high tone is marked with an
+acute accent in the *Norma* and with an exclamation point in the PDLMA. A rising
+tone is marked with a grave accent in the *Norma* and with an asterisk in the
+PDLMA. This is shown in Table 5.
 
 <table class="table table-bordered">
   <tr><th>Tone</th><th colspan="2"><em>Norma</em></th><th colspan="2">PDLMA</th></tr>
@@ -181,27 +195,123 @@ The *Norma* (Cata et al 2016 ms) proposes a way to represent tones that follows 
 
 *Table 5. Orthographic representation of tone*
 
-The PDLMA orthography differs from the *Norma* in a number of ways. Glottalized vowels are represented with a number 7 after the vowel, as in *gye7* ‘flower’, while the *Norma* uses an apostrophe, as in *guie’* ‘flower’. It should be noted that most of the data in the dictionary were provided by members of the La Ventosa community. In their variant of Didxazá, laryngealization in the first syllable of a disyllabic root predicts laryngealization in the vowel of the following syllable. This was documented in the PDLMA orthography to avoid repeating the marker of predictable glottal closure. However, the *Norma* (Cata et al. 2016 ms) does not use this convention because not all variants of Didxazá exhibit the same phonotactics. This results in what might appear to be a discrepancy between the orthographic representation of the *Norma* and the PDLMA, as in the case of *gui’xhi’* ‘mountain, hill, forest’ according to the *Norma* and *gi7xi* in the PDLMA.
+The PDLMA orthography differs from the *Norma* in a number of ways. Glottalized
+vowels are represented with a number 7 after the vowel, as in *gye7* ‘flower’,
+while the *Norma* uses an apostrophe, as in *guie’* ‘flower’. It should be noted
+that most of the data in the dictionary were provided by members of the La
+Ventosa community. In their variant of Didxazá, laryngealization in the first
+syllable of a disyllabic root predicts laryngealization in the vowel of the
+following syllable. This was documented in the PDLMA orthography to avoid
+repeating the marker of predictable glottal closure. However, the *Norma* (Cata
+et al. 2016 ms) does not use this convention because not all variants of Didxazá
+exhibit the same phonotactics. This results in what might appear to be
+a discrepancy between the orthographic representation of the *Norma* and the
+PDLMA, as in the case of *gui’xhi’* ‘mountain, hill, forest’ according to the
+*Norma* and *gi7xi* in the PDLMA.
 
-A considerable challenge for the lexicography of Didxazá is the representation of lexical compounds. This is because no segmental or phonological properties, nor any phonological rules, have been found that formally distinguish lexical compounds from any other sequence of lexemes (Pérez Báez et al., 2015). Extensive syntactic tests (ibid.) were carried out in this dictionary to determine whether a sequence of lexemes constitutes a lexical compound that should be represented as a single orthographic word, a phrase lexeme with two or more orthographic words, or simply a compositional sequence of lexemes that does not require a lexical entry. Not all tests yielded clear results, and not all sequences could be subjected to this diagnostic process.
+A considerable challenge for the lexicography of Didxazá is the representation
+of lexical compounds. This is because no segmental or phonological properties,
+nor any phonological rules, have been found that formally distinguish lexical
+compounds from any other sequence of lexemes (Pérez Báez et al., 2015).
+Extensive syntactic tests (ibid.) were carried out in this dictionary to
+determine whether a sequence of lexemes constitutes a lexical compound that
+should be represented as a single orthographic word, a phrase lexeme with two or
+more orthographic words, or simply a compositional sequence of lexemes that does
+not require a lexical entry. Not all tests yielded clear results, and not all
+sequences could be subjected to this diagnostic process.
 
-To the extent that these tests clarified which lexical entries were composed of lexical compounds, these presented an additional challenge. In rapid speech, the laryngealization of vowels is often reduced; therefore, any compound with laryngilized vowels, as well as any sequence of lexemes with the same vowels, has the same phonetic realization, resulting in a simplified laryngealization. The *Alfabeto Popular* and the *Norma* stipulate that this simplification must be represented in lexical compounds, resulting in the representation of glottalized and rearticulated vowels as modal vowels. However, this presents a considerable difficulty for the lexicography of the language.
+To the extent that these tests clarified which lexical entries were composed of
+lexical compounds, these presented an additional challenge. In rapid speech, the
+laryngealization of vowels is often reduced; therefore, any compound with
+laryngilized vowels, as well as any sequence of lexemes with the same vowels,
+has the same phonetic realization, resulting in a simplified laryngealization.
+The *Alfabeto Popular* and the *Norma* stipulate that this simplification must
+be represented in lexical compounds, resulting in the representation of
+glottalized and rearticulated vowels as modal vowels. However, this presents
+a considerable difficulty for the lexicography of the language.
 
-First, the orthographic distinction stipulated by the *Alfabeto Popular* and the *Norma* suggests a distinction in the phonetic realization of word sequences compared to compounds, which, as already established, does not appear to exist (Pérez Báez et al., 2015). Second, this stipulation does not adhere to the different lexeme structures that the empirical evidence has revealed. Third, considering the decline in the vitality of Didxazá, presenting two orthographic representations of the same root without a supporting phonological rule considerably complicates any literacy instruction process for heritage speakers.
+First, the orthographic distinction stipulated by the *Alfabeto Popular* and the
+*Norma* suggests a distinction in the phonetic realization of word sequences
+compared to compounds, which, as already established, does not appear to exist
+(Pérez Báez et al., 2015). Second, this stipulation does not adhere to the
+different lexeme structures that the empirical evidence has revealed. Third,
+considering the decline in the vitality of Didxazá, presenting two orthographic
+representations of the same root without a supporting phonological rule
+considerably complicates any literacy instruction process for heritage speakers.
 
-Considering all of this, and consistent with the principle of fully documenting the language as outlined in the *Alfabeto Popular*, Pérez Báez has proposed an orthographic representation of compound words that adheres to the empirical evidence available to date, even if it differs from the *Alfabeto Popular* and the *Norma*. Pérez Báez has made this decision, aware that the final word rests with the language community. Therefore, anticipating the formal adoption of the *Norma* in the future, the data presented in the dictionary has been prepared with the greatest possible consistency so that, if necessary, automated modifications can be made should the *Norma*, once formally adopted, so stipulate.
+Considering all of this, and consistent with the principle of fully documenting
+the language as outlined in the *Alfabeto Popular*, Pérez Báez has proposed an
+orthographic representation of compound words that adheres to the empirical
+evidence available to date, even if it differs from the *Alfabeto Popular* and
+the *Norma*. Pérez Báez has made this decision, aware that the final word rests
+with the language community. Therefore, anticipating the formal adoption of the
+*Norma* in the future, the data presented in the dictionary has been prepared
+with the greatest possible consistency so that, if necessary, automated
+modifications can be made should the *Norma*, once formally adopted, so
+stipulate.
 
-Regarding word structure and prosodic stress, the PDLMA orthography rigorously documents both. Prosodic stress is predictable based on root structure. However, it is represented in the PDLMA orthography to provide the most comprehensive documentation possible, as this may be necessary for a variety of interests among speakers, students, and language analysts. A hyphen marks a boundary between a root and other extrametrical affixes. A plus sign marks a clitic. A dot marks a boundary between morphemes within the same CV(CV) syllable or prosodic unit. These and other symbols used in the dictionary are listed in Table 6.
+Regarding word structure and prosodic stress, the PDLMA orthography rigorously
+documents both. Prosodic stress is predictable based on root structure. However,
+it is represented in the PDLMA orthography to provide the most comprehensive
+documentation possible, as this may be necessary for a variety of interests
+among speakers, students, and language analysts. A hyphen marks a boundary
+between a root and other extrametrical affixes. A plus sign marks a clitic.
+A dot marks a boundary between morphemes within the same CV(CV) syllable or
+prosodic unit. These and other symbols used in the dictionary are listed in
+Table 6.
 
 $symbols
 
 *Table 6. Symbols used*
 
-Now, the name given to the language by its communities, as stipulated in the *Norma*, is Didxazá. This representation contains two analytical elements that empirical evidence does not support. The first is the aforementioned process of vowel simplification in compounds. Didxazá is a compound comprised of *diidxa* ‘word’ and *za*, a morpheme whose gloss presents an analytical challenge. Currently, *za* can represent two homophones, ‘cloud’ and ‘lard’. However, as Oudijk (2012) explains, the morpheme has a possible etymology that does not confirm the glosses ‘cloud’ nor ‘lard’, and that opens the possibility of glosses pointing to concepts of reciprocity and social relationship. Regardless of this analysis, which remains inconclusive, the morpheme is monosyllabic, with a low-tone modal vowel. In a syllable of this structure word-final, the vowel's resonance creates the perception of a prolonged duration. In the *Alfabeto Popular*, this phonetic realization refers to point “j) For the accentuation of Zapotec words, the orthographic accent will be used as employed in Spanish, when the case requires it.” (my translation). However, no phonological or orthographic rules are detailed to determine when such use would be required. Furthermore, as already established, the prosodic accent of Didxazá and that of Spanish obey a series of phonotactic and lexical aspects that are not at all compatible with each other. Since any modal vowel at the end of a word has an extended resonance, the prominence of said vowel is predictable and does not require any orthographic representation. Moreover, the use of the acute accent in this case would compete with the representation of the high tone, which is not predictable and requires consistent orthographic representation.
+Now, the name given to the language by its communities, as stipulated in the
+*Norma*, is Didxazá. This representation contains two analytical elements that
+empirical evidence does not support. The first is the aforementioned process of
+vowel simplification in compounds. Didxazá is a compound comprised of *diidxa*
+‘word’ and *za*, a morpheme whose gloss presents an analytical challenge.
+Currently, *za* can represent two homophones, ‘cloud’ and ‘lard’. However, as
+Oudijk (2012) explains, the morpheme has a possible etymology that does not
+confirm the glosses ‘cloud’ nor ‘lard’, and that opens the possibility of
+glosses pointing to concepts of reciprocity and social relationship. Regardless
+of this analysis, which remains inconclusive, the morpheme is monosyllabic, with
+a low-tone modal vowel. In a syllable of this structure word-final, the vowel's
+resonance creates the perception of a prolonged duration. In the *Alfabeto
+Popular*, this phonetic realization refers to point “j) For the accentuation of
+Zapotec words, the orthographic accent will be used as employed in Spanish, when
+the case requires it.” (my translation). However, no phonological or
+orthographic rules are detailed to determine when such use would be required.
+Furthermore, as already established, the prosodic accent of Didxazá and that of
+Spanish obey a series of phonotactic and lexical aspects that are not at all
+compatible with each other. Since any modal vowel at the end of a word has an
+extended resonance, the prominence of said vowel is predictable and does not
+require any orthographic representation. Moreover, the use of the acute accent
+in this case would compete with the representation of the high tone, which is
+not predictable and requires consistent orthographic representation.
 
-Given the above, this dictionary would have preferred to represent the name of the language as *Diidxaza*. However, although the empirical evidence presented in this dictionary is not compatible with the orthographic representation *didxazá*, the latter is favored here in respectful consideration of the decades of use it has had among the language communities and the fact that it is the representation stipulated by both the *Alfabeto Popular* and the *Norma*.
+Given the above, this dictionary would have preferred to represent the name of
+the language as *Diidxaza*. However, although the empirical evidence presented
+in this dictionary is not compatible with the orthographic representation
+*didxazá*, the latter is favored here in respectful consideration of the decades
+of use it has had among the language communities and the fact that it is the
+representation stipulated by both the *Alfabeto Popular* and the *Norma*.
 
-A final topic to address in this section is the representation of loanwords, especially those introduced from Spanish in recent times. The *Norma* stipulates that loanwords that have been adapted to the phonology of the language should be written following the Didxazá orthographic systemt, while loanwords that have not yet been adapted should be written according to the orthographic rules of the source language. The research conducted for this dictionary shows that every loanword from Spanish, whether recent or from centuries past, has been adapted to the Didxazá phonology in one way or another. Contemporary loanwords often include consonants not present in the Didxazá phonological inventory and even retain Spanish syllabic structures that are not part of the phonotactics of Didxazá. This is why more recent loanwords may give the impression of not being adapted. However, in these loanwords, the Spanish prosodic accent is consistently adapted by speakers to the Didxazá tonal system: the stressed syllable is assigned a rising tone. This demonstrates a process of phonological adaptation or Zapotecization, which is why in this dictionary we have chosen to adapt all loanwords to the orthography of Didxazá. The exception is the case of official names of people and places.
+A final topic to address in this section is the representation of loanwords,
+especially those introduced from Spanish in recent times. The *Norma* stipulates
+that loanwords that have been adapted to the phonology of the language should be
+written following the Didxazá orthographic systemt, while loanwords that have
+not yet been adapted should be written according to the orthographic rules of
+the source language. The research conducted for this dictionary shows that every
+loanword from Spanish, whether recent or from centuries past, has been adapted
+to the Didxazá phonology in one way or another. Contemporary loanwords often
+include consonants not present in the Didxazá phonological inventory and even
+retain Spanish syllabic structures that are not part of the phonotactics of
+Didxazá. This is why more recent loanwords may give the impression of not being
+adapted. However, in these loanwords, the Spanish prosodic accent is
+consistently adapted by speakers to the Didxazá tonal system: the stressed
+syllable is assigned a rising tone. This demonstrates a process of phonological
+adaptation or Zapotecization, which is why in this dictionary we have chosen to
+adapt all loanwords to the orthography of Didxazá. The exception is the case of
+official names of people and places.
 
 ### Meaning descriptions
 
@@ -425,7 +535,15 @@ Developing Spanish and English meaning descriptions required at times expertise
 in these two languages that went above my own.  Víctor Cata and Olivia Garral
 Pérez consulted with me on especially challenging entries. Olivia Garral also produced the English translation of this Introduction based on the Spanish version.
 
-This dictionary contains approximately 10,000 examples with Spanish translations based on translations provided by the community members who originally gave the examples. The Didxazá examples were meticulously reviewed along with their Spanish translations, and were also translated into English for the dictionary. The Didxazá examples and their Spanish versions were proofread primarily by Nelson Guerra, as well as by Pérez Báez. Most of the English translations of the examples were done by Olivia Garral based on the Spanish translations and subsequently reviewed by Pérez Báez to ensure compatibility with the Didxazá examples.
+This dictionary contains approximately 10,000 examples with Spanish translations
+based on translations provided by the community members who originally gave the
+examples. The Didxazá examples were meticulously reviewed along with their
+Spanish translations, and were also translated into English for the dictionary.
+The Didxazá examples and their Spanish versions were proofread primarily by
+Nelson Guerra, as well as by Pérez Báez. Most of the English translations of the
+examples were done by Olivia Garral based on the Spanish translations and
+subsequently reviewed by Pérez Báez to ensure compatibility with the Didxazá
+examples.
 
 Many undergraduate students have assisted on research, coding and editing tasks.
 Chiara Tornabene and Devin Shiple coded entries corresponding to Spanish
@@ -453,18 +571,18 @@ is.
  * Hinton, L., Nichols, J., & Ohala, J. J. (1994). Sound symbolism. Cambridge University Press.
  * Instituto Nacional de Lenguas Indígenas (INALI). 2008. Catálogo de las Lenguas Indígenas Nacionales: Variantes Lingüísticas de México con sus autodenominaciones y referencias geoestadísticas. Mexico: INALI.
  * International Phonetic Association. 2018. IPA Chart, <http://www.internationalphoneticassociation.org/content/ipa-chart>, available under a Creative Commons Attribution-Sharealike 3.0 Unported License.
- * Jiménez Girón, Eustaquio. 1979. Pa sicca rica Didxazá sti Guidiguie’. Cómo se escribe el Zapoteco de Juchitán. Juchitán de Zaragoza.
- * Jiménez Jiménez, Enedino & Vicente Marcial Cerqueda. 2000. Neza diidxa': ni gacané binnihuaniisi gu'nda', gucaa ne güi' didxazá (Vocabulario zapoteco: auxiliar del modelo pedagógico de diálogo cultural y alfabetización). Juchitán, Oaxaca: Centro de Investigación y Desarrollo Binnizá.
+ * Jiménez Girón, Eustaquio. 1979. Pa sicca rica Diidxaza sti Guidiguie’. Cómo se escribe el Zapoteco de Juchitán. Juchitán de Zaragoza.
+ * Jiménez Jiménez, Enedino & Vicente Marcial Cerqueda. 2000. Neza diidxa': ni gacané binnihuaniisi gu'nda', gucaa ne güi' diidxaza (Vocabulario zapoteco: auxiliar del modelo pedagógico de diálogo cultural y alfabetización). Juchitán, Oaxaca: Centro de Investigación y Desarrollo Binnizá.
  * Kaufman, Terrence. 2016 (Manuscript). Proto-Sapotek(an) Reconstructions.
  * Marcial Cerqueda, Vicente. 2014 ms. Plan de acción para el impulso de la lengua zapoteca en el Programa de Gobierno Municipal 2014-2016.
  * Ordorica, M., C. Rodríguez, B. Velázquez, and I. Maldonado. 2009. El índice de reemplazo etnolingüístico entre la población indígena de México, *Desacatos*, núm. 29, enero-abril 2009, pp. 123-140.
  * Oudijk, M. 2012. ¿Eran los binnizá gente de las nubes?. Ponencia presentada en el  V Coloquio sobre Lengua Otomangues y Vecinas. Centro Académico y Cultural San Pablo, Oaxaca.Pérez Báez, G. 2019. Comparison types in the semantic extension of Diidxazá body part terms. *Cognitive Science* 43. ISSN: 1551-6709 online, DOI: 10.1111/cogs.12764.
- * Pérez Báez, G. 2019. Comparison types in the semantic extension of Didxazá body part terms. *Cognitive Science* 43. ISSN: 1551-6709 online, DOI: 10.1111/cogs.12764.
+ * Pérez Báez, G. 2019. Comparison types in the semantic extension of Diidxaza body part terms. *Cognitive Science* 43. ISSN: 1551-6709 online, DOI: 10.1111/cogs.12764.
  * Pérez Báez, G. 2018. Linguistic diversity, language vitality and the advancement of Linguistics as a science. *Acta Linguistica Hafniensia*, pp. 180–207. DOI: 10.1080/03740463.2018.1434730.
  * Pérez Báez, G. 2015. Morphological valence-changing processes in Juchitán Zapotec. In N. Operstein and A. H. Sonnenschein (Eds.) *Valence Changes in Zapotec: Synchrony, diachrony, typology*, pp. 93–116. *Typological Studies in Language*, 110. Amsterdam: John Benjamins.
  * Pérez Báez, G. 2011. Spatial frames of reference preferences in Juchitán Zapotec. In C. K. O’Meara and G. Pérez Báez (Eds.) *Spatial frames of reference in languages of Mesoamerica.* *Language Sciences 33*, pp. 943–960.
- * Pérez Báez, G. and T. Kaufman (compilers), with V. Cata, K. Velasco Gutierrez, R. López Cartas, F. Sánchez López, H. de Korne, R. G. López López, G. Morales Carranza, V. Orozco Trujillo, K. Riestenberg, P. Trujillo Vera, A. J. Reyes García and K. Riestenberg and D. E. Vicente Jiménez. 2019. La Ventosa Didxazá Lexico-Botanical Dictionary. *Dictionaria* 9. 1-952. DOI: 10.5281/zenodo.3451857 (Available online at <https://dictionaria.clld.org/contributions/diidxaza>).
- * Pérez Báez, G., V. Cata and J. J. Bueno Holle. 2015. Xneza Didxazá: Retos en la escritura del zapoteco del Istmo vistos desde el texto Teria. Tlalocan XX, pp. 135–172. <https://revistas-filologicas.unam.mx/tlalocan/index.php/tl/article/view/241>.
+ * Pérez Báez, G. and T. Kaufman (compilers), with V. Cata, K. Velasco Gutierrez, R. López Cartas, F. Sánchez López, H. de Korne, R. G. López López, G. Morales Carranza, V. Orozco Trujillo, K. Riestenberg, P. Trujillo Vera, A. J. Reyes García and K. Riestenberg and D. E. Vicente Jiménez. 2019. La Ventosa Diidxaza Lexico-Botanical Dictionary. *Dictionaria* 9. 1-952. DOI: 10.5281/zenodo.3451857 (Available online at <https://dictionaria.clld.org/contributions/diidxaza>).
+ * Pérez Báez, G., V. Cata and J. J. Bueno Holle. 2015. Xneza Diidxaza: Retos en la escritura del zapoteco del Istmo vistos desde el texto Teria. Tlalocan XX, pp. 135–172. <https://revistas-filologicas.unam.mx/tlalocan/index.php/tl/article/view/241>.
  * Pérez Báez, Gabriela y Terrence Kaufman. 2016. Verbal classification in Juchitán Zapotec. *Anthropological Linguistics* 58:3, pp. 217–257
  * Pickett, Velma, Cheryl Black, and Vicente Marcial Cerqueda. 2001. Gramática popular del zapoteco del Istmo. Juchitán, Oaxaca, México: Centro de Investigación y Desarrollo Binnizá A.C.; Tucson, Arizona, E.U.A.: Instituto Lingüístico de Verano A.C. <http://www.sil.org/mexico/zapoteca/istmo/G023a-GramaticaZapIstmo-ZAI.htm> accesada por última vez en January 2018.
  * Smith Stark, T. C. (2007). Algunas isoglosas zapotecas. In C. Buenrostro, S. Herrera Castro, Y. Lastra, F. Nava, J. J. Rendón, O. Schumann, et al. (Eds.), Memorias del III Coloquio Internacional de Lingüística Mauricio Swadesh (pp. 69–133). México, D.F.: Universidad Nacional Autónoma de México and Instituto Nacional de Lenguas Indígenas.
