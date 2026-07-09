@@ -1,7 +1,7 @@
 ### Objetivos
 
 Este diccionario Didxazá – Castellano – Inglés (Xquiaapà' ró' diidxa' xtì'
-didxazá) tiene como objetivo de proveer la documentación más extensa del lexico
+didxazá) tiene como objetivo de proveer la documentación más extensa del léxico
 del didxazá a la fecha. Este diccionario es el resultado de esfuerzos durante
 décadas para documentar didxazá como es hablado en las comunidades de La
 Ventosa, Santa María Xadani y Juchitán de Zaragoza en el Istmo de Tehuantepec,
@@ -21,12 +21,36 @@ categorías, el diccionario incluye:
    gramaticales y de los gentilicios, topónimos,  nombres propios y simbolismo
    fonológico.
 
+Muchas de las entradas incluyen frases de ejemplo que ilustran su uso. Cabe
+señalar, no obstante, que estas frases fueron seleccionadas de un corpus más
+amplio con el fin de documentar pruebas fonológicas, morfológicas, sintácticas
+y/o léxicas que se realizaron para una representación óptima de las entradas.
+
 Este diccionario complementa el diccionario especializado Diccionario
 léxico-botánico del diidxazá en La Ventosa, que contiene **952** entradas
 etnobotánicas
 ([Pérez Báez et al 2019](https://dictionaria.clld.org/contributions/diidxaza)).
 Este diccionario también incluye entradas del diccionario etnobotánico cuando
 éstas representan léxico que uno esperaría encontrar en un diccionario general.
+
+El objetivo principal de este proyecto es el de contribuir a la conservación del
+didxazá como lengua vital de las comunidades zapotecas del Istmo de Tehuantepec
+en México y de aquellos que se encuentren en la diáspora. Ahora bien, es común
+que los diccionarios se consideren como una autoridad en materia del uso de una
+lengua. Sin embargo, es indispensable no tomar este trabajo como tal, por varias
+razones. La primera es que la labor de síntesis fue realizada por parte de
+lingüistas que no son parte de la comunidad de habla del didxazá. Como humanos,
+y como personas externas a la comunidad de habla, seguramente habrán cometido
+errores y/o omisiones.  La segunda es que, aunque se trabajó con numerosos
+miembros de la comunidad de habla, de ninguna manera se cubrió la diversidad
+dialectal de las comunidades de habla en toda su extensión. Los compiladores de
+este diccionario le ruegan a todo lector y usuario de éste que en cualquier
+momento en que se pudiera tener una duda entre el habla de una persona de la
+comunidad de habla y el diccionario, ésta debe atribuirse a la diversidad
+dialectal de la lengua. Por lo tanto, el habla de la persona no debe
+invalidarse. Al contrario, el habla de todos quienes conforman las comunidades
+de habla del didxazá debe validarse como prioritaria por encima del contenido
+que presenta este diccionario.
 
 ### Historia del proyecto y sus contribuidores
 
@@ -53,7 +77,7 @@ en 2010. Falleció el 3 de marzo de 2022.
 Pérez Báez se encargó de la investigación de campo adicional bajo el patrocinio
 de dos proyectos. El primero es el proyecto
 [*Spatial Language and Cognition in Mesoamerica*](https://www.acsu.buffalo.edu/~jb77/Mesospace.htm)
- (NSF Award No.  BCS-0723694, PI J. Bohnemeyer), que involucró trabajos
+(NSF Award No.  BCS-0723694, PI J. Bohnemeyer), que involucró trabajos
 experimentales de comunicación explorando términos para las partes del cuerpo,
 lenguaje espacial, metáforas y metonimia. Los resultados fueron publicados en
 Pérez Báez (2011, 2018, 2019), Bohnemeyer et al (2015), Alsehri et al (2018),
@@ -538,7 +562,8 @@ $sound_symbolism
 ### Reconocimientos
 
 Pérez Báez quisiera reconocer las muchas personas y entidades que hicieron
-posible este trabajo.
+posible este trabajo. Al mismo tiempo, debe quedar claro que cualquier error
+u omisión es ultimadamente la responsabilidad de la compiladora principal.
 
 Esta investigación se inició como parte del PDLMA. En momentos distintos se
 agregaron datos adicionales generados dentro del proyecto *Spatial Language and
@@ -586,9 +611,9 @@ su lengua y de la historia del pueblo Binniza del Istmo de Tehuantepec.
 
 Las descripciones de significado tanto en inglés como en castellano requirieron
 en ciertos momentos de una especialización en las dos lenguas que sobrepasaba
-mis conocimientos. Víctor Cata y Olivia Garral consultaron conmigo en entradas
-particularmente difíciles. También se le agradece a Olivia Garral por esta
-traducción al castellano de la introducción al diccionario.
+mis conocimientos. Víctor Cata y Olivia Garral Pérez consultaron conmigo en
+entradas particularmente difíciles. También se le agradece a Olivia Garral Pérez
+por esta traducción al castellano de la introducción al diccionario.
 
 Este diccionario cuenta con unos 10,000 ejemplos con traducciones al castellano
 redactadas con base en traducciones proporcionadas por los colaboradores que
@@ -597,20 +622,34 @@ revisados junto con sus traducciones al castellano además de que para el
 diccionario se tradujeron también al inglés. La labor de revisión de estilo de
 los ejemplos en didxazá y su versión en castellano fue realizada en su gran
 mayoría por el Maestro Nelson Guerra, así como por Pérez Báez. La mayoría de las
-traducciones de los ejemplos al inglés fue realizada por Olivia Garral a partir
-de la traducción de los ejemplos en castellano, y revisada posteriormente por
-Pérez Báez para asegurar la compatibilidad con los ejemplos en didxazá.
+traducciones de los ejemplos al inglés fue realizada por Olivia Garral Pérez
+a partir de la traducción de los ejemplos en castellano, y revisada
+posteriormente por Pérez Báez para asegurar la compatibilidad con los ejemplos
+en didxazá.
 
 Varios estudiantes de licenciatura han asistido en la investigación,
 codificación, y trabajos de edición. Chiara Tornabene y Devin Shiple codificaron
 entradas correspondientes a préstamos del castellano. Anne Musica se ocupó de
 numerosos trabajos de edición con el objetivo de asegurar la consistencia de la
-estructura de la representación de los datos. Olivia Garral contribuyó al
+estructura de la representación de los datos. Olivia Garral Pérez contribuyó al
 desarrollo de las categorías semánticas, e implementó la codificación a través
 del diccionario. Igualmente escribió las descripciones de significado para los
 nombres propios y simbolismos fonológicos además de revisar el diccionario
 entero con el propósito de corregir errores tipográficos y mejorar las
 traducciones si fuese necesario.
+
+Cabe agradecer a los editores y al equipo de Dictionaria por ofrecer un espacio
+académico y sometido a revisión por pares para la publicación de este
+diccionario. El esmero y la paciencia de Johannes Englisch fueron fundamentales
+durante la fase final de la labor editorial.
+
+Los últimos dos años de trabajo lexicográfico fueron particularmente exigentes.
+Pérez Báez requirió de apoyo para contrarrestar el impacto físico del tiempo
+frente a la computadora tecleando durante cientos de sesiones de trabajo
+continuo. Por lo tanto, agradece a Grégoire Ohlmann del Cabinet de
+kinésithérapie Vibe, así como al personal de acondicionamiento físico y de
+bienestar de los Bains Municipaux de Strasbourg. Sin estos, el trabajo hubiera
+tenido que ser detenido indefinidamente.
 
 Y de manera muy personal, deseo expresar mi agradecimiento a mi esposo y mi
 hija. Mucho de mi tiempo documentando el didxazá significaba atención desviada

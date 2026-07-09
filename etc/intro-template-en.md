@@ -18,11 +18,33 @@ Spanish and US English.  Among other categories, the dictionary includes:
    derivational patterns in addition to other grammatical categories as well as
    demonyms, toponyms, proper names, and sound symbolic forms.
 
+Many of the entries have example phrases illustrating use.  It should be noted,
+however, that the bulk of the example phrases were chosen from a larger corpus
+to reflect phonological, morphological, syntactic and/or lexical tests needed
+for the optimal representation of headwords.
+
 This dictionary complements the specialized La Ventosa Didxazá Lexico-Botanical
 Dictionary which contains **952** ethnobotanical entries
 ([Pérez Báez et al 2019](https://dictionaria.clld.org/contributions/diidxaza)).
 It also includes some entries from the ethnobotanical dictionary that would be
 expected in a general dictionary.
+
+The primary objective of this project is to contribute to the preservation of
+Didxazá as a vital language for the Zapotec communities of the Isthmus of
+Tehuantepec in Mexico and for those in the diaspora.  While dictionaries are
+often regarded as authorities on language use, it is essential not to view this
+work in that light, for several reasons.  First, the synthesis done for this
+dictionary was carried out by linguists who are not members of the Didxazá
+language community; as humans external to that community, they will have
+undoubtedly made errors or omissions.  Second, although the compilers worked
+with numerous members of the language community, they by no means fully captured
+the language's dialectal diversity.  The compilers ask every reader and user to
+bear in mind that if a discrepancy arises between the speech of a community
+member and the dictionary, it should be attributed to dialectal diversity.
+Thus, the speech of a community member, if it diverges from what is presented in
+this dictionary, should not be considered invalid.  On the contrary, the speech
+of all members of the Didxazá-speaking communities should be prioritized over
+the content presented in this dictionary.
 
 ### Project history and contributors
 
@@ -67,10 +89,10 @@ interested parties.  Some contributions emerged from other long-standing
 collaborations.  Word of mouth facilitated the participation of numerous other
 contributors.  Thus, this dictionary encompasses knowledge about Didxazá shared
 over the years by more than 20 speakers of the language.  Table 1 lists the
-names of all the contributors of Didxazá knowledge, along with the
-corresponding codes used in the dictionary to credit them, and their community of origin.  In the
-dictionary, each of these codes is followed by two digits for the year in which
-the language data was provided.
+names of all the contributors of Didxazá knowledge, along with the corresponding
+codes used in the dictionary to credit them, and their community of origin.  In
+the dictionary, each of these codes is followed by two digits for the year in
+which the language data was provided.
 
 $contributors
 
@@ -177,14 +199,14 @@ the acute accent in the *Alfabeto Popular* compromises the principle of use of
 a diacritic to represent one and only one phonological feature.
 
 The *Norma* (Cata et al 2016 ms) proposes a way to represent tones that follows
-the aforementioned principle. This is consistent with the recommendation of the
+the aforementioned principle.  This is consistent with the recommendation of the
 *Alfabeto Popular* regarding the use of diacritics for the purpose of
-comprehensive language documentation. Furthermore, it is compatible with the
-PDLMA orthography. In both the *Norma* and the PDLMA orthography, a low tone is
-unmarked because it is the most frequent tone. A high tone is marked with an
-acute accent in the *Norma* and with an exclamation point in the PDLMA. A rising
-tone is marked with a grave accent in the *Norma* and with an asterisk in the
-PDLMA. This is shown in Table 5.
+comprehensive language documentation.  Furthermore, it is compatible with the
+PDLMA orthography.  In both the *Norma* and the PDLMA orthography, a low tone is
+unmarked because it is the most frequent tone.  A high tone is marked with an
+acute accent in the *Norma* and with an exclamation point in the PDLMA.
+A rising tone is marked with a grave accent in the *Norma* and with an asterisk
+in the PDLMA.  This is shown in Table 5.
 
 <table class="table table-bordered">
   <tr><th>Tone</th><th colspan="2"><em>Norma</em></th><th colspan="2">PDLMA</th></tr>
@@ -195,46 +217,46 @@ PDLMA. This is shown in Table 5.
 
 *Table 5. Orthographic representation of tone*
 
-The PDLMA orthography differs from the *Norma* in a number of ways. Glottalized
+The PDLMA orthography differs from the *Norma* in a number of ways.  Glottalized
 vowels are represented with a number 7 after the vowel, as in *gye7* ‘flower’,
-while the *Norma* uses an apostrophe, as in *guie’* ‘flower’. It should be noted
-that most of the data in the dictionary were provided by members of the La
-Ventosa community. In their variant of Didxazá, laryngealization in the first
+while the *Norma* uses an apostrophe, as in *guie’* ‘flower’.  It should be
+noted that most of the data in the dictionary were provided by members of the La
+Ventosa community.  In their variant of Didxazá, laryngealization in the first
 syllable of a disyllabic root predicts laryngealization in the vowel of the
-following syllable. This was documented in the PDLMA orthography to avoid
-repeating the marker of predictable glottal closure. However, the *Norma* (Cata
+following syllable.  This was documented in the PDLMA orthography to avoid
+repeating the marker of predictable glottal closure.  However, the *Norma* (Cata
 et al. 2016 ms) does not use this convention because not all variants of Didxazá
-exhibit the same phonotactics. This results in what might appear to be
+exhibit the same phonotactics.  This results in what might appear to be
 a discrepancy between the orthographic representation of the *Norma* and the
 PDLMA, as in the case of *gui’xhi’* ‘mountain, hill, forest’ according to the
 *Norma* and *gi7xi* in the PDLMA.
 
 A considerable challenge for the lexicography of Didxazá is the representation
-of lexical compounds. This is because no segmental or phonological properties,
+of lexical compounds.  This is because no segmental or phonological properties,
 nor any phonological rules, have been found that formally distinguish lexical
 compounds from any other sequence of lexemes (Pérez Báez et al., 2015).
 Extensive syntactic tests (ibid.) were carried out in this dictionary to
 determine whether a sequence of lexemes constitutes a lexical compound that
 should be represented as a single orthographic word, a phrase lexeme with two or
 more orthographic words, or simply a compositional sequence of lexemes that does
-not require a lexical entry. Not all tests yielded clear results, and not all
+not require a lexical entry.  Not all tests yielded clear results, and not all
 sequences could be subjected to this diagnostic process.
 
 To the extent that these tests clarified which lexical entries were composed of
-lexical compounds, these presented an additional challenge. In rapid speech, the
-laryngealization of vowels is often reduced; therefore, any compound with
+lexical compounds, these presented an additional challenge.  In rapid speech,
+the laryngealization of vowels is often reduced; therefore, any compound with
 laryngilized vowels, as well as any sequence of lexemes with the same vowels,
 has the same phonetic realization, resulting in a simplified laryngealization.
 The *Alfabeto Popular* and the *Norma* stipulate that this simplification must
 be represented in lexical compounds, resulting in the representation of
-glottalized and rearticulated vowels as modal vowels. However, this presents
+glottalized and rearticulated vowels as modal vowels.  However, this presents
 a considerable difficulty for the lexicography of the language.
 
 First, the orthographic distinction stipulated by the *Alfabeto Popular* and the
 *Norma* suggests a distinction in the phonetic realization of word sequences
 compared to compounds, which, as already established, does not appear to exist
-(Pérez Báez et al., 2015). Second, this stipulation does not adhere to the
-different lexeme structures that the empirical evidence has revealed. Third,
+(Pérez Báez et al., 2015).  Second, this stipulation does not adhere to the
+different lexeme structures that the empirical evidence has revealed.  Third,
 considering the decline in the vitality of Didxazá, presenting two orthographic
 representations of the same root without a supporting phonological rule
 considerably complicates any literacy instruction process for heritage speakers.
@@ -243,75 +265,75 @@ Considering all of this, and consistent with the principle of fully documenting
 the language as outlined in the *Alfabeto Popular*, Pérez Báez has proposed an
 orthographic representation of compound words that adheres to the empirical
 evidence available to date, even if it differs from the *Alfabeto Popular* and
-the *Norma*. Pérez Báez has made this decision, aware that the final word rests
-with the language community. Therefore, anticipating the formal adoption of the
+the *Norma*.  Pérez Báez has made this decision, aware that the final word rests
+with the language community.  Therefore, anticipating the formal adoption of the
 *Norma* in the future, the data presented in the dictionary has been prepared
 with the greatest possible consistency so that, if necessary, automated
 modifications can be made should the *Norma*, once formally adopted, so
 stipulate.
 
 Regarding word structure and prosodic stress, the PDLMA orthography rigorously
-documents both. Prosodic stress is predictable based on root structure. However,
-it is represented in the PDLMA orthography to provide the most comprehensive
-documentation possible, as this may be necessary for a variety of interests
-among speakers, students, and language analysts. A hyphen marks a boundary
-between a root and other extrametrical affixes. A plus sign marks a clitic.
-A dot marks a boundary between morphemes within the same CV(CV) syllable or
-prosodic unit. These and other symbols used in the dictionary are listed in
-Table 6.
+documents both.  Prosodic stress is predictable based on root structure.
+However, it is represented in the PDLMA orthography to provide the most
+comprehensive documentation possible, as this may be necessary for a variety of
+interests among speakers, students, and language analysts.  A hyphen marks
+a boundary between a root and other extrametrical affixes.  A plus sign marks
+a clitic.  A dot marks a boundary between morphemes within the same CV(CV)
+syllable or prosodic unit.  These and other symbols used in the dictionary are
+listed in Table 6.
 
 $symbols
 
 *Table 6. Symbols used*
 
 Now, the name given to the language by its communities, as stipulated in the
-*Norma*, is Didxazá. This representation contains two analytical elements that
-empirical evidence does not support. The first is the aforementioned process of
-vowel simplification in compounds. Didxazá is a compound comprised of *diidxa*
+*Norma*, is Didxazá.  This representation contains two analytical elements that
+empirical evidence does not support.  The first is the aforementioned process of
+vowel simplification in compounds.  Didxazá is a compound comprised of *diidxa*
 ‘word’ and *za*, a morpheme whose gloss presents an analytical challenge.
-Currently, *za* can represent two homophones, ‘cloud’ and ‘lard’. However, as
+Currently, *za* can represent two homophones, ‘cloud’ and ‘lard’.  However, as
 Oudijk (2012) explains, the morpheme has a possible etymology that does not
 confirm the glosses ‘cloud’ nor ‘lard’, and that opens the possibility of
-glosses pointing to concepts of reciprocity and social relationship. Regardless
+glosses pointing to concepts of reciprocity and social relationship.  Regardless
 of this analysis, which remains inconclusive, the morpheme is monosyllabic, with
-a low-tone modal vowel. In a syllable of this structure word-final, the vowel's
-resonance creates the perception of a prolonged duration. In the *Alfabeto
+a low-tone modal vowel.  In a syllable of this structure word-final, the vowel's
+resonance creates the perception of a prolonged duration.  In the *Alfabeto
 Popular*, this phonetic realization refers to point “j) For the accentuation of
 Zapotec words, the orthographic accent will be used as employed in Spanish, when
-the case requires it.” (my translation). However, no phonological or
+the case requires it.” (my translation).  However, no phonological or
 orthographic rules are detailed to determine when such use would be required.
 Furthermore, as already established, the prosodic accent of Didxazá and that of
 Spanish obey a series of phonotactic and lexical aspects that are not at all
-compatible with each other. Since any modal vowel at the end of a word has an
+compatible with each other.  Since any modal vowel at the end of a word has an
 extended resonance, the prominence of said vowel is predictable and does not
-require any orthographic representation. Moreover, the use of the acute accent
+require any orthographic representation.  Moreover, the use of the acute accent
 in this case would compete with the representation of the high tone, which is
 not predictable and requires consistent orthographic representation.
 
 Given the above, this dictionary would have preferred to represent the name of
-the language as *Diidxaza*. However, although the empirical evidence presented
+the language as *Diidxaza*.  However, although the empirical evidence presented
 in this dictionary is not compatible with the orthographic representation
 *didxazá*, the latter is favored here in respectful consideration of the decades
 of use it has had among the language communities and the fact that it is the
 representation stipulated by both the *Alfabeto Popular* and the *Norma*.
 
 A final topic to address in this section is the representation of loanwords,
-especially those introduced from Spanish in recent times. The *Norma* stipulates
-that loanwords that have been adapted to the phonology of the language should be
-written following the Didxazá orthographic systemt, while loanwords that have
-not yet been adapted should be written according to the orthographic rules of
-the source language. The research conducted for this dictionary shows that every
-loanword from Spanish, whether recent or from centuries past, has been adapted
-to the Didxazá phonology in one way or another. Contemporary loanwords often
-include consonants not present in the Didxazá phonological inventory and even
-retain Spanish syllabic structures that are not part of the phonotactics of
-Didxazá. This is why more recent loanwords may give the impression of not being
-adapted. However, in these loanwords, the Spanish prosodic accent is
-consistently adapted by speakers to the Didxazá tonal system: the stressed
-syllable is assigned a rising tone. This demonstrates a process of phonological
-adaptation or Zapotecization, which is why in this dictionary we have chosen to
-adapt all loanwords to the orthography of Didxazá. The exception is the case of
-official names of people and places.
+especially those introduced from Spanish in recent times.  The *Norma*
+stipulates that loanwords that have been adapted to the phonology of the
+language should be written following the Didxazá orthographic system, while
+loanwords that have not yet been adapted should be written according to the
+orthographic rules of the source language.  The research conducted for this
+dictionary shows that every loanword from Spanish, whether recent or from
+centuries past, has been adapted to the Didxazá phonology in one way or another.
+Contemporary loanwords often include consonants not present in the Didxazá
+phonological inventory and even retain Spanish syllabic structures that are not
+part of the phonotactics of Didxazá.  This is why more recent loanwords may give
+the impression of not being adapted.  However, in these loanwords, the Spanish
+prosodic accent is consistently adapted by speakers to the Didxazá tonal system:
+the stressed syllable is assigned a rising tone.  This demonstrates a process of
+phonological adaptation or Zapotecization, which is why in this dictionary we
+have chosen to adapt all loanwords to the orthography of Didxazá.  The exception
+is the case of official names of people and places.
 
 ### Meaning descriptions
 
@@ -470,30 +492,31 @@ $semantic_domains
 ### Unusual semantic domains
 
 The documentation carried out by the PDLMA sought a scope of documentation that
-goes well beyond what most efforts would aim for. Two domains included in this
+goes well beyond what most efforts would aim for.  Two domains included in this
 dictionary that the reader might find unusual are personal names and nicknames,
-and sound symbolic forms. These domains are worthy of documentation for a couple
-of reasons. First, names and nicknames reflect aspects of social relations such
-as kinship, profession, experiences, and individual characteristics –whether
-positive or negative. Second, names and nicknames as well as sound symbolic
-forms exhibit aspects of the phonology of the language that may be missed
-entirely if these domains are not documented. Third, it is the hope that the
-more than 600 sound symbolic forms included in this dictionary will motivate
-their analysis. The value of documenting and studying sound symbolic forms has
-been stated since Hinton et al 1994. Nevertheless, it remains an understudied
-domain, and no works have been published on sound symbolism in Didxazá.
+and sound symbolic forms.  These domains are worthy of documentation for
+a couple of reasons.  First, names and nicknames reflect aspects of social
+relations such as kinship, profession, experiences, and individual
+characteristics –whether positive or negative.  Second, names and nicknames as
+well as sound symbolic forms exhibit aspects of the phonology of the language
+that may be missed entirely if these domains are not documented.  Third, it is
+the hope that the more than 600 sound symbolic forms included in this dictionary
+will motivate their analysis.  The value of documenting and studying sound
+symbolic forms has been stated since Hinton et al 1994.  Nevertheless, it
+remains an understudied domain, and no works have been published on sound
+symbolism in Didxazá.
 
 The fact that sound symbolism forms are not often documented probably owes to
-how challenging it is to represent them orthographically. The PDLMA developed
+how challenging it is to represent them orthographically.  The PDLMA developed
 conventions for their representation which are followed in this dictionary.
 Table 13 lists PDLMA notation conventions relevant to Didxazá sound symbolic
 forms as they appear in the dictionary’s PDLMA field of the Words Extra screen.
 In addition to these, it should be noted that long consonants are written in
 capital letters, voiceless consonants are followed by an h, and voiceless vowels
-are written in capital letters. Table 13 also lists these notation equivalents
+are written in capital letters.  Table 13 also lists these notation equivalents
 in the International Phonetic Alphabet (IPA, International Phonetic Association
 2018) as well as in the Extensions to the International Phonetic Alphabet
-(ExtIPA, Ball et al 2018). These are used in the Headword field of the Words
+(ExtIPA, Ball et al 2018).  These are used in the Headword field of the Words
 screen to complement the conventions of the *Norma*.  It should be noted that
 despite the fact that the ExtIPA characters included in Didxazá sound symbolic
 forms are considered by the International Phonetic Association as belonging to
@@ -506,15 +529,33 @@ $sound_symbolism
 ### Acknowledgements
 
 Pérez Báez would like to acknowledge the many people and entities that have made
-this work possible.
+this work possible.  At the same time, it must be clear that any error or
+omission is ultimately the responsibility of the lead compiler.
 
-This research began as part of the PDLMA. Additional data generated within the *Spatial Language and Cognition in Mesoamerica* project (<https://www.acsu.buffalo.edu/~jb77/Mesospace.htm>) (NSF Award No. BCS-0723694, PI J. Bohnemeyer) were added at different times. Data cleaning was a multi-year process that began in 2010 and was funded by the Smithsonian Institution and its Recovering Voices initiative, the Summer Stipend for Humanities and Creative Arts Faculty at the University of Oregon, and the 2023 Oregon Humanities Center Diversity, Equity, Inclusion, and Accessibility Faculty Research Fellowship. Editing the meaning descriptions in both Spanish and English was made possible by a sabbatical year at the University of Oregon and a grant from the National Endowment for the Humanities Documenting Endangered Languages ​​Fellowship (award # FN-298418). Regrettably, the grant was illegally canceled on April 3, 2025, by the U.S. Department of Government Efficiency. This eliminated the funding intended to establish a collaboration with members of the Didxazá community to proofread approximately 10,000 examples. In response, the Instituto de Lenguas Originarias de Oaxaca (ILEO), under the direction of Víctor Cata, provided the necessary support for the participation of Nelson Guerra, who made it possible to proofread most of the examples in both Didxazá and Spanish.
+This research began as part of the PDLMA.  Additional data generated within the
+*Spatial Language and Cognition in Mesoamerica* project
+(<https://www.acsu.buffalo.edu/~jb77/Mesospace.htm>) (NSF Award No. BCS-0723694,
+PI J. Bohnemeyer) were added at different times.  Data cleaning was a multi-year
+process that began in 2010 and was funded by the Smithsonian Institution and its
+Recovering Voices initiative, the Summer Stipend for Humanities and Creative
+Arts Faculty at the University of Oregon, and the 2023 Oregon Humanities Center
+Diversity, Equity, Inclusion, and Accessibility Faculty Research Fellowship.
+Editing the meaning descriptions in both Spanish and English was made possible
+by a sabbatical year at the University of Oregon and a grant from the National
+Endowment for the Humanities Documenting Endangered Languages Fellowship
+(award # FN-298418).  Regrettably, the grant was illegally canceled on April 3,
+2025, by the U.S. Department of Government Efficiency.  This eliminated the
+funding intended to establish a collaboration with members of the Didxazá
+community to proofread approximately 10,000 examples.  In response, the
+Instituto de Lenguas Originarias de Oaxaca (ILEO), under the direction of Víctor
+Cata, provided the necessary support for the participation of Nelson Guerra, who
+made it possible to proofread most of the examples in both Didxazá and Spanish.
 
 This mostly digital borne dictionary was developed alongside the evolution of
-digital tools for language documentation. As a result, it is witness and
-a reflection of innumerable and rapid changes over the course of 30 years. Dr.
+digital tools for language documentation.  As a result, it is witness and
+a reflection of innumerable and rapid changes over the course of 30 years.  Dr.
 Christopher Brendel worked tirelessly to overcome the countless data legacy
-issues stemming from this long history. He has been a dedicated partner in
+issues stemming from this long history.  He has been a dedicated partner in
 bringing this dictionary to light through expert data management.
 
 Numerous members of the Didxazá community have shared knowledge of their
@@ -533,27 +574,41 @@ Tehuantepec.
 
 Developing Spanish and English meaning descriptions required at times expertise
 in these two languages that went above my own.  Víctor Cata and Olivia Garral
-Pérez consulted with me on especially challenging entries. Olivia Garral also produced the English translation of this Introduction based on the Spanish version.
+Pérez consulted with me on especially challenging entries.  Olivia Garral Pérez
+also produced the English translation of this Introduction based on the Spanish
+version.
 
 This dictionary contains approximately 10,000 examples with Spanish translations
 based on translations provided by the community members who originally gave the
-examples. The Didxazá examples were meticulously reviewed along with their
+examples.  The Didxazá examples were meticulously reviewed along with their
 Spanish translations, and were also translated into English for the dictionary.
 The Didxazá examples and their Spanish versions were proofread primarily by
-Nelson Guerra, as well as by Pérez Báez. Most of the English translations of the
-examples were done by Olivia Garral based on the Spanish translations and
-subsequently reviewed by Pérez Báez to ensure compatibility with the Didxazá
+Nelson Guerra, as well as by Pérez Báez.  Most of the English translations of
+the examples were done by Olivia Garral Pérez based on the Spanish translations
+and subsequently reviewed by Pérez Báez to ensure compatibility with the Didxazá
 examples.
 
 Many undergraduate students have assisted on research, coding and editing tasks.
 Chiara Tornabene and Devin Shiple coded entries corresponding to Spanish
 loanwords.  Anne Musica conducted numerous editing tasks aimed at ensuring
-consistency in notation and structure of data presentation. Olivia Garral Pérez
+consistency in notation and structure of data presentation.  Olivia Garral Pérez
 contributed to the development of the semantic field categories, and implemented
-the coding for throughout the dictionary. Further, she drafted meaning
-descriptions for personal names and sound symbolic forms. She also proofread the
-entire dictionary with the aim to correct typographic errors and improve
+the coding for throughout the dictionary.  Further, she drafted meaning
+descriptions for personal names and sound symbolic forms.  She also proofread
+the entire dictionary with the aim to correct typographic errors and improve
 translations as needed.
+
+Thanks are due to the editors and staff of Dictionaria for providing
+a scholarly, peer-reviewed venue for the publication of this dictionary.  The
+care and patience by Johannes Englisch was especially critical during the final
+editorial work.
+
+The last two years of lexicographic work were particularly demanding.  Pérez
+Báez required support to counter the physical toll that resulted from hundreds
+of work sessions typing at a computer.  She therefore wishes to thank Grégoire
+Ohlmann of the Cabinet de kinésithérapie Vibe, as well as the fitness and
+wellness staff at the Bains Municipaux de Strasbourg.  Without them, the work
+towards this dictionary would have had to be interrupted indefinitely.
 
 A few words of gratitude are due to my husband and my daughter.  Much of my time
 documenting Didxazá also implied time and attention away from them, and I thank
