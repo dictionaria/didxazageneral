@@ -103,9 +103,12 @@ en didxazá, así como los códigos correspondientes usados para reconocerlos
 a ellos y a sus comunidades de origen. Cada uno de estos códigos están seguidos
 por dos números para representar el año en cual los datos fueron proporcionados.
 
+<table class="table table-nonfluid table-bordered">
+  <tbody>
 $contributors
-
-*Cuadro 1. Contribuidores de conocimientos sobre la lengua*
+  </tbody>
+  <caption>Cuadro 1. Contribuidores de conocimientos sobre la lengua</caption>
+</table>
 
 Tres fuentes previamente publicadas fueron consultadas: Jiménez Girón 1979
 [EJG], Jiménez Jiménez & Marcial Cerqueda 2000 [ND], and Pickett et al 2001
@@ -118,6 +121,7 @@ cita a Jiménez Girón con las convenciones de reconocimiento adecuadas.
 ### Didxazá y sus hablantes
 
 <table class="table table-nonfluid table-bordered">
+  <tbody>
   <tr><th>ISO 639-3</th>
   <td>zai</td></tr>
   <tr><th>Nombres</th>
@@ -128,9 +132,9 @@ cita a Jiménez Girón con las convenciones de reconocimiento adecuadas.
   <td>Istmo de Tehuantepec, Oaxaca, México</td></tr>
   <tr><th>Variedades representadas en el diccionario</th>
   <td>La Ventosa, Juchitán de Zaragoza and Santa María Xadani</td></tr>
+  </tbody>
+  <caption>Cuadro 2. Información básica sobre el didxazá</caption>
 </table>
-
-*Cuadro 2. Información básica sobre el didxazá*
 
 ### Vitalidad y conservación
 
@@ -175,9 +179,10 @@ de una raíz es consistentemente prosódica.
 El inventario de consonantes del didxazá representado con el Alfabeto fonético
 internacional (AFI) se presenta en el Cuadro 3.
 
-$consonants
-
-*Cuadro 3. Inventario de consonantes*
+<table class="table table-bordered">
+  $consonants
+  <caption>Cuadro 3. Inventario de consonantes</caption>
+</table>
 
 Todo lema en el diccionario están escritos en el campo Headword según las *Norma
 del sistema de escritura de la lengua zapoteca* de 2016 (*Norma*, Cata et al
@@ -190,9 +195,10 @@ composición morfológica y prosódica de cada lema. Además, es compatible con 
 30 bases de datos sobre lenguas mesoamericanas producidas por el PDLMA y permite
 entonces un análisis comparativo entre todas ellas.
 
-$orthography
-
-*Cuadro 4. Representación ortográfica de las consonantes*
+<table class="table table-bordered">
+  $orthography
+  <caption>Cuadro 4. Representación ortográfica de las consonantes</caption>
+</table>
 
 En el *Alfabeto Popular*, los tonos no son representados sistemáticamente pues
 se argumenta que los hablantes de la lengua pueden desambiguar sin necesidad de
@@ -214,13 +220,16 @@ exclamación en el PDLMA. Un tono ascendente es marcado con un acento grave en l
 *Norma* y con un asterisco en el PDLMA. Esto se muestra en el Cuadro 5.
 
 <table class="table table-bordered">
-  <tr><th>Tono</th><th colspan="2"><em>Norma</em></th><th colspan="2">PDLMA</th></tr>
-  <tr><td>Bajo</td><td>No se representa</td><td><em>nanda</em> ‘frío’</td><td>No se representa</td><td><em>nanda</em> ‘frío’</td></tr>
-  <tr><td>Alto</td><td>Representado con un acento agudo</td><td><em>nandá'</em> ‘caliente’</td><td>Representado con !</td><td><em>nanda!7</em>‘caliente’</td></tr>
-  <tr><td>Ascendente</td><td>Representado con un acento grave</td><td><em>nandà</em> ‘colgado’</td><td>Representado con *</td><td><em>nanda*</em> ‘colgado’</td></tr>
+  <thead>
+    <tr><th>Tono</th><th colspan="2"><em>Norma</em></th><th colspan="2">PDLMA</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Bajo</td><td>No se representa</td><td><em>nanda</em> ‘frío’</td><td>No se representa</td><td><em>nanda</em> ‘frío’</td></tr>
+    <tr><td>Alto</td><td>Representado con un acento agudo</td><td><em>nandá'</em> ‘caliente’</td><td>Representado con !</td><td><em>nanda!7</em>‘caliente’</td></tr>
+    <tr><td>Ascendente</td><td>Representado con un acento grave</td><td><em>nandà</em> ‘colgado’</td><td>Representado con *</td><td><em>nanda*</em> ‘colgado’</td></tr>
+  </tbody>
+  <caption>Cuadro 5. Representación ortográfica de los tonos</caption>
 </table>
-
-*Cuadro 5. Representación ortográfica de los tonos
 
 La ortografía del PDLMA se diferencia de la *Norma* de varias maneras. Las
 vocales glotalizadas son representadas con un número 7 después de la vocal como
@@ -292,9 +301,15 @@ de más marca un clítico. Un punto marca un límite entre morfemas entre una mi
 sílaba CV(CV) o unidad prosódica. Estos y otros símbolos usados en el
 diccionario se encuentran en el Cuadro 6.
 
-$symbols
-
-*Cuadro 6. Símbolos utilizados*
+<table class="table table-bordered">
+  <thead>
+    <tr><th>Símbolo</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    $symbols
+  </tbody>
+  <caption>Cuadro 6. Símbolos utilizados</caption>
+</table>
 
 Ahora bien, la autodenominación de la lengua tradicionalmente y en la *Norma*
 está estipulada como didxazá. Esta representación contiene dos elementos
@@ -402,13 +417,25 @@ varias palabras que se definen de esta manera:
    palabra o frase, y frecuentemente con funciones no denotacionales y/o con
    funciones pragmáticas no-composicionales.
 
-$part_of_speech
+<table class="table table-bordered">
+  <thead>
+    <tr><th>Parte de la Oración</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    $part_of_speech
+  </tbody>
+  <caption>Cuadro 7. Categorías gramaticales</caption>
+</table>
 
-*Cuadro 7. Categorías gramaticales*
-
-$additional_info
-
-*Cuadro 8. Categorías de información adicional*
+<table class="table table-bordered">
+  <thead>
+    <tr><th>Parte de la Oración</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    $additional_info
+  </tbody>
+  <caption>Cuadro 8. Categorías de información adicional</caption>
+</table>
 
 ### Classes verbales
 
@@ -424,17 +451,20 @@ and Kaufman 201. Un análisis de valencia en didxazá se puede consultar en Pér
 Báez 2015 y también en Pérez Báez and Kaufman 2016.
 
 <table class="table table-bordered">
-  <tr><th>Función</th><th>Abreviación</th><th>Morfemas</th></tr>
-  <tr><td>Habitual</td><td>HAB</td><td><em>ri=</em></td></tr>
-  <tr><td>Completivo</td><td>CMP</td><td><em>be=</em>, <em>gu=</em></td></tr>
-  <tr><td>Potencial</td><td>POT</td><td></td></tr>
-  <tr><td>Contrafactual</td><td>CTF</td><td></td></tr>
-  <tr><td>Progresivo</td><td>PRG</td><td></td></tr>
-  <tr><td>Perfectivo</td><td>PRF</td><td><em>way=</em></td></tr>
-  <tr><td>Futuro</td><td>FUT</td><td><em>za=</em></td></tr>
+  <thead>
+    <tr><th>Función</th><th>Abreviación</th><th>Morfemas</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Habitual</td><td>HAB</td><td><em>ri=</em></td></tr>
+    <tr><td>Completivo</td><td>CMP</td><td><em>be=</em>, <em>gu=</em></td></tr>
+    <tr><td>Potencial</td><td>POT</td><td></td></tr>
+    <tr><td>Contrafactual</td><td>CTF</td><td></td></tr>
+    <tr><td>Progresivo</td><td>PRG</td><td></td></tr>
+    <tr><td>Perfectivo</td><td>PRF</td><td><em>way=</em></td></tr>
+    <tr><td>Futuro</td><td>FUT</td><td><em>za=</em></td></tr>
+  </tbody>
+  <caption>Cuadro 9. Marcadores de Tiempo-Aspecto-Modo (TAM) (basado en Pérez Báez and Kaufman 2016)</caption>
 </table>
-
-*Cuadro 9. Marcadores de Tiempo-Aspecto-Modo (TAM) (basado en Pérez Báez and Kaufman 2016)*
 
 Los verbos en didxazá se pueden dividir en cuatro clases verbales basados en
 sus aspectos habitual y completivo, y en el modo potencial. La forma habitual
@@ -446,14 +476,17 @@ identifica los verbos pertenecientes a las clases C y D. El Cuadro 10 muestra
 las formas morfológicas asociadas con cada clase verbal.
 
 <table class="table table-bordered">
-  <tr><th></th><th>Clase A</th><th>Clase B</th><th>Clase C</th><th>Clase D</th></tr>
-  <tr><td>Segmento inicial</td><td>-C; -u, -e</td><td>-C, -V</td><td>-C, -V</td><td>-C, -V</td></tr>
-  <tr><td>Habitual</td><td>ri=</td><td>ri=</td><td>ri=</td><td>ri=</td></tr>
-  <tr><td>Completivo</td><td>be=</td><td>gu=</td><td>gu=</td><td>gu=<br>con remplazo de la consonante inicial del tema</td></tr>
-  <tr><td>Potencial</td><td>gǐ=</td><td>gǐ=</td><td>gˇ=<br>donde gˇ+C>#CC</td><td>gˇ=<br>donde gˇ+C>#CC</td></tr>
+  <thead>
+   <tr><th></th><th>Clase A</th><th>Clase B</th><th>Clase C</th><th>Clase D</th></tr>
+  </thead>
+  <tbody>
+   <tr><td>Segmento inicial</td><td>-C; -u, -e</td><td>-C, -V</td><td>-C, -V</td><td>-C, -V</td></tr>
+   <tr><td>Habitual</td><td>ri=</td><td>ri=</td><td>ri=</td><td>ri=</td></tr>
+   <tr><td>Completivo</td><td>be=</td><td>gu=</td><td>gu=</td><td>gu=<br>con remplazo de la consonante inicial del tema</td></tr>
+   <tr><td>Potencial</td><td>gǐ=</td><td>gǐ=</td><td>gˇ=<br>donde gˇ+C>#CC</td><td>gˇ=<br>donde gˇ+C>#CC</td></tr>
+  </tbody>
+  <caption>Cuadro 10. Morfología de clases verbales (basado en Pérez Báez and Kaufman 2016)</caption>
 </table>
-
-*Cuadro 10. Morfología de clases verbales (basado en Pérez Báez and Kaufman 2016)*
 
 Las entradas verbales en el diccionario incluyen documentación sobre las formas
 potenciales, habituales, y completivas para determinar la clase de cada verbo.
@@ -461,9 +494,15 @@ La clase verbal está codificada en la columna de Additional Information bajo la
 cejilla de Words Extra. El Cuadro 11 enumera los códigos usados en la
 documentación de clases verbales.
 
-$verb_classes
-
-*Cuadro 11. Clases verbales*
+<table class="table table-bordered">
+  <thead>
+    <tr><th>Clase Verbale</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    $verb_classes
+  </tbody>
+  <caption>Cuadro 11. Clases verbales</caption>
+</table>
 
 ### Modificadores
 
@@ -509,9 +548,10 @@ complejidad, se proponen las siguientes clasificaciones.
 Las entradas han sido codificadas con base en uno o más campos semánticos. El
 Cuadro 12 enumera los códigos utilizados.
 
-$semantic_domains
-
-*Cuadro 12. Campos semánticos*
+<table class="table table-bordered">
+  $semantic_domains
+  <caption>Cuadro 12. Campos semánticos</caption>
+</table>
 
 ### Campos semánticos inusuales
 
@@ -555,9 +595,15 @@ documentación del simbolismo fonológico en didxazá están considerados por la
 Asociación Fonética Internacional como caracteres que representan trastornos del
 habla. Sin embargo, ese no es el caso en lo absoluto en el didxazá.
 
-$sound_symbolism
-
-*Cuadro 13. Convenciones de representación para casos de simbolismo fonológico*
+<table class="table table-bordered">
+  <thead>
+    <tr><th>Categoría</th><th>Descripción</th><th>PDLMA</th><th>IPA, ExtIPA</th></tr>
+  </thead>
+  <tbody>
+    $sound_symbolism
+  </tbody>
+  <caption>Cuadro 13. Convenciones de representación para casos de simbolismo fonológico</caption>
+</table>
 
 ### Reconocimientos
 

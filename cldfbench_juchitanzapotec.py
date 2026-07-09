@@ -406,15 +406,12 @@ def render_consonants(table):
             for i, cell in enumerate(row)
             if i not in prev_multirow_indexes))
         prev_multirow_indexes = multirow_indexes
-    return '<table class="table table-bordered">\n<tr>{}</tr>\n{}\n</table>'.format(
+    return '<thead>\n    <tr>{}</tr>\n  </thead>\n  <tbody>\n{}\n  </tbody>'.format(
         header,
-        '\n'.join(f'<tr>{row}</tr>' for row in formatted_rows))
+        '\n'.join(f'    <tr>{row}</tr>' for row in formatted_rows))
 
 
 def render_symbols(symbols, language):
-    header = '<tr><th>{}</th><th>{}</th></tr>'.format(
-        'Símbolo' if language == 'sp' else 'Symbol',
-        'Descripción' if language == 'sp' else 'Description')
     formatted_rows = []
     multirow = False
     for row in symbols:
@@ -428,56 +425,42 @@ def render_symbols(symbols, language):
         else:
             symb = row['Symbol']
             formatted_rows.append(f'<tr><td>{symb}</td><td>{desc}</td></tr>')
-    return '<table class="table table-bordered">\n{}\n{}\n</table>'.format(
-        header,
-        '\n'.join(formatted_rows))
+    return '\n    '.join(formatted_rows)
 
 
 def render_pos_table(pos_descriptions, language):
-    header = '<tr><th>{}</th><th>{}</th></tr>'.format(
-        'Parte de la Oración' if language == 'sp' else 'Part of Speech',
-        'Descripción' if language == 'sp' else 'Description')
-    rows = '\n'.join(
+    return '\n    '.join(
         '<tr><td>{}</td><td>{}</td></tr>'.format(
             row['Part of speech'],
             row['sp'] if language == 'sp' else row['en'])
         for row in pos_descriptions)
-    return f'<table class="table table-bordered">\n{header}\n{rows}\n</table>'
 
 
 def render_addinfo_table(pos_descriptions, language):
-    header = '<tr><th>{}</th><th>{}</th></tr>'.format(
-        'Parte de la Oración' if language == 'sp' else 'Part of Speech',
-        'Descripción' if language == 'sp' else 'Description')
-    rows = '\n'.join(
+    return '\n    '.join(
         '<tr><td>{}</td><td>{}</td></tr>'.format(
             row['Part of speech'],
             row['sp'] if language == 'sp' else row['en'])
         for row in pos_descriptions)
-    return f'<table class="table table-bordered">\n{header}\n{rows}\n</table>'
 
 
 def render_verb_classes_table(verb_classes, language):
-    header = '<tr><th>{}</th><th>{}</th></tr>'.format(
-        'Clase Verbale' if language == 'sp' else 'Verb Class',
-        'Descripción' if language == 'sp' else 'Description')
-    rows = '\n'.join(
+    return '\n    '.join(
         '<tr><td>{}</td><td>{}</td></tr>'.format(
             row['Verb Class'],
             row['sp'] if language == 'sp' else row['en'])
         for row in verb_classes)
-    return f'<table class="table table-bordered">\n{header}\n{rows}\n</table>'
 
 
 def render_semdom_table(rows):
     it = iter(rows)
     header = '<tr>{}</tr>'.format(''.join(
         f'<th>{cell.strip()}</th>' for cell in next(it)))
-    rows = '\n'.join(
+    rows = '\n    '.join(
         '<tr>{}</tr>'.format(''.join(
             f'<td>{cell.strip()}</td>' for cell in row))
         for row in it)
-    return f'<table class="table table-bordered">\n{header}\n{rows}\n</table>'
+    return f'<thead>\n    {header}\n  </thead>\n  <tbody>\n    {rows}\n  </tbody>'
 
 
 def render_sound_symbolism_table(rows, language):
@@ -499,10 +482,7 @@ def render_sound_symbolism_table(rows, language):
                 description=' '.join(row[0].strip().split()),
                 pdlma=' '.join(row[1].strip().split()),
                 ipa=' '.join(row[2].strip().split())))
-    header = '<tr><th>{}</th><th>{}</th><th>PDLMA</th><th>IPA, ExtIPA</th></tr>'.format(
-        'Categoría' if language == 'sp' else 'Category',
-        'Descripción' if language == 'sp' else 'Description')
-    rows = '\n'.join(
+    return '\n    '.join(
         '<tr><td>{}</td><td>{}</td><td>{}</td><td>{}</td></tr>'.format(
             category if i == 0 else '',
             elem.description,
@@ -510,7 +490,6 @@ def render_sound_symbolism_table(rows, language):
             elem.ipa)
         for category, elems in categories.items()
         for i, elem in enumerate(elems))
-    return f'<table class="table table-bordered">\n{header}\n{rows}\n</table>'
 
 
 def get_parameters_for_intro_template(
@@ -551,10 +530,9 @@ def get_parameters_for_intro_template(
         'verbs': pos_counts['v'],
         'underived_adjectives': underived_adj,
         'derived_adjectives': derived_adj,
-        'contributors': '<table class="table table-nonfluid table-bordered">\n{}\n</table>'.format(
-            '\n'.join(
-                '  <tr><td>{}</td><td>{}</td></tr>'.format(row['ID'], row['Name'])
-                for row in contributors)),
+        'contributors': '\n'.join(
+            '    <tr><td>{}</td><td>{}</td></tr>'.format(row['ID'], row['Name'])
+            for row in contributors),
         'consonants': render_consonants(consonant_inventory),
         'orthography': render_consonants(orthography),
         'symbols': render_symbols(symbols, language),

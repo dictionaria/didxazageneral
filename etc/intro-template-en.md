@@ -94,9 +94,12 @@ codes used in the dictionary to credit them, and their community of origin.  In
 the dictionary, each of these codes is followed by two digits for the year in
 which the language data was provided.
 
+<table class="table table-nonfluid table-bordered">
+  <tbody>
 $contributors
-
-*Table 1. Language knowledge contributors*
+  </tbody>
+  <caption>Table 1. Language knowledge contributors</caption>
+</table>
 
 Three published sources were consulted: Jiménez Girón 1979 [EJG], Jiménez
 Jiménez & Marcial Cerqueda 2000 [ND], and Pickett et al 2001 [VP].  Any
@@ -108,19 +111,20 @@ appropriate, it is quoted with the appropriate citation.
 ### The Didxazá language and its speakers
 
 <table class="table table-nonfluid table-bordered">
-  <tr><th>ISO 639-3</th>
-  <td>zai</td></tr>
-  <tr><th>Language names</th>
-  <td>Didxazá, Isthmus Zapotec, Juchitán Zapotec, Juchiteco</td></tr>
-  <tr><th>Classification</th>
-  <td>Otomanguean > Zapotecan > Zapotec</td></tr>
-  <tr><th>Location</th>
-  <td>Isthmus of Tehuantepec, Oaxaca, Mexico</td></tr>
-  <tr><th>Varieties represented in the dictionary</th>
-  <td>La Ventosa, Juchitán de Zaragoza and Santa María Xadani</td></tr>
+  <tbody>
+    <tr><th>ISO 639-3</th>
+    <td>zai</td></tr>
+    <tr><th>Language names</th>
+    <td>Didxazá, Isthmus Zapotec, Juchitán Zapotec, Juchiteco</td></tr>
+    <tr><th>Classification</th>
+    <td>Otomanguean > Zapotecan > Zapotec</td></tr>
+    <tr><th>Location</th>
+    <td>Isthmus of Tehuantepec, Oaxaca, Mexico</td></tr>
+    <tr><th>Varieties represented in the dictionary</th>
+    <td>La Ventosa, Juchitán de Zaragoza and Santa María Xadani</td></tr>
+  </tbody>
+  <caption>Table 2. Basic information on Didxazá</caption>
 </table>
-
-*Table 2. Basic information on Didxazá*
 
 ### Vitality and conservation
 
@@ -164,9 +168,10 @@ of roots.
 The consonantal inventory of Didxazá using relevant International Phonetic
 Alphabet symbols is given in Table 3.
 
-$consonants
-
-*Table 3. Consonantal inventory*
+<table class="table table-bordered">
+  $consonants
+  <caption>Table 3. Consonantal inventory</caption>
+</table>
 
 All headwords in this dictionary are written in the field Headword following the
 guidelines set in the 2016 draft of the *Norma del sistema de escritura de la
@@ -186,9 +191,10 @@ they differ, the grapheme from the *Norma* appears first on the left of the
 equals symbol, while the grapheme from the PDLMA appears second and to the right
 of the equals symbol.
 
-$orthography
-
-*Table 4. Orthographic representation of consonants*
+<table class="table table-bordered">
+  $orthography
+  <caption>Table 4. Orthographic representation of consonants</caption>
+</table>
 
 In the *Alfabeto Popular*, tones are not systematically represented because it
 is argued that speakers of the language can disambiguate without the need for
@@ -209,13 +215,16 @@ A rising tone is marked with a grave accent in the *Norma* and with an asterisk
 in the PDLMA.  This is shown in Table 5.
 
 <table class="table table-bordered">
-  <tr><th>Tone</th><th colspan="2"><em>Norma</em></th><th colspan="2">PDLMA</th></tr>
-  <tr><td>Low</td><td>Not represented</td><td><em>nanda</em> ‘cold’</td><td>Not represented</td><td><em>nanda</em> ‘cold’</td></tr>
-  <tr><td>High</td><td>Represented with acute accent</td><td><em>nandá'</em> ‘hot’</td><td>Represented with !</td><td><em>nanda!7</em> ‘hot’</td></tr>
-  <tr><td>Rising</td><td>Represented with grave accent</td><td><em>nandà</em> ‘hanging’</td><td>Represented with *</td><td><em>nanda*</em> ‘hanging’</td></tr>
+  <thead>
+    <tr><th>Tone</th><th colspan="2"><em>Norma</em></th><th colspan="2">PDLMA</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Low</td><td>Not represented</td><td><em>nanda</em> ‘cold’</td><td>Not represented</td><td><em>nanda</em> ‘cold’</td></tr>
+    <tr><td>High</td><td>Represented with acute accent</td><td><em>nandá'</em> ‘hot’</td><td>Represented with !</td><td><em>nanda!7</em> ‘hot’</td></tr>
+    <tr><td>Rising</td><td>Represented with grave accent</td><td><em>nandà</em> ‘hanging’</td><td>Represented with *</td><td><em>nanda*</em> ‘hanging’</td></tr>
+  </tbody>
+  <caption>Table 5. Orthographic representation of tone</caption>
 </table>
-
-*Table 5. Orthographic representation of tone*
 
 The PDLMA orthography differs from the *Norma* in a number of ways.  Glottalized
 vowels are represented with a number 7 after the vowel, as in *gye7* ‘flower’,
@@ -282,9 +291,15 @@ a clitic.  A dot marks a boundary between morphemes within the same CV(CV)
 syllable or prosodic unit.  These and other symbols used in the dictionary are
 listed in Table 6.
 
-$symbols
-
-*Table 6. Symbols used*
+<table class="table table-bordered">
+  <thead>
+    <tr><th>Symbol</th><th>Description</th></tr>
+  </thead>
+  <tbody>
+    $symbols
+  </tbody>
+  <caption>Table 6. Symbols used</caption>
+</table>
 
 Now, the name given to the language by its communities, as stipulated in the
 *Norma*, is Didxazá.  This representation contains two analytical elements that
@@ -383,13 +398,25 @@ defined as follows:
    structure, sometimes deviating from canonical word or phrase structure, and
    often with non-denotational and/or non-compositional pragmatic functions.
 
-$part_of_speech
+<table class="table table-bordered">
+  <thead>
+    <tr><th>Part of Speech</th><th>Description</th></tr>
+  </thead>
+  <tbody>
+    $part_of_speech
+  </tbody>
+  <caption>Table 7. Parts of speech</caption>
+</table>
 
-*Table 7. Parts of speech*
-
-$additional_info
-
-*Table 8. Additional information categories*
+<table class="table table-bordered">
+  <thead>
+    <tr><th>Part of Speech</th><th>Description</th></tr>
+  </thead>
+  <tbody>
+    $additional_info
+  </tbody>
+  <caption>Table 8. Additional information categories</caption>
+</table>
 
 ### Verb classes
 
@@ -404,17 +431,20 @@ Báez and Kaufman 2016.  An analysis of valence in Didxazá can be found in Pér
 Báez 2015 and also in Pérez Báez and Kaufman 2016.
 
 <table class="table table-bordered">
-  <tr><th>Function</th><th>Abbreviation</th><th>Morphemes</th></tr>
-  <tr><td>Habitual</td><td>HAB</td><td><em>ri=</em></td></tr>
-  <tr><td>Completive</td><td>CMP</td><td><em>be=</em>, <em>gu=</em></td></tr>
-  <tr><td>Potential</td><td>POT</td><td></td></tr>
-  <tr><td>Counterfactual</td><td>CTF</td><td></td></tr>
-  <tr><td>Progressive</td><td>PRG</td><td></td></tr>
-  <tr><td>Perfect</td><td>PRF</td><td><em>way=</em></td></tr>
-  <tr><td>Future</td><td>FUT</td><td><em>za=</em></td></tr>
+  <thead>
+    <tr><th>Function</th><th>Abbreviation</th><th>Morphemes</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Habitual</td><td>HAB</td><td><em>ri=</em></td></tr>
+    <tr><td>Completive</td><td>CMP</td><td><em>be=</em>, <em>gu=</em></td></tr>
+    <tr><td>Potential</td><td>POT</td><td></td></tr>
+    <tr><td>Counterfactual</td><td>CTF</td><td></td></tr>
+    <tr><td>Progressive</td><td>PRG</td><td></td></tr>
+    <tr><td>Perfect</td><td>PRF</td><td><em>way=</em></td></tr>
+    <tr><td>Future</td><td>FUT</td><td><em>za=</em></td></tr>
+  </tbody>
+  <caption>Table 9. Tense-Aspect-Mood (TAM) Markers (based on Pérez Báez and Kaufman 2016)</caption>
 </table>
-
-*Table 9. Tense-Aspect-Mood (TAM) Markers (based on Pérez Báez and Kaufman 2016)*
 
 Verbs in Didxazá can be divided into four verb classes based on the habitual
 aspect, completive aspect, and potential mood forms.  The habitual form allows
@@ -426,23 +456,32 @@ Class C and D.  Table 10 shows the morphological forms associated with each verb
 class.
 
 <table class="table table-bordered">
-  <tr><th></th><th>Class A</th><th>Class B</th><th>Class C</th><th>Class D</th></tr>
-  <tr><td>Initial Segment</td><td>-C; -u, -e</td><td>-C, -V</td><td>-C, -V</td><td>-C, -V</td></tr>
-  <tr><td>Habitual</td><td>ri=</td><td>ri=</td><td>ri=</td><td>ri=</td></tr>
-  <tr><td>Completive</td><td>be=</td><td>gu=</td><td>gu=</td><td>gu=<br>with replacive stem-initial consonant</td></tr>
-  <tr><td>Potential</td><td>gǐ=</td><td>gǐ=</td><td>gˇ=<br>where gˇ+C>#CC</td><td>gˇ=<br>where gˇ+C>#CC</td></tr>
+  <thead>
+    <tr><th></th><th>Class A</th><th>Class B</th><th>Class C</th><th>Class D</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Initial Segment</td><td>-C; -u, -e</td><td>-C, -V</td><td>-C, -V</td><td>-C, -V</td></tr>
+    <tr><td>Habitual</td><td>ri=</td><td>ri=</td><td>ri=</td><td>ri=</td></tr>
+    <tr><td>Completive</td><td>be=</td><td>gu=</td><td>gu=</td><td>gu=<br>with replacive stem-initial consonant</td></tr>
+    <tr><td>Potential</td><td>gǐ=</td><td>gǐ=</td><td>gˇ=<br>where gˇ+C>#CC</td><td>gˇ=<br>where gˇ+C>#CC</td></tr>
+  </tbody>
+  <caption>Table 10. Verb class morphology (based on Pérez Báez and Kaufman 2016)</caption>
 </table>
-
-*Table 10. Verb class morphology (based on Pérez Báez and Kaufman 2016)*
 
 Verbal entries in the dictionary include documentation of the potential,
 habitual and completive forms in order to determine the class that each verb
 belongs to.  The verb class is coded in the Additional information column under
 Words Extra.  Table 11 lists the codes used in the documentation of verb class.
 
-$verb_classes
-
-*Table 11. Verb classes*
+<table class="table table-bordered">
+  <thead>
+    <tr><th>Verb Class</th><th>Description</th></tr>
+  </thead>
+  <tbody>
+    $verb_classes
+  </tbody>
+  <caption>Table 11. Verb classes</caption>
+</table>
 
 ### Modifiers
 
@@ -485,9 +524,10 @@ proposed:
 Entries have been coded for one or more semantic domain.  Table 12 lists the
 codes used.
 
-$semantic_domains
-
-*Table 12. Semantic domains*
+<table class="table table-bordered">
+  $semantic_domains
+  <caption>Table 12. Semantic domains</caption>
+</table>
 
 ### Unusual semantic domains
 
@@ -522,9 +562,15 @@ despite the fact that the ExtIPA characters included in Didxazá sound symbolic
 forms are considered by the International Phonetic Association as belonging to
 disordered speech, they do not at all represent disordered speech in Didxazá.
 
-$sound_symbolism
-
-*Table 13. Notation conventions for sound symbolic forms*
+<table class="table table-bordered">
+  <thead>
+    <tr><th>Category</th><th>Description</th><th>PDLMA</th><th>IPA, ExtIPA</th></tr>
+  </thead>
+  <tbody>
+    $sound_symbolism
+  </tbody>
+  <caption>Table 13. Notation conventions for sound symbolic forms</caption>
+</table>
 
 ### Acknowledgements
 
