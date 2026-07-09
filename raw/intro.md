@@ -99,21 +99,22 @@ the dictionary, each of these codes is followed by two digits for the year in
 which the language data was provided.
 
 <table class="table table-nonfluid table-bordered">
-  <tr><td>EJG</td><td>Eustaquio Jiménez Girón</td></tr>
-  <tr><td>FSL</td><td>Fernando Sánchez López</td></tr>
-  <tr><td>GB</td><td>Gabina Vásquez Luis</td></tr>
-  <tr><td>JAR</td><td>Javier Aragón Ríos</td></tr>
-  <tr><td>JLC</td><td>Javier López Cartas</td></tr>
-  <tr><td>ND</td><td>Jiménez Jiménez & Marcial Cerqueda</td></tr>
-  <tr><td>RGL</td><td>Rosalino Gallegos Luis</td></tr>
-  <tr><td>RLC</td><td>Rosaura López Cartas</td></tr>
-  <tr><td>RLL</td><td>Reyna Guadalupe López López</td></tr>
-  <tr><td>VC</td><td>Víctor Cata</td></tr>
-  <tr><td>VOT</td><td>Velma Orozco Trujillo</td></tr>
-  <tr><td>VP</td><td>Velma Pickett</td></tr>
+  <tbody>
+    <tr><td>EJG</td><td>Eustaquio Jiménez Girón</td></tr>
+    <tr><td>FSL</td><td>Fernando Sánchez López</td></tr>
+    <tr><td>GB</td><td>Gabina Vásquez Luis</td></tr>
+    <tr><td>JAR</td><td>Javier Aragón Ríos</td></tr>
+    <tr><td>JLC</td><td>Javier López Cartas</td></tr>
+    <tr><td>ND</td><td>Jiménez Jiménez & Marcial Cerqueda</td></tr>
+    <tr><td>RGL</td><td>Rosalino Gallegos Luis</td></tr>
+    <tr><td>RLC</td><td>Rosaura López Cartas</td></tr>
+    <tr><td>RLL</td><td>Reyna Guadalupe López López</td></tr>
+    <tr><td>VC</td><td>Víctor Cata</td></tr>
+    <tr><td>VOT</td><td>Velma Orozco Trujillo</td></tr>
+    <tr><td>VP</td><td>Velma Pickett</td></tr>
+  </tbody>
+  <caption>Table 1. Language knowledge contributors</caption>
 </table>
-
-*Table 1. Language knowledge contributors*
 
 Three published sources were consulted: Jiménez Girón 1979 [EJG], Jiménez
 Jiménez & Marcial Cerqueda 2000 [ND], and Pickett et al 2001 [VP].  Any
@@ -125,19 +126,20 @@ appropriate, it is quoted with the appropriate citation.
 ### The Didxazá language and its speakers
 
 <table class="table table-nonfluid table-bordered">
-  <tr><th>ISO 639-3</th>
-  <td>zai</td></tr>
-  <tr><th>Language names</th>
-  <td>Didxazá, Isthmus Zapotec, Juchitán Zapotec, Juchiteco</td></tr>
-  <tr><th>Classification</th>
-  <td>Otomanguean > Zapotecan > Zapotec</td></tr>
-  <tr><th>Location</th>
-  <td>Isthmus of Tehuantepec, Oaxaca, Mexico</td></tr>
-  <tr><th>Varieties represented in the dictionary</th>
-  <td>La Ventosa, Juchitán de Zaragoza and Santa María Xadani</td></tr>
+  <tbody>
+    <tr><th>ISO 639-3</th>
+    <td>zai</td></tr>
+    <tr><th>Language names</th>
+    <td>Didxazá, Isthmus Zapotec, Juchitán Zapotec, Juchiteco</td></tr>
+    <tr><th>Classification</th>
+    <td>Otomanguean > Zapotecan > Zapotec</td></tr>
+    <tr><th>Location</th>
+    <td>Isthmus of Tehuantepec, Oaxaca, Mexico</td></tr>
+    <tr><th>Varieties represented in the dictionary</th>
+    <td>La Ventosa, Juchitán de Zaragoza and Santa María Xadani</td></tr>
+  </tbody>
+  <caption>Table 2. Basic information on Didxazá</caption>
 </table>
-
-*Table 2. Basic information on Didxazá*
 
 ### Vitality and conservation
 
@@ -182,21 +184,24 @@ The consonantal inventory of Didxazá using relevant International Phonetic
 Alphabet symbols is given in Table 3.
 
 <table class="table table-bordered">
-<tr><th></th><th>Bilabial</th><th>Alveolar</th><th>Palato-alveolar</th><th>Palatal</th><th>Velar</th><th>Labio-velar</th><th>Glottal</th></tr>
-<tr><td rowspan="2">Plosive</td><td>p</td><td>t</td><td></td><td></td><td>k</td><td rowspan="2">kʷ</td><td></td></tr>
-<tr><td>b</td><td>d</td><td></td><td></td><td>g</td><td></td></tr>
-<tr><td>Nasal</td><td>m</td><td>n</td><td></td><td>ɲ</td><td></td><td></td><td></td></tr>
-<tr><td>Trill</td><td></td><td>r</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Tap or Flap</td><td></td><td>ɾ</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td rowspan="2">Fricative</td><td></td><td>s</td><td>ʃ</td><td></td><td></td><td rowspan="2">f</td><td></td></tr>
-<tr><td></td><td>z</td><td>ʒ</td><td></td><td></td><td></td></tr>
-<tr><td rowspan="2">Affricate</td><td></td><td></td><td>t͡ʃ</td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td>d͡ʒ</td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Approximant</td><td>w</td><td></td><td></td><td>j</td><td>w</td><td></td><td></td></tr>
-<tr><td>Lateral approximant</td><td></td><td>l</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <thead>
+    <tr><th></th><th>Bilabial</th><th>Alveolar</th><th>Palato-alveolar</th><th>Palatal</th><th>Velar</th><th>Labio-velar</th><th>Glottal</th></tr>
+  </thead>
+  <tbody>
+    <tr><td rowspan="2">Plosive</td><td>p</td><td>t</td><td></td><td></td><td>k</td><td rowspan="2">kʷ</td><td></td></tr>
+    <tr><td>b</td><td>d</td><td></td><td></td><td>g</td><td></td></tr>
+    <tr><td>Nasal</td><td>m</td><td>n</td><td></td><td>ɲ</td><td></td><td></td><td></td></tr>
+    <tr><td>Trill</td><td></td><td>r</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Tap or Flap</td><td></td><td>ɾ</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td rowspan="2">Fricative</td><td></td><td>s</td><td>ʃ</td><td></td><td></td><td rowspan="2">f</td><td></td></tr>
+    <tr><td></td><td>z</td><td>ʒ</td><td></td><td></td><td></td></tr>
+    <tr><td rowspan="2">Affricate</td><td></td><td></td><td>t͡ʃ</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td>d͡ʒ</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Approximant</td><td>w</td><td></td><td></td><td>j</td><td>w</td><td></td><td></td></tr>
+    <tr><td>Lateral approximant</td><td></td><td>l</td><td></td><td></td><td></td><td></td><td></td></tr>
+  </tbody>
+  <caption>Table 3. Consonantal inventory</caption>
 </table>
-
-*Table 3. Consonantal inventory*
 
 All headwords in this dictionary are written in the field Headword following the
 guidelines set in the 2016 draft of the *Norma del sistema de escritura de la
@@ -217,21 +222,24 @@ equals symbol, while the grapheme from the PDLMA appears second and to the right
 of the equals symbol.
 
 <table class="table table-bordered">
-<tr><th></th><th>Bilabial</th><th>Alveolar</th><th>Palato-alveolar</th><th>Palatal</th><th>Velar</th><th>Labio-velar</th><th>Glottal</th></tr>
-<tr><td rowspan="2">Plosive</td><td>p</td><td>t</td><td></td><td></td><td>c, qu = k</td><td rowspan="2">cu = kw</td><td></td></tr>
-<tr><td>b</td><td>d</td><td></td><td></td><td>g, gu = g</td><td></td></tr>
-<tr><td>Nasal</td><td>m</td><td>n = n, nn</td><td></td><td>ñ = ny</td><td></td><td></td><td></td></tr>
-<tr><td>Trill</td><td></td><td>rr</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Tap or Flap</td><td></td><td>rr</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td rowspan="2">Fricative</td><td></td><td>s</td><td>x, xh = x</td><td></td><td></td><td rowspan="2">f</td><td></td></tr>
-<tr><td></td><td>z</td><td>x = zh</td><td></td><td></td><td></td></tr>
-<tr><td rowspan="2">Affricate</td><td></td><td></td><td>ch</td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td>dx</td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Approximant</td><td>hu, u = w</td><td></td><td></td><td>i = y</td><td>hu, u = w</td><td></td><td></td></tr>
-<tr><td>Lateral approximant</td><td></td><td>l = l, ll</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <thead>
+    <tr><th></th><th>Bilabial</th><th>Alveolar</th><th>Palato-alveolar</th><th>Palatal</th><th>Velar</th><th>Labio-velar</th><th>Glottal</th></tr>
+  </thead>
+  <tbody>
+    <tr><td rowspan="2">Plosive</td><td>p</td><td>t</td><td></td><td></td><td>c, qu = k</td><td rowspan="2">cu = kw</td><td></td></tr>
+    <tr><td>b</td><td>d</td><td></td><td></td><td>g, gu = g</td><td></td></tr>
+    <tr><td>Nasal</td><td>m</td><td>n = n, nn</td><td></td><td>ñ = ny</td><td></td><td></td><td></td></tr>
+    <tr><td>Trill</td><td></td><td>rr</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Tap or Flap</td><td></td><td>rr</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td rowspan="2">Fricative</td><td></td><td>s</td><td>x, xh = x</td><td></td><td></td><td rowspan="2">f</td><td></td></tr>
+    <tr><td></td><td>z</td><td>x = zh</td><td></td><td></td><td></td></tr>
+    <tr><td rowspan="2">Affricate</td><td></td><td></td><td>ch</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td>dx</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Approximant</td><td>hu, u = w</td><td></td><td></td><td>i = y</td><td>hu, u = w</td><td></td><td></td></tr>
+    <tr><td>Lateral approximant</td><td></td><td>l = l, ll</td><td></td><td></td><td></td><td></td><td></td></tr>
+  </tbody>
+  <caption>Table 4. Orthographic representation of consonants</caption>
 </table>
-
-*Table 4. Orthographic representation of consonants*
 
 In the *Alfabeto Popular*, tones are not systematically represented because it
 is argued that speakers of the language can disambiguate without the need for
@@ -252,13 +260,16 @@ A rising tone is marked with a grave accent in the *Norma* and with an asterisk
 in the PDLMA.  This is shown in Table 5.
 
 <table class="table table-bordered">
-  <tr><th>Tone</th><th colspan="2"><em>Norma</em></th><th colspan="2">PDLMA</th></tr>
-  <tr><td>Low</td><td>Not represented</td><td><em>nanda</em> ‘cold’</td><td>Not represented</td><td><em>nanda</em> ‘cold’</td></tr>
-  <tr><td>High</td><td>Represented with acute accent</td><td><em>nandá'</em> ‘hot’</td><td>Represented with !</td><td><em>nanda!7</em> ‘hot’</td></tr>
-  <tr><td>Rising</td><td>Represented with grave accent</td><td><em>nandà</em> ‘hanging’</td><td>Represented with *</td><td><em>nanda*</em> ‘hanging’</td></tr>
+  <thead>
+    <tr><th>Tone</th><th colspan="2"><em>Norma</em></th><th colspan="2">PDLMA</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Low</td><td>Not represented</td><td><em>nanda</em> ‘cold’</td><td>Not represented</td><td><em>nanda</em> ‘cold’</td></tr>
+    <tr><td>High</td><td>Represented with acute accent</td><td><em>nandá'</em> ‘hot’</td><td>Represented with !</td><td><em>nanda!7</em> ‘hot’</td></tr>
+    <tr><td>Rising</td><td>Represented with grave accent</td><td><em>nandà</em> ‘hanging’</td><td>Represented with *</td><td><em>nanda*</em> ‘hanging’</td></tr>
+  </tbody>
+  <caption>Table 5. Orthographic representation of tone</caption>
 </table>
-
-*Table 5. Orthographic representation of tone*
 
 The PDLMA orthography differs from the *Norma* in a number of ways.  Glottalized
 vowels are represented with a number 7 after the vowel, as in *gye7* ‘flower’,
@@ -326,18 +337,21 @@ syllable or prosodic unit.  These and other symbols used in the dictionary are
 listed in Table 6.
 
 <table class="table table-bordered">
-<tr><th>Symbol</th><th>Description</th></tr>
-<tr><td>.</td><td>morpheme boundary</td></tr>
-<tr><td>+</td><td>clitic</td></tr>
-<tr><td>=</td><td>marks the affixation of a bound morpheme to a free one, or the compounding of two free morphemes</td></tr>
-<tr><td>-</td><td>root boundary</td></tr>
-<tr><td>#</td><td>word boundary</td></tr>
-<tr><td>~</td><td>alternation between forms</td></tr>
-<tr><td rowspan="2">()</td><td>In Didxazá data, the parentheses frame forms that are optional and do not need to be said in order for the form to be grammatical or acceptable.</td></tr>
-<tr><td>In English and Spanish translations of examples, there are two instances in which parentheses might be used. First, in order to reflect parentheses used in a Didxazá example. Second, when the parentheses are not included in the Didxazá example, in the English and/or Spanish translations the parentheses add information to clarify or disambiguate the translation and ensure an accurate understanding of the Didxazá utterance.</td></tr>
+  <thead>
+    <tr><th>Symbol</th><th>Description</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>.</td><td>morpheme boundary</td></tr>
+    <tr><td>+</td><td>clitic</td></tr>
+    <tr><td>=</td><td>marks the affixation of a bound morpheme to a free one, or the compounding of two free morphemes</td></tr>
+    <tr><td>-</td><td>root boundary</td></tr>
+    <tr><td>#</td><td>word boundary</td></tr>
+    <tr><td>~</td><td>alternation between forms</td></tr>
+    <tr><td rowspan="2">()</td><td>In Didxazá data, the parentheses frame forms that are optional and do not need to be said in order for the form to be grammatical or acceptable.</td></tr>
+    <tr><td>In English and Spanish translations of examples, there are two instances in which parentheses might be used. First, in order to reflect parentheses used in a Didxazá example. Second, when the parentheses are not included in the Didxazá example, in the English and/or Spanish translations the parentheses add information to clarify or disambiguate the translation and ensure an accurate understanding of the Didxazá utterance.</td></tr>
+  </tbody>
+  <caption>Table 6. Symbols used</caption>
 </table>
-
-*Table 6. Symbols used*
 
 Now, the name given to the language by its communities, as stipulated in the
 *Norma*, is Didxazá.  This representation contains two analytical elements that
@@ -437,96 +451,102 @@ defined as follows:
    often with non-denotational and/or non-compositional pragmatic functions.
 
 <table class="table table-bordered">
-<tr><th>Part of Speech</th><th>Description</th></tr>
-<tr><td>a</td><td>adjective</td></tr>
-<tr><td>av</td><td>adverb</td></tr>
-<tr><td>clq</td><td>unclassified colloquial expression</td></tr>
-<tr><td>cnj</td><td>conjunction</td></tr>
-<tr><td>dem</td><td>demonstrative</td></tr>
-<tr><td>dsp</td><td>(dis)positional root/stem that predicates on the relation between a figure and a ground (Bohnemeyer & Brown 2007)</td></tr>
-<tr><td>enf</td><td>emphasis marker</td></tr>
-<tr><td>int</td><td>interrogative</td></tr>
-<tr><td>itj</td><td>interjection</td></tr>
-<tr><td>n</td><td>proper name</td></tr>
-<tr><td>ndf</td><td>indefinite article</td></tr>
-<tr><td>neg</td><td>marker of negation</td></tr>
-<tr><td>nmr</td><td>nominalizer</td></tr>
-<tr><td>nn</td><td>nickname</td></tr>
-<tr><td>nom</td><td>nominalized form</td></tr>
-<tr><td>num</td><td>numeral</td></tr>
-<tr><td>pcp</td><td>participle</td></tr>
-<tr><td>pl</td><td>plural marker</td></tr>
-<tr><td>prfp</td><td>perfective particple</td></tr>
-<tr><td>prn</td><td>pronoun</td></tr>
-<tr><td>prp</td><td>preposition</td></tr>
-<tr><td>prt</td><td>particle</td></tr>
-<tr><td>q</td><td>quantifier</td></tr>
-<tr><td>rlc</td><td>relative clause</td></tr>
-<tr><td>quo</td><td>quotative</td></tr>
-<tr><td>s</td><td>noun</td></tr>
-<tr><td>smb</td><td>sound symbolism</td></tr>
-<tr><td>sr</td><td>relational noun</td></tr>
-<tr><td>v</td><td>verb</td></tr>
-<tr><td>voc</td><td>vocative</td></tr>
-<tr><td>xpl</td><td>expletive</td></tr>
+  <thead>
+    <tr><th>Part of Speech</th><th>Description</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>a</td><td>adjective</td></tr>
+    <tr><td>av</td><td>adverb</td></tr>
+    <tr><td>clq</td><td>unclassified colloquial expression</td></tr>
+    <tr><td>cnj</td><td>conjunction</td></tr>
+    <tr><td>dem</td><td>demonstrative</td></tr>
+    <tr><td>dsp</td><td>(dis)positional root/stem that predicates on the relation between a figure and a ground (Bohnemeyer & Brown 2007)</td></tr>
+    <tr><td>enf</td><td>emphasis marker</td></tr>
+    <tr><td>int</td><td>interrogative</td></tr>
+    <tr><td>itj</td><td>interjection</td></tr>
+    <tr><td>n</td><td>proper name</td></tr>
+    <tr><td>ndf</td><td>indefinite article</td></tr>
+    <tr><td>neg</td><td>marker of negation</td></tr>
+    <tr><td>nmr</td><td>nominalizer</td></tr>
+    <tr><td>nn</td><td>nickname</td></tr>
+    <tr><td>nom</td><td>nominalized form</td></tr>
+    <tr><td>num</td><td>numeral</td></tr>
+    <tr><td>pcp</td><td>participle</td></tr>
+    <tr><td>pl</td><td>plural marker</td></tr>
+    <tr><td>prfp</td><td>perfective particple</td></tr>
+    <tr><td>prn</td><td>pronoun</td></tr>
+    <tr><td>prp</td><td>preposition</td></tr>
+    <tr><td>prt</td><td>particle</td></tr>
+    <tr><td>q</td><td>quantifier</td></tr>
+    <tr><td>rlc</td><td>relative clause</td></tr>
+    <tr><td>quo</td><td>quotative</td></tr>
+    <tr><td>s</td><td>noun</td></tr>
+    <tr><td>smb</td><td>sound symbolism</td></tr>
+    <tr><td>sr</td><td>relational noun</td></tr>
+    <tr><td>v</td><td>verb</td></tr>
+    <tr><td>voc</td><td>vocative</td></tr>
+    <tr><td>xpl</td><td>expletive</td></tr>
+  </tbody>
+  <caption>Table 7. Parts of speech</caption>
 </table>
-
-*Table 7. Parts of speech*
 
 <table class="table table-bordered">
-<tr><th>Part of Speech</th><th>Description</th></tr>
-<tr><td>a:ctf</td><td>counterfactual form of a verb used as an adjective</td></tr>
-<tr><td>a:dv1a</td><td>deverbalized adjective derived from a verbal root and marked by a rising tone that is fully realized</td></tr>
-<tr><td>a:dv1b</td><td>deverbalized adjective derived from a verbal root and marked by a rising tone that splits and surfaces as a high tone and vowel glottalization</td></tr>
-<tr><td>a:dv1sim</td><td>deverbalized adjective derived from a verbal root, marked by a high tone, and prefixed by na-</td></tr>
-<tr><td>a:dvsim</td><td>deverbalized adjective derived by prefixation of na-</td></tr>
-<tr><td>a:sim</td><td>similitive adjective derived from a noun or a basic adjective</td></tr>
-<tr><td>dem:dir</td><td>demonstrative with directional function</td></tr>
-<tr><td>dem:hum</td><td>demonstrative with exclusively human referent</td></tr>
-<tr><td>n:ani</td><td>proper name of an animal</td></tr>
-<tr><td>n:fam</td><td>surname, last name</td></tr>
-<tr><td>n:fem</td><td>female name</td></tr>
-<tr><td>n:mas</td><td>male name</td></tr>
-<tr><td>nn:fam</td><td>family nickname</td></tr>
-<tr><td>nn:fem</td><td>female nickname</td></tr>
-<tr><td>nn:mas</td><td>male nickname</td></tr>
-<tr><td>num:ord</td><td>ordinal number</td></tr>
-<tr><td>prn:1</td><td>pronoun first person</td></tr>
-<tr><td>prn:1rfl</td><td>pronoun first person reflexive</td></tr>
-<tr><td>prn:2</td><td>pronoun second person</td></tr>
-<tr><td>prn:2rfl</td><td>pronoun second person reflexive</td></tr>
-<tr><td>prn:3ch</td><td>pronoun third person specific for children</td></tr>
-<tr><td>prn:3i</td><td>pronoun third person inanimate</td></tr>
-<tr><td>prn:3m</td><td>pronoun third person male</td></tr>
-<tr><td>prn:3n</td><td>pronoun third person specific for someone who one pities</td></tr>
-<tr><td>prn:3n-r</td><td>pronoun third person nonrational/non-human animal</td></tr>
-<tr><td>prn:3r</td><td>pronoun third person rational/human</td></tr>
-<tr><td>prn:3rfl</td><td>pronoun third person reflexivo</td></tr>
-<tr><td>prn:4I</td><td>pronoun first person plural inclusive</td></tr>
-<tr><td>prn:4Irfl</td><td>pronoun first person plural inclusive reflexive</td></tr>
-<tr><td>prn:4X</td><td>pronoun first person plural exclusive</td></tr>
-<tr><td>prn:5</td><td>pronoun second person plural</td></tr>
-<tr><td>prn:ndf</td><td>pronoun indefinite</td></tr>
-<tr><td>prn:ndf-a</td><td>pronoun indefinite animate</td></tr>
-<tr><td>prn:ndf-i</td><td>pronoun indefinite inanimate</td></tr>
-<tr><td>prn:pos</td><td>pronoun possessive</td></tr>
-<tr><td>prn:rel</td><td>pronoun relative</td></tr>
-<tr><td>prn:ri-a</td><td>pronoun relative interrogative</td></tr>
-<tr><td>q:int</td><td>quantifier with interrogative function</td></tr>
-<tr><td>q:med</td><td>quantifier describing a measurement</td></tr>
-<tr><td>q:set</td><td>quantifier denoting a set</td></tr>
-<tr><td>q:tmp</td><td>quantifier of time</td></tr>
-<tr><td>rlc:lf</td><td>phrasal lexeme with relative clause construction</td></tr>
-<tr><td>s:der</td><td>derived noun</td></tr>
-<tr><td>s:lf</td><td>noun with phrasal structure</td></tr>
-<tr><td>s:med</td><td>noun denoting a measurement</td></tr>
-<tr><td>s:pos</td><td>possessed noun</td></tr>
-<tr><td>s:rel</td><td>relational noun</td></tr>
-<tr><td>smb:s</td><td>sound symbolism tamed and with nominal function</td></tr>
-<tr><td>v:and</td><td>verb in andative form</td></tr>
+  <thead>
+    <tr><th>Part of Speech</th><th>Description</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>a:ctf</td><td>counterfactual form of a verb used as an adjective</td></tr>
+    <tr><td>a:dv1a</td><td>deverbalized adjective derived from a verbal root and marked by a rising tone that is fully realized</td></tr>
+    <tr><td>a:dv1b</td><td>deverbalized adjective derived from a verbal root and marked by a rising tone that splits and surfaces as a high tone and vowel glottalization</td></tr>
+    <tr><td>a:dv1sim</td><td>deverbalized adjective derived from a verbal root, marked by a high tone, and prefixed by na-</td></tr>
+    <tr><td>a:dvsim</td><td>deverbalized adjective derived by prefixation of na-</td></tr>
+    <tr><td>a:sim</td><td>similitive adjective derived from a noun or a basic adjective</td></tr>
+    <tr><td>dem:dir</td><td>demonstrative with directional function</td></tr>
+    <tr><td>dem:hum</td><td>demonstrative with exclusively human referent</td></tr>
+    <tr><td>n:ani</td><td>proper name of an animal</td></tr>
+    <tr><td>n:fam</td><td>surname, last name</td></tr>
+    <tr><td>n:fem</td><td>female name</td></tr>
+    <tr><td>n:mas</td><td>male name</td></tr>
+    <tr><td>nn:fam</td><td>family nickname</td></tr>
+    <tr><td>nn:fem</td><td>female nickname</td></tr>
+    <tr><td>nn:mas</td><td>male nickname</td></tr>
+    <tr><td>num:ord</td><td>ordinal number</td></tr>
+    <tr><td>prn:1</td><td>pronoun first person</td></tr>
+    <tr><td>prn:1rfl</td><td>pronoun first person reflexive</td></tr>
+    <tr><td>prn:2</td><td>pronoun second person</td></tr>
+    <tr><td>prn:2rfl</td><td>pronoun second person reflexive</td></tr>
+    <tr><td>prn:3ch</td><td>pronoun third person specific for children</td></tr>
+    <tr><td>prn:3i</td><td>pronoun third person inanimate</td></tr>
+    <tr><td>prn:3m</td><td>pronoun third person male</td></tr>
+    <tr><td>prn:3n</td><td>pronoun third person specific for someone who one pities</td></tr>
+    <tr><td>prn:3n-r</td><td>pronoun third person nonrational/non-human animal</td></tr>
+    <tr><td>prn:3r</td><td>pronoun third person rational/human</td></tr>
+    <tr><td>prn:3rfl</td><td>pronoun third person reflexivo</td></tr>
+    <tr><td>prn:4I</td><td>pronoun first person plural inclusive</td></tr>
+    <tr><td>prn:4Irfl</td><td>pronoun first person plural inclusive reflexive</td></tr>
+    <tr><td>prn:4X</td><td>pronoun first person plural exclusive</td></tr>
+    <tr><td>prn:5</td><td>pronoun second person plural</td></tr>
+    <tr><td>prn:ndf</td><td>pronoun indefinite</td></tr>
+    <tr><td>prn:ndf-a</td><td>pronoun indefinite animate</td></tr>
+    <tr><td>prn:ndf-i</td><td>pronoun indefinite inanimate</td></tr>
+    <tr><td>prn:pos</td><td>pronoun possessive</td></tr>
+    <tr><td>prn:rel</td><td>pronoun relative</td></tr>
+    <tr><td>prn:ri-a</td><td>pronoun relative interrogative</td></tr>
+    <tr><td>q:int</td><td>quantifier with interrogative function</td></tr>
+    <tr><td>q:med</td><td>quantifier describing a measurement</td></tr>
+    <tr><td>q:set</td><td>quantifier denoting a set</td></tr>
+    <tr><td>q:tmp</td><td>quantifier of time</td></tr>
+    <tr><td>rlc:lf</td><td>phrasal lexeme with relative clause construction</td></tr>
+    <tr><td>s:der</td><td>derived noun</td></tr>
+    <tr><td>s:lf</td><td>noun with phrasal structure</td></tr>
+    <tr><td>s:med</td><td>noun denoting a measurement</td></tr>
+    <tr><td>s:pos</td><td>possessed noun</td></tr>
+    <tr><td>s:rel</td><td>relational noun</td></tr>
+    <tr><td>smb:s</td><td>sound symbolism tamed and with nominal function</td></tr>
+    <tr><td>v:and</td><td>verb in andative form</td></tr>
+  </tbody>
+  <caption>Table 8. Additional information categories</caption>
 </table>
-
-*Table 8. Additional information categories*
 
 ### Verb classes
 
@@ -541,17 +561,20 @@ Báez and Kaufman 2016.  An analysis of valence in Didxazá can be found in Pér
 Báez 2015 and also in Pérez Báez and Kaufman 2016.
 
 <table class="table table-bordered">
-  <tr><th>Function</th><th>Abbreviation</th><th>Morphemes</th></tr>
-  <tr><td>Habitual</td><td>HAB</td><td><em>ri=</em></td></tr>
-  <tr><td>Completive</td><td>CMP</td><td><em>be=</em>, <em>gu=</em></td></tr>
-  <tr><td>Potential</td><td>POT</td><td></td></tr>
-  <tr><td>Counterfactual</td><td>CTF</td><td></td></tr>
-  <tr><td>Progressive</td><td>PRG</td><td></td></tr>
-  <tr><td>Perfect</td><td>PRF</td><td><em>way=</em></td></tr>
-  <tr><td>Future</td><td>FUT</td><td><em>za=</em></td></tr>
+  <thead>
+    <tr><th>Function</th><th>Abbreviation</th><th>Morphemes</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Habitual</td><td>HAB</td><td><em>ri=</em></td></tr>
+    <tr><td>Completive</td><td>CMP</td><td><em>be=</em>, <em>gu=</em></td></tr>
+    <tr><td>Potential</td><td>POT</td><td></td></tr>
+    <tr><td>Counterfactual</td><td>CTF</td><td></td></tr>
+    <tr><td>Progressive</td><td>PRG</td><td></td></tr>
+    <tr><td>Perfect</td><td>PRF</td><td><em>way=</em></td></tr>
+    <tr><td>Future</td><td>FUT</td><td><em>za=</em></td></tr>
+  </tbody>
+  <caption>Table 9. Tense-Aspect-Mood (TAM) Markers (based on Pérez Báez and Kaufman 2016)</caption>
 </table>
-
-*Table 9. Tense-Aspect-Mood (TAM) Markers (based on Pérez Báez and Kaufman 2016)*
 
 Verbs in Didxazá can be divided into four verb classes based on the habitual
 aspect, completive aspect, and potential mood forms.  The habitual form allows
@@ -563,14 +586,17 @@ Class C and D.  Table 10 shows the morphological forms associated with each verb
 class.
 
 <table class="table table-bordered">
-  <tr><th></th><th>Class A</th><th>Class B</th><th>Class C</th><th>Class D</th></tr>
-  <tr><td>Initial Segment</td><td>-C; -u, -e</td><td>-C, -V</td><td>-C, -V</td><td>-C, -V</td></tr>
-  <tr><td>Habitual</td><td>ri=</td><td>ri=</td><td>ri=</td><td>ri=</td></tr>
-  <tr><td>Completive</td><td>be=</td><td>gu=</td><td>gu=</td><td>gu=<br>with replacive stem-initial consonant</td></tr>
-  <tr><td>Potential</td><td>gǐ=</td><td>gǐ=</td><td>gˇ=<br>where gˇ+C>#CC</td><td>gˇ=<br>where gˇ+C>#CC</td></tr>
+  <thead>
+    <tr><th></th><th>Class A</th><th>Class B</th><th>Class C</th><th>Class D</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Initial Segment</td><td>-C; -u, -e</td><td>-C, -V</td><td>-C, -V</td><td>-C, -V</td></tr>
+    <tr><td>Habitual</td><td>ri=</td><td>ri=</td><td>ri=</td><td>ri=</td></tr>
+    <tr><td>Completive</td><td>be=</td><td>gu=</td><td>gu=</td><td>gu=<br>with replacive stem-initial consonant</td></tr>
+    <tr><td>Potential</td><td>gǐ=</td><td>gǐ=</td><td>gˇ=<br>where gˇ+C>#CC</td><td>gˇ=<br>where gˇ+C>#CC</td></tr>
+  </tbody>
+  <caption>Table 10. Verb class morphology (based on Pérez Báez and Kaufman 2016)</caption>
 </table>
-
-*Table 10. Verb class morphology (based on Pérez Báez and Kaufman 2016)*
 
 Verbal entries in the dictionary include documentation of the potential,
 habitual and completive forms in order to determine the class that each verb
@@ -578,23 +604,26 @@ belongs to.  The verb class is coded in the Additional information column under
 Words Extra.  Table 11 lists the codes used in the documentation of verb class.
 
 <table class="table table-bordered">
-<tr><th>Verb Class</th><th>Description</th></tr>
-<tr><td>vA</td><td>class A verb</td></tr>
-<tr><td>vA irr</td><td>class A verb with irregular inflection</td></tr>
-<tr><td>vA~C</td><td>verb that alternates between class A and C verbo que alterna entre inflecciones de inflection</td></tr>
-<tr><td>vB</td><td>class B verb</td></tr>
-<tr><td>vB irr</td><td>class B verb with irregular inflection</td></tr>
-<tr><td>vC</td><td>class C verb</td></tr>
-<tr><td>vC irr</td><td>class C verb with irregular inflection</td></tr>
-<tr><td>vD (k > ch)</td><td>class D verb with consonantal replacement (k > ch) in the completive</td></tr>
-<tr><td>vD (k > l)</td><td>class D verb with consonantal replacement (k > l) in the completive</td></tr>
-<tr><td>vD (k > t)</td><td>class D verb with consonantal replacement (k > t) in the completive</td></tr>
-<tr><td>vD (p > l)</td><td>class D verb with consonantal replacement (p > l) in the completive</td></tr>
-<tr><td>vD (p > r)</td><td>class D verb with consonantal replacement (p > r) in the completive</td></tr>
-<tr><td>vD (0 > t)</td><td>class D verb with consonantal replacement (0 > t) in the completive</td></tr>
+  <thead>
+    <tr><th>Verb Class</th><th>Description</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>vA</td><td>class A verb</td></tr>
+    <tr><td>vA irr</td><td>class A verb with irregular inflection</td></tr>
+    <tr><td>vA~C</td><td>verb that alternates between class A and C verbo que alterna entre inflecciones de inflection</td></tr>
+    <tr><td>vB</td><td>class B verb</td></tr>
+    <tr><td>vB irr</td><td>class B verb with irregular inflection</td></tr>
+    <tr><td>vC</td><td>class C verb</td></tr>
+    <tr><td>vC irr</td><td>class C verb with irregular inflection</td></tr>
+    <tr><td>vD (k > ch)</td><td>class D verb with consonantal replacement (k > ch) in the completive</td></tr>
+    <tr><td>vD (k > l)</td><td>class D verb with consonantal replacement (k > l) in the completive</td></tr>
+    <tr><td>vD (k > t)</td><td>class D verb with consonantal replacement (k > t) in the completive</td></tr>
+    <tr><td>vD (p > l)</td><td>class D verb with consonantal replacement (p > l) in the completive</td></tr>
+    <tr><td>vD (p > r)</td><td>class D verb with consonantal replacement (p > r) in the completive</td></tr>
+    <tr><td>vD (0 > t)</td><td>class D verb with consonantal replacement (0 > t) in the completive</td></tr>
+  </tbody>
+  <caption>Table 11. Verb classes</caption>
 </table>
-
-*Table 11. Verb classes*
 
 ### Modifiers
 
@@ -638,70 +667,73 @@ Entries have been coded for one or more semantic domain.  Table 12 lists the
 codes used.
 
 <table class="table table-bordered">
-<tr><th>Category</th><th>Semantic Field</th></tr>
-<tr><td>activity</td><td>actions</td></tr>
-<tr><td></td><td>travel and transportation</td></tr>
-<tr><td>environment</td><td>animals</td></tr>
-<tr><td></td><td>bodies of water</td></tr>
-<tr><td></td><td>fungi</td></tr>
-<tr><td></td><td>insects</td></tr>
-<tr><td></td><td>phenomena</td></tr>
-<tr><td></td><td>plants</td></tr>
-<tr><td></td><td>sky</td></tr>
-<tr><td></td><td>topography</td></tr>
-<tr><td>household</td><td>construction</td></tr>
-<tr><td></td><td>furnishings</td></tr>
-<tr><td></td><td>processes</td></tr>
-<tr><td></td><td>tools and implements</td></tr>
-<tr><td>person</td><td>behavior</td></tr>
-<tr><td></td><td>body parts</td></tr>
-<tr><td></td><td>character attributes</td></tr>
-<tr><td></td><td>clothing and adornment</td></tr>
-<tr><td></td><td>cognition</td></tr>
-<tr><td></td><td>emotion</td></tr>
-<tr><td></td><td>perception</td></tr>
-<tr><td></td><td>physical attributes</td></tr>
-<tr><td></td><td>spirituality</td></tr>
-<tr><td></td><td>wellness</td></tr>
-<tr><td>quantification</td><td>measure and quantity</td></tr>
-<tr><td></td><td>numerals</td></tr>
-<tr><td>reference</td><td>demonym</td></tr>
-<tr><td></td><td>meronym</td></tr>
-<tr><td></td><td>metaphor</td></tr>
-<tr><td></td><td>name</td></tr>
-<tr><td></td><td>toponym</td></tr>
-<tr><td>social life</td><td>communication</td></tr>
-<tr><td></td><td>cultural practices</td></tr>
-<tr><td></td><td>experience</td></tr>
-<tr><td></td><td>games and toys</td></tr>
-<tr><td></td><td>government</td></tr>
-<tr><td></td><td>kinship</td></tr>
-<tr><td></td><td>life stages</td></tr>
-<tr><td></td><td>music and dance</td></tr>
-<tr><td></td><td>names and designations</td></tr>
-<tr><td></td><td>social categories</td></tr>
-<tr><td></td><td>speech acts</td></tr>
-<tr><td></td><td>values</td></tr>
-<tr><td>states</td><td>change of state</td></tr>
-<tr><td></td><td>color</td></tr>
-<tr><td></td><td>location</td></tr>
-<tr><td></td><td>manner</td></tr>
-<tr><td></td><td>motion</td></tr>
-<tr><td></td><td>position</td></tr>
-<tr><td></td><td>shape</td></tr>
-<tr><td></td><td>size</td></tr>
-<tr><td></td><td>state</td></tr>
-<tr><td></td><td>time</td></tr>
-<tr><td>sustenance</td><td>beverages</td></tr>
-<tr><td></td><td>commerce</td></tr>
-<tr><td></td><td>cultivation</td></tr>
-<tr><td></td><td>food</td></tr>
-<tr><td></td><td>occupations</td></tr>
-<tr><td></td><td>subsistence</td></tr>
-<tr><td>other</td><td>sound symbolism</td></tr>
+  <thead>
+    <tr><th>Category</th><th>Semantic Field</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>activity</td><td>actions</td></tr>
+    <tr><td></td><td>travel and transportation</td></tr>
+    <tr><td>environment</td><td>animals</td></tr>
+    <tr><td></td><td>bodies of water</td></tr>
+    <tr><td></td><td>fungi</td></tr>
+    <tr><td></td><td>insects</td></tr>
+    <tr><td></td><td>phenomena</td></tr>
+    <tr><td></td><td>plants</td></tr>
+    <tr><td></td><td>sky</td></tr>
+    <tr><td></td><td>topography</td></tr>
+    <tr><td>household</td><td>construction</td></tr>
+    <tr><td></td><td>furnishings</td></tr>
+    <tr><td></td><td>processes</td></tr>
+    <tr><td></td><td>tools and implements</td></tr>
+    <tr><td>person</td><td>behavior</td></tr>
+    <tr><td></td><td>body parts</td></tr>
+    <tr><td></td><td>character attributes</td></tr>
+    <tr><td></td><td>clothing and adornment</td></tr>
+    <tr><td></td><td>cognition</td></tr>
+    <tr><td></td><td>emotion</td></tr>
+    <tr><td></td><td>perception</td></tr>
+    <tr><td></td><td>physical attributes</td></tr>
+    <tr><td></td><td>spirituality</td></tr>
+    <tr><td></td><td>wellness</td></tr>
+    <tr><td>quantification</td><td>measure and quantity</td></tr>
+    <tr><td></td><td>numerals</td></tr>
+    <tr><td>reference</td><td>demonym</td></tr>
+    <tr><td></td><td>meronym</td></tr>
+    <tr><td></td><td>metaphor</td></tr>
+    <tr><td></td><td>name</td></tr>
+    <tr><td></td><td>toponym</td></tr>
+    <tr><td>social life</td><td>communication</td></tr>
+    <tr><td></td><td>cultural practices</td></tr>
+    <tr><td></td><td>experience</td></tr>
+    <tr><td></td><td>games and toys</td></tr>
+    <tr><td></td><td>government</td></tr>
+    <tr><td></td><td>kinship</td></tr>
+    <tr><td></td><td>life stages</td></tr>
+    <tr><td></td><td>music and dance</td></tr>
+    <tr><td></td><td>names and designations</td></tr>
+    <tr><td></td><td>social categories</td></tr>
+    <tr><td></td><td>speech acts</td></tr>
+    <tr><td></td><td>values</td></tr>
+    <tr><td>states</td><td>change of state</td></tr>
+    <tr><td></td><td>color</td></tr>
+    <tr><td></td><td>location</td></tr>
+    <tr><td></td><td>manner</td></tr>
+    <tr><td></td><td>motion</td></tr>
+    <tr><td></td><td>position</td></tr>
+    <tr><td></td><td>shape</td></tr>
+    <tr><td></td><td>size</td></tr>
+    <tr><td></td><td>state</td></tr>
+    <tr><td></td><td>time</td></tr>
+    <tr><td>sustenance</td><td>beverages</td></tr>
+    <tr><td></td><td>commerce</td></tr>
+    <tr><td></td><td>cultivation</td></tr>
+    <tr><td></td><td>food</td></tr>
+    <tr><td></td><td>occupations</td></tr>
+    <tr><td></td><td>subsistence</td></tr>
+    <tr><td>other</td><td>sound symbolism</td></tr>
+  </tbody>
+  <caption>Table 12. Semantic domains</caption>
 </table>
-
-*Table 12. Semantic domains*
 
 ### Unusual semantic domains
 
@@ -737,27 +769,30 @@ forms are considered by the International Phonetic Association as belonging to
 disordered speech, they do not at all represent disordered speech in Didxazá.
 
 <table class="table table-bordered">
-<tr><th>Category</th><th>Description</th><th>PDLMA</th><th>IPA, ExtIPA</th></tr>
-<tr><td>Consonants</td><td>velar nasal</td><td>9</td><td>ŋ</td></tr>
-<tr><td></td><td>voiced bilabial trill</td><td>b~</td><td>ʙ</td></tr>
-<tr><td>Vowels</td><td>high/closed central unrounded</td><td>3</td><td>ɨ</td></tr>
-<tr><td></td><td>mid central</td><td>6</td><td>ə</td></tr>
-<tr><td></td><td>low/open front</td><td>4</td><td>a</td></tr>
-<tr><td>Pitch</td><td>low pitch (resulting from a drop after a high pitched phone)</td><td>`</td><td>◌̀</td></tr>
-<tr><td></td><td>falling pitch</td><td>^</td><td>◌̂</td></tr>
-<tr><td>Other</td><td>syllabic consonant</td><td>|</td><td>◌̩</td></tr>
-<tr><td></td><td>ingressive air flow</td><td>J!</td><td>↓</td></tr>
-<tr><td></td><td>egressive air flow (whistle)</td><td>F!</td><td>w͎</td></tr>
-<tr><td></td><td>breathy voice</td><td>H</td><td>◌̤</td></tr>
-<tr><td></td><td>nasalization</td><td>&</td><td>◌̃</td></tr>
-<tr><td></td><td>lip rounding</td><td>W</td><td>◌̹</td></tr>
-<tr><td></td><td>smack, or kissing sound</td><td>Wp!</td><td>ʘ</td></tr>
-<tr><td></td><td>creaky voice</td><td>'</td><td>◌̰</td></tr>
-<tr><td></td><td>pharyngeal/laryngeal stricture</td><td>:</td><td>◌ˤ</td></tr>
-<tr><td></td><td>overlength</td><td>::</td><td>ːː</td></tr>
+  <thead>
+    <tr><th>Category</th><th>Description</th><th>PDLMA</th><th>IPA, ExtIPA</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Consonants</td><td>velar nasal</td><td>9</td><td>ŋ</td></tr>
+    <tr><td></td><td>voiced bilabial trill</td><td>b~</td><td>ʙ</td></tr>
+    <tr><td>Vowels</td><td>high/closed central unrounded</td><td>3</td><td>ɨ</td></tr>
+    <tr><td></td><td>mid central</td><td>6</td><td>ə</td></tr>
+    <tr><td></td><td>low/open front</td><td>4</td><td>a</td></tr>
+    <tr><td>Pitch</td><td>low pitch (resulting from a drop after a high pitched phone)</td><td>`</td><td>◌̀</td></tr>
+    <tr><td></td><td>falling pitch</td><td>^</td><td>◌̂</td></tr>
+    <tr><td>Other</td><td>syllabic consonant</td><td>|</td><td>◌̩</td></tr>
+    <tr><td></td><td>ingressive air flow</td><td>J!</td><td>↓</td></tr>
+    <tr><td></td><td>egressive air flow (whistle)</td><td>F!</td><td>w͎</td></tr>
+    <tr><td></td><td>breathy voice</td><td>H</td><td>◌̤</td></tr>
+    <tr><td></td><td>nasalization</td><td>&</td><td>◌̃</td></tr>
+    <tr><td></td><td>lip rounding</td><td>W</td><td>◌̹</td></tr>
+    <tr><td></td><td>smack, or kissing sound</td><td>Wp!</td><td>ʘ</td></tr>
+    <tr><td></td><td>creaky voice</td><td>'</td><td>◌̰</td></tr>
+    <tr><td></td><td>pharyngeal/laryngeal stricture</td><td>:</td><td>◌ˤ</td></tr>
+    <tr><td></td><td>overlength</td><td>::</td><td>ːː</td></tr>
+  </tbody>
+  <caption>Table 13. Notation conventions for sound symbolic forms</caption>
 </table>
-
-*Table 13. Notation conventions for sound symbolic forms*
 
 ### Acknowledgements
 
@@ -984,21 +1019,22 @@ a ellos y a sus comunidades de origen. Cada uno de estos códigos están seguido
 por dos números para representar el año en cual los datos fueron proporcionados.
 
 <table class="table table-nonfluid table-bordered">
-  <tr><td>EJG</td><td>Eustaquio Jiménez Girón</td></tr>
-  <tr><td>FSL</td><td>Fernando Sánchez López</td></tr>
-  <tr><td>GB</td><td>Gabina Vásquez Luis</td></tr>
-  <tr><td>JAR</td><td>Javier Aragón Ríos</td></tr>
-  <tr><td>JLC</td><td>Javier López Cartas</td></tr>
-  <tr><td>ND</td><td>Jiménez Jiménez & Marcial Cerqueda</td></tr>
-  <tr><td>RGL</td><td>Rosalino Gallegos Luis</td></tr>
-  <tr><td>RLC</td><td>Rosaura López Cartas</td></tr>
-  <tr><td>RLL</td><td>Reyna Guadalupe López López</td></tr>
-  <tr><td>VC</td><td>Víctor Cata</td></tr>
-  <tr><td>VOT</td><td>Velma Orozco Trujillo</td></tr>
-  <tr><td>VP</td><td>Velma Pickett</td></tr>
+  <tbody>
+    <tr><td>EJG</td><td>Eustaquio Jiménez Girón</td></tr>
+    <tr><td>FSL</td><td>Fernando Sánchez López</td></tr>
+    <tr><td>GB</td><td>Gabina Vásquez Luis</td></tr>
+    <tr><td>JAR</td><td>Javier Aragón Ríos</td></tr>
+    <tr><td>JLC</td><td>Javier López Cartas</td></tr>
+    <tr><td>ND</td><td>Jiménez Jiménez & Marcial Cerqueda</td></tr>
+    <tr><td>RGL</td><td>Rosalino Gallegos Luis</td></tr>
+    <tr><td>RLC</td><td>Rosaura López Cartas</td></tr>
+    <tr><td>RLL</td><td>Reyna Guadalupe López López</td></tr>
+    <tr><td>VC</td><td>Víctor Cata</td></tr>
+    <tr><td>VOT</td><td>Velma Orozco Trujillo</td></tr>
+    <tr><td>VP</td><td>Velma Pickett</td></tr>
+  </tbody>
+  <caption>Cuadro 1. Contribuidores de conocimientos sobre la lengua</caption>
 </table>
-
-*Cuadro 1. Contribuidores de conocimientos sobre la lengua*
 
 Tres fuentes previamente publicadas fueron consultadas: Jiménez Girón 1979
 [EJG], Jiménez Jiménez & Marcial Cerqueda 2000 [ND], and Pickett et al 2001
@@ -1011,6 +1047,7 @@ cita a Jiménez Girón con las convenciones de reconocimiento adecuadas.
 ### Didxazá y sus hablantes
 
 <table class="table table-nonfluid table-bordered">
+  <tbody>
   <tr><th>ISO 639-3</th>
   <td>zai</td></tr>
   <tr><th>Nombres</th>
@@ -1021,9 +1058,9 @@ cita a Jiménez Girón con las convenciones de reconocimiento adecuadas.
   <td>Istmo de Tehuantepec, Oaxaca, México</td></tr>
   <tr><th>Variedades representadas en el diccionario</th>
   <td>La Ventosa, Juchitán de Zaragoza and Santa María Xadani</td></tr>
+  </tbody>
+  <caption>Cuadro 2. Información básica sobre el didxazá</caption>
 </table>
-
-*Cuadro 2. Información básica sobre el didxazá*
 
 ### Vitalidad y conservación
 
@@ -1069,21 +1106,24 @@ El inventario de consonantes del didxazá representado con el Alfabeto fonético
 internacional (AFI) se presenta en el Cuadro 3.
 
 <table class="table table-bordered">
-<tr><th></th><th>Bilabial</th><th>Alveolar</th><th>Postalveolar</th><th>Palatal</th><th>Velar</th><th>Labio-velar</th><th>Glotal</th></tr>
-<tr><td>Oclusiva</td><td>p</td><td>t</td><td></td><td></td><td>k</td><td rowspan="2">kʷ</td><td></td></tr>
-<tr><td></td><td>b</td><td>d</td><td></td><td></td><td>g</td><td></td></tr>
-<tr><td>Nasal</td><td>m</td><td>n</td><td></td><td>ɲ</td><td></td><td></td><td></td></tr>
-<tr><td>Vibrante múltiple</td><td></td><td>r</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Vibrante simple</td><td></td><td>ɾ</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Fricativa</td><td></td><td>s</td><td>ʃ</td><td></td><td></td><td rowspan="2">f</td><td></td></tr>
-<tr><td></td><td></td><td>z</td><td>ʒ</td><td></td><td></td><td></td></tr>
-<tr><td>Africada</td><td></td><td></td><td>t͡ʃ</td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td>d͡ʒ</td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Aproximante</td><td>w</td><td></td><td></td><td>j</td><td>w</td><td></td><td></td></tr>
-<tr><td>Aproximante lateral</td><td></td><td>l</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <thead>
+    <tr><th></th><th>Bilabial</th><th>Alveolar</th><th>Postalveolar</th><th>Palatal</th><th>Velar</th><th>Labio-velar</th><th>Glotal</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Oclusiva</td><td>p</td><td>t</td><td></td><td></td><td>k</td><td rowspan="2">kʷ</td><td></td></tr>
+    <tr><td></td><td>b</td><td>d</td><td></td><td></td><td>g</td><td></td></tr>
+    <tr><td>Nasal</td><td>m</td><td>n</td><td></td><td>ɲ</td><td></td><td></td><td></td></tr>
+    <tr><td>Vibrante múltiple</td><td></td><td>r</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Vibrante simple</td><td></td><td>ɾ</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Fricativa</td><td></td><td>s</td><td>ʃ</td><td></td><td></td><td rowspan="2">f</td><td></td></tr>
+    <tr><td></td><td></td><td>z</td><td>ʒ</td><td></td><td></td><td></td></tr>
+    <tr><td>Africada</td><td></td><td></td><td>t͡ʃ</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td>d͡ʒ</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Aproximante</td><td>w</td><td></td><td></td><td>j</td><td>w</td><td></td><td></td></tr>
+    <tr><td>Aproximante lateral</td><td></td><td>l</td><td></td><td></td><td></td><td></td><td></td></tr>
+  </tbody>
+  <caption>Cuadro 3. Inventario de consonantes</caption>
 </table>
-
-*Cuadro 3. Inventario de consonantes*
 
 Todo lema en el diccionario están escritos en el campo Headword según las *Norma
 del sistema de escritura de la lengua zapoteca* de 2016 (*Norma*, Cata et al
@@ -1097,21 +1137,24 @@ composición morfológica y prosódica de cada lema. Además, es compatible con 
 entonces un análisis comparativo entre todas ellas.
 
 <table class="table table-bordered">
-<tr><th></th><th>Bilabial</th><th>Alveolar</th><th>Postalveolar</th><th>Palatal</th><th>Velar</th><th>Labio-velar</th><th>Glotal</th></tr>
-<tr><td>Oclusiva</td><td>p</td><td>t</td><td></td><td></td><td>c, qu = k</td><td rowspan="2">cu = kw</td><td></td></tr>
-<tr><td></td><td>b</td><td>d</td><td></td><td></td><td>g, gu = g</td><td></td></tr>
-<tr><td>Nasal</td><td>m</td><td>n = n, nn</td><td></td><td>ñ = ny</td><td></td><td></td><td></td></tr>
-<tr><td>Vibrante múltiple</td><td></td><td>rr</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Vibrante simple</td><td></td><td>rr</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Fricativa</td><td></td><td>s</td><td>x, xh = x</td><td></td><td></td><td rowspan="2">f</td><td></td></tr>
-<tr><td></td><td></td><td>z</td><td>x = zh</td><td></td><td></td><td></td></tr>
-<tr><td>Africada</td><td></td><td></td><td>ch</td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td><td>dx</td><td></td><td></td><td></td><td></td></tr>
-<tr><td>Aproximante</td><td>hu, u = w</td><td></td><td></td><td>i = y</td><td>hu, u = w</td><td></td><td></td></tr>
-<tr><td>Aproximante lateral</td><td></td><td>l = l, ll</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <thead>
+    <tr><th></th><th>Bilabial</th><th>Alveolar</th><th>Postalveolar</th><th>Palatal</th><th>Velar</th><th>Labio-velar</th><th>Glotal</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Oclusiva</td><td>p</td><td>t</td><td></td><td></td><td>c, qu = k</td><td rowspan="2">cu = kw</td><td></td></tr>
+    <tr><td></td><td>b</td><td>d</td><td></td><td></td><td>g, gu = g</td><td></td></tr>
+    <tr><td>Nasal</td><td>m</td><td>n = n, nn</td><td></td><td>ñ = ny</td><td></td><td></td><td></td></tr>
+    <tr><td>Vibrante múltiple</td><td></td><td>rr</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Vibrante simple</td><td></td><td>rr</td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Fricativa</td><td></td><td>s</td><td>x, xh = x</td><td></td><td></td><td rowspan="2">f</td><td></td></tr>
+    <tr><td></td><td></td><td>z</td><td>x = zh</td><td></td><td></td><td></td></tr>
+    <tr><td>Africada</td><td></td><td></td><td>ch</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td>dx</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>Aproximante</td><td>hu, u = w</td><td></td><td></td><td>i = y</td><td>hu, u = w</td><td></td><td></td></tr>
+    <tr><td>Aproximante lateral</td><td></td><td>l = l, ll</td><td></td><td></td><td></td><td></td><td></td></tr>
+  </tbody>
+  <caption>Cuadro 4. Representación ortográfica de las consonantes</caption>
 </table>
-
-*Cuadro 4. Representación ortográfica de las consonantes*
 
 En el *Alfabeto Popular*, los tonos no son representados sistemáticamente pues
 se argumenta que los hablantes de la lengua pueden desambiguar sin necesidad de
@@ -1133,13 +1176,16 @@ exclamación en el PDLMA. Un tono ascendente es marcado con un acento grave en l
 *Norma* y con un asterisco en el PDLMA. Esto se muestra en el Cuadro 5.
 
 <table class="table table-bordered">
-  <tr><th>Tono</th><th colspan="2"><em>Norma</em></th><th colspan="2">PDLMA</th></tr>
-  <tr><td>Bajo</td><td>No se representa</td><td><em>nanda</em> ‘frío’</td><td>No se representa</td><td><em>nanda</em> ‘frío’</td></tr>
-  <tr><td>Alto</td><td>Representado con un acento agudo</td><td><em>nandá'</em> ‘caliente’</td><td>Representado con !</td><td><em>nanda!7</em>‘caliente’</td></tr>
-  <tr><td>Ascendente</td><td>Representado con un acento grave</td><td><em>nandà</em> ‘colgado’</td><td>Representado con *</td><td><em>nanda*</em> ‘colgado’</td></tr>
+  <thead>
+    <tr><th>Tono</th><th colspan="2"><em>Norma</em></th><th colspan="2">PDLMA</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Bajo</td><td>No se representa</td><td><em>nanda</em> ‘frío’</td><td>No se representa</td><td><em>nanda</em> ‘frío’</td></tr>
+    <tr><td>Alto</td><td>Representado con un acento agudo</td><td><em>nandá'</em> ‘caliente’</td><td>Representado con !</td><td><em>nanda!7</em>‘caliente’</td></tr>
+    <tr><td>Ascendente</td><td>Representado con un acento grave</td><td><em>nandà</em> ‘colgado’</td><td>Representado con *</td><td><em>nanda*</em> ‘colgado’</td></tr>
+  </tbody>
+  <caption>Cuadro 5. Representación ortográfica de los tonos</caption>
 </table>
-
-*Cuadro 5. Representación ortográfica de los tonos
 
 La ortografía del PDLMA se diferencia de la *Norma* de varias maneras. Las
 vocales glotalizadas son representadas con un número 7 después de la vocal como
@@ -1212,18 +1258,21 @@ sílaba CV(CV) o unidad prosódica. Estos y otros símbolos usados en el
 diccionario se encuentran en el Cuadro 6.
 
 <table class="table table-bordered">
-<tr><th>Símbolo</th><th>Descripción</th></tr>
-<tr><td>.</td><td>separación de morfemas</td></tr>
-<tr><td>+</td><td>clítico</td></tr>
-<tr><td>=</td><td>marca la unión de un morfema libre y uno dependiente, o de dos morfemas libres en un compuesto</td></tr>
-<tr><td>-</td><td>marcasión de raíz</td></tr>
-<tr><td>#</td><td>separación de palabras</td></tr>
-<tr><td>~</td><td>alternancia de formas</td></tr>
-<tr><td rowspan="2">()</td><td>En los datos del didxazá, los paréntesis señalan elementos que no son necesarios para que la oración sea gramatical o aceptable.</td></tr>
-<tr><td>En las traducciones en castellano o en inglés de los ejemplos en el didxazá, los paréntesis se usan en dos contextos. En el caso en que los paréntesis están presentes en el ejemplo en didxazá, los paréntesis en el castellano o en el inglés reflejan la información en los paréntesis en el didxazá. En los casos donde los paréntesis no aparecen en el ejemplo en didxazá, éstos señalan información que no está incluída en el ejemplo en didxazá pero que es necesaria para desambiguar o agregar claridad a las traducciones para asegurarse de que el lector entienda el significado del didxazá con la mayor precisión posible.</td></tr>
+  <thead>
+    <tr><th>Símbolo</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>.</td><td>separación de morfemas</td></tr>
+    <tr><td>+</td><td>clítico</td></tr>
+    <tr><td>=</td><td>marca la unión de un morfema libre y uno dependiente, o de dos morfemas libres en un compuesto</td></tr>
+    <tr><td>-</td><td>marcasión de raíz</td></tr>
+    <tr><td>#</td><td>separación de palabras</td></tr>
+    <tr><td>~</td><td>alternancia de formas</td></tr>
+    <tr><td rowspan="2">()</td><td>En los datos del didxazá, los paréntesis señalan elementos que no son necesarios para que la oración sea gramatical o aceptable.</td></tr>
+    <tr><td>En las traducciones en castellano o en inglés de los ejemplos en el didxazá, los paréntesis se usan en dos contextos. En el caso en que los paréntesis están presentes en el ejemplo en didxazá, los paréntesis en el castellano o en el inglés reflejan la información en los paréntesis en el didxazá. En los casos donde los paréntesis no aparecen en el ejemplo en didxazá, éstos señalan información que no está incluída en el ejemplo en didxazá pero que es necesaria para desambiguar o agregar claridad a las traducciones para asegurarse de que el lector entienda el significado del didxazá con la mayor precisión posible.</td></tr>
+  </tbody>
+  <caption>Cuadro 6. Símbolos utilizados</caption>
 </table>
-
-*Cuadro 6. Símbolos utilizados*
 
 Ahora bien, la autodenominación de la lengua tradicionalmente y en la *Norma*
 está estipulada como didxazá. Esta representación contiene dos elementos
@@ -1332,96 +1381,102 @@ varias palabras que se definen de esta manera:
    funciones pragmáticas no-composicionales.
 
 <table class="table table-bordered">
-<tr><th>Parte de la Oración</th><th>Descripción</th></tr>
-<tr><td>a</td><td>adjetivo</td></tr>
-<tr><td>av</td><td>adverbio</td></tr>
-<tr><td>clq</td><td>expresión coloquial sin clasificación</td></tr>
-<tr><td>cnj</td><td>conjunción</td></tr>
-<tr><td>dem</td><td>demostrativo</td></tr>
-<tr><td>dsp</td><td>raíz o base (dis)posicional que predica sobre la relación entre una figura y un fondo (Bohnemeyer & Brown 2007)</td></tr>
-<tr><td>enf</td><td>enfatizador</td></tr>
-<tr><td>int</td><td>marcador de interrogación</td></tr>
-<tr><td>itj</td><td>interjección</td></tr>
-<tr><td>n</td><td>nombre propio </td></tr>
-<tr><td>ndf</td><td>artículo indefinido</td></tr>
-<tr><td>neg</td><td>marca de negación</td></tr>
-<tr><td>nmr</td><td>nominalizador</td></tr>
-<tr><td>nn</td><td>apodo</td></tr>
-<tr><td>nom</td><td>nominalización</td></tr>
-<tr><td>num</td><td>número</td></tr>
-<tr><td>pcp</td><td>participio</td></tr>
-<tr><td>pl</td><td>marcador de plural</td></tr>
-<tr><td>prfp</td><td>participio perfecto</td></tr>
-<tr><td>prn</td><td>pronombre </td></tr>
-<tr><td>prp</td><td>preposición</td></tr>
-<tr><td>prt</td><td>partícula</td></tr>
-<tr><td>q</td><td>cuantificador</td></tr>
-<tr><td>rlc</td><td>cláusula relativa</td></tr>
-<tr><td>quo</td><td>marcador de cita</td></tr>
-<tr><td>s</td><td>sustantivo</td></tr>
-<tr><td>smb</td><td>simbolismo fonológico</td></tr>
-<tr><td>sr</td><td>sustantivo relacional</td></tr>
-<tr><td>v</td><td>verbo</td></tr>
-<tr><td>voc</td><td>vocativo</td></tr>
-<tr><td>xpl</td><td>expletivo</td></tr>
+  <thead>
+    <tr><th>Parte de la Oración</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>a</td><td>adjetivo</td></tr>
+    <tr><td>av</td><td>adverbio</td></tr>
+    <tr><td>clq</td><td>expresión coloquial sin clasificación</td></tr>
+    <tr><td>cnj</td><td>conjunción</td></tr>
+    <tr><td>dem</td><td>demostrativo</td></tr>
+    <tr><td>dsp</td><td>raíz o base (dis)posicional que predica sobre la relación entre una figura y un fondo (Bohnemeyer & Brown 2007)</td></tr>
+    <tr><td>enf</td><td>enfatizador</td></tr>
+    <tr><td>int</td><td>marcador de interrogación</td></tr>
+    <tr><td>itj</td><td>interjección</td></tr>
+    <tr><td>n</td><td>nombre propio </td></tr>
+    <tr><td>ndf</td><td>artículo indefinido</td></tr>
+    <tr><td>neg</td><td>marca de negación</td></tr>
+    <tr><td>nmr</td><td>nominalizador</td></tr>
+    <tr><td>nn</td><td>apodo</td></tr>
+    <tr><td>nom</td><td>nominalización</td></tr>
+    <tr><td>num</td><td>número</td></tr>
+    <tr><td>pcp</td><td>participio</td></tr>
+    <tr><td>pl</td><td>marcador de plural</td></tr>
+    <tr><td>prfp</td><td>participio perfecto</td></tr>
+    <tr><td>prn</td><td>pronombre </td></tr>
+    <tr><td>prp</td><td>preposición</td></tr>
+    <tr><td>prt</td><td>partícula</td></tr>
+    <tr><td>q</td><td>cuantificador</td></tr>
+    <tr><td>rlc</td><td>cláusula relativa</td></tr>
+    <tr><td>quo</td><td>marcador de cita</td></tr>
+    <tr><td>s</td><td>sustantivo</td></tr>
+    <tr><td>smb</td><td>simbolismo fonológico</td></tr>
+    <tr><td>sr</td><td>sustantivo relacional</td></tr>
+    <tr><td>v</td><td>verbo</td></tr>
+    <tr><td>voc</td><td>vocativo</td></tr>
+    <tr><td>xpl</td><td>expletivo</td></tr>
+  </tbody>
+  <caption>Cuadro 7. Categorías gramaticales</caption>
 </table>
-
-*Cuadro 7. Categorías gramaticales*
 
 <table class="table table-bordered">
-<tr><th>Parte de la Oración</th><th>Descripción</th></tr>
-<tr><td>a:ctf</td><td>forma contrafactual de un verbo utilizada como adjetivo</td></tr>
-<tr><td>a:dv1a</td><td>adjetivo deverbalizado derivado de una raíz verbal y marcado mediante un tono ascendente fonéticamente realizado</td></tr>
-<tr><td>a:dv1b</td><td>adjetivo deverbalizado derivado de una raíz verbal y marcado mediante un tono ascendente que se surge fonéticamente como un tono alto en una vocal cortada</td></tr>
-<tr><td>a:dv1sim</td><td>adjetivo deverbalizado derivado de una raíz verbal y marcado mediante un tono alto y el prefijo -na</td></tr>
-<tr><td>a:dvsim</td><td>adjetivo deverbalizado derivado mediante el prefijo -na</td></tr>
-<tr><td>a:sim</td><td>adjetivo similitivo derivado de un sustantivo o de un adjetivo básico</td></tr>
-<tr><td>dem:dir</td><td>demostrativo con función direccional</td></tr>
-<tr><td>dem:hum</td><td>demostrativo cuyo referente es estríctamente humano</td></tr>
-<tr><td>n:ani</td><td>nombre propio de animal</td></tr>
-<tr><td>n:fam</td><td>apellido</td></tr>
-<tr><td>n:fem</td><td>nombre de mujer</td></tr>
-<tr><td>n:mas</td><td>nombre de hombre</td></tr>
-<tr><td>nn:fam</td><td>apodo, sobrenombre de familia</td></tr>
-<tr><td>nn:fem</td><td>apodo de mujer</td></tr>
-<tr><td>nn:mas</td><td>apodo de hombre</td></tr>
-<tr><td>num:ord</td><td>número ordinal</td></tr>
-<tr><td>prn:1</td><td>pronombre de primera persona</td></tr>
-<tr><td>prn:1rfl</td><td>pronombre reflexivo de primera persona</td></tr>
-<tr><td>prn:2</td><td>pronombre de segunda persona</td></tr>
-<tr><td>prn:2rfl</td><td>pronombre reflexivo de segunda persona</td></tr>
-<tr><td>prn:3ch</td><td>pronombre de tercera persona específico para niños</td></tr>
-<tr><td>prn:3i</td><td>pronombre de tercera persona inanimado</td></tr>
-<tr><td>prn:3m</td><td>pronombre de tercera persona masculino</td></tr>
-<tr><td>prn:3n</td><td>pronombre de tercera persona específico para alguien a quien se le tiene lástima</td></tr>
-<tr><td>prn:3n-r</td><td>pronombre de tercera persona no racional/animal no humano</td></tr>
-<tr><td>prn:3r</td><td>pronombre de tercera persona racional/humano</td></tr>
-<tr><td>prn:3rfl</td><td>pronombre de tercera persona reflexivo</td></tr>
-<tr><td>prn:4I</td><td>pronombre de primera persona plural inclusiva</td></tr>
-<tr><td>prn:4Irfl</td><td>pronombre reflexivo de primera persona plural inclusiva</td></tr>
-<tr><td>prn:4X</td><td>pronombre de primera persona plural exclusiva</td></tr>
-<tr><td>prn:5</td><td>pronombre de segunda persona plural</td></tr>
-<tr><td>prn:ndf</td><td>pronombre indefinido</td></tr>
-<tr><td>prn:ndf-a</td><td>pronombre indefinido animado</td></tr>
-<tr><td>prn:ndf-i</td><td>pronombre indefinido inanimado</td></tr>
-<tr><td>prn:pos</td><td>pronombre posesivo</td></tr>
-<tr><td>prn:rel</td><td>pronombre relativo</td></tr>
-<tr><td>prn:ri-a</td><td>pronombre relativo interrogativo</td></tr>
-<tr><td>q:int</td><td>cuantificador con función interrogativa</td></tr>
-<tr><td>q:med</td><td>cuantificador que describe una medida</td></tr>
-<tr><td>q:set</td><td>cuantificador que denota un conjunto</td></tr>
-<tr><td>q:tmp</td><td>cuantificador de tiempo</td></tr>
-<tr><td>rlc:lf</td><td> lexema de frase con construcción de cláusula relativa</td></tr>
-<tr><td>s:der</td><td>sustantivo derivado</td></tr>
-<tr><td>s:lf</td><td>sustantivo con estructura de frase</td></tr>
-<tr><td>s:med</td><td>sustantivo que denota una medida</td></tr>
-<tr><td>s:pos</td><td>sustantivo poseído</td></tr>
-<tr><td>s:rel</td><td>sustantivo relacional</td></tr>
-<tr><td>smb:s</td><td>simbolismo fonológico adaptado y con función nominal</td></tr>
-<tr><td>v:and</td><td>verbo en su forma andativa</td></tr>
+  <thead>
+    <tr><th>Parte de la Oración</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>a:ctf</td><td>forma contrafactual de un verbo utilizada como adjetivo</td></tr>
+    <tr><td>a:dv1a</td><td>adjetivo deverbalizado derivado de una raíz verbal y marcado mediante un tono ascendente fonéticamente realizado</td></tr>
+    <tr><td>a:dv1b</td><td>adjetivo deverbalizado derivado de una raíz verbal y marcado mediante un tono ascendente que se surge fonéticamente como un tono alto en una vocal cortada</td></tr>
+    <tr><td>a:dv1sim</td><td>adjetivo deverbalizado derivado de una raíz verbal y marcado mediante un tono alto y el prefijo -na</td></tr>
+    <tr><td>a:dvsim</td><td>adjetivo deverbalizado derivado mediante el prefijo -na</td></tr>
+    <tr><td>a:sim</td><td>adjetivo similitivo derivado de un sustantivo o de un adjetivo básico</td></tr>
+    <tr><td>dem:dir</td><td>demostrativo con función direccional</td></tr>
+    <tr><td>dem:hum</td><td>demostrativo cuyo referente es estríctamente humano</td></tr>
+    <tr><td>n:ani</td><td>nombre propio de animal</td></tr>
+    <tr><td>n:fam</td><td>apellido</td></tr>
+    <tr><td>n:fem</td><td>nombre de mujer</td></tr>
+    <tr><td>n:mas</td><td>nombre de hombre</td></tr>
+    <tr><td>nn:fam</td><td>apodo, sobrenombre de familia</td></tr>
+    <tr><td>nn:fem</td><td>apodo de mujer</td></tr>
+    <tr><td>nn:mas</td><td>apodo de hombre</td></tr>
+    <tr><td>num:ord</td><td>número ordinal</td></tr>
+    <tr><td>prn:1</td><td>pronombre de primera persona</td></tr>
+    <tr><td>prn:1rfl</td><td>pronombre reflexivo de primera persona</td></tr>
+    <tr><td>prn:2</td><td>pronombre de segunda persona</td></tr>
+    <tr><td>prn:2rfl</td><td>pronombre reflexivo de segunda persona</td></tr>
+    <tr><td>prn:3ch</td><td>pronombre de tercera persona específico para niños</td></tr>
+    <tr><td>prn:3i</td><td>pronombre de tercera persona inanimado</td></tr>
+    <tr><td>prn:3m</td><td>pronombre de tercera persona masculino</td></tr>
+    <tr><td>prn:3n</td><td>pronombre de tercera persona específico para alguien a quien se le tiene lástima</td></tr>
+    <tr><td>prn:3n-r</td><td>pronombre de tercera persona no racional/animal no humano</td></tr>
+    <tr><td>prn:3r</td><td>pronombre de tercera persona racional/humano</td></tr>
+    <tr><td>prn:3rfl</td><td>pronombre de tercera persona reflexivo</td></tr>
+    <tr><td>prn:4I</td><td>pronombre de primera persona plural inclusiva</td></tr>
+    <tr><td>prn:4Irfl</td><td>pronombre reflexivo de primera persona plural inclusiva</td></tr>
+    <tr><td>prn:4X</td><td>pronombre de primera persona plural exclusiva</td></tr>
+    <tr><td>prn:5</td><td>pronombre de segunda persona plural</td></tr>
+    <tr><td>prn:ndf</td><td>pronombre indefinido</td></tr>
+    <tr><td>prn:ndf-a</td><td>pronombre indefinido animado</td></tr>
+    <tr><td>prn:ndf-i</td><td>pronombre indefinido inanimado</td></tr>
+    <tr><td>prn:pos</td><td>pronombre posesivo</td></tr>
+    <tr><td>prn:rel</td><td>pronombre relativo</td></tr>
+    <tr><td>prn:ri-a</td><td>pronombre relativo interrogativo</td></tr>
+    <tr><td>q:int</td><td>cuantificador con función interrogativa</td></tr>
+    <tr><td>q:med</td><td>cuantificador que describe una medida</td></tr>
+    <tr><td>q:set</td><td>cuantificador que denota un conjunto</td></tr>
+    <tr><td>q:tmp</td><td>cuantificador de tiempo</td></tr>
+    <tr><td>rlc:lf</td><td> lexema de frase con construcción de cláusula relativa</td></tr>
+    <tr><td>s:der</td><td>sustantivo derivado</td></tr>
+    <tr><td>s:lf</td><td>sustantivo con estructura de frase</td></tr>
+    <tr><td>s:med</td><td>sustantivo que denota una medida</td></tr>
+    <tr><td>s:pos</td><td>sustantivo poseído</td></tr>
+    <tr><td>s:rel</td><td>sustantivo relacional</td></tr>
+    <tr><td>smb:s</td><td>simbolismo fonológico adaptado y con función nominal</td></tr>
+    <tr><td>v:and</td><td>verbo en su forma andativa</td></tr>
+  </tbody>
+  <caption>Cuadro 8. Categorías de información adicional</caption>
 </table>
-
-*Cuadro 8. Categorías de información adicional*
 
 ### Classes verbales
 
@@ -1437,17 +1492,20 @@ and Kaufman 201. Un análisis de valencia en didxazá se puede consultar en Pér
 Báez 2015 y también en Pérez Báez and Kaufman 2016.
 
 <table class="table table-bordered">
-  <tr><th>Función</th><th>Abreviación</th><th>Morfemas</th></tr>
-  <tr><td>Habitual</td><td>HAB</td><td><em>ri=</em></td></tr>
-  <tr><td>Completivo</td><td>CMP</td><td><em>be=</em>, <em>gu=</em></td></tr>
-  <tr><td>Potencial</td><td>POT</td><td></td></tr>
-  <tr><td>Contrafactual</td><td>CTF</td><td></td></tr>
-  <tr><td>Progresivo</td><td>PRG</td><td></td></tr>
-  <tr><td>Perfectivo</td><td>PRF</td><td><em>way=</em></td></tr>
-  <tr><td>Futuro</td><td>FUT</td><td><em>za=</em></td></tr>
+  <thead>
+    <tr><th>Función</th><th>Abreviación</th><th>Morfemas</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Habitual</td><td>HAB</td><td><em>ri=</em></td></tr>
+    <tr><td>Completivo</td><td>CMP</td><td><em>be=</em>, <em>gu=</em></td></tr>
+    <tr><td>Potencial</td><td>POT</td><td></td></tr>
+    <tr><td>Contrafactual</td><td>CTF</td><td></td></tr>
+    <tr><td>Progresivo</td><td>PRG</td><td></td></tr>
+    <tr><td>Perfectivo</td><td>PRF</td><td><em>way=</em></td></tr>
+    <tr><td>Futuro</td><td>FUT</td><td><em>za=</em></td></tr>
+  </tbody>
+  <caption>Cuadro 9. Marcadores de Tiempo-Aspecto-Modo (TAM) (basado en Pérez Báez and Kaufman 2016)</caption>
 </table>
-
-*Cuadro 9. Marcadores de Tiempo-Aspecto-Modo (TAM) (basado en Pérez Báez and Kaufman 2016)*
 
 Los verbos en didxazá se pueden dividir en cuatro clases verbales basados en
 sus aspectos habitual y completivo, y en el modo potencial. La forma habitual
@@ -1459,14 +1517,17 @@ identifica los verbos pertenecientes a las clases C y D. El Cuadro 10 muestra
 las formas morfológicas asociadas con cada clase verbal.
 
 <table class="table table-bordered">
-  <tr><th></th><th>Clase A</th><th>Clase B</th><th>Clase C</th><th>Clase D</th></tr>
-  <tr><td>Segmento inicial</td><td>-C; -u, -e</td><td>-C, -V</td><td>-C, -V</td><td>-C, -V</td></tr>
-  <tr><td>Habitual</td><td>ri=</td><td>ri=</td><td>ri=</td><td>ri=</td></tr>
-  <tr><td>Completivo</td><td>be=</td><td>gu=</td><td>gu=</td><td>gu=<br>con remplazo de la consonante inicial del tema</td></tr>
-  <tr><td>Potencial</td><td>gǐ=</td><td>gǐ=</td><td>gˇ=<br>donde gˇ+C>#CC</td><td>gˇ=<br>donde gˇ+C>#CC</td></tr>
+  <thead>
+   <tr><th></th><th>Clase A</th><th>Clase B</th><th>Clase C</th><th>Clase D</th></tr>
+  </thead>
+  <tbody>
+   <tr><td>Segmento inicial</td><td>-C; -u, -e</td><td>-C, -V</td><td>-C, -V</td><td>-C, -V</td></tr>
+   <tr><td>Habitual</td><td>ri=</td><td>ri=</td><td>ri=</td><td>ri=</td></tr>
+   <tr><td>Completivo</td><td>be=</td><td>gu=</td><td>gu=</td><td>gu=<br>con remplazo de la consonante inicial del tema</td></tr>
+   <tr><td>Potencial</td><td>gǐ=</td><td>gǐ=</td><td>gˇ=<br>donde gˇ+C>#CC</td><td>gˇ=<br>donde gˇ+C>#CC</td></tr>
+  </tbody>
+  <caption>Cuadro 10. Morfología de clases verbales (basado en Pérez Báez and Kaufman 2016)</caption>
 </table>
-
-*Cuadro 10. Morfología de clases verbales (basado en Pérez Báez and Kaufman 2016)*
 
 Las entradas verbales en el diccionario incluyen documentación sobre las formas
 potenciales, habituales, y completivas para determinar la clase de cada verbo.
@@ -1475,23 +1536,26 @@ cejilla de Words Extra. El Cuadro 11 enumera los códigos usados en la
 documentación de clases verbales.
 
 <table class="table table-bordered">
-<tr><th>Clase Verbale</th><th>Descripción</th></tr>
-<tr><td>vA</td><td>verbo de clase A</td></tr>
-<tr><td>vA irr</td><td>verbo de clase A con inflección irregular</td></tr>
-<tr><td>vA~C</td><td>clase A y clase C</td></tr>
-<tr><td>vB</td><td>verbo de clase B</td></tr>
-<tr><td>vB irr</td><td>verbo de clase B irregular con inflección irregular</td></tr>
-<tr><td>vC</td><td>verbo de clase C</td></tr>
-<tr><td>vC irr</td><td>verbo de clase C con inflección irregular</td></tr>
-<tr><td>vD (k > ch)</td><td>verbo de clase D con remplazo de consonante (k > ch) en el completivo</td></tr>
-<tr><td>vD (k > l)</td><td>verbo de clase D con remplazo de consonante (k > l) en el completivo</td></tr>
-<tr><td>vD (k > t)</td><td>verbo de clase D con remplazo de consonante (k > t) en el completivo</td></tr>
-<tr><td>vD (p > l)</td><td>verbo de clase D con remplazo de consonante (p > l) en el completivo</td></tr>
-<tr><td>vD (p > r)</td><td>verbo de clase D con remplazo de consonante (p > r) en el completivo</td></tr>
-<tr><td>vD (0 > t)</td><td>verbo de clase D con remplazo de consonante (0 > t) en el completivo</td></tr>
+  <thead>
+    <tr><th>Clase Verbale</th><th>Descripción</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>vA</td><td>verbo de clase A</td></tr>
+    <tr><td>vA irr</td><td>verbo de clase A con inflección irregular</td></tr>
+    <tr><td>vA~C</td><td>clase A y clase C</td></tr>
+    <tr><td>vB</td><td>verbo de clase B</td></tr>
+    <tr><td>vB irr</td><td>verbo de clase B irregular con inflección irregular</td></tr>
+    <tr><td>vC</td><td>verbo de clase C</td></tr>
+    <tr><td>vC irr</td><td>verbo de clase C con inflección irregular</td></tr>
+    <tr><td>vD (k > ch)</td><td>verbo de clase D con remplazo de consonante (k > ch) en el completivo</td></tr>
+    <tr><td>vD (k > l)</td><td>verbo de clase D con remplazo de consonante (k > l) en el completivo</td></tr>
+    <tr><td>vD (k > t)</td><td>verbo de clase D con remplazo de consonante (k > t) en el completivo</td></tr>
+    <tr><td>vD (p > l)</td><td>verbo de clase D con remplazo de consonante (p > l) en el completivo</td></tr>
+    <tr><td>vD (p > r)</td><td>verbo de clase D con remplazo de consonante (p > r) en el completivo</td></tr>
+    <tr><td>vD (0 > t)</td><td>verbo de clase D con remplazo de consonante (0 > t) en el completivo</td></tr>
+  </tbody>
+  <caption>Cuadro 11. Clases verbales</caption>
 </table>
-
-*Cuadro 11. Clases verbales*
 
 ### Modificadores
 
@@ -1538,70 +1602,73 @@ Las entradas han sido codificadas con base en uno o más campos semánticos. El
 Cuadro 12 enumera los códigos utilizados.
 
 <table class="table table-bordered">
-<tr><th>Categoría</th><th>Campo semántico</th></tr>
-<tr><td>actividad</td><td>acciones</td></tr>
-<tr><td></td><td>viajes y transportes</td></tr>
-<tr><td>medioambiente</td><td>animales</td></tr>
-<tr><td></td><td>cuerpos de agua</td></tr>
-<tr><td></td><td>hongos</td></tr>
-<tr><td></td><td>insectos</td></tr>
-<tr><td></td><td>fenómenos</td></tr>
-<tr><td></td><td>plantas</td></tr>
-<tr><td></td><td>cielo</td></tr>
-<tr><td></td><td>topografía</td></tr>
-<tr><td>hogar</td><td>construcción</td></tr>
-<tr><td></td><td>muebleario</td></tr>
-<tr><td></td><td>procesos</td></tr>
-<tr><td></td><td>herramientas y utensilios</td></tr>
-<tr><td>persona</td><td>comportamiento</td></tr>
-<tr><td></td><td>partes del cuerpo</td></tr>
-<tr><td></td><td>carácter</td></tr>
-<tr><td></td><td>ropa y accesorios</td></tr>
-<tr><td></td><td>cognición</td></tr>
-<tr><td></td><td>emoción</td></tr>
-<tr><td></td><td>percepción</td></tr>
-<tr><td></td><td>características físicas</td></tr>
-<tr><td></td><td>espiritualidad</td></tr>
-<tr><td></td><td>bienestar</td></tr>
-<tr><td>cuantificación</td><td>medidas y cantidades</td></tr>
-<tr><td></td><td>números</td></tr>
-<tr><td>referencia</td><td>gentilicios</td></tr>
-<tr><td></td><td>merónimos</td></tr>
-<tr><td></td><td>metáforas</td></tr>
-<tr><td></td><td>nombres</td></tr>
-<tr><td></td><td>topónimos</td></tr>
-<tr><td>vida social</td><td>comunicación</td></tr>
-<tr><td></td><td>prácticas culturales</td></tr>
-<tr><td></td><td>experiencia</td></tr>
-<tr><td></td><td>juegos y juguetes</td></tr>
-<tr><td></td><td>gobierno</td></tr>
-<tr><td></td><td>parentesco</td></tr>
-<tr><td></td><td>etapas de la vida</td></tr>
-<tr><td></td><td>música y baile</td></tr>
-<tr><td></td><td>nombres y designaciones</td></tr>
-<tr><td></td><td>categorías sociales</td></tr>
-<tr><td></td><td>actos comunicativos</td></tr>
-<tr><td></td><td>valores</td></tr>
-<tr><td>estados</td><td>cambios de estado</td></tr>
-<tr><td></td><td>color</td></tr>
-<tr><td></td><td>locación</td></tr>
-<tr><td></td><td>manera</td></tr>
-<tr><td></td><td>movimiento</td></tr>
-<tr><td></td><td>posición</td></tr>
-<tr><td></td><td>forma</td></tr>
-<tr><td></td><td>tamaño</td></tr>
-<tr><td></td><td>estado</td></tr>
-<tr><td></td><td>tiempo</td></tr>
-<tr><td>sustento</td><td>bebidas</td></tr>
-<tr><td></td><td>comercio</td></tr>
-<tr><td></td><td>cultivo</td></tr>
-<tr><td></td><td>alimentos</td></tr>
-<tr><td></td><td>ocupaciones</td></tr>
-<tr><td></td><td>sustento</td></tr>
-<tr><td>otros</td><td>simbolismo fonológico</td></tr>
+  <thead>
+    <tr><th>Categoría</th><th>Campo semántico</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>actividad</td><td>acciones</td></tr>
+    <tr><td></td><td>viajes y transportes</td></tr>
+    <tr><td>medioambiente</td><td>animales</td></tr>
+    <tr><td></td><td>cuerpos de agua</td></tr>
+    <tr><td></td><td>hongos</td></tr>
+    <tr><td></td><td>insectos</td></tr>
+    <tr><td></td><td>fenómenos</td></tr>
+    <tr><td></td><td>plantas</td></tr>
+    <tr><td></td><td>cielo</td></tr>
+    <tr><td></td><td>topografía</td></tr>
+    <tr><td>hogar</td><td>construcción</td></tr>
+    <tr><td></td><td>muebleario</td></tr>
+    <tr><td></td><td>procesos</td></tr>
+    <tr><td></td><td>herramientas y utensilios</td></tr>
+    <tr><td>persona</td><td>comportamiento</td></tr>
+    <tr><td></td><td>partes del cuerpo</td></tr>
+    <tr><td></td><td>carácter</td></tr>
+    <tr><td></td><td>ropa y accesorios</td></tr>
+    <tr><td></td><td>cognición</td></tr>
+    <tr><td></td><td>emoción</td></tr>
+    <tr><td></td><td>percepción</td></tr>
+    <tr><td></td><td>características físicas</td></tr>
+    <tr><td></td><td>espiritualidad</td></tr>
+    <tr><td></td><td>bienestar</td></tr>
+    <tr><td>cuantificación</td><td>medidas y cantidades</td></tr>
+    <tr><td></td><td>números</td></tr>
+    <tr><td>referencia</td><td>gentilicios</td></tr>
+    <tr><td></td><td>merónimos</td></tr>
+    <tr><td></td><td>metáforas</td></tr>
+    <tr><td></td><td>nombres</td></tr>
+    <tr><td></td><td>topónimos</td></tr>
+    <tr><td>vida social</td><td>comunicación</td></tr>
+    <tr><td></td><td>prácticas culturales</td></tr>
+    <tr><td></td><td>experiencia</td></tr>
+    <tr><td></td><td>juegos y juguetes</td></tr>
+    <tr><td></td><td>gobierno</td></tr>
+    <tr><td></td><td>parentesco</td></tr>
+    <tr><td></td><td>etapas de la vida</td></tr>
+    <tr><td></td><td>música y baile</td></tr>
+    <tr><td></td><td>nombres y designaciones</td></tr>
+    <tr><td></td><td>categorías sociales</td></tr>
+    <tr><td></td><td>actos comunicativos</td></tr>
+    <tr><td></td><td>valores</td></tr>
+    <tr><td>estados</td><td>cambios de estado</td></tr>
+    <tr><td></td><td>color</td></tr>
+    <tr><td></td><td>locación</td></tr>
+    <tr><td></td><td>manera</td></tr>
+    <tr><td></td><td>movimiento</td></tr>
+    <tr><td></td><td>posición</td></tr>
+    <tr><td></td><td>forma</td></tr>
+    <tr><td></td><td>tamaño</td></tr>
+    <tr><td></td><td>estado</td></tr>
+    <tr><td></td><td>tiempo</td></tr>
+    <tr><td>sustento</td><td>bebidas</td></tr>
+    <tr><td></td><td>comercio</td></tr>
+    <tr><td></td><td>cultivo</td></tr>
+    <tr><td></td><td>alimentos</td></tr>
+    <tr><td></td><td>ocupaciones</td></tr>
+    <tr><td></td><td>sustento</td></tr>
+    <tr><td>otros</td><td>simbolismo fonológico</td></tr>
+  </tbody>
+  <caption>Cuadro 12. Campos semánticos</caption>
 </table>
-
-*Cuadro 12. Campos semánticos*
 
 ### Campos semánticos inusuales
 
@@ -1646,27 +1713,30 @@ Asociación Fonética Internacional como caracteres que representan trastornos d
 habla. Sin embargo, ese no es el caso en lo absoluto en el didxazá.
 
 <table class="table table-bordered">
-<tr><th>Categoría</th><th>Descripción</th><th>PDLMA</th><th>IPA, ExtIPA</th></tr>
-<tr><td>Consonantes</td><td>velar nasal</td><td>9</td><td>ŋ</td></tr>
-<tr><td></td><td>vibrante múltiple bilabial sorda</td><td>b~</td><td>ʙ</td></tr>
-<tr><td>Vocales</td><td>cerrada central no redondeada</td><td>3</td><td>ɨ</td></tr>
-<tr><td></td><td>semicerrada central</td><td>6</td><td>ə</td></tr>
-<tr><td></td><td>abierta anterior</td><td>4</td><td>a</td></tr>
-<tr><td>Tono</td><td>bajo (como resultado de la caída posterior a un tono alto</td><td>`</td><td>◌̀</td></tr>
-<tr><td></td><td>descendiente</td><td>^</td><td>◌̂</td></tr>
-<tr><td>Otros</td><td>consonante silábica</td><td>|</td><td>◌̩</td></tr>
-<tr><td></td><td>flujo de aire ingresivo</td><td>J!</td><td>↓</td></tr>
-<tr><td></td><td>flujo de aire egresivo (silbido)</td><td>F!</td><td>w͎</td></tr>
-<tr><td></td><td>voz murmurada/de hálito</td><td>H</td><td>◌̤</td></tr>
-<tr><td></td><td>nasalización</td><td>&</td><td>◌̃</td></tr>
-<tr><td></td><td>redondeo labial</td><td>W</td><td>◌̹</td></tr>
-<tr><td></td><td>tronido de beso</td><td>Wp!</td><td>ʘ</td></tr>
-<tr><td></td><td>voz rota</td><td>'</td><td>◌̰</td></tr>
-<tr><td></td><td>constricción laríngea/faríngea</td><td>:</td><td>◌ˤ</td></tr>
-<tr><td></td><td>duración extra larga</td><td>::</td><td>ːː</td></tr>
+  <thead>
+    <tr><th>Categoría</th><th>Descripción</th><th>PDLMA</th><th>IPA, ExtIPA</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Consonantes</td><td>velar nasal</td><td>9</td><td>ŋ</td></tr>
+    <tr><td></td><td>vibrante múltiple bilabial sorda</td><td>b~</td><td>ʙ</td></tr>
+    <tr><td>Vocales</td><td>cerrada central no redondeada</td><td>3</td><td>ɨ</td></tr>
+    <tr><td></td><td>semicerrada central</td><td>6</td><td>ə</td></tr>
+    <tr><td></td><td>abierta anterior</td><td>4</td><td>a</td></tr>
+    <tr><td>Tono</td><td>bajo (como resultado de la caída posterior a un tono alto</td><td>`</td><td>◌̀</td></tr>
+    <tr><td></td><td>descendiente</td><td>^</td><td>◌̂</td></tr>
+    <tr><td>Otros</td><td>consonante silábica</td><td>|</td><td>◌̩</td></tr>
+    <tr><td></td><td>flujo de aire ingresivo</td><td>J!</td><td>↓</td></tr>
+    <tr><td></td><td>flujo de aire egresivo (silbido)</td><td>F!</td><td>w͎</td></tr>
+    <tr><td></td><td>voz murmurada/de hálito</td><td>H</td><td>◌̤</td></tr>
+    <tr><td></td><td>nasalización</td><td>&</td><td>◌̃</td></tr>
+    <tr><td></td><td>redondeo labial</td><td>W</td><td>◌̹</td></tr>
+    <tr><td></td><td>tronido de beso</td><td>Wp!</td><td>ʘ</td></tr>
+    <tr><td></td><td>voz rota</td><td>'</td><td>◌̰</td></tr>
+    <tr><td></td><td>constricción laríngea/faríngea</td><td>:</td><td>◌ˤ</td></tr>
+    <tr><td></td><td>duración extra larga</td><td>::</td><td>ːː</td></tr>
+  </tbody>
+  <caption>Cuadro 13. Convenciones de representación para casos de simbolismo fonológico</caption>
 </table>
-
-*Cuadro 13. Convenciones de representación para casos de simbolismo fonológico*
 
 ### Reconocimientos
 
