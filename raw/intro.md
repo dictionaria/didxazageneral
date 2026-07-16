@@ -2,6 +2,17 @@
 
 Para la introducción en su versión en español, pulse [aquí](#diccionario-diidxaza-castellano-ingles).
 
+<table class="table table-nonfluid">
+  <tr>
+    <th>Compilers</th>
+    <td>Gabriela Pérez Báez, Terrence Kaufman and Christian Brendel</td>
+  </tr>
+  <tr>
+    <th>With</th>
+    <td>Rosaura López Cartas, Javier López Cartas, Rosalino Gallegos Luis and Víctor Cata</td>
+  </tr>
+</table>
+
 ### Aim and scope
 
 This Didxazá – Spanish – English Dictionary (Xquiaapà' ró' diidxa' xtì'
@@ -912,6 +923,17 @@ is.
 
 <a id="diccionario-diidxaza-castellano-ingles"></a>
 ## Diccionario Didxazá–Castellano–Inglés
+
+<table class="table table-nonfluid">
+  <tr>
+    <th>Compiladores</th>
+    <td>Gabriela Pérez Báez, Terrence Kaufman y Christian Brendel</td>
+  </tr>
+  <tr>
+    <th>Con</th>
+    <td>Rosaura López Cartas, Javier López Cartas, Rosalino Gallegos Luis y Víctor Cata</td>
+  </tr>
+</table>
 
 ### Objetivos
 
