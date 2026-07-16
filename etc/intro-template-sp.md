@@ -1,3 +1,14 @@
+<table class="table table-nonfluid">
+  <tr>
+    <th>Compiladores</th>
+    <td>Gabriela Pérez Báez, Terrence Kaufman y Christian Brendel</td>
+  </tr>
+  <tr>
+    <th>Con</th>
+    <td>Rosaura López Cartas, Javier López Cartas, Rosalino Gallegos Luis y Víctor Cata</td>
+  </tr>
+</table>
+
 ### Objetivos
 
 Este diccionario Didxazá – Castellano – Inglés (Xquiaapà' ró' diidxa' xtì'

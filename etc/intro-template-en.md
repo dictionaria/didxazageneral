@@ -1,3 +1,14 @@
+<table class="table table-nonfluid">
+  <tr>
+    <th>Compilers</th>
+    <td>Gabriela Pérez Báez, Terrence Kaufman and Christian Brendel</td>
+  </tr>
+  <tr>
+    <th>With</th>
+    <td>Rosaura López Cartas, Javier López Cartas, Rosalino Gallegos Luis and Víctor Cata</td>
+  </tr>
+</table>
+
 ### Aim and scope
 
 This Didxazá – Spanish – English Dictionary (Xquiaapà' ró' diidxa' xtì'
