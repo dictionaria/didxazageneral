@@ -15,7 +15,7 @@
         {
             "rdf:about": "https://github.com/dictionaria/juchitanzapotec",
             "rdf:type": "prov:Entity",
-            "dc:created": "0d5cbf3",
+            "dc:created": "fd37caa",
             "dc:title": "Repository"
         },
         {
@@ -40,7 +40,7 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#EntryTable",
-            "dc:extent": 9011,
+            "dc:extent": 9007,
             "tableSchema": {
                 "columns": [
                     {
@@ -120,7 +120,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#SenseTable",
-            "dc:extent": 9045,
+            "dc:extent": 9042,
             "tableSchema": {
                 "columns": [
                     {
@@ -228,7 +228,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ExampleTable",
-            "dc:extent": 1486,
+            "dc:extent": 9686,
             "tableSchema": {
                 "columns": [
                     {
@@ -312,6 +312,10 @@
                         "required": false,
                         "separator": ";",
                         "name": "Attribution"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "PID"
                     },
                     {
                         "datatype": "string",

@@ -20,15 +20,15 @@ didxazá) aims to provide the most extensive documentation of the lexicon of
 Didxazá to date.  This dictionary is the result of efforts over decades to
 document Didxazá as spoken in the communities of La Ventosa, Santa María Xadani
 and Juchitán de Zaragoza in the Isthmus of Tehuantepec, Oaxaca, Mexico.  The
-dictionary has 9011 lexical entries with meaning descriptions in Mexican
+dictionary has 9007 lexical entries with meaning descriptions in Mexican
 Spanish and US English.  Among other categories, the dictionary includes:
 
- * **4044** nouns
+ * **4042** nouns
  * **2386** verbs, most with at least three inflectional forms in the
    habitual, potential and completive which are used to code each verb for one
    of four verb classes recognized for Zapotec languages (cf. Pérez Báez
    & Kaufman 2016); many entries have additional inflectional forms.
- * **349** underived adjectives
+ * **348** underived adjectives
  * **692** derived adjectives, each coded for any one of four
    derivational patterns in addition to other grammatical categories as well as
    demonyms, toponyms, proper names, and sound symbolic forms.
@@ -946,13 +946,13 @@ Oaxaca, México. El diccionario tiene entradas léxicas con descripciones de
 significado en castellano de México e inglés estadounidense. Entre otras
 categorías, el diccionario incluye:
 
- * **4044** sustantivos
+ * **4042** sustantivos
  * **2386** verbos, la mayor parte teniendo por lo menos tres formas
    inflexionales en el habitual, potential y completivo que son utilizados para
    codificar cada verbo en una de las cuatro clases verbales reconocidas para las
    lenguas Zapotecas (cf. Pérez Báez & Kaufman 2016); muchas entradas tienen
    formas inflexionales adicionales.
- * **349** adjetivos sin derivación
+ * **348** adjetivos sin derivación
  * **692** adjetivos con derivación, cada uno codificado en uno
    de los cuatro patrones derivacionales además de las otras categorías
    gramaticales y de los gentilicios, topónimos,  nombres propios y simbolismo

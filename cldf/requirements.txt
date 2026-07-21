@@ -5,11 +5,11 @@ bs4==0.0.2
 cdstarcat==1.6.0
 certifi==2026.6.17
 cldfbench==2.0.1
--e git+https://github.com/dictionaria/juchitanzapotec@0d5cbf36d5f7dc81f91dec6e060234c82f0b2924#egg=cldfbench_juchitanzapotec
+-e git+https://github.com/dictionaria/juchitanzapotec@fd37caadd213e4d89bc0e4afa42b852cbd6b5b96#egg=cldfbench_juchitanzapotec
 cldfcatalog==1.7.0
 cldfzenodo==3.0.0
 clldutils==4.0.0
-colorlog==6.10.1
+colorlog==6.11.0
 csvw==4.1.0
 exceptiongroup==1.3.1
 gitdb==4.0.12
@@ -20,13 +20,13 @@ isodate==0.7.2
 jsonschema==4.26.0
 lxml==6.1.1
 Markdown==3.10.2
-nameparser==1.3.0
+nameparser==1.4.0
 newick==1.11.0
-platformdirs==4.10.0
+platformdirs==4.10.1
 pluggy==1.6.0
 prettytable==3.18.0
 pycdstar==1.2.2
-pycldf==2.0.2
+pycldf==2.1.1
 pyconcepticon==4.0.0
 pycountry==26.2.16
 pydictionaria==2.3.2
@@ -42,10 +42,10 @@ rfc3986==1.5.0
 simplepybtex==0.1.0
 six==1.17.0
 smmap==5.0.3
-soupsieve==2.8.4
+soupsieve==2.9
 SQLAlchemy==1.4.54
 termcolor==3.3.0
-tqdm==4.68.4
+tqdm==4.69.0
 transliterate==1.10.2
 typing_extensions==4.16.0
 Unidecode==1.4.0
