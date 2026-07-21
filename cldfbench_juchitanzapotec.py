@@ -306,7 +306,7 @@ FIELD_COLUMNS = {
 ExampleAssoc = namedtuple('ExampleAssoc', 'example_id sense_ids field_ids')
 
 
-def make_example(example_assoc, textvalues, attribution):
+def make_example(example_pid, example_assoc, textvalues, attribution):
     # XXX: multiple values for the same language might mean different things...
     #  * example_id 3 has two alternative phrasings for the same Spanish
     #    translation.
@@ -322,6 +322,7 @@ def make_example(example_assoc, textvalues, attribution):
 
     example = [
         ('ID', example_assoc.example_id),
+        ('PID', example_pid),
         ('Language_ID', 'jzd'),
         ('Primary_Text', primary),
         ('Surface_Form_PDLMA', surface_form),
@@ -365,10 +366,11 @@ def collect_examples(
 
     examples = (
         make_example(
+            example_pid,
             example_senses[example_id],
             textvalues,
             text_attribution.get(text_id) or ())
-        for example_id, text_id in sql_examples
+        for example_id, example_pid, text_id in sql_examples
         if (textvalues := text.get(text_id)))
     return list(filter(_valid_example, examples))
 
@@ -463,7 +465,7 @@ def render_semdom_table(rows):
     return f'<thead>\n    {header}\n  </thead>\n  <tbody>\n    {rows}\n  </tbody>'
 
 
-def render_sound_symbolism_table(rows, language):
+def render_sound_symbolism_table(rows):
     next_is_header = True
     Notation = namedtuple('Notation', 'description pdlma ipa')
     categories = {}
@@ -540,7 +542,7 @@ def get_parameters_for_intro_template(
         'additional_info': render_addinfo_table(intro_addinfo_used, language),
         'verb_classes': render_verb_classes_table(verb_classes, language),
         'semantic_domains': render_semdom_table(intro_semdoms),
-        'sound_symbolism': render_sound_symbolism_table(intro_notations, language),
+        'sound_symbolism': render_sound_symbolism_table(intro_notations),
     }
 
 
@@ -659,11 +661,13 @@ class Dataset(BaseDataset):
         # directly to sense fields.  This is more granular than what we
         # support, so I'm just attaching these directly to the sense itself.
         sql_example_assocs = self.query(
-            'SELECT example_id, sense_id, field_id FROM sense_field_example'
+            'SELECT example_id, sense_id, field_id'
+            ' FROM sense_field_example'
             ' UNION ALL'
             " SELECT example_id, sense_id, NULL FROM sense_example"
             ' ORDER BY example_id')
-        sql_examples = self.query('SELECT example_id, text_id FROM example')
+        sql_examples = self.query(
+            'SELECT example_id, example_pid, text_id FROM example')
         examples = collect_examples(
             sql_examples, sql_example_assocs, text, text_attribution, args.log)
 
