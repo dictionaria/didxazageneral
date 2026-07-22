@@ -117,11 +117,21 @@ def field_noop(_text, _text_id):
     return ()
 
 
+def remove_full_stops(texts):
+    if not texts:
+        return ()
+    new_texts = [
+        line.rstrip('.')
+        for line in islice(texts, 0, len(texts) - 1)]
+    new_texts.append(texts[-1])
+    return new_texts
+
+
 def meaning_description(text, text_id):
     # XXX: some senses also have a `jz_ap` description.
-    yield 'Description', '; '.join(text[text_id]['en'])
+    yield 'Description', '; '.join(remove_full_stops(text[text_id]['en']))
     if 'sp' in text[text_id]:
-        yield 'alt_translation1', '; '.join(text[text_id]['sp'])
+        yield 'alt_translation1', '; '.join(remove_full_stops(text[text_id]['sp']))
 
 
 def etymology(log, text, text_id):
@@ -312,11 +322,11 @@ def make_example(example_pid, example_assoc, textvalues, attribution):
     #    translation.
     #  * example_id 75 has a Q–A dialogue, where the dialogue bits are split
     #    across different text values.
-    pdlma = '; '.join(textvalues.get('jz_pdlma', ()))
-    surface_form = '; '.join(textvalues.get('jz_pdlma_sur', ()))
-    translation = '; '.join(textvalues.get('en', ()))
-    spanish = '; '.join(textvalues.get('sp', ()))
-    alfabeto_popular = '; '.join(textvalues.get('jz_ap', ()))
+    pdlma = '; '.join(remove_full_stops(textvalues.get('jz_pdlma', ())))
+    surface_form = '; '.join(remove_full_stops(textvalues.get('jz_pdlma_sur', ())))
+    translation = '; '.join(remove_full_stops(textvalues.get('en', ())))
+    spanish = '; '.join(remove_full_stops(textvalues.get('sp', ())))
+    alfabeto_popular = '; '.join(remove_full_stops(textvalues.get('jz_ap', ())))
     primary = alfabeto_popular
     attribution = sorted(attribution or ())
 
