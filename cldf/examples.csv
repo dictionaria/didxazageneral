@@ -44,9 +44,9 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 109,jzd,Nguè ngà runi bi'ni'beni.,,,That's why he did it.,,,,,EpQdbP,133,Por eso lo hizo.
 110,jzd,Nachá'hué'.,,,I am a good person.,,,,,nxJXZR,134 ; 3801,Soy buena gente.
 112,jzd,Ti binnì (na)gueèndà'.,,,A fast person.,,,,,S6Lt9N,135 ; 4707,Una persona rápida.
-113,jzd,Nagueèndà' zè' dxirí'.; Nagueèndà' zè' dxidí'.,,,The day goes by quickly.,,,,,EQ9UJ0,135 ; 4707,Rápido se va el día.
-114,jzd,Nagueèndà' zè' sèmàna rí'.; Nagueèndà' zè' sèmàna dí'.,,,The week goes by quickly.,,,,,4hsk0I,135 ; 4707,Rápido pasa la semana.
-115,jzd,Nagueèndà' zè' izarí'.; Nagueèndà' zè' izadí'.,,,The year goes by quickly.,,,,,1QAAx7,135 ; 4707,Rápido pasa el año.
+113,jzd,Nagueèndà' zè' dxirí'; Nagueèndà' zè' dxidí'.,,,The day goes by quickly.,,,,,EQ9UJ0,135 ; 4707,Rápido se va el día.
+114,jzd,Nagueèndà' zè' sèmàna rí'; Nagueèndà' zè' sèmàna dí'.,,,The week goes by quickly.,,,,,4hsk0I,135 ; 4707,Rápido pasa la semana.
+115,jzd,Nagueèndà' zè' izarí'; Nagueèndà' zè' izadí'.,,,The year goes by quickly.,,,,,1QAAx7,135 ; 4707,Rápido pasa el año.
 116,jzd,Maní' nagueèndà'.,,,Wild animal (horse).,,,,,1Zo+dn,135 ; 4707,Animal (caballo) serrano.
 119,jzd,Ti binnì nanaande'.,,,A person with large buttocks.,,,,,h2DTES,136 ; 6497,Una persona nalgona.
 120,jzd,Lari naande'.,,,Thick clothing.,,,,,MFaHg2,136 ; 5711 ; 6497,Ropa gruesa.
@@ -99,7 +99,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 177,jzd,Nachichì cadóo.,,,(Goods) are selling sparsely.,,,,,jM1DV1,166 ; 3970,Se está vendiendo escasamente.
 178,jzd,Má nachichì buèltu.,,,The money is already scarce.,,,,,a8FU5n,166 ; 3970,Ya es escaso el dinero.
 179,jzd,Zaà chúni nachichì.,,,Let it become scarce.,,,,,jFGYDj,166 ; 3970,Deja que escaseee.
-180,jzd,Ti binnì (na)chichì.,,,A person who doesn't eat much.; There are few people.,,,,,hOzAER,166 ; 3970,Una persona que no come mucho.; Hay poca gente.
+180,jzd,Ti binnì (na)chichì.,,,A person who doesn't eat much; There are few people.,,,,,hOzAER,166 ; 3970,Una persona que no come mucho; Hay poca gente.
 181,jzd,Nachichì cayó Fán.,,,Juan doesn't eat much.,,,,,yvcGl2,166 ; 3970,Juan no come mucho.
 183,jzd,Ti laya (na)chidxì.,,,A tooth on edge.,,,,,ZlQnvI,167 ; 3971,Un diente destemplado.
 184,jzd,Nachidxì laya.,,,Squeaky tooth.,,,,,V1BJV0,167 ; 3971,Diente que rechina.
@@ -111,7 +111,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 190,jzd,Má nachipa lari.,,,The clothes are already tarnished.,,,,,sFuVGF,170 ; 3998,La ropa ya está percudida.
 191,jzd,(Na)chipa laya.,,,Crooked teeth.,,,,,O5wZI5,170 ; 3998,Dientes desviados.
 192,jzd,Nachipalagacabe.,,,They are scoundrels.,,,,,Dj0ig+,171,Son unos sinvergúenzas.
-193,jzd,Nachonga guidi ñee.; Nachoonga' guidi ñee.,,,Foot callus.,,,,,nnY/aO,172,Callo de los pies.
+193,jzd,Nachonga guidi ñee; Nachoonga' guidi ñee.,,,Foot callus.,,,,,nnY/aO,172,Callo de los pies.
 194,jzd,Belachonga.,,,Tough meat.,,,,,8MvSeV,172,Carne dura.
 195,jzd,Ti gueta (na)chonga.,,,A hard tortilla.,,,,,os6dhf,172,Una tortilla dura.
 196,jzd,Yannichoore'.,,,With a bare neck (without fur or feathers).,,,,,ETpJ2m,173 ; 4022,De pescuezo sin pelo o plumas.
@@ -202,7 +202,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 298,jzd,Ti màngu (na)güi.,,,A ripe mango.,,,,,w1TL2J,212 ; 5097,Un mango maduro.
 299,jzd,Má nagüí yaxhu.,,,It already matured.,,,,,RMqTwg,212 ; 5097,Ya se maduró.
 300,jzd,Ti cuananaxhi (na)güí.,,,A ripe fruit.,,,,,1B70m4,212 ; 5097,Una fruta madura.
-301,jzd,Xi caanga'.; Nacanga xii'.,,,Person who speaks through their nose.,,,,,CNNahU,213 ; 5348,Persona que habla por la nariz.
+301,jzd,Xi caanga'; Nacanga xii'.,,,Person who speaks through their nose.,,,,,CNNahU,213 ; 5348,Persona que habla por la nariz.
 302,jzd,Ti binnì (na)caanga'.,,,A person with a stutter.,,,,,h/j63N,213 ; 5348,Una persona tartamuda.
 303,jzd,Ti binnì (na)caahua'.,,,An excessively fat person.,,,,,qPd1C1,214 ; 5349,Una persona demasiada gorda.
 304,jzd,Ti huaxhinni (na)cahuì.,,,A dark night.,,,,,Cbae0F,215 ; 5402,Una noche oscura.
@@ -309,7 +309,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 423,jzd,Diaga naroo.,,,Big ears.,,,,,VL+D7N,279 ; 7417,Orejón. (lit. orejas grandes)
 424,jzd,Ba'du' rèchu.,,,Restless child.,,,,,ufqFX4,280 ; 7440,Niño inquieto.
 425,jzd,Narèchuca' ba'du'.,,,Restless children.,,,,,bY8w8l,280 ; 7440,Niños inquietos.
-426,jzd,Ñee rìreempà.; Ñee xhondà.,,,Crooked or weak foot/leg.,,,,,7LFlM+,281 ; 7441,Pie/pierna chueca y débil.
+426,jzd,Ñee rìreempà; Ñee xhondà.,,,Crooked or weak foot/leg.,,,,,7LFlM+,281 ; 7441,Pie/pierna chueca y débil.
 427,jzd,Màngu ruzaà.,,,Mango when it is still green (just before ripening).,,,,,nICH3W,282,Mango cuando ya está sazón.
 430,jzd,Ti yaga (na)rucu.,,,A truncated tree / piece of wood.,,,,,M8GuAy,283 ; 7477,Un árbol / palo truncado.
 431,jzd,Yaga rungù.,,,Split log.,,,,,ZRKDUC,284 ; 7478,Tronco mocho.
@@ -422,10 +422,10 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 551,jzd,Rinda' ziìzì'.,,,Smells rotten.,,,,,feVAs4,359 ; 8862,Huele a que ya está pasado.
 552,jzd,Nazia' nisa.,,,Deep water.,,,,,8LPCbR,360,Agua honda.
 553,jzd,(Nin) qué xà ñànnú'.,,,Didn't you know?,,,,,G4x/Z+,361,¿A poco no te enteraste?
-555,jzd,"Guendarucha xhinnì.; Guendaruxhuuba' xhinnì"".",,,The act of spitting.,,,,,xAYQNr,364,El acto de escupir.
+555,jzd,"Guendarucha xhinnì; Guendaruxhuuba' xhinnì"".",,,The act of spitting.,,,,,xAYQNr,364,El acto de escupir.
 556,jzd,Rabi xhinnì.,,,S/he swallows saliva.,,,,,WIII8r,364,(Ella/él) traga la saliva.
 557,jzd,Ni ridaagu'nèni nè ni rixalé'nèni.,,,What s/he opens and closes it with.,,,,,9Bhcjk,367,Con lo que lo abre y con lo que lo cierra.
-558,jzd,Rixalé' ruaa perìca.; Rixalé' ruaa perìca.,,,The adjustable wrench opens.; The adjustable wrench opens.,,,,,o5zwJZ,367 ; 2662,Abre la boca la (herramienta conocida como) perica.; Abre la boca la (herramienta conocida como) perica.
+558,jzd,Rixalé' ruaa perìca; Rixalé' ruaa perìca.,,,The adjustable wrench opens; The adjustable wrench opens.,,,,,o5zwJZ,367 ; 2662,Abre la boca la (herramienta conocida como) perica; Abre la boca la (herramienta conocida como) perica.
 559,jzd,Riquiiñe'du estìlsu para còsa ni má bixuuba'.,,,It's used for when something has already been smoothed.,,,,,wLUzop,367,Se usa para cuando algo ya se alisó.
 562,jzd,Deche.,,,Back (ex. of a wrench).,,,,,kNJDeh,367,Dorso (ej. del estilso).
 563,jzd,Neza deche.,,,The backside (of the wrench).,,,,,DjEAEd,367,El revés (del estilson).
@@ -486,7 +486,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 680,jzd,Runisìbe laabe huarabe.,,,He's just faking being sick.,,,,,z5DTuH,385,Nomás se hace el enfermo.
 681,jzd,Nècàtí' zèbe beedu'.,,,Just as you arrived s/he left.,,,,,RaGe5p,386,Apenas se fue llegaste.
 682,jzd,(Gu)írútí',,,No one.,,,,,NlMK35,386,Nadie.
-683,jzd,Gaxtí'.; Gastí'.,,,There is none / nothing.,,,,,oX4LRP,386,No hay.
+683,jzd,Gaxtí'; Gastí'.,,,There is none / nothing.,,,,,oX4LRP,386,No hay.
 684,jzd,Gaxhtí' nuù ndaani'ni.,,,It doesn't have anything inside.,,,,,UcXztS,386,No tiene nada adentro.
 685,jzd,Gábátí'.,,,Nowhere.,,,,,cXaKW6,386,En ninguna parte.
 686,jzd,Má beedà'tù.,,,You all are here now.,,,,,HaXFXI,387,Ya llegaron ustedes.
@@ -534,7 +534,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 749,jzd,Ra'ta' Fán huadxi.,,,Juan goes to sleep late.,,,,,qj4keb,399,Juan se acuesta tarde.
 750,jzd,Má gu'ta' Mariá.,,,María laid down already (in order to fall asleep).,,,,,pp+3G7,399,María ya se acostó (para dormir).
 751,jzd,Chígatá'be.,,,Have him lay down (in order to go to sleep).,,,,,S4aFpf,399,Que se vaya a acostar.
-752,jzd,Rígatá'.; Régatá'.,,,He is going to lie down (to go to sleep).,,,,,ItpomT,399,Va a acostarse.
+752,jzd,Rígatá'; Régatá'.,,,He is going to lie down (to go to sleep).,,,,,ItpomT,399,Va a acostarse.
 757,jzd,Ra'tu' guixhe.,,,You lie down in the hammock.,,,,,A+K2Ru,399,Te acuestas en la hamaca.
 758,jzd,Ra'ta'be guixhe.,,,S/he lies down in the hammock.,,,,,f0+LX3,399,Se acuesta en la hamaca.
 765,jzd,Má gu'ta' nìñucabe cue' yoo.,,,They have now laid down Baby Jesus in a corner of the house.,,,,,VLRDai,400,Ya acostaron al Niño Jesús en el rinconcito de la casa.
@@ -551,7 +551,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 777,jzd,Má gu'ta'dxìbe.,,,S/he has calmed down.,,,,,C2VoOI,404,Ya se tranquilizó.
 778,jzd,Zaà ga'tá'dxìbe.,,,Let her/him calm down.,,,,,woxMns,404,Deja que se calme.
 779,jzd,Gu'ta'gudaàbe.,,,S/he bent over.,,,,,BGffhq,405,Se agachó.
-780,jzd,Ra'ta'gudaàbe.; Ra'ta'dugaàbe.,,,He bends over.,,,,,hs4bZm,405,Se agacha.
+780,jzd,Ra'ta'gudaàbe; Ra'ta'dugaàbe.,,,He bends over.,,,,,hs4bZm,405,Se agacha.
 781,jzd,Zaà gatá'gudaàbe.,,,Have him bend over.,,,,,xYlccE,405,Que se agache.
 782,jzd,Za'ta'gudaà.,,,He will bend over.,,,,,5/CoOT,405,Se agachará.
 783,jzd,Gu'ta'gudaà Fán.,,,Juan bent over.,,,,,4l/wg+,405,Se agachó Juan.
@@ -843,7 +843,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 1233,jzd,Racananala'dxi' Juan binnì.,,,Juan hates people.,,,,,za2lvw,494,Juan odia a la gente.
 1237,jzd,Cayáca (na)nanda.,,,S/he is (feeling) cold.,,,,,N/3a8X,495,Tiene frío.
 1238,jzd,Cayácanananda.,,,It's cold out.,,,,,9I4MKP,495,Está haciendo frío.
-1239,jzd,Cayácanandá'.; Cayáca nandá'.,,,It is hot (in temperature).; It's hot (weatherwise).,,,,,XKuSZJ,496,Hace calor.; Está haciendo calor.
+1239,jzd,Cayácanandá'; Cayáca nandá'.,,,It is hot (in temperature); It's hot (weatherwise).,,,,,XKuSZJ,496,Hace calor; Está haciendo calor.
 1240,jzd,Cayáca nandá' Juán.,,,Juan is feeling hot.,,,,,ztHDPe,496,Juan tiene calor.
 1242,jzd,Cayáca' nandá'yá'.,,,I am feeling hot.,,,,,41NMf2,496,Tengo calor.
 1243,jzd,Cayáca nandá'lu' lá Ròsa.,,,"Aren't you hot, Rosa?",,,,,OX/zZW,496,¿Tienes calor Rosa?
@@ -935,7 +935,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 1355,jzd,Xiiñé' gulèsee.,,,My child was born prematurely.,,,,,cBVsaz,525,Nació prematuro mi hijo.
 1356,jzd,Gulèseebe.,,,S/he was born prematurely (and was stillborn).,,,,,39Ucqt,525,Nació prematuro (y no sobrevivió).
 1359,jzd,Gàndà ti ladèdoo ndaani'yoo.,,,Let a home net be hung in the inside de house.,,,,,5n0wrQ,526,Que se cuelgue una redecilla doméstica del techo de la casa.
-1360,jzd,Gàndú'.; Gàndàlu'.,,,That you may hang.,,,,,LEQ+9R,526,Que cuelgues.
+1360,jzd,Gàndú'; Gàndàlu'.,,,That you may hang.,,,,,LEQ+9R,526,Que cuelgues.
 1363,jzd,Guzié' ti biga' gandá'.,,,I bought a necklace to hang (around my neck).,,,,,N6sA3V,526,Compré un collar para que me cuelgue (del cuello).
 1364,jzd,Gundà Néy lu ti luba'.,,,Ney hung from a liana.,,,,,W2uSJJ,526,Ney se colgó de un bejuco.
 1367,jzd,Randà guixhe lu yaga ñee.,,,The hammock hangs from the wooden post.,,,,,/Km2h9,526,La hamaca cuelga del horcón.
@@ -947,7 +947,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 1378,jzd,Gundà bi'ni'be.,,,He was able to do it.,,,,,fi/Cf/,527,Pudo hacer.
 1379,jzd,Pàgàndà gùni.,,,If it could be done.,,,,,HX9QQl,527,Si se pudiera hacer.
 1382,jzd,Bindaa ti xiìxà' ni gandá'.,,,Throw something that I can catch.,,,,,gGZl3c,528,Lanza algo que yo atrape.
-1383,jzd,Gàndú' pelòta.; Gàndàlu' pelòta.,,,Catch the ball.,,,,,rvECIS,528,Que atrapes la pelota.
+1383,jzd,Gàndú' pelòta; Gàndàlu' pelòta.,,,Catch the ball.,,,,,rvECIS,528,Que atrapes la pelota.
 1385,jzd,Gundà Néy ti gui bilaaca'be luguià'.,,,Ney caught a stone that they threw at him.,,,,,FJ+9KN,528,Ney atrapó una piedra que lanzaron sobre él.
 1386,jzd,Gundá'ni.,,,I caught it.,,,,,y7r8wp,528,Lo atrapé.
 1387,jzd,Gundá' ti cuaananaxhi.,,,I caught a fruit.,,,,,9k7sXd,528,Atrapé una fruta.
@@ -963,9 +963,9 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 1413,jzd,Tòna rannà ca mexá' xtì' Lìnu.,,,Tona borrows tables from Lino.,,,,,aWlMSU,531,Tona pide prestadas las mesas de Lino.
 1418,jzd,Lìli guirà' dxi rannà xiiñi' Bètu chè'sì' cubaniidxì' xtì'.,,,"Every day, Lili borrows Beto's son so that he can go and buy cheese for her.",,,,,1WPXRC,531,"Todos los días, Lili pide que le presten al hijo de Beto para que le vaya a comprar su queso."
 1419,jzd,Fán gunnàbe xiiñi' Mariá para chí gùni dxiiña' ra lidxibe.,,,Juan went to look for María's son so that he can work in his house.,,,,,v/GnFU,531,Juan fue a buscar al hijo de María para que vaya a trabajar en su casa.
-1421,jzd,Zannú'.; Zannàlu'.,,,You will know.,,,,,Kz9ptL,531,Vas a saber.
+1421,jzd,Zannú'; Zannàlu'.,,,You will know.,,,,,Kz9ptL,531,Vas a saber.
 1423,jzd,Zígannàlu' Lìla lá. Má xadxi nexhé'be huarabe.,,,Are you going to visit Lila? She has been sick in bed for some time now.,,,,,41KKrR,531,¿Visitarás a Lila? Hace tiempo que está en cama enferma.
-1424,jzd,Zégannà.; zígannà.,,,S/he went to find out.,,,,,3Jcg3S,531,Se fue a enterar / informarse.
+1424,jzd,Zégannà; zígannà.,,,S/he went to find out.,,,,,3Jcg3S,531,Se fue a enterar / informarse.
 1425,jzd,Rannàbe diiñe'.,,,S/he buys on credit.,,,,,6MmRSt,532,Ella/él pide fiado.
 1426,jzd,Gunnàbe guendaro diiñe'.,,,She asked for food on credit.,,,,,FnfiH1,532,Pidió la comida de fiado.
 1427,jzd,Cayànnàbe dxiìbì'.,,,S/he is doing a fear cleansing.,,,,,AOwOrM,533,Está curando de espanto.
@@ -1005,7 +1005,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 1484,jzd,Pèdru quí gapà guendabiaani'.,,,Pedro has no common sense.,,,,,i63b6A,542,Pedro no tiene juicio.
 1485,jzd,Cayàpà lube xiìxà.,,,She's turning a bit of a profit.,,,,,xIVj/j,543,Está sacando algo de ganancia.
 1486,jzd,Cádí cayàpà ludí'be gastí'.,,,She's not turning any profit.,,,,,ZqpYlH,543,No está sacando nada de ganancia (ej. de su nuevo negocio).
-1487,jzd,(G)uyé gasì.; Yé gasì.,,,Go to sleep!,,,,,QMs+h9,544,¡Véte a dormir!
+1487,jzd,(G)uyé gasì; Yé gasì.,,,Go to sleep!,,,,,QMs+h9,544,¡Véte a dormir!
 1489,jzd,Ni rasi.,,,Sleepyhead. (lit. one who sleeps),,,,,W6GgUD,544,Dormilón. (lit. quien duerme)
 1491,jzd,Gusé' xa.,,,I fell asleep.,,,,,58AodQ,544,Me dormí.
 1492,jzd,Ñási.,,,Had she slept... (said to lament the fact that the little girl didn't go to sleep and it would have been good if she had).,,,,,lbGU5m,544,Durmiera... (dicho como lamento porque la niña no quiso dormirse y hubiera estado bien que se durmiera).
@@ -1060,7 +1060,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 1563,jzd,Zatixianalu'.,,,You will be extremely angry.,,,,,9sLaIF,558,Te vas a morir de coraje.
 1564,jzd,"Gutixiana, biniti.",,,He was furious because he lost.,,,,,hwSfpY,558,Estaba muerto de coraje porque perdió.
 1567,jzd,Gutizì' Fán.,,,Juan died of hunger.,,,,,IqTi1f,559,Juan se murió de hambre.
-1568,jzd,Cayátizì'.,,,He is starving.; He is very poor.,,,,,Jox/Kj,559,Se está muriendo de hambre.; Está en la miseria.
+1568,jzd,Cayátizì'.,,,He is starving; He is very poor.,,,,,Jox/Kj,559,Se está muriendo de hambre; Está en la miseria.
 1569,jzd,Ratizì'be purtí' quí robe.,,,He is dying of starvation because he is not eating.,,,,,eJfS1l,559,Se muere de hambre porque no come.
 1570,jzd,Canayatizì'.,,,He is starving.,,,,,G1Nzrf,559,Anda muerto de hambre.
 1571,jzd,Guté'zi'é'.,,,I was starving (but I endured the hunger and now it has passed).,,,,,YXffoK,559,Me moría de hambre (pero no comí y ya se me pasó el hambre).
@@ -1090,7 +1090,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 1614,jzd,Má chígaxhañeelu' ndaani' li'dxu'.,,,You are leaving (ex. as if you had visited my town and are now going back to yours).,,,,,ILHy5u,569,Ya te vas a tu casa (ej. como si viniste a visitarme a mi pueblo y ya te regresas para tu pueblo).
 1615,jzd,Fán qué raxhañeedí' ndaani' xquidxi.,,,Juan won't uproot from his hometown.,,,,,i0tpod,569,Juan no deja sus raíces en el pueblo.
 1616,jzd,Guxhaxtuxhu gubidxa.,,,The sun came out strong (lit. sharp).,,,,,VhuWbZ,570,Salió duro (lit. filoso) el sol.
-1618,jzd,Ra'zu'.; Razelu'.,,,You bathe.,,,,,58tM+7,571,Te bañas.
+1618,jzd,Ra'zu'; Razelu'.,,,You bathe.,,,,,58tM+7,571,Te bañas.
 1619,jzd,Ñáze.,,,Were s/he to bathe.,,,,,SIJWuo,571,Se bañara.
 1620,jzd,Má raze.,,,S/he's now bathes.,,,,,IKt4lf,571,Ya se baña.
 1623,jzd,Zaà gàze.,,,Let him/her bathe.,,,,,1b28fz,571,Que se bañe.
@@ -1101,7 +1101,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 1631,jzd,(G)ula'qui' la de laa Jelípe.,,,They gave him the name Felipe.,,,,,lzwsA0,573,Le pusieron el nombre Felipe.
 1632,jzd,Gula'qui'rilu(ni).,,,Put it upside-down.,,,,,NLfrS4,573,Ponlo boca abajo.
 1634,jzd,Pàgàla cuaquí'lu'.,,,How much are you going to bet?,,,,,kqoWVB,573,¿Cuánto vas a apostar?
-1636,jzd,Cabá'cu'.; Cabá'qui'lu'.,,,"You're placing (ex. clothes on you, a baby on the bed).",,,,,Aw/h7G,573,"Estás colocando (ej. ropa sobre tí, un bebé en la cama)."
+1636,jzd,Cabá'cu'; Cabá'qui'lu'.,,,"You're placing (ex. clothes on you, a baby on the bed).",,,,,Aw/h7G,573,"Estás colocando (ej. ropa sobre tí, un bebé en la cama)."
 1637,jzd,Cibeles riba'qui' paancha'yaa xti' ndaani' guixhe.,,,Cibeles lays her wooden doll in the hammock.,,,,,wFfhgm,573,Cibeles acuesta a su muñeca de madera en la hamaca.
 1638,jzd,Àle riba'qui' ti gamixá' naquichí'be.,,,Ale is putting on a very white shirt.,,,,,9A7n7J,573,Ale se pone una camisa blanquísima.
 1646,jzd,Gula'qui' Fán le' layu.,,,Juan fenced the plot of land.,,,,,9Vqq+b,574,Juan cercó el terreno.
@@ -1205,7 +1205,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 1803,jzd,Guleè Mariá neza Pèdru.,,,María kicked Pedro out.,,,,,A25zvZ,621,María largó a Pedro.
 1804,jzd,(G)uleèbe neza.,,,She sent him on his way.,,,,,sXM4/a,621,Lo encaminó.
 1805,jzd,Guleè Fán neza Pèdru.,,,Juan put Pedro on his way.,,,,,SEGiV6,621,Juan encaminó a Pedro.
-1806,jzd,Gule(e) neza.,,,S/he sees someone off.,,,,,E7N9Cb,621,Despide.; Encamina.
+1806,jzd,Gule(e) neza.,,,S/he sees someone off.,,,,,E7N9Cb,621,Despide; Encamina.
 1809,jzd,Ribeè Fán rònda (nite).,,,Juan cleans out the little canal (in the cornfield).,,,,,5oRk6z,622,Limpia Juan el canalito (de la milpa).
 1810,jzd,Má guleèbe sacani.,,,He made a profit.,,,,,lskV7f,623,Le sacó ganancia.
 1811,jzd,Guleèxcaanda' Fán.,,,Juan was awaken from his sleep.,,,,ND;RLC,grQGEo,624,Le quitaron el sueño a Juan.
@@ -1314,7 +1314,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 1976,jzd,Ribidxìbe.,,,He's calm.,,,,,haPaYr,666,Está tranquilo.
 1977,jzd,Cuiìdxì.,,,Have him/her call,,,,,w4Dk8v,666,Que llame.
 1979,jzd,Má ribigui.,,,It's already late.,,,,,aXysne,667,Ya es tarde.
-1980,jzd,Má huadxaà ndì.; Má huadxi ndì'.,,,It's gotten late already.,,,,,hBLeLb,667,Ya se hizo tarde.
+1980,jzd,Má huadxaà ndì; Má huadxi ndì'.,,,It's gotten late already.,,,,,hBLeLb,667,Ya se hizo tarde.
 1981,jzd,Má ribigui ndì'.,,,It's already too late.,,,,,ScyjGR,667,Ya es demasiado tarde.
 1982,jzd,Má ribigui.,,,It's late (9-10am).,,,,,WZ4/8U,667,Ya es tarde (9-10am).
 1983,jzd,Zaà má ribigui ndì' zià' dxiiñá'.,,,"It doesn't matter that it's late, I'm going to work.",,,,,LixEZv,667,"Da igual que se haga tarde, voy a ir a trabajar."
@@ -1371,7 +1371,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 2041,jzd,Cabába.,,,It's causing itchiness.,,,,,PeLOV6,685,Está dando comezón.
 2042,jzd,Bibaba ñeebe.,,,His/her foot itched.,,,,,0wkwZp,685,Le dio comezón su pie.
 2043,jzd,Zaà (gu)ibába.,,,Let him/her get itchy.,,,,RLC,d3uqTz,685,Que le de comezón.
-2045,jzd,Nisa balí'.; Nisa nabalí'.,,,"The water has a bad taste (sort of salty, sort of bad).",,,,,Dc0LRk,686,"Tiene sabor feo el agua (a veces salado, a veces feo)."
+2045,jzd,Nisa balí'; Nisa nabalí'.,,,"The water has a bad taste (sort of salty, sort of bad).",,,,,Dc0LRk,686,"Tiene sabor feo el agua (a veces salado, a veces feo)."
 2046,jzd,Ribalí' nisa.,,,The water tastes weird.,,,,,brV3zG,686,Sabe rara el agua.
 2047,jzd,Bibalí' nisa.,,,The water tasted weird.,,,,,o90xr7,686,El agua agarró un sabor raro.
 2048,jzd,Zaà (gu)ibálí' nisa.,,,Let the water taste funny (it doesn't matter).,,,,,m6FWns,686,Deja que sepa raro el agua (da igual).
@@ -1490,7 +1490,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 2227,jzd,Bichangà lu Fán.,,,Juan goes cross-eyed.,,,,,ddjntw,720,Se hace bizco Juan.
 2228,jzd,Richangà xa'na'be.,,,S/he limps (because s/he is carrying a heavy load).,,,,,kSNDT/,721,Cojea (porque lleva cosa pesada y se va de lado).
 2229,jzd,Nà' changù.,,,Twisted hand.,,,,,oehpxL,722,Mano chueca.
-2230,jzd,Lucheepa'.; Nacheepa' lu.,,,Blind sight.; Blind.,,,,,0epTts,723,De vista ciega.; Ciego.
+2230,jzd,Lucheepa'; Nacheepa' lu.,,,Blind sight; Blind.,,,,,0epTts,723,De vista ciega; Ciego.
 2231,jzd,Bicheepa'.,,,He went blind.,,,,,a5Y6N2,723,Se quedó ciego.
 2232,jzd,Zaà (gu)ichéepa'.,,,Let him go blind.,,,,,sw9Ujy,723,Que se quede ciego.
 2235,jzd,Bicheepa' lu.,,,His eye went blind.,,,,,KMm8ol,724,Quedó ciego su ojo.
@@ -1574,7 +1574,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 2334,jzd,Ridaagu' nè rixalé'.,,,It opens and closes.,,,,,oa9ED7,748,Se abre y se cierra.
 2335,jzd,Bidaagu'.,,,S/he fainted.,,,,,g0m2zn,748,Se desmayó.
 2336,jzd,Bidaagu'.,,,It closed (ex. the door).,,,,,3gzowB,748,Se cerró (ej. la puerta).
-2337,jzd,Zaà (gu)idáagu'.; (Gu)idéegu'.,,,Let him faint.; That he may faint.,,,,,SFU1UO,748,Deja que se desmaye.; Que se desmaye.
+2337,jzd,Zaà (gu)idáagu'; (Gu)idéegu'.,,,Let him faint; That he may faint.,,,,,SFU1UO,748,Deja que se desmaye; Que se desmaye.
 2338,jzd,(Gu)idáagu'.,,,Let him faint.,,,,,KQEZsB,748,Que se desmaye.
 2340,jzd,Bidaagu' yoobe ndaani' yoo xtubìbe.,,,She locked herself into her house alone.,,,,,/+MLnv,749,Se encerró ella solita en su casa.
 2341,jzd,Ra bidaañè.,,,Where the soil has been dug out (ex. a ravine).,,,,,i8tDT3,750,Donde está escarbado (ej. una barranca).
@@ -1927,13 +1927,13 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 2823,jzd,Ridiee lari.,,,The clothes get dyed / stained with color.,,,,,pCkIOo,869,Se pinta de color la ropa.
 2824,jzd,Ridieebe.,,,She puts make-up on.,,,,,QgJlyi,869,Se pinta.
 2830,jzd,Napá' ti guiiba' yooxho' ruutu' xubá' ñaà nábé sicarù guizá' huaxà re' nisa.,,,"I have an old mill, it grinds corn very nicely, but it uses a lot of water.",,,,,sGcaJK,870,"Tengo un molino viejo que muele muy bien el nixtamal, pero consume mucha agua."
-2837,jzd,"Gupà guiiba'cà, pàcaa ze'ni tini.; Gupà guiiba'cà, pà cáa ze'ni tini.",,,"Take care of that metal (object), otherwise it will rust.; Take care of that metal (device), otherwise it will rust.",,,,,7p70je,870 ; 6943,"Protege ese (objeto de) metal, si no se va a oxidar.; Protege ese (aparato de) metal, si no se va a oxidar."
+2837,jzd,"Gupà guiiba'cà, pàcaa ze'ni tini; Gupà guiiba'cà, pà cáa ze'ni tini.",,,"Take care of that metal (object), otherwise it will rust; Take care of that metal (device), otherwise it will rust.",,,,,7p70je,870 ; 6943,"Protege ese (objeto de) metal, si no se va a oxidar; Protege ese (aparato de) metal, si no se va a oxidar."
 2839,jzd,"--Nóu' zana Úl guè' remèdiudí' lá
 --naa zíluá'siá'; zúluá'siá' ze'ni.",,,"--What do you think, will Ul take this medicine? 
 --I think he will drink it.",,,,,dMSJTA,870,"--¿Qué opinas, beberá Ul ese medicamento?
 --Considero que si lo beberá."
 2841,jzd,Cayé' layu xtinné' xtalè gudxa.,,,My parcel is absorbing a great deal of moisture.,,,,,SlcUH/,870,Mi terreno está absorbiendo mucha humedad.
-2843,jzd,Cayéu'.; Cayé'lu'.,,,You are drinking.,,,,,7OKvdz,870,Estás bebiendo.
+2843,jzd,Cayéu'; Cayé'lu'.,,,You are drinking.,,,,,7OKvdz,870,Estás bebiendo.
 2846,jzd,Nuù chonnà re' ndaani' kantìna.,,,There's three people drinking in the bar.,,,,,riSKUT,870,Hay tres que toman en la cantina.
 2863,jzd,Güeé' xhiihué'siá'.,,,I drank too much.,,,,,F/mH1K,870 ; 8352,Tomé demasiado.
 2864,jzd,Güe' xhiihui'sì.,,,S/he drank too much.,,,,,zg101N,870 ; 8352,Tomó demasiado.
@@ -1955,14 +1955,14 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 2900,jzd,Guixì' zeedà' ti biuuza' ra yoo.,,,"Tomorrow, a guest will come to the house.",,,,EJG;ND,I4J9uQ,879,Mañana vendrá un huésped a la casa.
 2909,jzd,Má qué reedà' xquendahuara.,,,She doesn't get her period anymore.,,,,,412VW5,879,Ya no le viene la regla.
 2910,jzd,Tí gueèdú'.,,,Come by later.,,,,,x7yqbI,879 ; 7840,Luego vienes.
-2915,jzd,Zeedù' lá.; Zeedà'lu' lá.,,,Will you come?,,,,,jCscV1,879,¿Vendrás?
+2915,jzd,Zeedù' lá; Zeedà'lu' lá.,,,Will you come?,,,,,jCscV1,879,¿Vendrás?
 2916,jzd,Nin xà laabe quí zeedà'be.,,,Not even she is coming.,,,,,NMJmuV,879,Ni ella va a venir.
 2920,jzd,"Nuù dxi reedà'ni, nuù dxi có'.",,,"Some days it comes, some days it doesn't.",,,,,rjGyu5,879,"Hay días que viene, hay días que no."
 2921,jzd,Tí gueèdà'be.,,,He will then come.,,,,,1PDyBi,879 ; 7840,Él luego regresa.
 2923,jzd,Zeedà'ndeè Mariá bidxichi lu bàncu.,,,María is coming to take money out of the bank.,,,,,eogowo,879,Va a venir María a sacar dinero del banco.
 2933,jzd,Zeedà' nandà ti bi'cu' naa.,,,A dog is following me.,,,,,jQlU2Z,880,Me viene siguiendo un perro.
 2935,jzd,Qué ñeedà'dí' xhie'be.,,,He didn't catch his breath.,,,,,I/FjQA,881,No le regreso el aliento.
-2936,jzd,Zeedà' ra gueela'.; Zeedà' ra gueela'.,,,Dawn. (lit. the night is going back); Dawn. (lit. the night is going back),,,,,zpRoV2,882,Viene amaneciendo. (lit se regresa la noche); Viene amaneciendo. (lit se regresa la noche)
+2936,jzd,Zeedà' ra gueela'; Zeedà' ra gueela'.,,,Dawn. (lit. the night is going back); Dawn. (lit. the night is going back),,,,,zpRoV2,882,Viene amaneciendo. (lit se regresa la noche); Viene amaneciendo. (lit se regresa la noche)
 2937,jzd,Reedà'gueela' Fán.,,,Juan comes over in the night (due to an emergency).,,,,,KJh4yn,882,Juan viene de noche (porque surgió una urgencia).
 2940,jzd,Quí reedà'sìluni laa.,,,She doesn't remember. (lit. it does not come to her),,,,,/2SF7v,883,No se acuerda de eso. (lit. no le viene eso)
 2941,jzd,Beedà'sìlu Fán Pèdru.,,,Juan remembered Pedro.,,,,,3TPray,883,Se acordó Juan de Pedro.
@@ -1984,7 +1984,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 2957,jzd,Zeedándà.,,,S/he's arriving.,,,,,Jj/tza,889,Viene llegando.
 2958,jzd,Bedandà.,,,S/he arrived here.,,,,,k/B9Ze,889,Llegó acá.
 2959,jzd,Reedàndà.,,,S/he arrives.,,,,,FpM5O+,889,Llega.
-2961,jzd,Zeedà'neú'.; Zeedà'nèlu'.,,,You will bring (something).,,,,,sd6C+y,890,Traerás.
+2961,jzd,Zeedà'neú'; Zeedà'nèlu'.,,,You will bring (something).,,,,,sd6C+y,890,Traerás.
 2962,jzd,Zeedà'nè Ròsa ti bidaani' huiini'.,,,Rosa will bring a small one-piece handmade top.,,,,RLC,8FcY7H,890,Va a traer Rosa un huipil chiquito.
 2963,jzd,Beedà'nè Mariá gueta.,,,María brought tortillas.,,,,RLC,grc/6I,890,María trajo tortilla.
 2964,jzd,Mà' zeèdà' mboolo' ba'du'ca latá'nè xiga.,,,"Kids, the fat one is here! Bring your calabashes (gourd bowl)! (so that you can fill your bowls with lollipops, yells a fat vendor who sells lollipops in La Ventosa).",,,,RLC,JKHrce,890 ; 6033,"Ya llegó el gordo, niños, traigan su jícara (para que llenen su jícara de paletas, grita un paletero gordo que vende paletas en La Ventosa)."
@@ -2006,7 +2006,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 2983,jzd,Má beedà'zà Fán.,,,Juan already came by for a walk.,,,,,rQZd40,897,Ya vino Juan a pasear.
 2984,jzd,"Beedà' xoo Fán, quí niní' nè naa.",,,"He came back in a hurry, he didn't talk to me.",,,,RLC,OUe3/G,898,"Regreso con prisa, ni habló conmigo."
 2985,jzd,Cádi canú' ni cádi xtiú'.,,,Don't touch what isn't yours.,,,,,72hrJL,899,No toques lo que no es tuyo.
-2986,jzd,Canú'.; Canálu'.,,,You are touching (something).,,,,,g55baW,899,Estás tocando (algo con la mano).
+2986,jzd,Canú'; Canálu'.,,,You are touching (something).,,,,,g55baW,899,Estás tocando (algo con la mano).
 2987,jzd,"Cádi canú'lu' gui, pàcaa zadxui'lu'.",,,Don't touch the fire because you'll burn yourself.,,,,,OyWl2v,899,No toques la lumbre porque te quemarás.
 2988,jzd,Guda'na' guisucà pà nadxaà nuù (gu)endaro.,,,Touch the pot to see if the food is hot.,,,,RGL,LvLdJq,899,Toca la olla para ver si está caliente la comida.
 2989,jzd,Riganá' xhagá' pà nadxaà nuaá'.,,,I touch my cheek to see if I'm not feverish.,,,,RGL,lisC2q,899,Toco mi cachete para ver si no estoy caliente.
@@ -2106,7 +2106,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 3119,jzd,Qué niguíchenà'dí'be.,,,He didn't crack his knuckles.,,,,,ouBoxc,938,No se trono los dedos.
 3120,jzd,Riguichexqui' Fán bichooxhè'.,,,Juan crushes the tomato.,,,,RLC,GwAwt+,939,Juan machaca el tomate.
 3121,jzd,Gudichexqui' Fán bichooxhè.,,,Juan smashed the tomato.,,,,,yd5NGa,939,Juan destripó el tomate.
-3123,jzd,(G)udiche xibi.,,,S/he kneelt.; Kneel!,,,,,gCejA0,940,Se arrodilló.; Arrodíllate.
+3123,jzd,(G)udiche xibi.,,,S/he kneelt; Kneel!,,,,,gCejA0,940,Se arrodilló; Arrodíllate.
 3124,jzd,Quiché'xiiñi'ni.,,,Let it send out a shoot.,,,,RLC,PlqrMl,941,Que retoñe.
 3125,jzd,Gudichexiiñi'.,,,It grew shoots.,,,,RLC,8FPllw,941,Sacó retoño.
 3126,jzd,Riguichexiiñi' guie'.,,,Another flower opens.,,,,,daKRhR,941,Abre otra flor.
@@ -2133,7 +2133,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 3161,jzd,Zaà quiìdxì'nà'be.,,,He crosses his arms.,,,,RLC,NBDoYa,947,Cruza él los brazos.
 3162,jzd,Riguiiñe' Fán buèltu.,,,Juan asks for money to borrow.,,,,,fH97c8,948,Juan pide dinero prestado.
 3163,jzd,Gudiiñe'beni laa.,,,She borrowed it.,,,,,UJsdiO,948,Se lo pidió prestado.
-3164,jzd,Gudiiñe'.; Ti diiñe'.,,,He asks for credit.; A loan.,,,,,+vhDTL,948,Pide prestado.; Un préstamo.
+3164,jzd,Gudiiñe'; Ti diiñe'.,,,He asks for credit; A loan.,,,,,+vhDTL,948,Pide prestado; Un préstamo.
 3165,jzd,Guyé ti diiñe'.,,,Go ask for credit.,,,,,27ET+R,948,Vete a pedir fiado.
 3167,jzd,Tòna riguiiñe' ca' mexá' xtì' lìnu.,,,Tona rents the tables from Lino.,,,,,GfspnZ,948,Tona alquila las mesas de Lino.
 3168,jzd,Neegue' gudiiñe' ti ndaa bidxichi ta Léu.,,,I asked to borrow a part of the money from Mr. Leo yesterday.,,,,,ivdWId,948,Ayer le pedí prestado al señor Leo una parte del dinero.
@@ -2570,9 +2570,9 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 3752,jzd,Caliìbì'(be).,,,S/he is committing (to something).,,,,,qTXR2a,1139,(Se) está comprometiendo.
 3753,jzd,Carilìibì' yùzè.,,,The cattle are being tied up.,,,,,6WIQAA,1139,Se está amarrando el ganado.
 3754,jzd,Caliibi' bixhoze Xunaxi ti chesi' xhcuiidibo'co'be.,,,Zhuanxhi's father is getting roped in to buy her shoes for (the) children.,,,,,7DVOnp,1139,Se está amarrando (comprometiendo) el papá de Zhunaxhi para que él compre los zapatos de los niños.
-3755,jzd,Caliibu'.; Caliibi'lu'.,,,You are taking on a commitment (lit. tying yourself).,,,,,aAeVO1,1139,Te estás comprometiendo (lit. amarrando).
+3755,jzd,Caliibu'; Caliibi'lu'.,,,You are taking on a commitment (lit. tying yourself).,,,,,aAeVO1,1139,Te estás comprometiendo (lit. amarrando).
 3757,jzd,Iluùñè' doo para gúni nè cabe luuna'.,,,The rope needs to be tightened to make the palm bed.,,,,,Wf4qNG,1140,Hay que amarrar para que hagan cama de penca.
-3759,jzd,Ziluuza'.; Ziguilúuza'.,,,"S/he goes, cutting down.",,,,EJG,SRpDJw,1141,Se va tronchando.
+3759,jzd,Ziluuza'; Ziguilúuza'.,,,"S/he goes, cutting down.",,,,EJG,SRpDJw,1141,Se va tronchando.
 3760,jzd,Biluuzà' dxitanà'.,,,His arm broke.,,,,EJG,A1+Aev,1141,Se rompió el brazo.
 3761,jzd,Biluuzà' galaani.,,,It broke in half.,,,,RLC,P3zzso,1141,Se rompió a la mitad.
 3762,jzd,Biluuzà'.,,,It split.,,,,EJG,B8wect,1141,Se partió.
@@ -2600,7 +2600,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 3799,jzd,Rilaa yùzè ndaani' le'.,,,The cattle are let loose in the corral.,,,,RLC,ZG9WeU,1149,El ganado se suelta en el corral.
 3800,jzd,Zalaa yùze xtilu' pà qu]e gundiibi'chaahui'lu' laa.,,,Your cattle will get loose if you don't tie them up well.,,,,,Kuvm70,1149,Se desatará tu ganado si no lo amarras bien.
 3801,jzd,Calaa ca' yùzè liibi' ndaani' xle' Àle.,,,The cattle tied up in Ale's corral are being let loose.,,,,,hrXMmQ,1149,Se está soltando al ganado que estaba atado en el corral de Ale.
-3802,jzd,(Gu)iláa.,,,Let it be free; Let it be loose.,,,,,5iWlSC,1149,Que se libere.; Que se suelte.
+3802,jzd,(Gu)iláa.,,,Let it be free; Let it be loose.,,,,,5iWlSC,1149,Que se libere; Que se suelte.
 3803,jzd,Gulaà xquendaxheela' Fán.,,,Juan's marriage fell apart.,,,,,WGfuvs,1150,Se deshizo el matrimonio de Juan.
 3804,jzd,Quí nilaàdí' xquenda xheela' Fán.,,,Juan's marriage didn't fall apart.,,,,,f+6uL/,1150,No se deshizo su matrimonio de Juan.
 3805,jzd,Gulaà guendaxheela' Mariá nè José.,,,María and José's marriage fell apart.,,,,,1giEtX,1150,Se deshizo el matrimonio de María y José.
@@ -2841,7 +2841,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 4109,jzd,Huandì'.,,,It's true.,,,,,w1EUnD,1244,Es verdad.
 4110,jzd,Quí dxà'ndì'.,,,It is not true.,,,,,5H1vu6,1244,No es verdad.
 4111,jzd,Zúndì'.,,,Sticking out.,,,,,WdAXYG,1244,Sobresalido.
-4112,jzd,Stáca.; Yagazúndì'.,,,Wedge to crack open a corn cob.,,,,,MjPL94,1244,Estaca para abrir la mazorca.
+4112,jzd,Stáca; Yagazúndì'.,,,Wedge to crack open a corn cob.,,,,,MjPL94,1244,Estaca para abrir la mazorca.
 4113,jzd,Dxàndì'.,,,True.,,,,,kn7Bo+,1244,Verdadero.
 4116,jzd,Gundii bi'cu'.,,,S/he is having some bad luck. (lit. the dog licked),,,,,UVzXEw,1245,Trae mala suerte. (lit. lamió el perro)
 4117,jzd,"Òra guùyá' xiiñé' lá, za ndieé' lu.",,,"When I see my daughter, I'm going to spoil her rotten.",,,,,LQbxHy,1246,"Cuando vea a mi hija, la voy a consentir mucho."
@@ -2863,7 +2863,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 4134,jzd,Má candisá'ique Fán.,,,Juan is already doing business.,,,,,96+2dF,1252,Ya está haciendo negocio Juan.
 4135,jzd,Candísá'ique Fán nè guendarutoo (cuana naxhi).,,,Juan is prospering with the sale (of fruit).,,,,,sgMYHM,1252,Está prosperando Juan con la venta (de frutas).
 4136,jzd,Má (g)undisá'ique Javier.,,,Javier already prospered.,,,,,hmQEQO,1252,Ya prosperó Javier.
-4137,jzd,Zaà (gu)indisá'iquebe.,,,Let him get up. Let him prosper.,,,,,LOVgq4,1252,Que se levante.; Que prospere.
+4137,jzd,Zaà (gu)indisá'iquebe.,,,Let him get up. Let him prosper.,,,,,LOVgq4,1252,Que se levante; Que prospere.
 4138,jzd,Rindisá'nè'beni.,,,S/he lift it with (this).,,,,,sw6sKw,1253,Lo levanta con (eso).
 4139,jzd,Rindisá' Fán xqui bi'cu' nè pàla.,,,Juan picks up the dog poop with the shovel.,,,,,0w85MG,1253,Juan recoge la caca de perro con la pala.
 4141,jzd,Gundisá'xti Fán guendaridindè.,,,Juan started a fight.,,,,EJG;JLC;ND;RGL,sY4N88,1254,Juan empezó una pelea.
@@ -2892,9 +2892,9 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 4176,jzd,Quí rini' xtubìdí'be.,,,He isn't speaking alone.,,,,,SqJLqQ,1261,Él no habla sólo.
 4177,jzd,Galán rini' Ròsa didxazá.,,,Rosa speaks didxazá beautifully.,,,,,q5vjis,1261,Rosa habla muy bonito el didxazá.
 4178,jzd,Rini' Gabrièla diidxa'xtiá.,,,Gabriela speaks Spanish.,,,,,33Tyx6,1261,Gabriela habla castellano.
-4188,jzd,Riniu'.; Rini'lu'.,,,You talk.,,,,,6K8sXa,1261,Hablas.
+4188,jzd,Riniu'; Rini'lu'.,,,You talk.,,,,,6K8sXa,1261,Hablas.
 4205,jzd,Rini' Fán binnì.,,,Juan talks about other people.,,,,,gsAcJG,1262,Juan habla de la gente.
-4206,jzd,Caní'be diidxa'.,,,S/he is chatting / already talking (ex. a toddler).,,,,,uwJJKr,1263,Está platicando.; Ya está hablando.
+4206,jzd,Caní'be diidxa'.,,,S/he is chatting / already talking (ex. a toddler).,,,,,uwJJKr,1263,Está platicando; Ya está hablando.
 4207,jzd,Dxandì' rini' Fán.,,,Juan speaks the truth.,,,,,yhUbx5,1264,Habla la verdad Juan.
 4208,jzd,Rini' Fán dxandì'.,,,Juan speaks the truth.,,,,,BEpVSf,1264,Juan dice la verdad.
 4209,jzd,Guni' Mariá dxisì ga lu diaga Fán.,,,María spoke quietly to Juan.,,,,,l/R9VK,1265,Le habló bajito María a Juan.
@@ -2940,7 +2940,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 4250,jzd,Biniisú'.,,,You grew.,,,,,P2pAVs,1289,Crecíste.
 4251,jzd,Biniisé'.,,,I grew.,,,,,ESIXgU,1289,Crecí.
 4252,jzd,Má binisani.,,,It has melted (lit. turned into water).,,,,,zA4qsn,1290,Ya se derritió (lit. hizo agua).
-4253,jzd,(Gu)inísa.,,,Have it become watery.,,,,,ielUzO,1290,Que se haga agua.; Que se aguade.
+4253,jzd,(Gu)inísa.,,,Have it become watery.,,,,,ielUzO,1290,Que se haga agua; Que se aguade.
 4254,jzd,Púrr diidxa' xhtiá má caníti diidxaza.,,,Zapotec languages are dissapearing because of spanish.,,,,,tOACdV,1291,Por el castellano está desapareciendo el zapoteco.
 4255,jzd,Chínitilu.,,,S/he is going to disappear.,,,,,d50vJs,1291,Va a desaparecer.
 4256,jzd,Chí(gui)nitilu guidxilayu.,,,"The whole world will be lost (because of a cyclone, a downpour, an earthquake).",,,,,UZXZ/Z,1291,"Va a desaparecer el mundo entero (ej. por ciclón, diluvio o temblor)."
@@ -2951,15 +2951,15 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 4261,jzd,Mariá binùbe Juana.,,,María kept Juana company.,,,,,y3D8fM,1294,María le hizo compañía a Juana.
 4262,jzd,(Gu)inù.,,,Let her/him/it come closer.,,,,,BTyvdu,1294,Que se acerque.
 4264,jzd,Binùbe lii.,,,S/he approached you.,,,,,aXnMlS,1294,Se acercó a tí.
-4268,jzd,Rinù.; Renù.,,,S/he gets closer to see better.,,,,,zmB4Uj,1294,Se asoma para ver.
+4268,jzd,Rinù; Renù.,,,S/he gets closer to see better.,,,,,zmB4Uj,1294,Se asoma para ver.
 4269,jzd,Cananù.,,,S/he is going around and getting closer.,,,,,S6UQ88,1294,Anda acercándose.
 4270,jzd,Binupì ná'yá' òra gudahuá' màngu.,,,My hands got all sticky when I ate mango.,,,,RLC,Rxc2+g,1295,Se me pegostearon las manos cuando comí mango.
 4271,jzd,Rinupì noú'.,,,Your hand gets sticky.,,,,RLC,gYxC+u,1295,Se pegostea tu mano.
 4272,jzd,Má binupì noú'.,,,Your hand got all sticky.,,,,RLC,uiVkUA,1295,Se pegosteó tu mano.
 4273,jzd,Zaà (gu)inùpì noú'.,,,Let your hand get all sticky.,,,,,aClXMp,1295,Deja que se haga pegajosa tu mano.
 4274,jzd,Zapà màña.,,,S/he will acquire bad habits.,,,,RLC,mM6bXn,1296,Va a agarrar mala maña.
-4279,jzd,Quí ro.; Qué ro.,,,S/he doesn't eat.,,,,,KTrQiM,1297,No come.
-4285,jzd,Cayólo'.; Cayóu'.,,,You are eating.,,,,RLC,ZM0Je6,1297,Estás comiendo.
+4279,jzd,Quí ro; Qué ro.,,,S/he doesn't eat.,,,,,KTrQiM,1297,No come.
+4285,jzd,Cayólo'; Cayóu'.,,,You are eating.,,,,RLC,ZM0Je6,1297,Estás comiendo.
 4305,jzd,Góxhì.,,,Let him eat dinner.,,,,,oHfSff,1297 ; 8348,Que cene.
 4306,jzd,Góxhiú'.,,,So that you might eat dinner.,,,,,lrBdyj,1297 ; 8348,Para que cenes.
 4315,jzd,Roni laa.,,,It eats him up (ex. that which causes jealousy).,,,,,Rn55m1,1297,Tiene coraje (i.e. lo carcome).
@@ -2990,7 +2990,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 4349,jzd,Gudoxhiú'.,,,You ate dinner.,,,,,DpZxr3,1308,Cenaste.
 4350,jzd,Gudoxhì Fán.,,,Juan ate dinner.,,,,,RGfevp,1308,Juan cenó.
 4351,jzd,Cayóxhi.,,,S/he's having dinner.,,,,RLC,H3PbZh,1308,Está cenando.
-4352,jzd,Ritoxhi.; Retoxhi.,,,He's going to eat dinner.,,,,RLC,5FEOIj,1308,Va a cenar.
+4352,jzd,Ritoxhi; Retoxhi.,,,He's going to eat dinner.,,,,RLC,5FEOIj,1308,Va a cenar.
 4353,jzd,Gudoyaa bi'cu' Pèdru.,,,The dog bit Pedro.,,,,,2GXBpS,1309,Mordió el perro a Pedro.
 4355,jzd,Gudoyaacabe.,,,They gave him/her the evil eye.,,,,,loy4II,1309,Le hicieron mal de ojo.
 4356,jzd,"Cádi chí nètu xiiñi'tu ra cà lá, porrque zoyaa cabe laa.",,,Don't bring your children because they're going to eye them.,,,,,7ZYB/j,1309,No lleven a sus hijos porque les van a hacer ojo.
@@ -3009,7 +3009,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 4376,jzd,"Scasipe' ganda dxi gusiguie, zapapa ca xumbe' neza ri'.",,,"As soon as the rainy season arrives, the herons will fly through these parts.",,,,,h1ezpf,1314,"Apenas llegue el tiempo de lluvias, las garzas volarán por acá."
 4377,jzd,Zapapa guetabiguii xtiu' luguiaa.,,,Your totopos will sell very quickly (lit. will fly) at the market.,,,,,KfaDiP,1314,En el mercado tus totopos se venderán muy rápido (lit. volarán).
 4379,jzd,Abión ripapa lu bi.,,,The plane flies in the air.,,,,,9zzfn1,1314,El avión vuela en el aire.
-4380,jzd,Ripapa lu nisa.; Ripapa ndaani' nisa.,,,(The fish) flies in the water.,,,,,rYnMFy,1314,Vuela en el agua (el pez).
+4380,jzd,Ripapa lu nisa; Ripapa ndaani' nisa.,,,(The fish) flies in the water.,,,,,rYnMFy,1314,Vuela en el agua (el pez).
 4382,jzd,Capápala'dxido'.,,,His heart is pounding (ex. from fright).,,,,,ezsHhA,1315,Le está palpitando el corazón (ej. por susto).
 4383,jzd,Capápa ladxido' Rosa.,,,Her/his heart is pounding.,,,,,8Wikcq,1315,Le está palpitando el corazón.
 4384,jzd,Bipeepe' gueta.,,,The tortilla became soggy.,,,,,LEn4GO,1316,Se aguadó la tortilla.
@@ -3258,7 +3258,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 4745,jzd,Quí nuchá ndaani' Fán.,,,Juan didn't fill his belly (from eating).,,,,,BwBTS2,1426,Juan no llenó su panza (al comer).
 4746,jzd,Bicha ruaabe.,,,He stuffed his mouth.,,,,,v4mP71,1427,Se llenó la boca.
 4748,jzd,Quí nuchádí'be ruaa.,,,He didn't fill his mouth.,,,,,KOgZfq,1427,No se llenó la boca.
-4749,jzd,Quí nuchá ruaadí'be.; Quí nuchá ruaadí'be.,,,S/he didn't fill her/his mouth.; He didn't fill his mouth.,,,,,NNu8d/,1427,No se llenó la boca.; No se llenó la boca.
+4749,jzd,Quí nuchá ruaadí'be; Quí nuchá ruaadí'be.,,,S/he didn't fill her/his mouth; He didn't fill his mouth.,,,,,NNu8d/,1427,No se llenó la boca; No se llenó la boca.
 4750,jzd,Bicharuaa bi'cu'cà ñeé'.,,,This dog bit me on the leg.,,,,,mhkGog,1427,Me mordió ese perro en la pierna.
 4751,jzd,Rucha bumbù ruaa ba'du'.,,,The child puffs out his cheeks with air.,,,,,vZHxa8,1428,El niño llena de aire los cachetes.
 4752,jzd,Quí nuchábumbùdí'beni.,,,It didn't fill up with air.,,,,,EL/hQh,1428,No se llenó de aire.
@@ -3269,7 +3269,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 4759,jzd,Bichaxhìnnì.,,,Spit. (imperative),,,,,1KmpKZ,1430,Escupe. (imperativo)
 4760,jzd,Bichaxhìnnìbe ladi.,,,He spat (on a person).,,,,JLC;RGL,g3/C6L,1430,Le escupió (encima).
 4763,jzd,(G)ucháa lari.,,,Have him/her change clothes.,,,,,ybNSpE,1431,Que se cambie de ropa.
-4764,jzd,Chí(g)uchóu'.; Chiguchaalu'.,,,You're going to change it (ex. ill-fitting clothes).,,,,,ug78iE,1431,Lo vas a ir a cambiar (ej. la ropa que no quedó).
+4764,jzd,Chí(g)uchóu'; Chiguchaalu'.,,,You're going to change it (ex. ill-fitting clothes).,,,,,ug78iE,1431,Lo vas a ir a cambiar (ej. la ropa que no quedó).
 4765,jzd,Bichaa Lena la xiiñi'.,,,Lena changed her daughter's name.,,,,,iLGzEJ,1431,Lena cambió el nombre de su hija.
 4766,jzd,Bichaá'.,,,I made it change.,,,,,ycV49Y,1431,Lo hice cambiar.
 4767,jzd,Bichaa' lari nacua'.,,,I changed the clothes I was wearing.,,,,,2n9z5w,1431,Me cambié la ropa que traía puesta.
@@ -3309,7 +3309,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 4809,jzd,Quí nuchaàgà'bia'dí'beni laabe.,,,She didn't see if the clothes fit.,,,,,x0pjH7,1440,No vió si le quedaba la ropa.
 4810,jzd,Yéchagá'luá' lii Xabizènde.,,,I went to meet you in Juchitán.,,,,RLC,hAm8gG,1441,Fui a encontrarte en Juchitán.
 4811,jzd,Bichaagà'lu Fán Pèdru.,,,Juan waited for Pedro.,,,,RLC,fWTjYE,1441,Esperó Juan a Pedro.
-4812,jzd,Bichaagà' lu.; Bichaagà'cabe.,,,He compared himself to another; They're comparing themselves.,,,,,MhqOSJ,1441,Se comparó con otro; Se están comparando.
+4812,jzd,Bichaagà' lu; Bichaagà'cabe.,,,He compared himself to another; They're comparing themselves.,,,,,MhqOSJ,1441,Se comparó con otro; Se están comparando.
 4813,jzd,Ruchaagà' lu Fán nè Pèdru.,,,Juan and Pedro compare themselves (to each other).,,,,,47VBLt,1441,Se comparan Juan y Pedro.
 4815,jzd,Bichaagà'ní'di'.,,,S/he looked for a fight.,,,,,L0Y9ii,1443,Le buscó pleito.
 4816,jzd,Ruchaagà'ní'di'be.,,,He's often looking for a fight.,,,,,1tZAkr,1443,Seguido busca pleito.
@@ -3360,7 +3360,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 4870,jzd,Bichendàbe guidi.,,,He hit with his belt.,,,,,YxdAvf,1458,Pegó un cinturonazo.
 4871,jzd,Ruchendàbe doo xtì'be.,,,He winds his twine.,,,,,QOLn5b,1458,Él enreda su mecate.
 4875,jzd,Bichendàbe sinturón lii.,,,He hit you with the belt.,,,,,+FEuVF,1458,Te pegó con el cinturón.
-4877,jzd,Bichendàñee Pèdru Fán.; Bichendàñee Pèdru ñee Fán.,,,Pedro tripped Juan with his foot.,,,,,l3uxZ/,1459,Hizo Pedro que se tropezara Juan con su pie para que se tropezara Juan.
+4877,jzd,Bichendàñee Pèdru Fán; Bichendàñee Pèdru ñee Fán.,,,Pedro tripped Juan with his foot.,,,,,l3uxZ/,1459,Hizo Pedro que se tropezara Juan con su pie para que se tropezara Juan.
 4878,jzd,Zucheèndà'be ñeebe layu.,,,S/he's going to trip.,,,,,EW036h,1459,Se va a tropezar.
 4879,jzd,Rucheendà' ñee Fán nè Fàna.,,,Juan and Juana went to make out.,,,,,CrJ7ua,1459,Juan y Juana fueron a cachondear .
 4880,jzd,Cuchèndàca'be doo xtì' ni ripapa lu bi.,,,They tangle their threads.,,,,RLC,TwnoqV,1460,Enredan sus hilos.
@@ -3376,7 +3376,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 4890,jzd,Bichidxì laya Fán (g)udoo màngu yaa.,,,Juan's teeth became unsettled because he ate a green mango.,,,,,sJvSha,1463,Se le destemplaron los dientes a Juan por comer mango verde.
 4891,jzd,Cuchíi.,,,It's obstructing.,,,,RLC,C35NV/,1464,Está obstruyendo.
 4892,jzd,Ruchiibe laya.,,,S/he does tooth fillings (ex. to repair cavities).,,,,RGL,5yBKWR,1464,Tapa los dientes (ej. para reparar una carie).
-4893,jzd,Bichiee'.,,,I covered.; I filled.,,,,,wPQWhf,1464,Tapé.; Rellené.
+4893,jzd,Bichiee'.,,,I covered; I filled.,,,,,wPQWhf,1464,Tapé; Rellené.
 4895,jzd,Bichiibe.,,,S/he covered (something).,,,,,XfOaAu,1464,Tapó.
 4896,jzd,Ruchieé'.,,,I cover it.,,,,,G8Sm2c,1464,Lo tapo.
 4897,jzd,Zaà (g)uchíibe.,,,Have him cover it.,,,,,3T5f3E,1464,Que lo tape.
@@ -3470,7 +3470,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 5042,jzd,Bidii neza xtì' Fán.,,,Leave a path for Juan (ex. if his plot of land is behind and he needs a path to get to it).,,,,,4uYFey,1504 ; 1517,"Dale su camino de Juan (ej. si el terreno o la casa de alguien está metido, que le dejen un callejoncito para que pueda llegar a su casa)."
 5043,jzd,Bidii Fán buèltuquè xneza pèdru.,,,Juan delivered the full sum of money to Pedro.,,,,,WlCzPZ,1504,Juan entregó completo el dinero a Pedro.
 5044,jzd,Má cudíibe cuènta.,,,She is now aware of things/maturing.,,,,,n220YP,1505,Ya se está dando cuenta/está madurando.
-5045,jzd,Bidii Fán lugár Pedru.,,,Juan made room for Pedro (literally and figuratively).,,,,JLC,tQ4xZ7,1506,Juan le da su lugar a Pedro.; Dejó Juan el camino libre para Pedro.
+5045,jzd,Bidii Fán lugár Pedru.,,,Juan made room for Pedro (literally and figuratively).,,,,JLC,tQ4xZ7,1506,Juan le da su lugar a Pedro; Dejó Juan el camino libre para Pedro.
 5046,jzd,Bidiibe ndaga.,,,S/he took a step.,,,,,6+bgVT,1507,Dió un paso.
 5047,jzd,Bidii Fán ndaga Pèdru.,,,Juan jumped over Pedro.,,,,,H1mdmV,1507,Juan brincó por encima de Pedro (si Pedro estaba en el piso tirado y Juan lo salta).
 5049,jzd,Bidii Fán ndaga.,,,Juan passed over him.,,,,,8q/4Ov,1507,Le pasó Juan encima.
@@ -3615,7 +3615,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 5225,jzd,Bigaasa'be gui'chi' ladè puerrtá'.,,,(The mailman) stuck the letters in the door.,,,,,sRMWao,1563,Atoró las cartas (el cartero) entre la puerta.
 5227,jzd,Bigabé'.,,,I made (someone) swallow.,,,,,Fhv8JA,1564,(Le) hice tragar.
 5228,jzd,Bigabì dotór laabe pastìya.,,,The doctor had her take pills.,,,,RLC,UH9ZlH,1564,El doctor le hizo tomar pastillas.
-5229,jzd,Zaà gàbìbe.; Regugàbì.,,,Let him drink (lit. swallow).; S/e's going to make him drink (lit. swallow).,,,,RLC,ebwjt/,1564,Deja que tome (lit. trague).; Va a hacerle tomar (lit. tragar)
+5229,jzd,Zaà gàbìbe; Regugàbì.,,,Let him drink (lit. swallow); S/e's going to make him drink (lit. swallow).,,,,RLC,ebwjt/,1564,Deja que tome (lit. trague); Va a hacerle tomar (lit. tragar)
 5230,jzd,Rugabì xtalè pastìlla.,,,S/he prescribes a lot of pills.,,,,RLC,xLFTNw,1564,Da de tomar mucha pastillas (ej. un médico).
 5231,jzd,Rugadxebe lari.,,,He wets the clothes.,,,,,twx/Z5,1565,Moja la ropa.
 5232,jzd,Bigadxebe lari.,,,S/he wet the clothes.,,,,,AhFoWW,1565,Mojó la ropa.
@@ -3659,7 +3659,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 5278,jzd,Biguu Mariá xpinnì beèdà'nabá' Fán.,,,María had people come so that Juan would come and ask for her hand in marriage.,,,,,hejs05,1588,María hizo venir a la gente para que la viniera a pedir Juan.
 5279,jzd,Ruguu tà Tomás xtàlè guiiña' (gu)endaró xtì'.,,,Mr. Tomás puts a lot of chili in his food.,,,,,8otDdk,1588,Don Tomás le echa mucho chile a su comida.
 5280,jzd,Ruguu Fán xtàlè guiiña' (gu)endaró xtì'.,,,Juan puts a lot of chili in his food.,,,,,rPRVUG,1588,Le echa mucho chile Juan a su comida.
-5284,jzd,Ruguubieque ba'du'.; Rudii bieque ba'du'.,,,The boy is spinning.,,,,,K04adL,1588,El niño da vueltas.
+5284,jzd,Ruguubieque ba'du'; Rudii bieque ba'du'.,,,The boy is spinning.,,,,,K04adL,1588,El niño da vueltas.
 5290,jzd,Ruguu Mariá ti pelòta ndaani' kàja.,,,María puts the ball in the box.,,,,,3GTnBQ,1588,Mete María la pelota en la caja.
 5291,jzd,Ruguube bupu.,,,It foams.,,,,,tlVC1Q,1588,Echa espuma.
 5306,jzd,Ruguu bieque Fán nà' Pèdru.,,,Juan twisted Pedro's hand.,,,,,MDnIv7,1589,Le torció la mano Juan a Pedro.
@@ -3998,7 +3998,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 5786,jzd,Rulaaga' Fán Pèdru.,,,Juan made Pedro leave.,,,,,RKOujg,1763,Juan largó a Pedro.
 5787,jzd,Bilaaga'.,,,Kick him out.,,,,,RZLk7Z,1763,Lárgalo.
 5789,jzd,Quí rulabicabè laa.,,,They don't attend to him.,,,,,8kvNmD,1765,No le hacen caso.
-5790,jzd,Qué rulabi bixhoze.; Qué rulabibe bixhozebe.,,,He doesn't listen to his father.,,,,,eNCRTu,1765,No le hace caso a su papá.
+5790,jzd,Qué rulabi bixhoze; Qué rulabibe bixhozebe.,,,He doesn't listen to his father.,,,,,eNCRTu,1765,No le hace caso a su papá.
 5791,jzd,Qué rulabi.,,,He doesn't pay attention.,,,,,QvHak/,1765,No hace caso.
 5792,jzd,Bilabi.,,,Pay attention to him/her.,,,,,5NOIgf,1765,Házle caso.
 5795,jzd,Rulenèbe José.,,,S/he sleps with José.,,,,,tjtaXN,1766,Se acuesta con José.
@@ -4064,7 +4064,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 5889,jzd,Cundùbìbe binnì.,,,S/he is fanning the people.,,,,,U30XMP,1788,Está abanicando a la gente.
 5890,jzd,Cana (g)undupí'ca'be laabe .,,,They are having sex.,,,,,s+WgkA,1789,Andan cogiendo.
 5892,jzd,Zune'.,,,It will be slathered.,,,,,0/VzNL,1790,Se untará.
-5893,jzd,Zuneu'.; zune'lu'.,,,You will spread (ex. the butter).; You will smear (ex. the butter),,,,,vHPFKO,1790,Untarás.; Mancharás.
+5893,jzd,Zuneu'; zune'lu'.,,,You will spread (ex. the butter); You will smear (ex. the butter),,,,,vHPFKO,1790,Untarás; Mancharás.
 5894,jzd,Cuné'.,,,It's being slathered.,,,,,9pBv91,1790,Se está untando.
 5896,jzd,Biné' beñe' xhaba ba'du' huiini'.,,,I stained the child's clothes with mud.,,,,,zW1pZH,1790,Manché de lodo la ropa del niño.
 5897,jzd,Runiibì'dxacha xcuídi yaga huiini'.,,,The boy shakes the small plant.,,,,,eS/5Gp,1792,El niño sacude la plantita.
@@ -4136,7 +4136,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 5994,jzd,Bisababe xiiñi'.,,,She had an abortion.,,,,,Wv4cSS,1817,Abortó.
 5995,jzd,Bisabanà' Fán Pèdru.,,,Juan hit Pedro with his hand.,,,,,AU3Hz/,1818,Juan le pego a Pedro con la mano.
 5996,jzd,Biseegu' Fán lu gue'tu'.,,,Juan closed the eyes of the deceased.,,,,,ET/q7u,1819,Juan cerró los ojos del muerto.
-5997,jzd,Biseegu' nà' ca'be laa.; Biqueegu' na cabe láa.,,,"They overpowered him, they locked him up.",,,,,k3UciX,1819,"Se apoderaron de él, lo detuvieron."
+5997,jzd,Biseegu' nà' ca'be laa; Biqueegu' na cabe láa.,,,"They overpowered him, they locked him up.",,,,,k3UciX,1819,"Se apoderaron de él, lo detuvieron."
 5998,jzd,Biseegu'be laa xa'na' yàbe.,,,She locked it.,,,,,aOpcGC,1819,Lo cerró con llave.
 5999,jzd,Biseegu'be laa.,,,She caught him.,,,,,I6psC2,1819,Lo atrapó.
 6000,jzd,Biseegu'yoobe laa xa'na' yàbe.,,,He locked him up.,,,,,1Dsrn4,1819,Lo encerró con llave.
@@ -4202,7 +4202,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 6064,jzd,Rusietenala'dxi' Fán nè Pèdru.,,,Juan and Pedro remember (something).,,,,,DWHq3D,1852,Se acuerdan Juan y Pedro (de algo).
 6065,jzd,Rusiete na la'dxi' Pèdru Fán Fàna.,,,Pedro makes Juan remember Juana.,,,,,d2E05c,1852,Pedro hace que Juan se acuerde de Juana.
 6066,jzd,Rusietenala'dxi' Pèdru Fán Fàna.,,,Pedro makes Juan remember Juana.,,,,,fX7u4i,1852,Pedro hace que Juan recuerde a Juana.
-6067,jzd,Racà bisiu'dxu'beni.; Racà bíniu'dxu'beni.,,,He left him screwed there.,,,,,tU2Upv,1853,Ahí lo dejó jodido.
+6067,jzd,Racà bisiu'dxu'beni; Racà bíniu'dxu'beni.,,,He left him screwed there.,,,,,tU2Upv,1853,Ahí lo dejó jodido.
 6068,jzd,Bisiu'dxu' nisaguie xubá'.,,,The rain caused the corn to rot.,,,,,b4uocS,1853,La lluvia hizo que se pudriera el maíz.
 6069,jzd,Rusiuxebe lari.,,,S/he wears out the clothes.,,,,,gPQUmF,1854,Gasta la ropa.
 6070,jzd,Rusia (g)ubidxa yèlu.,,,The sun melts the ice.,,,,EJG,7U5Pl6,1855,El sol derrite el hielo.
@@ -4288,7 +4288,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 6164,jzd,Rusichipa Fàna laga Fán.,,,Jane embarrasses Juan.,,,,,GPqw0C,1910,Juana avergüenza a Juan.
 6165,jzd,Má bisuchipa ba'du'dí' lagá'.,,,"This young man already turned me into a shameless person (ex. if a son borrows money, doesn't pay it back, and the lender goes after the mother).",,,,,QHBCfi,1910,"Este muchacho ya me volvió una sinvergúenza (ej. si un hijo pide prestado, no paga, y le reclaman a la mamá)."
 6166,jzd,Rusichipa Fàna lu Fán.,,,Juana cheats on Juan.,,,,,P/6ZY5,1911,Juana engaña a Juan (i.e. con otro hombre).
-6167,jzd,Cuchonga.; Cusichonga>.,,,"The tortilla is getting hard (ex,. because it is not being consumed).",,,,,07lrJP,1912,Se está poniendo dura la tortilla (ej. porque no se la están comiendo).
+6167,jzd,Cuchonga; Cusichonga>.,,,"The tortilla is getting hard (ex,. because it is not being consumed).",,,,,07lrJP,1912,Se está poniendo dura la tortilla (ej. porque no se la están comiendo).
 6168,jzd,Rusuchongabe gueta.,,,S/he hardens the tortilla.,,,,,eSxR0U,1912,Hace dura la tortilla.
 6169,jzd,Bisuchongabe gueta.,,,She made the tortilla hard.,,,,,i1uG0v,1912,Hizo dura la tortilla.
 6170,jzd,Rusuchuga SIDA binnì.,,,AIDS makes people skinny.,,,,,1CUSuz,1913,El SIDA hace enflaquecer a la gente.
@@ -4427,7 +4427,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 6316,jzd,Rusisi Fán xpùltu Fàna.,,,Juan makes the load weigh less for Juana.,,,,,be2BFO,2006,Juan le aligera el bulto a Juana.
 6317,jzd,Rusisooca'be yoo.,,,S/he makes the house taller (ex. by adding a floor).,,,,,6/s1lv,2007,Hace más alta la casa (ej. le pone un piso adicional).
 6318,jzd,Bisitaaba' Fán càja òra cuì' Fán luni.,,,Juan dented the box when he sat on it.,,,,,pwe4wf,2008 ; 2258,Abolló Juan la caja cuando se sentó en ella.
-6319,jzd,Zutaaca'.; Zusitaaca'.,,,He will squash; He will crush.,,,,,UcB3Ix,2009,Apachurrará; Aplastará.
+6319,jzd,Zutaaca'; Zusitaaca'.,,,He will squash; He will crush.,,,,,UcB3Ix,2009,Apachurrará; Aplastará.
 6320,jzd,Rusutaata'be doo xtì' bizuudi' xtì' Olivia.,,,She loosens the sash of Olivia's skirt.,,,,,qcTueW,2010,Ella afloja la cinta de la nagua de Olivia.
 6321,jzd,Bisuteedè' Fán cuananaxhi.,,,Juan bruised the fruit (from squeezing it when it was still hard).,,,,,vSGjHX,2011,Magulló Juan la fruta (por apretarla cuando está sazón).
 6322,jzd,Rusitendè nisa dxú'ni' binnì.,,,The mezcal weakens people.,,,,,CdrFTv,2012,El mezcal debilita a la gente.
@@ -4591,13 +4591,13 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 6495,jzd,Rituilu Fán òra gú'ya'be Fàna .,,,Juan gets embarrassed when he sees Juana.,,,,,k2lId3,2101,Le da vergüenza a Juan cuando ve a Juana.
 6496,jzd,Rutiee Mariá lu.,,,Maria makes up  (lit. puts color on) her face.,,,,,aaTHl6,2102,Se pinta María la cara.
 6498,jzd,Ruxhaata' Fán yaga.,,,Juan cuts down the tree.,,,,,WqKm9+,2103,Tumba Juan el palo.
-6499,jzd,Zuxhadxé'.; Zuxhedxé'.,,,Will untie. / Will free.,,,,RLC,a7IDqY,2104,Desatará. / Liberará.
+6499,jzd,Zuxhadxé'; Zuxhedxé'.,,,Will untie. / Will free.,,,,RLC,a7IDqY,2104,Desatará. / Liberará.
 6500,jzd,Bixhadxé' Mariá doo.,,,María untied the cord.,,,,,uycd7B,2104,Desató María el cordón.
 6501,jzd,Bixhadxé'.,,,Untie (her/him/it).,,,,,9MWgm5,2104,Desátalo.
 6502,jzd,Bixhadxé' Fán doo.,,,Juan untied the lasso.,,,,,vKTgsC,2104,Juan desató la riata.
 6503,jzd,Ruxhagué' Mariá doo.,,,María unties the cord.,,,,RLC,33c5aI,2105,Desata María el cordón.
 6504,jzd,Rutaagu' ne ruxhalé'.,,,It makes it close and open.,,,,,THw4f0,2106,Hace que se cierre y se abra.
-6505,jzd,Ruxelé'.; Ruxalé'.,,,He opens it.,,,,,RUJbUb,2106,Lo abre.
+6505,jzd,Ruxelé'; Ruxalé'.,,,He opens it.,,,,,RUJbUb,2106,Lo abre.
 6508,jzd,Ruxhelé'beni.,,,He opens it.,,,,,024Thp,2106,Lo abre.
 6509,jzd,Para guxhelé'lu'.,,,So that you open it.,,,,,aIh1+h,2106,Para que lo abras.
 6511,jzd,Má bixhedxé' Fán yùzè.,,,Juan has let loose the cow.,,,,RLC,qhAuoD,2107,Ya soltó Juan a la res.
@@ -4607,7 +4607,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 6522,jzd,Cuxhídxi machète.,,,S/he's making the machete make noise (by hitting it against something).,,,,,wmluJ3,2108,Está haciendo sonar el machete (golpeándolo contra algo).
 6523,jzd,Cuxhidxi chicòte.,,,S/he's cracking the whip.,,,,,nlVAte,2108,Está tronando el chicote.
 6524,jzd,Bixhidxinà' ra puertá'.,,,Knock the door with the hand.,,,,,/nUIli,2108,Toca la puerta con la mano.
-6530,jzd,Ruxhii xhii.; Ruxhii xii.,,,He blows his nose hard.,,,,,aQ/JOe,2109,Se exprime la nariz.
+6530,jzd,Ruxhii xhii; Ruxhii xii.,,,He blows his nose hard.,,,,,aQ/JOe,2109,Se exprime la nariz.
 6536,jzd,Tón ruxhii ca' yùzè xtì' bixhoze (gu)irà' dxi.,,,Ton milks his father's cows every day.,,,,,0Mt4PM,2109,Ton ordeña las vacas de su papá todos los días.
 6537,jzd,Bixhii Chenta ti lari ñee.,,,Chenta tied a rag to her foot.,,,,,B7KnDd,2109,Chenta amarró un trapo en su pie.
 6538,jzd,Ruxhii Chènta ti lari ñee.,,,Chenta ties a rag to her foot.,,,,,oXB7Um,2109,Chenta amarra un trapo en su pie.
@@ -4655,7 +4655,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 6586,jzd,Má ruxhexhè ba'du'dxaapa'cà.,,,That young woman is already wanting a boyfriend.,,,,,rZ8HT1,2126,Esa muchacha ya quiere tener novio.
 6587,jzd,Cuxhèxhè gàyu bere.,,,The rooster is mating with the hen.,,,,,O/qirl,2126,El gallo se está apareando con la gallina.
 6588,jzd,Quí nuxhírinidí'be.,,,She didn't have breakfast.,,,,,70Ou5C,2127,No desayunó.
-6589,jzd,Bixhirinilu'.; Bixhurinilu'.,,,You had breakfast.,,,,,FUGzDR,2127,Desayunaste.
+6589,jzd,Bixhirinilu'; Bixhurinilu'.,,,You had breakfast.,,,,,FUGzDR,2127,Desayunaste.
 6591,jzd,Cuxhí rini Fán.,,,Juan is eating breakfast.,,,,,SWpELM,2127,Está desayunando Juan.
 6592,jzd,Bixhirini Fán.,,,S/he had breakfast.,,,,,x+zS+Q,2127,Desayunó.
 6593,jzd,Guxhúrini Fán.,,,Let Juan eat breakfast.,,,,,pG3HyD,2127,Que desayune Juan.
@@ -4705,7 +4705,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 6653,jzd,Cuyáana' Mìne ca xpere.,,,Mine is feeding her chickens.,,,,,Diitbi,2146,Mine está dando de comer a sus gallinas.
 6655,jzd,Cuyaaná' ti berelèlè napá' ra yoo.,,,I am feeding a stone-curlew I have at home.,,,,RLC,sA9Uar,2146,Estoy dando de comer a un alcaraván que tengo en la casa.
 6656,jzd,Cuyaana'du.,,,We're feeding (excluding the listener).,,,,EJG;JLC,+UDKn8,2146,Estamos dando de comer (excluyendo al que escucha).
-6658,jzd,Cuyáanu'.; Cuyáana'lu'.,,,You're serving food.,,,,,ODtlPN,2146,Estás dando de comer.
+6658,jzd,Cuyáanu'; Cuyáana'lu'.,,,You're serving food.,,,,,ODtlPN,2146,Estás dando de comer.
 6659,jzd,Ruyaana' Fán bá'dxi' Pèdru.,,,Juan is giving Pedro smacks.,,,,,G3RHbV,2147,Juan le da de cocotazos a Pedro.
 6661,jzd,Ruyaana' Fán xpinnì.,,,Juan feeds his people.,,,,RLC,sEy1N9,2148,Juan da de comer a su gente.
 6662,jzd,Biyaana'xhì Fàna Pèdru.,,,Juana made Pedro dinner.,,,,,wnPyeC,2149,Juana le hizo de cenar a Pedro.
@@ -4716,12 +4716,12 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 6670,jzd,Cana (g)uyùbì.,,,She's searching.,,,,,88jm0U,2150,Anda en busqueda.
 6671,jzd,Ruyubìbe plèitu.,,,S/he looks for trouble.,,,,,Uhzp01,2150,Busca pleito.
 6672,jzd,Ruyubì Fán diidxa' (nè pèdru).,,,Juan provokes (Pedro).,,,,,R8lVjP,2151,Juan provoca (a Pedro).
-6673,jzd,Ruyubì neza (gu)ibànì.; Ruyubì mòdo (gu)ibànì.,,,He's looking for a means to live.,,,,EJG;JLC;ND,6lUCnc,2153,Busca la manera de vivir.
+6673,jzd,Ruyubì neza (gu)ibànì; Ruyubì mòdo (gu)ibànì.,,,He's looking for a means to live.,,,,EJG;JLC;ND,6lUCnc,2153,Busca la manera de vivir.
 6674,jzd,Ruyubì Fán neza (gu)ibànì.,,,Juan is looking for the way to live.,,,,JLC,d1rWP8,2153,Juan busca la manera de vivir.
 6676,jzd,Quí (gu)izá' .,,,It's not complete.,,,,,/QJHwQ,2154,No está completo
 6678,jzd,Cuzá'sìbeni.,,,S/he is doing it just like that.,,,,,P4OZ1Q,2154,Lo está haciendo así nomás.
 6679,jzd,Nuzá'.,,,Would manufacture.,,,,RLC,McDX6X,2154,Hiciera.
-6681,jzd,Cuzóu'.; Cuzá'lu'.,,,You're making (something).,,,,RLC,JfGkl2,2154,Estás elaborando.
+6681,jzd,Cuzóu'; Cuzá'lu'.,,,You're making (something).,,,,RLC,JfGkl2,2154,Estás elaborando.
 6682,jzd,Cuzóu' diidxa'.,,,You're confirming what was said.,,,,,ld5Zjf,2154,Estás confirmando bien las palabras.
 6683,jzd,"Zacàpé' xpia'lu', nisì cuzóu' diidxa'.",,,"That is precisely your habit, you're always speculating / gossiping.",,,,,0IwG05,2154,"Esa es, precisamente, tu costumbre, siempre estás especuland / chismoseando."
 6684,jzd,Cuzá'qui'.,,,S/he is burning (something).,,,,,rc+aqM,2155,Está quemando.
@@ -4766,7 +4766,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 6726,jzd,Bizaa begù icu'.,,,Comb your hair.,,,,,XRuI93,2169,Péinate.
 6727,jzd,Bizaabè bixuga ladé'.,,,S/he scratched my skin.,,,,,vskUAb,2169,Me razguñó la piel
 6728,jzd,Ruzaá' benda lu doo.,,,I thread the fish onto the rope.,,,,,RtDnHC,2169,Yo ensarto pescado en la cuerda.
-6731,jzd,Cuzóou'.; Cuzáalu'.,,,You are threading (ex.a needle).,,,,,eFZWsL,2169,Estás ensartando (ej. el hilo en la aguja).
+6731,jzd,Cuzóou'; Cuzáalu'.,,,You are threading (ex.a needle).,,,,,eFZWsL,2169,Estás ensartando (ej. el hilo en la aguja).
 6732,jzd,Ruzaa Ròsa ràya rrá rrá.,,,Rosa traces the lines quickly with a rrá rrá sound.,,,,,HRYaL4,2169 ; 7428,"Rápido traza Rosa las rayas, rrá rrá."
 6734,jzd,Ruzaá' begù iqué'.,,,I'm doing my hair.,,,,,bap4fE,2170,Me peino.
 6735,jzd,Qué nuzáadíbe bègu ique.,,,S/he didn't do his/her hair.,,,,,3ebQce,2170,No le peinó.
@@ -4810,16 +4810,16 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 6786,jzd,Guzáabila'dxi' ni cayó binnì.,,,S/he craves what other people are eating.,,,,,VVRRjn,2183,Se le antojó lo que está comiendo la gente.
 6788,jzd,Cana (g)uzabi lu Mariá xì cayùni Fàna.,,,María has been snooping around to see what Juana is doing.,,,,,Wgjpjp,2184,Anda mirando María que anda haciendo Juana.
 6789,jzd,Ruzaabi'nà' Fán de zitu lu Pèdru.,,,Juan waves at Pedro from a distance.,,,,,v4N6I5,2185,Juan saluda de lejos a Pedro.
-6790,jzd,Rizabinà'.; Ruzabinà'.,,,They wave to each other from afar.,,,,,20xlPH,2185,Se saludan de lejos.
+6790,jzd,Rizabinà'; Ruzabinà'.,,,They wave to each other from afar.,,,,,20xlPH,2185,Se saludan de lejos.
 6791,jzd,Bizaabinà'be.,,,He waved to him from afar.,,,,,IlQ168,2185,Lo saludó de lejos con la mano.
 6792,jzd,(G)uzáabinà'be.,,,Have him wave to him.,,,,,EeeptN,2185,Que lo salude de lejos con la mano.
-6793,jzd,Cazée.,,,It is spilling (ex. water).; It is being traced (ex. by sprinkling sugar).,,,,,BOZyVR,2187,Se está regando (ex. agua).; Se está dibujando (ej. trazos con azúcar espolvoreada).
+6793,jzd,Cazée.,,,It is spilling (ex. water); It is being traced (ex. by sprinkling sugar).,,,,,BOZyVR,2187,Se está regando (ex. agua); Se está dibujando (ej. trazos con azúcar espolvoreada).
 6794,jzd,Cazée lu lari chígaca bizuudi'guie' xti' Nela.,,,They're drawing on the fabric that will be Nela's embroidered skirt.,,,,,xX/55z,2187,Se está dibujando sobre la tela que será la enagua bordada de Nela.
 6795,jzd,Ruzee Fán dxiña lu pán.,,,Juan puts sugar on the bread.,,,,,4ebi/A,2187,Juan echa azúcar sobre el pan.
 6800,jzd,Naa ruzeé' layu bini xtinné'.,,,I water my agricultural field.,,,,,AK9swC,2187,Yo riego mi terreno de cultivo.
-6805,jzd,Cuzéelu'.; Cuzéu'.,,,You're watering.,,,,JLC;RLC,fCTfhR,2187,Estás regando.
+6805,jzd,Cuzéelu'; Cuzéu'.,,,You're watering.,,,,JLC;RLC,fCTfhR,2187,Estás regando.
 6810,jzd,Nàti ruzee caadxì' guie' lu lari chè' tiba.,,,Nati draws some flowers onto the cloth she'll embroider.,,,,,Uo50Fx,2187,Nati dibuja unas flores en la tela que bordará.
-6815,jzd,Cuzéelu'.; Cuzéu'.,,,You're drawing.,,,,,S+JVww,2187,Estás dibujando.
+6815,jzd,Cuzéelu'; Cuzéu'.,,,You're drawing.,,,,,S+JVww,2187,Estás dibujando.
 6818,jzd,Guzeelu.,,,S/he must make the sign of the cross.,,,,,WFEjiA,2188,Que se persigne.
 6819,jzd,Ruze(e)lu Fán.,,,Juan makes the sign of the cross on himself.,,,,,VfQ/1v,2188,Se persigna Juan.
 6820,jzd,Cuzéelu.,,,S/he is crossing him/herself.,,,,,WbhuYG,2188,Se está persignando.
@@ -4829,9 +4829,9 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 6824,jzd,Zuzeete'ca'be la ca' xcuídi huiini' chí caà diplòma.,,,They're going to mention the names of the children that are being given diplomas.,,,,,qZRHXB,2190,Van a mencionar el nombre de los niños que les van a dar diploma.
 6825,jzd,Ruzeete' nala'dxi' Fán la Fàna.,,,Juan mentions Juana's name.,,,,,hZZ/mV,2191,Menciona Juan el nombre de Juana.
 6826,jzd,Qué nuzéetenala'dxi'dí'be.,,,S/he didn't remember.,,,,,Ng6xBv,2191,No se acordó.
-6827,jzd,Cúzélé'.,,,S/he is burping.; I'm burping.,,,,,40u24b,2192,Está eructando.; Estoy eructando.
+6827,jzd,Cúzélé'.,,,S/he is burping; I'm burping.,,,,,40u24b,2192,Está eructando; Estoy eructando.
 6828,jzd,Cuzelé'be.,,,He's burping.,,,,,3afy2s,2192,Está eructando.
-6829,jzd,Cuzélu'.; Cuzelé'lu'.,,,You are burping.,,,,,W6J7DG,2192,Estás eructando.
+6829,jzd,Cuzélu'; Cuzelé'lu'.,,,You are burping.,,,,,W6J7DG,2192,Estás eructando.
 6830,jzd,Ruzelé'be.,,,S/he burps.,,,,,/ZHWpP,2192,Ella/él eructa.
 6831,jzd,Bizelé'.,,,I burped.,,,,,pOWl8B,2192,Eructé.
 6832,jzd,Zuzembé'.,,,S/he will devour (food).,,,,,erqeaF,2193,Engullirá.
@@ -4890,7 +4890,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 6889,jzd,Rusucàbe cue' Rosa.,,,S/he leans on Rosa.,,,,,of/ml+,2216,Se apoya en Rosa.
 6891,jzd,Gusúcà.,,,Have her lean.,,,,,NjdI5J,2216,Que se apoye ella.
 6892,jzd,Làlu ruzulu dxiiña' xtì' siado' guie'.,,,Lalo starts his work at the break of dawn.,,,,,oACfQL,2217,Lalo inicia su trabajo al amanecer.
-6893,jzd,Ra bizulu.; Ra bizulu.,,,Where it started.,,,,,ZX0aDl,2217,Donde comenzó.
+6893,jzd,Ra bizulu; Ra bizulu.,,,Where it started.,,,,,ZX0aDl,2217,Donde comenzó.
 6894,jzd,Bizulu primécà lii.,,,You start first!,,,,,cykoit,2217,¡Empieza tú primero!
 6895,jzd,Ruzilu de que naa biné'ni.,,,S/he thinks that I did it.,,,,JLC,gfqFmi,2217,Piensa que yo lo hice.
 6896,jzd,"Lìnu ruzulu huaxie' xhiiña', laa má huadxi riasa.",,,"Lino thinks he doesn't work much, he gets up very late.",,,,JLC,05AhJH,2217,"Lino imagina que su trabajo es poco, él se levanta muy tarde."
@@ -4911,9 +4911,9 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 6912,jzd,Bixui'lu Fàna bixhoze.,,,Juana imagined her father.,,,,,Kn3m8m,2226,Se imaginó Juana a su papá.
 6913,jzd,Ruxui'lu Fàna bixhoze.,,,Juana imagines her father.,,,,,h+auZo,2226,Imagina Juana a su papá.
 6914,jzd,(G)uzí'lu'.,,,Have him/her imagine.,,,,,ZDAGhR,2226,Que se imagine.
-6915,jzd,Rizi'ruaa Fán ni bi'ni' Fàna.,,,Juan accepts what he did to Juana.; Juan accepts what Juana did.,,,,,9kJhXp,2227,Acepta Juan lo que le hizo a Juana.; Acepta Juan lo que le hizo Juana.
-6916,jzd,Bizi'ruaa Fán ni bi'ni' Fàna.,,,Juan accepted what he did to Juana.; Juan accepted what Juana did.,,,,,MC29Bd,2227,Aceptó Juan lo que le hizo a Juana.; Aceptó Juan lo que le hizo Juana.
-6917,jzd,(G)uzí'ruaa Fán ni bi'ni' Fàna.,,,Juan is to accept what he did to Juana.; Juan is to accept what Juana did.,,,,,fGyRob,2227,Que acepte Juan lo que le hizo a Juana.; Que acepte Juan lo que le hizo Juana.
+6915,jzd,Rizi'ruaa Fán ni bi'ni' Fàna.,,,Juan accepts what he did to Juana; Juan accepts what Juana did.,,,,,9kJhXp,2227,Acepta Juan lo que le hizo a Juana; Acepta Juan lo que le hizo Juana.
+6916,jzd,Bizi'ruaa Fán ni bi'ni' Fàna.,,,Juan accepted what he did to Juana; Juan accepted what Juana did.,,,,,MC29Bd,2227,Aceptó Juan lo que le hizo a Juana; Aceptó Juan lo que le hizo Juana.
+6917,jzd,(G)uzí'ruaa Fán ni bi'ni' Fàna.,,,Juan is to accept what he did to Juana; Juan is to accept what Juana did.,,,,,fGyRob,2227,Que acepte Juan lo que le hizo a Juana; Que acepte Juan lo que le hizo Juana.
 6918,jzd,Má (g)uzi'ruaa Fán deque èchu xtì'ni.,,,Juan admitted what he did.,,,,,mqXKPo,2227,Aceptó Juan lo que hizo.
 6919,jzd,Cana (g)uzíini'.,,,S/he is throwing a tantrum.,,,,RGL,QF0uCe,2228,Anda encaprichado/a.
 6920,jzd,Cuzíini'.,,,S/he is whining.,,,,RGL,oNNm7w,2228,Está rezongando.
@@ -4934,7 +4934,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 6938,jzd,"Òra racaxu, guirà' gunaa má cayuuna'ca, rusuxibica.",,,"When an earthquake hits, all the women start crying and get down on their knees.",,,,,rVnzyz,2237,"Cuando pasa terremoto, todas las mujeres ya están llorando, y se arrodillan."
 6939,jzd,Bizuxibi.,,,Kneel.,,,,,29pqzu,2237,Arrodíllate.
 6940,jzd,Guzúxibi.,,,Have him/her kneel.,,,,,npQvRb,2237,Que se arrodille.
-6941,jzd,Cuzúxibi.; Cusíxibi.,,,S/he's kneeling.,,,,,odWiYk,2237,Se está arrodillando.
+6941,jzd,Cuzúxibi; Cusíxibi.,,,S/he's kneeling.,,,,,odWiYk,2237,Se está arrodillando.
 6942,jzd,Ruzululu' sicarù ni ru'nu'.,,,You think that what you're doing is ok.,,,,,wX0DLU,2238,Piensas que está bien lo que haces.
 6945,jzd,Bizunà'.,,,S/he gave a therapeutic massage.,,,,,eJ7xUm,2239 ; 2740,Sobó.
 6946,jzd,Guzúnà'.,,,Have him/her give a therapeutic massage.,,,,,/DQ4CE,2239 ; 2740,Que sobe.
@@ -5157,7 +5157,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 7269,jzd,Biina' Tòño ti biniti yùzè xtì'.,,,Toño cried because his cattle got lost.,,,,,UXDJk0,2349,Toño lloró porque se le perdió su ganado.
 7271,jzd,Biiná' dxi bindaàhuà guiigu' xnizá'.,,,I cried when the river flooded my corn crop.,,,,,MCa/MA,2349,Lloré cuando el río inundó mi mazorca.
 7275,jzd,Pà lii chéu' nè gusaànú' naa zuuná'.,,,"If you leave and abandon me, I'll cry.",,,,,dmbTKH,2349,"Si te vas y me abandonas, lloraré."
-7276,jzd,Zuunu'.; Zuuna'lu'.,,,You'll cry.,,,,,Tgpy8o,2349,Llorarás.
+7276,jzd,Zuunu'; Zuuna'lu'.,,,You'll cry.,,,,,Tgpy8o,2349,Llorarás.
 7280,jzd,Cayúuná' tì na'ni' ti nagannaró' naa.,,,"I cry about a burden, a bid difficulty.",,,,,FdSY6K,2349,"Lloro un agobio, una gran dificultad."
 7289,jzd,"Biaa huaxì, zacaxà xiìxà ná bé risaca ngà cayúunaneú'.",,,"Look at that, and it seemed that whatever you were crying about was important.",,,,,h5tFjq,2349 ; 2927,"Mira qué cosa, pensé que llorabas por algo de mucho valor."
 7290,jzd,Canayuuna'guìdxa xcuídi.,,,The boy is whining.,,,,,tF6RAz,2352,Anda lloriqueando el niño.
@@ -5166,7 +5166,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 7293,jzd,Ruuna'la'dxi' Fàna zè' ti xiiñi' guidxi zitu.,,,Juana suffers from sadness because her son went to a faraway town.,,,,,Ozgu+C,2353,Sufre de tristeza Juana por que se fue su hijo a un pueblo lejos.
 7294,jzd,Qué ñúunala'dxi'dí'be.,,,S/he isn't crying (from deep sadness).,,,,,sLYEzd,2353,No llora ella/él (de tristeza profunda).
 7295,jzd,Gúúndá'.,,,That I may sing.,,,,RLC,4xSM6m,2354 ; 2355,Que yo cante.
-7296,jzd,Gu'ndu'.; Gu'nda'lu'.,,,Sing.; Read.; Study.,,,,RLC,5KVKax,2354 ; 2355,Que cantes.; Que leas.; Que estudies.
+7296,jzd,Gu'ndu'; Gu'nda'lu'.,,,Sing; Read; Study.,,,,RLC,5KVKax,2354 ; 2355,Que cantes; Que leas; Que estudies.
 7297,jzd,"Guri, ti gu'nda'lu' ne yagalè xti'lu' rari'.",,,Sit here so you can sing with your guitar.,,,,EJG,B24j0Q,2354 ; 2355,"Siéntate aquí, para que cantes con tu guitarra."
 7298,jzd,"Gucuaa xhquiaapa'diidxa' xhtilu, ti gu'nda'lu' neza lua'.",,,Take your book so that you read (study) in my presence.,,,,,0Ygkiy,2354 ; 2355,"Toma tu libro, para que leas (estudies) en mi presencia."
 7303,jzd,Cayúunda xqui'chi' diúxi.,,,S/he is preaching. (lit. s/he is reading God's book.),,,,,8iDj25,2356 ; 2357,Está predicando. (lit. está leyendo el libro de Dios.)
@@ -5241,7 +5241,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 7427,jzd,Rihuinnì xtuxhu gubidxa ndani nisa.,,,The sun light flashes off the water.,,,,,f7ghu0,2393,Brilla el resplandor del sol en el agua.
 7428,jzd,Zaxhaaya'.,,,It will become rough.,,,,,ZnaxsX,2394,Se pondrá áspero.
 7429,jzd,Bixhaaya' ladibe.,,,Her/his skin got very rough.,,,,,aiv2ZC,2394,Se puso áspera su piel.
-7430,jzd,Zaxhacala'dxi'.; Saxhacala'dxi'.,,,He's going to get annoyed.,,,,,6KW1Qt,2395,Se va a fastidiar.
+7430,jzd,Zaxhacala'dxi'; Saxhacala'dxi'.,,,He's going to get annoyed.,,,,,6KW1Qt,2395,Se va a fastidiar.
 7431,jzd,Rixhacala'dxi' Fán.,,,Juan is bored.,,,,,mCFV85,2395,Se aburre Juan.
 7432,jzd,Bixhacu lubè.,,,His/her face became full of pockmarks.,,,,,1mADDI,2396,Se le llenó de huequitos la cara.
 7433,jzd,Bixhacu ladé'.,,,My skin is covered in boils.,,,,,XybIR9,2396,Se me llenó de ronchas mi piel.
@@ -5252,7 +5252,7 @@ ID,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text,Meta_Language_ID
 7440,jzd,Caxhéembe'.,,,It is becoming deformed.,,,,,OL0Zjs,2399,Está deformándose.
 7441,jzd,Caxhéembe'ruaa.,,,S/he is grimacing as if about to cry.,,,,,DRkYQa,2399,Se le está haciendo la cara de que va a llorar.
 7442,jzd,Zaxheembe'.,,,It will become deformed.,,,,,XGscBM,2399,Se deformará.
-7445,jzd,Rixeembe'ruaa Fán.; Rixeembe'ruaa Fán.,,,Juan makes faces.; Juan makes faces.,,,,JLC;RLC,Z+W8B7,2400,Juan hace muecas.; Juan hace muecas con la boca.
+7445,jzd,Rixeembe'ruaa Fán; Rixeembe'ruaa Fán.,,,Juan makes faces; Juan makes faces.,,,,JLC;RLC,Z+W8B7,2400,Juan hace muecas; Juan hace muecas con la boca.
 7446,jzd,Bixeembe' ruaa Fán.,,,Juan made a face.,,,,RLC,9prN9O,2400,Juan hizo mueca.
 7447,jzd,Guixéemberuaa Fán.,,,Let Juan make his crying face.,,,,,ePsRb3,2400,Que Juan haga su mueca de que quiere llorar.
 7448,jzd,Bixhii layu xtì' Mente.,,,Mente's plot of land is covered in weeds.,,,,,O7vq+v,2401,Se enmontó el terreno de Mente.
@@ -5289,7 +5289,7 @@ si la provocas con tus palabras."
 7485,jzd,Pàraa bia' lari naculu'.,,,Where were the clothes you're wearing made?,,,,,3lSB0N,2415,¿Dónde se elaboró la ropa que traes?
 7486,jzd,Zia' ti bidaani'guie' ne laridi'.,,,An embroidered one-piece handmade top will be made with this fabric.,,,,,6TlYki,2415,Con esta tela se hará un huipil bordado.
 7487,jzd,Caya' ti mexá' xti' xiiñe'.,,,A table for my child is being made.,,,,,TnsQQD,2415,Se está haciendo una mesa para mi hijo.
-7488,jzd,Niá'.,,,Had it been made.,,,,,2eM7jp,2415,Se hiciese.; Se formase.
+7488,jzd,Niá'.,,,Had it been made.,,,,,2eM7jp,2415,Se hiciese; Se formase.
 7489,jzd,Ria'de' binnì bizaa nè dxiña.,,,People receive beans and sugar (ex. when occasionally a politican gives staple foods to people).,,,,,kicPRK,2416,Recibe la gente frijol y azúcar (ej. cuando de vez en cuando llega un político y da despensas).
 7490,jzd,Cayá'qui'.,,,It's burning.,,,,,CVAP/r,2417,Se está quemando.
 7491,jzd,Caya'qui' gueta cà suquii.,,,The tortilla in the oven is burning.,,,,,Ce28rG,2417,Se está quemando la tortilla que está en el horno.
@@ -5341,7 +5341,7 @@ si la provocas con tus palabras."
 7555,jzd,Ziaana'.,,,It will be plowed.,,,,JLC;RGL;RLC,xgfcCR,2430,Se barbechará.
 7556,jzd,Ziaana' xlayu Yeyu ti ma' chi gaca dxiiña'bini luni.,,,Yeyo's plot will be plowed because he's going to plant soon.,,,,,mN15gj,2430,Se barbechará el terreno de Yeyo porque ya se va a cultivar.
 7557,jzd,Biaana.,,,Remained.,,,,,2WP22z,2430,Se barbechó.
-7560,jzd,Quí ñááná gaaxhtí'.; Quí ñaànà' gastí'.,,,Nothing was left.,,,,,nEKMTq,2431,No quedó nada.
+7560,jzd,Quí ñááná gaaxhtí'; Quí ñaànà' gastí'.,,,Nothing was left.,,,,,nEKMTq,2431,No quedó nada.
 7567,jzd,"Ca biza'na' Lulú rieca' saa, laa riaana rapa yoo.",,,"Lulú's brothers are going to the party, she's staying home to look after the house.",,,,EJG,iovqgL,2431,"Los hermanos de Lulú van a la fiesta, ella se queda a cuidar la casa."
 7576,jzd,Guirà' dxi riaana chupa bexu lu bidxichi xtinne'.,,,I have two pesos left over each day.,,,,,WyQVCO,2431,Todos los días sobran dos pesos de mi dinero.
 7578,jzd,"Pà qué guiúba gutoolo' xquetalu', ziaana'cani.",,,"If you don't hurry and sell your tortillas, you'll have a lot of them left over.",,,,EJG;JLC;RGL;RLC,MRcLiT,2431,"Si no te apuras a vender tus tortillas, sobrarán."
@@ -5364,7 +5364,7 @@ si la provocas con tus palabras."
 7601,jzd,Quí ñaàndè'dí' lu Fán.,,,Juan's eyes didn't grow wide open.,,,,,cHT29d,2440,No se le hicieron los ojos grandes a Juan.
 7603,jzd,Má nayá'ni'.,,,It's clear now.,,,,,f+Ph5M,2441,Ya está claro.
 7604,jzd,"Ra biduuba' za nuchii lu guibidxa, biaani' guidxilayu.",,,"When the cloud covering the sun moved, the Earth was illuminated.",,,,,aqOub4,2441,"Al moverse la nube que cubría al sol, la Tierra se iluminó."
-7605,jzd,Zaya'ni'.; Ziaani'.,,,It will be illuminated.,,,,,pjndM3,2441,Se iluminará.
+7605,jzd,Zaya'ni'; Ziaani'.,,,It will be illuminated.,,,,,pjndM3,2441,Se iluminará.
 7606,jzd,Cayáani'.,,,It's clearing up.,,,,,KIZFjT,2441,Se está despejando.
 7607,jzd,Cayáani' guiba'.,,,The sky is clearing up.,,,,,itnAl0,2441,Está llegando la claridad al cielo.
 7609,jzd,Ñáani' guiba' pà má nibéza nisaguie.,,,The sky would clear up if it would just stop raining.,,,,,dNATtI,2441,Se despejaría el cielo si ya parara de llover.
@@ -5387,7 +5387,7 @@ si la provocas con tus palabras."
 7630,jzd,Riaapa' huiì xpiaani' Fán.,,,Juan's (who is dead) incense is watched over.,,,,,73kIsV,2449,Se velan el incienso de Juan (quien ha fallecido).
 7632,jzd,Biaapa' huiini' Fán.,,,A vigil was held for Juan (who was about to die).,,,,,xvyx8o,2450,Se veló a Juan (que estaba a punto de morir).
 7633,jzd,Quí ñáapahuiini'dí' Fán.,,,Juan was visited (because he was about to pass away).,,,,,hUO4Bj,2450,No se visitó a Juan (que estaba a punto de morir).
-7635,jzd,Biaaxhà' de xcu bizaa.; Biaaxhà' bizaa de xcu.,,,They ripped out the bean plants from the root.,,,,VC,aijrLM,2451,Arrancaron el frijol desde la raiz.
+7635,jzd,Biaaxhà' de xcu bizaa; Biaaxhà' bizaa de xcu.,,,They ripped out the bean plants from the root.,,,,VC,aijrLM,2451,Arrancaron el frijol desde la raiz.
 7638,jzd,Biaaxhà'ca' (bia'sì).,,,They were pulled (together/at the same time).,,,,,BBVIMU,2451,Se arrancaron (igual/juntos).
 7644,jzd,Yannadxi cayaaxha' dxiiña' ra ñaa xtinne'.,,,The work on my ranch starts today.,,,,JLC;RGL,62G4sN,2451,Hoy arranca el trabajo en mi rancho.
 7645,jzd,Binni nachaaba' nagueenda' riaaxha' dxiiña'.,,,Lazy people quickly have their jobs taken away.,,,,EJG;JLC;RGL,ML/aYa,2451,A la gente floja pronto le quitan el trabajo.
@@ -5472,12 +5472,12 @@ si la provocas con tus palabras."
 7771,jzd,Biacadxe' Fán ra lidxi Pèdru.,,,Juan took advantage in Pedro's house.,,,,,pOJQyb,2491,Abusó Juan en casa de Pedro.
 7772,jzd,Nabé riacadxita Fán.,,,Juan is very thin.,,,,RLC,3kI8FH,2492,Está muy delgado Juan.
 7773,jzd,Qué riacadxitadí' Fán.,,,Juan isn't too thin.,,,,RLC,crmpOD,2492,No está muy delgado Juan.
-7775,jzd,Cayale.; Cayele'.,,,It is blooming.,,,,,fACUi6,2493,Está floreando.
+7775,jzd,Cayale; Cayele'.,,,It is blooming.,,,,,fACUi6,2493,Está floreando.
 7776,jzd,Bialèni de laabe.,,,It was her own idea.,,,,,m1aEEp,2494,Nació de ella.
 7777,jzd,"Pà rialè gùstu lii, gusúga'du' lá, gusúga'de'.",,,"If it is in you to give, then give.",,,,,eUWxxp,2494,"Si a tí te nace regalar, regala."
 7779,jzd,Rialèseecabe òra raca xu.,,,(Babies) are born prematurely when there's an earthquake.,,,,,LAqoVG,2495,Nacen prematuros (los niños) cuando hay temblor.
-7780,jzd,Rialèsee.; Gulèsee.,,,He was born premature.,,,,,vHrxkJ,2495,Nació prematuro.
-7782,jzd,De nanda.; Nananda.,,,He feels the cold; The cold creeps up on him.,,,,,QZYF0X,2496 ; 2497,Siente el frío; Le sube el frio.
+7780,jzd,Rialèsee; Gulèsee.,,,He was born premature.,,,,,vHrxkJ,2495,Nació prematuro.
+7782,jzd,De nanda; Nananda.,,,He feels the cold; The cold creeps up on him.,,,,,QZYF0X,2496 ; 2497,Siente el frío; Le sube el frio.
 7783,jzd,Má bianda (gu)endaró.,,,The food already got cold.,,,,,2Ju5q+,2496 ; 2497,Ya se enfrío la comida.
 7784,jzd,Biandabe.,,,S/he healed.,,,,,T0GEBs,2496 ; 2497,Sanó.
 7787,jzd,Quí niànda.,,,S/he didn't heal.,,,,,rXro17,2496 ; 2497,No sanó.
@@ -5536,7 +5536,7 @@ si la provocas con tus palabras."
 7861,jzd,Quí ñelé'dí' guie' lu beeù' màyu.,,,It doesn't flower in May.,,,,,t+ApvY,2516,No florece en mayo.
 7863,jzd,Qué riene.,,,S/he doesn't understand.,,,,,OLLNu4,2517,No entiende.
 7864,jzd,Quí riene.,,,S/he doesn't understand.,,,,,qDiHro,2517,No entiende.
-7865,jzd,"Quí riene dioú', xha' dxé.; Quí riene dioú', ja' dxé.",,,"You really don't understand do you; You don't get it, bastard.",,,,,DbUVlk,2517,"Verdad que tú no entiendes; No entiendes tú, cabrón."
+7865,jzd,"Quí riene dioú', xha' dxé; Quí riene dioú', ja' dxé.",,,"You really don't understand do you; You don't get it, bastard.",,,,,DbUVlk,2517,"Verdad que tú no entiendes; No entiendes tú, cabrón."
 7866,jzd,Biené'.,,,None,,,,,t9ITV6,2517,"Entendí, comprendí, asimilé."
 7867,jzd,Riené'.,,,None,,,,,6jFeKl,2517,"Entiendo, comprendo."
 7871,jzd,Cayéné'.,,,I'm understanding.,,,,,QqYNTG,2517,Estoy entendiendo.
@@ -5685,7 +5685,7 @@ si la provocas con tus palabras."
 8056,jzd,Riui'nèbe laa diidxa' nado'.,,,He gives him advice (ex. from father to son).,,,,,XZHCMc,2575,Le da consejos (como de padre a hijo).
 8057,jzd,Cayuì' diidxa'.,,,S/he is chatting.,,,,,YPWGpt,2575,Está platicando.
 8058,jzd,Riui' nèbe laa diidxa'.,,,She speaks to him to console him (ex. because he lost a loved one).,,,,,rWc7OX,2575,Le da palabras de consuelo (ej. cuando muere alguien cercano).
-8059,jzd,Riui' diidxa' neza.,,,S/he explains it well.; S/he converses well.,,,,,RC7dnl,2575,Lo explica bien.; Platica bien.
+8059,jzd,Riui' diidxa' neza.,,,S/he explains it well; S/he converses well.,,,,,RC7dnl,2575,Lo explica bien; Platica bien.
 8060,jzd,Rusià ndani yoo   .,,,She is cleaning the house.,,,,,Th5i3j,2576,Hace aseo en la casa.
 8062,jzd,Rusià Fàna lube.,,,Juana cleans his face.,,,,,0fiYG3,2576,Juana limpia la cara de él.
 8064,jzd,Rusià duuza'.,,,S/he clears the parcel.,,,,,qRwwns,2576,Limpia la milpa.
@@ -5779,7 +5779,7 @@ si la provocas con tus palabras."
 8240,jzd,Bionde yu.,,,Dust went up.,,,,,Nof5hF,2615 ; 2616,Se levantó tierra.
 8241,jzd,Riondeyude ra ruxooñe' yùzè.,,,The ground upon which cattle run smoothes out.,,,,,t+Aegi,2616,Se alisa la tierra donde corre el ganado.
 8242,jzd,Bionde yude.,,,The dirt lifted up in the air (ex. as the road roller passed).,,,,,YWdBbR,2616,Se levantó tierra (ej. cuando pasó la aplanadora).
-8247,jzd,Ra bionna.,,,The third one.; Where it became third.,,,,JLC,hmGqxm,2617,La tercera.; Donde se hizo tercero.
+8247,jzd,Ra bionna.,,,The third one; Where it became third.,,,,JLC,hmGqxm,2617,La tercera; Donde se hizo tercero.
 8249,jzd,(Ra) guionna .,,,The third.,,,,JLC,M/xL0M,2617,El tercero.
 8250,jzd,Guionná' .,,,All three.,,,,,wAtDoZ,2617,Los tres.
 8251,jzd,Chonnà.,,,Three (3).,,,,,bTMq7t,2617,Tres (3).
@@ -5808,7 +5808,7 @@ si la provocas con tus palabras."
 8299,jzd,Caza guie' chaachi' lu xla' zanui biduaa.,,,The cacaloxúchitl flowers are being threaded onto the majagua threads.,,,,,vr5mc5,2628,Las flores de cacaloxúchitl se están ensartando en los hilos de majagua.
 8303,jzd,Líla zaza neza ra yoola'hui'.,,,Lila will walk towards the municipal palace.,,,,,pmzlom,2628,Lila caminará rumbo al palacio municipal.
 8308,jzd,Rendón niza nagueenda' pà qué ñuuba' ñee.,,,Rendón would walk quickly if his foot didn't hurt.,,,,,nhV0uj,2628,Rendón caminaría rápido si no le doliera el pie.
-8314,jzd,Riza lu nisa.; Lu nisa riza.,,,Walks on the water.,,,,,NlPRf2,2628,Anda sobre el agua.
+8314,jzd,Riza lu nisa; Lu nisa riza.,,,Walks on the water.,,,,,NlPRf2,2628,Anda sobre el agua.
 8315,jzd,Riza lu guidxi nè mòto.,,,S/he's goes around town on a motorcycle.,,,,,S+TqNe,2628,Anda en el pueblo en moto.
 8319,jzd,Guzani ra rí' nagasì.,,,They fought here.,,,,,eITISj,2629,Aquí se pelearon.
 8321,jzd,Riza begù ique Fàna.,,,Juana combs her hair.,,,,VC,APVGvr,2630,Se peina Juana.
@@ -5883,7 +5883,7 @@ si la provocas con tus palabras."
 8419,jzd,Bizee dxiña lu pán.,,,The bread was sprinkled with sugar.,,,,,DX/052,2661,Se adornó de azucar el pan.
 8420,jzd,Rizee lu marquesòte.,,,The marquesote is decorated.,,,,,Io/Wc5,2661,Se adorna el marquesote.
 8421,jzd,Ridaagu' nè rixalé'.,,,It opens and closes.,,,,,vH4OhP,2662,Se abre y se cierra.
-8425,jzd,Bixalé'be.; Bixelé'.,,,She moved away.,,,,EJG,Mk2WD3,2662,Se apartó / alejó.
+8425,jzd,Bixalé'be; Bixelé'.,,,She moved away.,,,,EJG,Mk2WD3,2662,Se apartó / alejó.
 8427,jzd,Yoola'hui' rixale' guidubi dxi.,,,The municipal palace is open all day.,,,,,4rQBHl,2662,El palacio municipal se abre todo el día.
 8428,jzd,Mou rixale' lade ca binnilidxi dxi ma' cadindeca'.,,,Mou moves away from his family when they're fighting.,,,,,ZuJw2h,2662,Mou se separa de su familia cuando están riñendo.
 8432,jzd,Ridaagu' ne rixalé'ni nè.,,,It closes and opens.,,,,,HxTpI8,2662,Se cierra y se abre.
@@ -5937,7 +5937,7 @@ si la provocas con tus palabras."
 8509,jzd,Neegue' (g)uxidxi ràyu.,,,It thundered last night.,,,,,PIXAuq,2681,Anoche tronó el rayo.
 8510,jzd,Caxídxi ràyu.,,,There's lightning.,,,,,SipWeF,2681,Está relampagueando.
 8511,jzd,Neegue' guxidxi guiba'.,,,The sky thundered yesterday.,,,,,l4565g,2682,Ayer tronó el cielo.
-8512,jzd,Rixidxi ique Fán.,,,Juan's head is ringing (because he suffered head trauma).; Juan snores.,,,,,2fffab,2683,Le zumba la cabeza a Juan (si se pego en la cabeza).; Ronca Juan.
+8512,jzd,Rixidxi ique Fán.,,,Juan's head is ringing (because he suffered head trauma); Juan snores.,,,,,2fffab,2683,Le zumba la cabeza a Juan (si se pego en la cabeza); Ronca Juan.
 8513,jzd,Rixidxilaà bòte layu.,,,The container echoes when it falls on the ground.,,,,,dQFn2q,2684,Hace eco el bote al caerse en el suelo.
 8514,jzd,Mbránga mbránga má zíxidxi laà guiiba'riza.,,,The car is going mbranga mbranga.,,,,,3HntV/,2684,El coche está haciendo mbranga mbranga.
 8515,jzd,Rixidxi ndaani' Fán.,,,Juan's belly is growling.,,,,RGL;RLC,YtuQQW,2685,Le truenan las tripas a Juan.
@@ -6056,15 +6056,15 @@ si la provocas con tus palabras."
 8666,jzd,Huaxié' napà ràma.,,,It has few branches.,,,,,AUmdAT,2725,Tiene pocas ramas.
 8667,jzd,Zíxié'.,,,It's running out.,,,,,RuuLJN,2725,Se va acabando.
 8668,jzd,Bixiee'.,,,I was stripped of all my belonging.,,,,,M8T2TF,2726,Fui despojado de todas mis pertenencias.
-8669,jzd,Bixieèbe.,,,S/he's been cleaned out.,,,,,4F//B2,2726,"Se le acabó todo.; Se quedó sin nada,"
+8669,jzd,Bixieèbe.,,,S/he's been cleaned out.,,,,,4F//B2,2726,"Se le acabó todo; Se quedó sin nada,"
 8673,jzd,Ni rizi'.,,,Buyer.,,,,,vPo9Xt,2727,Comprador.
 8675,jzd,Zazi' Línu guendaró xtì'.,,,Lino will buy his food.,,,,,8O1BEp,2727,Lino comprará su comida.
-8681,jzd,Caziu'.; Cazi'lu'.,,,You're buying.,,,,,3P+bc8,2727,Estás comprando.
+8681,jzd,Caziu'; Cazi'lu'.,,,You're buying.,,,,,3P+bc8,2727,Estás comprando.
 8682,jzd,(G)uzíu' lá.,,,Did you buy it?,,,,,FYaRRN,2727,¿Lo compraste?
 8683,jzd,Sì' bixhoozo'.,,,Have your father buy it.,,,,,RobI2B,2727,Que lo compre tu papá.
 8684,jzd,Yesì' zee.,,,Go buy corn.,,,,,W67GM5,2727,Vete a comprar elote.
 8691,jzd,Guzi' xtiidxa' Fán (pur) xtóbi.,,,Juan trusted someone else and thus made the commitment.,,,,RLC,HmFX41,2729,Juan confió en otro y se comprometió.
-8692,jzd,Rizii Fán xtiidxa' Pèdru.; Rizi' Fán xtiidxa' Pèdru.,,,Juan pledges himself for Pedro.,,,,EJG,ahool6,2729,Se compromete Juan por Pedro.
+8692,jzd,Rizii Fán xtiidxa' Pèdru; Rizi' Fán xtiidxa' Pèdru.,,,Juan pledges himself for Pedro.,,,,EJG,ahool6,2729,Se compromete Juan por Pedro.
 8693,jzd,Tilàsì sì'bibe.,,,I hope he endures (lit. I hope he gets air).,,,,,gZgIiu,2731,Ojalá que aguante (lit. ojalá que consiga aire).
 8694,jzd,Qué nizí'bidí' Fán.,,,Juan didn't endure.,,,,,EW0/p8,2731,No aguantó Juan.
 8695,jzd,Qué nizí'dí' bi Fán.,,,Juan couldn't stand it/hold out (lit. Juan didn't inhale enough air).,,,,,QMYdDQ,2731,No aguantó Juan. (lit. Juan no inhaló suficiente aire.)
@@ -6170,7 +6170,7 @@ si la provocas con tus palabras."
 8845,jzd,Zenè bazeendu' Fán.,,,The devil took Juan.,,,,,xRaG63,2787,Se llevo el demonio a Juan.
 8846,jzd,Nabé ricanu xcuidicà lii.,,,That child is often near you.,,,,RGL;RLC,P0HklY,2788,Ese niño con frecuencia está cerca de ti.
 8848,jzd,Yesá'bi'.,,,Go throw it out.,,,,,TCM3GW,2789,Vete a tirarlo.
-8849,jzd,Ritaabi'.; Retaabi'.,,,S/he is going to give a massage.,,,,,kF+bqS,2790,Va a sobar / dar masaje.
+8849,jzd,Ritaabi'; Retaabi'.,,,S/he is going to give a massage.,,,,,kF+bqS,2790,Va a sobar / dar masaje.
 8850,jzd,Yétaabì'.,,,S/he went to give a massage.,,,,,Q3pICa,2790,Fue a dar masaje.
 8851,jzd,Chítaabì',,,Let him/her give a massage.,,,,,WCtFVI,2790,Que de masaje.
 8852,jzd,Ritaàbè nisa.,,,She is going to irrigate.,,,,RLC,ZCfu2L,2792,Va a echar agua.
@@ -6252,7 +6252,7 @@ si la provocas con tus palabras."
 8982,jzd,Vaca yooxho',,,Old cow.,,,,,hdB+1f,2948,Vaca vieja.
 8986,jzd,Bàra rigubia'.,,,She measures by the arm length.,,,,,gSt2t3,2954,Mide por vara.
 8996,jzd,Bàscula de gàndxù para cú bia' lu.,,,Scale made out of a machete for weighing.,,,,,R+w7SP,2969,Báscula de machete para pesar.
-8998,jzd,Bàsu huiini'.,,,Small drinking glass.; Wine glass.,,,,,sH11GK,2971,Vaso chiquito.; Copa.
+8998,jzd,Bàsu huiini'.,,,Small drinking glass; Wine glass.,,,,,sH11GK,2971,Vaso chiquito; Copa.
 8999,jzd,Napà ti bachandxà (uiini').,,,"Space, clearing in the mountain.",,,,RLC,PW3zuJ,2974,"Espacio, claro en el cerro."
 9000,jzd,Badià' xtì'be.,,,Her/his basin.,,,,,cG7Ybo,2975,Su batea.
 9001,jzd,Nuù bacaanda' lu.,,,S/he is sleepy.,,,,,3RAFkM,2977,Tiene sueño.
@@ -6312,11 +6312,11 @@ si la provocas con tus palabras."
 9076,jzd,Zaà nuù lòco variàblecà.,,,Leave that unstable madman.,,,,,AIbcLd,3070,Deja a ese loco inestable.
 9077,jzd,"Guizaa la'dxu' Fán, bariàble ngà.",,,"Don't listen to Juan, he is unstable.",,,,,9pV5EW,3070,Tú qué le haces caso a Juan si está loco.
 9078,jzd,Ti yagabata.,,,A wide wood plank.,,,,,uPQLIi,3071,Un palo ancho.
-9079,jzd,Ndaani' batanà'.,,,In the palm of the hand.,,,,,Sv/pS9,,En la palma de la mano.
-9080,jzd,Biruugu' ndaani' bata nà'yá'.,,,I cut the palm of my hand.,,,,,LDtdNy,,Me corté la palma de la mano.
-9081,jzd,Qué núchuuguá'diá' ndaani' bata nà'yá'.,,,I didn't cut the palm of my hand.,,,,,3TLlgN,,No me corté la palma de la mano.
-9082,jzd,Xpatanà'be.,,,The palm of her hand.,,,,,UeI0DK,,La palma de su mano.
-9083,jzd,Batanà'be.,,,The palm of the hand.,,,,,fLI7w8,,La palma de la mano.
+9079,jzd,Ndaani' batanà'.,,,In the palm of the hand.,,,,,Sv/pS9,3072,En la palma de la mano.
+9080,jzd,Biruugu' ndaani' bata nà'yá'.,,,I cut the palm of my hand.,,,,,LDtdNy,3072,Me corté la palma de la mano.
+9081,jzd,Qué núchuuguá'diá' ndaani' bata nà'yá'.,,,I didn't cut the palm of my hand.,,,,,3TLlgN,3072,No me corté la palma de la mano.
+9082,jzd,Xpatanà'be.,,,The palm of her hand.,,,,,UeI0DK,3072,La palma de su mano.
+9083,jzd,Batanà'be.,,,The palm of the hand.,,,,,fLI7w8,3072,La palma de la mano.
 9084,jzd,Xiebatañee.,,,He's barefoot.,,,,,BJIp++,3073,Anda descalzo.
 9086,jzd,Za'bi' ti bayucubi nà' Tomás.,,,"A new handkerchief hangs, extended, from Mr. Tomás' hands.",,,,,9w64zG,3078,"Un pañuelo nuevo pende, extendido, de las manos de Don Tomás."
 9091,jzd,Biaazi' bazàndì' dede xcu.,,,The arrow burried itself up to the fletching.,,,,,RNI/Ze,3083 ; 4160,Se enterró la flecha hasta adentro.
@@ -6391,7 +6391,7 @@ si la provocas con tus palabras."
 9198,jzd,Bendá' huiiné'.,,,My younger sister (said by a woman).,,,,,xZ8ojP,3221,Mi hermana chiquita (dicho por mujer).
 9199,jzd,Bendá' lu gòla.,,,My older sister (said by a woman).,,,,,0mZhhc,3222,Mi hermana mayor (dicho por mujer).
 9200,jzd,Bendá' nahuiini'.,,,My younger sister (said by a woman).,,,,RLC,4UgA2K,3223,Mi hermana menor (dicho por mujer).
-9201,jzd,Bendú' nahuiini'.; Bendálu'.,,,Your little sister (said of a woman).,,,,,wwanQf,3223,Tu hermana menor (dicho de una mujer).
+9201,jzd,Bendú' nahuiini'; Bendálu'.,,,Your little sister (said of a woman).,,,,,wwanQf,3223,Tu hermana menor (dicho de una mujer).
 9202,jzd,Bendá' huaniisì'.,,,My older sister (as said by a woman).,,,,,FVgHDH,3224,Mi hermana mayor (dicho por una mujer).
 9203,jzd,Bendá' huiiné'.,,,My younger sister (said by a woman).,,,,,HQD8V7,3225,Mi hermana menor (dicho por mujer).
 9204,jzd,Bendà huiini'lu'.,,,Your younger sister (said of a woman).,,,,,WeCURo,3225,Tu hermana menor (dicho de una mujer).
@@ -6411,7 +6411,7 @@ si la provocas con tus palabras."
 9235,jzd,Bi ndase.,,,Light breeze.,,,,,NRufEV,3273,Viento ligero.
 9236,jzd,Bi canaza.,,,Blowing wind.,,,,,kIBRkR,3273,Viento que sopla.
 9237,jzd,Cayáca ique bi.,,,The wind is crazy (i.e. very strong).,,,,,3c3RXg,3273,Está loco (i.e. muy fuerte) el viento.
-9238,jzd,Lu bi.,,,(Floating) in the wind / atmosphere.,,,,,TDiDXX,3273,En el viento.; En la atmósfera.
+9238,jzd,Lu bi.,,,(Floating) in the wind / atmosphere.,,,,,TDiDXX,3273,En el viento; En la atmósfera.
 9240,jzd,Guca bìbu.,,,Stay on your toes!,,,,,7nn3Gl,3281,Hay que ser vivo.
 9241,jzd,Bìdriu ndàhuì.,,,Glass in shards.,,,,,mjPsF+,3282,Vidrio en pedazos.
 9242,jzd,Bireemè bìdxù.,,,(The non-human animal) has cysticercus.,,,,,YCLXF1,3285 ; 3286,(El animal no humano) tiene cisticerco.
@@ -6486,14 +6486,14 @@ si la provocas con tus palabras."
 9350,jzd,Bixhozegolabe.,,,His/her grandfather.,,,,,ALLCDV,3451,Su abuelo.
 9351,jzd,Bixhozegòlalu'.,,,Your grandfather.,,,,,Hfp46+,3451,Tu abuelo.
 9354,jzd,Biza'na'ca'be.,,,They're opposite sex siblings.,,,,,fF1vcN,3455,Son hermanos del sexo opuesto.
-9355,jzd,Bizaná' huaniisì'.,,,My older sibling of the opposite sex.,,,,,gUvqWV,3455 ; 3458,Mi hermano mayor (dicho por mujer).; Mi hermana mayor (dicho por hombre).
+9355,jzd,Bizaná' huaniisì'.,,,My older sibling of the opposite sex.,,,,,gUvqWV,3455 ; 3458,Mi hermano mayor (dicho por mujer); Mi hermana mayor (dicho por hombre).
 9356,jzd,Bizaná' huiiné'.,,,My little brother.,,,,,kSX4PH,3455,Mi hermano(a) chiquito(a).
-9357,jzd,Bizaná'.,,,My sister (said by a man).; My brother (said by a woman).,,,,,NdoWVy,3455,Mi hermana (dicho por hombre).; Mi hermano (dicho por mujer).
+9357,jzd,Bizaná'.,,,My sister (said by a man); My brother (said by a woman).,,,,,NdoWVy,3455,Mi hermana (dicho por hombre); Mi hermano (dicho por mujer).
 9358,jzd,Biza'na' Juan.,,,Juan's sister.,,,,,Cr1P+C,3455,La hermana de Juan.
 9359,jzd,Biza'na' Ana.,,,Ana's brother.,,,,,vityDn,3455,El hermano de Ana.
 9360,jzd,Biza'na' bixhozé'.,,,My father's sister.,,,,,wJd17Y,3455,La hermana de mi papá.
-9363,jzd,Bizaná' nahuiini'.,,,My younger sibling of the opposite sex.,,,,,9VTioy,3457,Mi hermano menor (dicho por mujer).; Mi hermana menor (dicho por hombre).
-9364,jzd,Bizaná' huiiné'.,,,My younger sibling of the opposite sex.,,,,,kO+t6w,3457,Mi hermano menor (dicho por mujer).; Mi hermana menor (dicho por hombre).
+9363,jzd,Bizaná' nahuiini'.,,,My younger sibling of the opposite sex.,,,,,9VTioy,3457,Mi hermano menor (dicho por mujer); Mi hermana menor (dicho por hombre).
+9364,jzd,Bizaná' huiiné'.,,,My younger sibling of the opposite sex.,,,,,kO+t6w,3457,Mi hermano menor (dicho por mujer); Mi hermana menor (dicho por hombre).
 9366,jzd,Guluu bizaa racà.,,,Take a look over there.,,,,RLC,9vOsMW,3461,Echa un vistazo ahí.
 9367,jzd,Irà dxi rinabá' bizabì huiini'.,,,The little orphan begs daily.,,,,,O/s9qJ,3462,Diario pide el huerfanito.
 9368,jzd,Bizè xtì' nisa.,,,Water well.,,,,,65Agv9,3463,Pozo de agua.
@@ -6545,7 +6545,7 @@ totalmente abandonada con tus hijos."
 9447,jzd,Xpinné'.,,,My clients.,,,,,4CJb4l,3580,Mis clientes.
 9448,jzd,Binnì cayúni dxiiña'.,,,People working.,,,,,KfgvDx,3580,La gente que está trabajando.
 9450,jzd,Ca binnì de dxique.,,,The ancestors.,,,,,dB4Lxy,3581,Los antepasados.
-9451,jzd,Binnì runi dxiiña' xagueté' yu.; Binnì runi dxiiña' xagueté' yu.,,,Miner. (lit. person who does work underground.); Miner. (lit. person who works under the ground),,,,,asrXH7,3591 ; 8646,Minero. (lit. persona que hace trabajo debajo de la tierra.); Minero. (lit. persona que hace trabajo debajo de la tierra)
+9451,jzd,Binnì runi dxiiña' xagueté' yu; Binnì runi dxiiña' xagueté' yu.,,,Miner. (lit. person who does work underground.); Miner. (lit. person who works under the ground),,,,,asrXH7,3591 ; 8646,Minero. (lit. persona que hace trabajo debajo de la tierra.); Minero. (lit. persona que hace trabajo debajo de la tierra)
 9452,jzd,Binnìdxaapa' huiini'.,,,Young girl / woman (13 or 14 years old).,,,,,Nq1Ha/,3594,Jovencita (de 13 o 14 años).
 9453,jzd,De cuyaà binnìdxabá'.,,,The devil is dancing (said when the air seems to shake due to the heat).,,,,RLC,wBQBqR,3596,El diablo está bailando (se dice cuando el aire parece temblar de calor).
 9454,jzd,Binidxabá'pe'.,,,The devil himself.,,,,EJG;JLC;RLC,ybmEkt,3596,El mero diablo.
@@ -6555,7 +6555,7 @@ totalmente abandonada con tus hijos."
 9458,jzd,Binnì xquidxé'.,,,My countryman.,,,,,orD5rq,3601,Mi paisano.
 9459,jzd,Binnìgòla huiini'.,,,A tiny old wo/man,,,,,rT7Tu+,3603,Viejita/o (chiquita/o y flaquita/o).
 9460,jzd,Guisu xtì' binnìgula'sá'.,,,Pots that belonged to the ancestors.,,,,,67ezXr,3604 ; 3605,Ollas de los antiguos.
-9462,jzd,Binnì lídxé'.,,,My family.; Those I live with.; My people.,,,,RLC,9Lzke4,3606,Mi familia.; La gente de mi casa.; Mi gente.
+9462,jzd,Binnì lídxé'.,,,My family; Those I live with; My people.,,,,RLC,9Lzke4,3606,Mi familia; La gente de mi casa; Mi gente.
 9463,jzd,Binnìlidxé'.,,,My family.,,,,EJG;RLC,oj396O,3606,Mi familia.
 9465,jzd,Li'dxi'lu'.,,,Your home.,,,,,a8LwO9,3606,Tu hogar.
 9466,jzd,Binnìyoo xtíu'.,,,Your people.,,,,,CI//QF,3615,Tu gente.
@@ -6609,7 +6609,7 @@ monte."
 9535,jzd,Pán carùuxe xtùbì bhrh.,,,The bread is crumbling on its own (and sounds) brrah.,,,,,BzPd5Y,3710,El pan se está despedaceando sólo (y suena) brrah.
 9540,jzd,Brùtu de nanìxè.,,,Very tasty.,,,,,HPxpHP,3715,Riquísimo.
 9541,jzd,Brùtu de nandá'.,,,Very hot.,,,,,PouD3/,3715,Muchísimo calor.
-9542,jzd,De xhuuga' dxà'.; Dxà' de xhuuga'.,,,Full to the top/brim.,,,,,GFJeVM,3715,Lleno al raz.
+9542,jzd,De xhuuga' dxà'; Dxà' de xhuuga'.,,,Full to the top/brim.,,,,,GFJeVM,3715,Lleno al raz.
 9544,jzd,Bùrru huiini'.,,,Small donkey.,,,,,QNcQLE,3720,Burrito.
 9546,jzd,Bucàpe'ni.,,,Precisely that one.,,,,,3N0xIm,3722,Eso precisamente.
 9547,jzd,Buquèpe'.,,,Precisely that one.,,,,EJG;JLC;ND;RGL;RLC,Snonsi,3723,Aquel/aquella precisamente.
@@ -6807,8 +6807,8 @@ monte."
 9889,jzd,De'gu' yoo.,,,The house is locked.,,,,,pxp1wH,4117,Está cerrada la casa.
 9892,jzd,Dé'gu'yoo Fán.,,,Juan is imprisoned.,,,,,+dfvR3,4120,Juan está encarcelado.
 9895,jzd,De ruzíhuaa guicha ladi Fán òra tidí' ra nacahuì.,,,Juan gets the goose bumps when he walks through a dark place.,,,,,TOAxgY,4126,Cómo se le paran los pelitos del cuerpo de Juan cuando pasa en la oscuridad.
-9896,jzd,De rìmuràdu.; De muràdu nuù.,,,It's all purple (because of  a blow).,,,,,PZRx18,4126,Hasta está morado (por el golpe).
-9898,jzd,Yoo de basoo.; Yoo de beñe.,,,Adobe house.,,,,,Nti9/u,4126,Casa de adobe.
+9896,jzd,De rìmuràdu; De muràdu nuù.,,,It's all purple (because of  a blow).,,,,,PZRx18,4126,Hasta está morado (por el golpe).
+9898,jzd,Yoo de basoo; Yoo de beñe.,,,Adobe house.,,,,,Nti9/u,4126,Casa de adobe.
 9899,jzd,Biaa de nuù xpiaanu'.,,,Look how smart you are!,,,,,wIwf+m,4126,¡Mira cuán inteligente eres!
 9905,jzd,Ti de gaayu'.,,,A nickel (five cents).,,,,,McHet0,4126 ; 4133,Un quinto (cinco centavos).
 9906,jzd,Beedà'ndà xqui'chi'be de Puèrtu Mèjicu.,,,His letter arrived from Coatzacoalcos (lit. Port Mexico).,,,,,4kOymN,4126,Llegó su carta de Coatzacoalcos (lit. Puerto México).
@@ -6844,7 +6844,7 @@ monte."
 9947,jzd,Deche bicuini.,,,Back (top) of a finger / toe.,,,,,uqRToI,4148,Parte de arriba (lomo) del dedo.
 9951,jzd,Neza deche machète.,,,Back of the machete (the dull edge).,,,,,Mjt6yp,4148,Lomo del machete (parte sin filo).
 9952,jzd,Deche perìca.,,,The backside of the adjustable wrench.,,,,,NXU0rh,4148,El revés de la perica (i.e. la herramienta).
-9953,jzd,Deche seguèta.; Deche segueta.,,,The side of the saw opposite to the teeth.; The side of the saw opposite of the teeth.,,,,,5pZcWk,4148 ; 7612,La orilla de la segueta opuesta a la de los dientes.; La orilla opuesta (a los dientes) de la segueta.
+9953,jzd,Deche seguèta; Deche segueta.,,,The side of the saw opposite to the teeth; The side of the saw opposite of the teeth.,,,,,5pZcWk,4148 ; 7612,La orilla de la segueta opuesta a la de los dientes; La orilla opuesta (a los dientes) de la segueta.
 9956,jzd,Cà deche ba'du'.,,,He has the child on his back.,,,,,swoigg,4148,Trae al niño en la espalda.
 9957,jzd,Bisaana' deche yoo.,,,Put it outside the house.,,,,,adbE+O,4149,Ponlo afuera de la casa.
 9958,jzd,Nuù deche yoo.,,,S/he is behind the house.,,,,,eR0FCu,4149,Está detrás de la casa.
@@ -6866,7 +6866,7 @@ monte."
 9984,jzd,Desarmador nalìsu ruaa.,,,Flathead screwdriver.,,,,,ZCVHdr,4173,Desarmador plano.
 9985,jzd,Desarmadór nabata ruaa.,,,Flathead screwdriver.,,,,RGL;RLC,6h4+N/,4173,Desarmador plano.
 9987,jzd,Lu nà'ni.,,,In his/her hand.,,,,RGL;RLC,T0cqTZ,4173 ; 5813,En su mano.
-9990,jzd,Di'bu'.; Di'ba'lu'.,,,You are stitched / sown up.,,,,,M1cvaD,4176,Estás costurado / suturado.
+9990,jzd,Di'bu'; Di'ba'lu'.,,,You are stitched / sown up.,,,,,M1cvaD,4176,Estás costurado / suturado.
 9991,jzd,Dí'di' laaga' ndaani' jñaabe.,,,(The fetus) is sideways inside the mother.,,,,JLC,iypITZ,4177,Está atravezado (el feto) adentro de su mamá.
 9992,jzd,Itàrra rixidxi dín dín dan.,,,The guitar sounds dín dín dan.,,,,,zIRTdq,4179,La guitarra suena dín dín dan.
 9994,jzd,Ruguaá' dì.,,,I curse him.,,,,,K4rwfo,4181,Lo maldigo.
@@ -6894,7 +6894,7 @@ monte."
 10036,jzd,Tuumbu' ruaabe.,,,S/he's angry.,,,,,+74uxu,4210,Está enojado.
 10037,jzd,Tapa domí'.,,,Four coins.,,,,,X9apOf,4211,Cuatro reales.
 10038,jzd,Xhoopa' domí'.,,,Six coins.,,,,,He5Gcr,4211,Seis reales.
-10039,jzd,Chupa domí'.,,,Two coins.; 25 cents.,,,,,Yqt42l,4211,Dos reales.; 25 centavos.
+10039,jzd,Chupa domí'.,,,Two coins; 25 cents.,,,,,Yqt42l,4211,Dos reales; 25 centavos.
 10040,jzd,Chonna domí'.,,,Three reales (type of coin).,,,,,tOWC3R,4211,Tres reales (tipo de moneda).
 10041,jzd,Ti domí'.,,,A real (coin).,,,,,yI98RQ,4211,Un real.
 10042,jzd,Chii domí'.,,,Ten reals (coins).,,,,,+4eMwm,4211,Diez reales.
@@ -6911,7 +6911,7 @@ monte."
 10065,jzd,Dra' dra' rixuuna' xmaní Fán ralidxi Fàna.,,,Dra' dra' goes Juan's animal as it poops in Juana's house.,,,,,mvcx+s,4243,Dra' dra' caga el animal de Juan en casa de Juana.
 10066,jzd,Má du'ba' yaga gaguine guetaguu.,,,The wood for cooking the tamales has already been carted over.,,,,,GLvs8E,4245,Ya está acarreada la leña para el cocimiento de los tamales.
 10067,jzd,Má du'ba' ndaani' yoo.,,,The inside of the house is already swept.,,,,,kju3Kn,4245,Ya está barrido el interior de la casa.
-10068,jzd,Du'bu'.; Du'ba'lu'.,,,You're scootched close.,,,,,ARfQv2,4245,Estás arrimado.
+10068,jzd,Du'bu'; Du'ba'lu'.,,,You're scootched close.,,,,,ARfQv2,4245,Estás arrimado.
 10070,jzd,Dubá'ya' nè ca bi'cu'.,,,"Good grief, these dogs!",,,,,md8HLy,4248,¡Qué barbaridad con estos perros!
 10074,jzd,Duuba' guelá'.,,,Green iguana track.,,,,EJG,MMxmwQ,4256,Rastro de iguana verde.
 10075,jzd,Duuba' bigu.,,,Tortoise/turtle track.,,,,,t64d3R,4256,Rastro de tortuga.
@@ -6932,7 +6932,7 @@ monte."
 10095,jzd,Cayúuba' dxitanà'lu'.,,,Your forearm hurts.,,,,,kVLh4e,4265,Te duele tu antebrazo.
 10097,jzd,Òra nucaa ñee sapátu dxè': dxacj dxacj dxacj.,,,"When his shoes are wet, it goes dxacj dxacj dxacj.",,,,,4TENp7,4267,Cuando trae los zapatos mojados suena dxacj dxacj dxacj.
 10102,jzd,Xhàme.,,,(A gota's) sweat gland.,,,,RLC,0a8yTd,4273,Su glándula sudorífera (del chivo).
-10107,jzd,De xhuuga' dxà'.; Dxà' de xhuuga'.,,,Full to the brim.,,,,,klJzq+,4274,Lleno al ras.
+10107,jzd,De xhuuga' dxà'; Dxà' de xhuuga'.,,,Full to the brim.,,,,,klJzq+,4274,Lleno al ras.
 10108,jzd,Dxà' yaga.,,,Packed with trees.,,,,,5hp3Wm,4274,Tupido de árboles.
 10110,jzd,Dxà' bi ndaani'.,,,Stomach full with air.,,,,,UZlmMr,4274,Estómago lleno de aire.
 10111,jzd,Dxà' biichì'.,,,He is full of lice.,,,,,YLD0n7,4274,Está lleno de piojos.
@@ -6955,7 +6955,7 @@ monte."
 10146,jzd,Xì nuùxóu' dxé.,,,How are you my friend/brother.,,,,,FXKHU6,4296,Cómo estás amigo/hermano/mi cuate.
 10147,jzd,Guridxi racà dxé.,,,"Sit here and stay still, man.",,,,,VxmEhe,4296,"Siéntate quieto allí, hombre."
 10148,jzd,Dxe' dxe' rixidxi ndani guidi bo'co' xhtì Fán tí bigaanè'ni nisa guie.,,,Juan's shoe goes Dxe7 Dxe7 because it's wet.,,,,,062NfE,4298,Dxe7 dxe7 suena el zapato de Juán porque está mojado.
-10152,jzd,Dxi yannadxidí'.; Dxi yannadxidrí'.,,,This same day.,,,,,pNwvz/,4300,Éste mismo día.
+10152,jzd,Dxi yannadxidí'; Dxi yannadxidrí'.,,,This same day.,,,,,pNwvz/,4300,Éste mismo día.
 10156,jzd,Dxi guzá'yá'.,,,When I went.,,,,,XRE4M+,4300,Cuando anduve yo.
 10159,jzd,Dxi nà' Dios .,,,When God says so.,,,,,fP6jgf,4300,Cuando Dios diga.
 10163,jzd,Dxisì riaadxa'.,,,There are only a few days left.,,,,,942DSn,4300,Sólo quedan pocos días.
@@ -6991,7 +6991,7 @@ monte."
 10215,jzd,Dxiìbì' ró'.,,,A big scare.,,,,JLC,mHMLis,4326,Susto fuerte.
 10216,jzd,Riduuna' dxiìbì'.,,,He is being cured of fright.,,,,JLC,D+TfDY,4326,Se cura de espanto (lo llevan con alguien para curarlo de espanto).
 10217,jzd,Nuù dxiìbì'.,,,He's frightened,,,,RLC,0EJwGz,4326 ; 6228,Tiene miedo.
-10227,jzd,Guí'chi' dxiichi'.; Dxiichi' guí'chi'.,,,Very tightened.,,,,,U6XDpw,4336,Apretado duro.
+10227,jzd,Guí'chi' dxiichi'; Dxiichi' guí'chi'.,,,Very tightened.,,,,,U6XDpw,4336,Apretado duro.
 10228,jzd,Liibi' dxiichi'.,,,It's tied tightly.,,,,,nngp2u,4336,Está amarrado fuertemente.
 10229,jzd,Bizuaa dxiichi'.,,,Stand strong.,,,,,DJgLa7,4336,Párate fuerte.
 10230,jzd,Nuù xhiiñá'.,,,I'm busy. (lit. I have my work),,,,,IvlHt9,4337,Estoy ocupado. (lit. tengo mi trabajo)
@@ -7001,7 +7001,7 @@ monte."
 10234,jzd,Ni runidxiiña'.,,,Worker. (lit. who does work),,,,,F9zSpZ,4337,Trabajador(a). (lit. quien hace trabajo)
 10235,jzd,Biini' dxiiña' de ra bidxaga.,,,He worked until he got tired.,,,,,J8Ljb0,4337,Trabajó hasta que se cansó.
 10236,jzd,Napàbe dxiña.,,,He has diabetes.,,,,,tV0sV9,4343,Tiene diabetes.
-10237,jzd,Dxiña de guitu.; Guitu dxiña.,,,Candied pumkin.,,,,,r5EMQe,4343,Dulce de calabaza.
+10237,jzd,Dxiña de guitu; Guitu dxiña.,,,Candied pumkin.,,,,,r5EMQe,4343,Dulce de calabaza.
 10256,jzd,Cádi dxitabicuininà'dí'.,,,It is not the bone of the finger.,,,,JLC,m2AVen,4366,No es el hueso del dedo de la mano.
 10257,jzd,Cádi dxitabicuiniñeedí'be.,,,It is not the bone of his toe.,,,,,sKFCA5,4366,No es su hueso de los dedos del pie.
 10258,jzd,Dxita nalaà.,,,Broken bone.,,,,,ej8KT3,4366,Hueso roto.
@@ -7012,7 +7012,7 @@ monte."
 10263,jzd,Xhitá'.,,,My bone.,,,,,lbchRT,4367,Mi hueso.
 10264,jzd,Xhitabeelà'.,,,Beef bone (for making broth).,,,,,0nLYsM,4367,Hueso de res (para hacer caldo).
 10265,jzd,Xhita bidxìgui.,,,Spider egg.,,,,,kHFwC2,4367,Huevo de araña.
-10266,jzd,Xhita.,,,Her egg.; Her/hiis bone.; His testicle.,,,,,mSYPOs,4367,Su huevo.; Su hueso.; Su testículo.
+10266,jzd,Xhita.,,,Her egg; Her/hiis bone; His testicle.,,,,,mSYPOs,4367,Su huevo; Su hueso; Su testículo.
 10267,jzd,Cadí dxitabaàlà'dí' xtì'beni.,,,It wasn't her/his bone.,,,,,J+N6Qq,4368,No fue su hueso.
 10270,jzd,Xhita gulaà.,,,Her/his eggs that broke.,,,,,81P3GB,4387,Su huevo que se rompió.
 10276,jzd,Cádi dxitalayadí'be.,,,It wasn't her jawbone.,,,,,7/jD7g,4397 ; 4398 ; 4399,No fue su mandíbula.
@@ -7089,7 +7089,7 @@ monte."
 10422,jzd,Guiúba na Fán rabi Pèdru.,,,"""Hurry!"", said Juan to Pedro.",,,,,PW+NY9,4621,¡Pronto! le dijo Juan a Pedro.
 10425,jzd,Xì mòdo ga quí'ixu' naa yá' pà quí gapú' bidxichi.,,,How are you going to pay me if you have no money?,,,,,BkZBd/,4624,¿Cómo me vas a pagar si no tienes dinero?
 10426,jzd,Binnìgüe'nga de dxandì'.,,,He's a real drunk.,,,,,u8IyAH,4624,Es un borracho de veras.
-10427,jzd,Sicàga.; Zacàga.,,,The same as (something).,,,,,cdvEGR,4624,Tal como (eso).
+10427,jzd,Sicàga; Zacàga.,,,The same as (something).,,,,,cdvEGR,4624,Tal como (eso).
 10435,jzd,Huaxie'ga.,,,Scarce.,,,,,Zwn1ax,4624,Escaso.
 10442,jzd,"́Biiya' gá, cádi mà' lá sì guiá'bu' lu ti naganna.",,,Careful! Make sure you don't run into a problem.,,,,,hQ7Q7S,4624,"¡Cuidado!, no sea que de pronto caigas sobre algún problema."
 10443,jzd,"́Gunnà ga, jñooú' ngà caní'nè lii.",,,"You know that's right, it's your mother talking to you.",,,,RGL;RLC,7PWbL7,4624,"¡Sábelo bien!, es tu madre quien te está hablando."
@@ -7136,9 +7136,9 @@ monte."
 10527,jzd,Ti (g)arondá'.,,,One half (ex. of a meter).,,,,,amwwDo,4656,(Un) medio (ej. de metro).
 10529,jzd,Chonnà garondá'.,,,Three and a half.,,,,,jhcoEY,4656,Tres y medio.
 10530,jzd,Garondá' bini.,,,Half a liter of (corn) seeds.,,,,,VqvvQ0,4656,Medio litro de semilla (de maíz).
-10531,jzd,Garondá' binnì.,,,Some people.; Half the people.,,,,,mLbGD+,4656,Algunas personas.; La mitad de la gente.
-10537,jzd,Gaxhtí' nuù ndaani'ni.; Gastí' nuù ndaani'ni.,,,It doesn't have anything inside.,,,,EJG;ND,d1z4ip,4657,No tiene nada adentro.
-10538,jzd,Gaxti' nuù.; Gastí' nuù.,,,There's nothing.,,,,,sUw973,4657,No hay nada.
+10531,jzd,Garondá' binnì.,,,Some people; Half the people.,,,,,mLbGD+,4656,Algunas personas; La mitad de la gente.
+10537,jzd,Gaxhtí' nuù ndaani'ni; Gastí' nuù ndaani'ni.,,,It doesn't have anything inside.,,,,EJG;ND,d1z4ip,4657,No tiene nada adentro.
+10538,jzd,Gaxti' nuù; Gastí' nuù.,,,There's nothing.,,,,,sUw973,4657,No hay nada.
 10545,jzd,Gaxtí' nuù ndaani'ni.,,,It doesn't have anything inside.,,,,,Gi6WHu,4657,No tiene nada adentro.
 10546,jzd,"Zaà nuù, gastí' nacà.",,,"Leave it, it doesn't matter.",,,,,3aYqPb,4657,"Deja, no importa."
 10550,jzd,Qué gapú' xìñee.,,,You're welcome. (lit. you don't have to (give thanks)),,,,,R3i5vW,4657,No hay de qué (en respuesta a un agradecimiento)
@@ -7167,7 +7167,7 @@ monte."
 10584,jzd,Taapa' (de) gandè lu chii.,,,Ninety (90).,,,,,t3ZSvk,4673,Noventa (90).
 10591,jzd,Reedà' Fán gatiga.,,,Juan comes by often.,,,,,1pHbY/,4693,Seguido viene Juan.
 10593,jzd,Gati gati rie Fán ra nuù Fàna.,,,Juan often goes over to Juana.,,,,RLC,5n1K/6,4694,Seguido va Juan a donde está Juana.
-10594,jzd,Gati gati ridxiña Fán ra nuù Fàna.; Gati ga ridxiña Fán ra nuù Fàna.,,,Little by little he gets closer to where Juana is.,,,,RLC,iXjTVk,4694,Poco a poco se acerca a donde está Juana.
+10594,jzd,Gati gati ridxiña Fán ra nuù Fàna; Gati ga ridxiña Fán ra nuù Fàna.,,,Little by little he gets closer to where Juana is.,,,,RLC,iXjTVk,4694,Poco a poco se acerca a donde está Juana.
 10595,jzd,gahu' gahu' re' bi'cu' nisa ra lidxi Fán.,,,The dog drinks water in Juan's house and goes gahu' gahu'.,,,,,n7JWiA,4695,gahu' gahu' bebe el perro agua en casa de Juan.
 10596,jzd,Gaxhado'.,,,"Very, very close.",,,,,2srVba,4696,Cerquita.
 10597,jzd,Gaxha de guidxi.,,,Close to the town.,,,,JLC;RGL;RLC,V3MdOV,4696,Cerca del pueblo.
@@ -7277,7 +7277,7 @@ monte."
 10788,jzd,Guiichì' bendabuaa.,,,Pointed part of a shrimp (possibly the rostrum). / Shrimp antenna.,,,,EJG;JLC,YPnqK7,4940,Espina de camarón. / Antenas de camarón.
 10789,jzd,Guiichì' xcòla be'ñe'.,,,Scales (scutes) on the tail of an alligator.,,,,JLC,VSd2TZ,4940,Escamas (placas dérmicas) de la cola de un lagarto.
 10791,jzd,Òra napú' guiidxu'.,,,For when you have a rash.,,,,,aXsHDD,4942,Para cuando se tienen granos.
-10795,jzd,Guiigu' zià'.; Guiigu' ziaà.,,,"Wide, mighty river.",,,,,PbQKEF,4949,Río caudaloso.
+10795,jzd,Guiigu' zià'; Guiigu' ziaà.,,,"Wide, mighty river.",,,,,PbQKEF,4949,Río caudaloso.
 10796,jzd,Xquiigu' guidxi.,,,The town's river.,,,,,GXBxWe,4949,El río de la ciudad.
 10797,jzd,Guiigu' ró'.,,,Large river (with a lot of water).,,,,,AmmHy1,4949,Río grande (con mucha agua).
 10798,jzd,Guiigu' napà ziaà nisa.,,,River with a lot of water.,,,,,K8VIXh,4949,Río con bastante agua.
@@ -7307,7 +7307,7 @@ monte."
 10843,jzd,Grhrh na mixhtú' òra caguite nè ba'du'.,,,Grhrh says the cat when it play with the child.,,,,JLC;RLC,o4O4up,5028,Grhrh dice el gato cuando juega con el niño.
 10847,jzd,"Ti dxi, chupà gubidxa, chonnà gubidxa, xtallè dxi.",,,"One day, two days, three days, many days. (for one and many days, dxi is used, otherwise, gubidxa is used)",,,,,oP2bBe,5040,"Un día, dos días, tres días, muchos días. (para uno a muchos días, se utiliza dxi, de otra manera se utiliza gubidxa)"
 10848,jzd,Xtalè dxí.,,,Several days (between two and ten).,,,,,zEbwr1,5040,Muchos días (de dos a diez días).
-10851,jzd,Chupà lategande bichí'.; Galaà gayuaa.,,,Two times twenty plus ten. (Zapotec number system that has fallen into disuse.); Half of one hundred. (Zapotec number system that has fallen into disuse.),,,,EJG,wTzVaM,5040,Dos lugares veinte más diez. (Sistema de numeración zapoteca que ha caído en desuso.); Medio centenar. (Sistema de numeración zapoteca que ha caído en desuso.)
+10851,jzd,Chupà lategande bichí'; Galaà gayuaa.,,,Two times twenty plus ten. (Zapotec number system that has fallen into disuse.); Half of one hundred. (Zapotec number system that has fallen into disuse.),,,,EJG,wTzVaM,5040,Dos lugares veinte más diez. (Sistema de numeración zapoteca que ha caído en desuso.); Medio centenar. (Sistema de numeración zapoteca que ha caído en desuso.)
 10853,jzd,Gudá' xiiñé'.,,,Come my son.,,,,,+bWgcM,5044,¡Ven (mi) hijo!
 10854,jzd,Gudá' bixhozé'.,,,"Dad, come!",,,,,xMqSW+,5044,¡Ven papá!
 10855,jzd,Gudá' xñaà'.,,,"Come, mother!",,,,,geZ1r9,5044,¡Ven mamá!
@@ -7333,7 +7333,7 @@ monte."
 10887,jzd,(G)ula'qui'ni (g)uriá yoo.,,,Put it next to the house!,,,,,zTvO/c,5058,¡Ponlo al lado de la casa!
 10889,jzd,(G)uriá nisado'.,,,The coast.,,,,,7OZpwd,5058,La costa.
 10892,jzd,Ti ruaa nisado'.,,,Seaside.,,,,,J9DZ4J,5058,Orilla del mar.
-10893,jzd,(G)uriá yoo.; Cue' yoo.,,,Next to the wall.,,,,,ilr7sN,5058,Junto a la pared.
+10893,jzd,(G)uriá yoo; Cue' yoo.,,,Next to the wall.,,,,,ilr7sN,5058,Junto a la pared.
 10898,jzd,Zè' guuze'.,,,S/he went hunting.,,,,,zvm91O,5070,Fue a cazar.
 10899,jzd,Xhita guuze'.,,,Dewclaw.,,,,,yyEtCF,5070,Espolón (de perro).
 10900,jzd,Gu'xhu' xtì' romèru.,,,Smoke from rosemary.,,,,,vopVvO,5072,Humo de romero.
@@ -7353,7 +7353,7 @@ monte."
 10921,jzd,Cudii guia Fán.,,,Juan is getting a craving.,,,,,aE2RrS,5098,Le está dando antojo a Juan.
 10922,jzd,Bireebe guia.,,,S/he was sick due to a frustrated desire.,,,,,V3Bk8j,5098,Tuvo enfermedad por antojo.
 10923,jzd,Carée guia.,,,S/he is developing discoloring of the skin (due to a sin s/he committed).,,,,,UOSxP7,5098,Le está saliendo manchas (en la piel debido a un pecado que cometió).
-10924,jzd,Jmá guià'.,,,Higher.; More towards the North.,,,,,CvY1Lw,5099,Más arriba.; Más hacia el norte.
+10924,jzd,Jmá guià'.,,,Higher; More towards the North.,,,,,CvY1Lw,5099,Más arriba; Más hacia el norte.
 10925,jzd,Ca' de guià'.,,,Those who live in the north part of La Ventosa.,,,,,TrXqRb,5099,Los que viven en el norte de La Ventosa.
 10926,jzd,Binnì neza guià'.,,,People who live in the northern sector of La Ventosa.,,,,,XjJ0qC,5099,Gente que vive en el norte de La Ventosa.
 10927,jzd,Guie yú'la'.,,,Elongated stone.,,,,,EmbwaL,5103,Piedra alargada.
@@ -7432,9 +7432,9 @@ monte."
 11068,jzd,Galaà càbu hacha.,,,The middle / center of the axe handle.,,,,RLC,N/e0Go,5222,La mitad / el centro del mango de una hacha.
 11070,jzd,jé jéi' ruxidxì Fàna de Fán.,,,jé jéi' says Jane to Juan (mockingly).,,,,,ObHT/6,5225,jé jéi' le dice Juana a Juan (burlándose).
 11074,jzd,Jmápe' huara.,,,He's sicker.,,,,,o0soEd,5238,Está más enfermo.
-11075,jzd,Pa ñuu jmá.; Jmá ñuu.,,,If only there were more.,,,,,jWtGe5,5238,Hubiera más.
+11075,jzd,Pa ñuu jmá; Jmá ñuu.,,,If only there were more.,,,,,jWtGe5,5238,Hubiera más.
 11076,jzd,Danè jmá.,,,Give me more.,,,,,c4Bxj2,5238,Dame más.
-11077,jzd,Jmá guià'.,,,Higher.; More towards the North.,,,,,okc2Gy,5238,Más arriba.; Más hacia el norte.
+11077,jzd,Jmá guià'.,,,Higher; More towards the North.,,,,,okc2Gy,5238,Más arriba; Más hacia el norte.
 11078,jzd,Jmá sicarù.,,,Better.,,,,,gznU44,5238,Mejor.
 11079,jzd,Guleza xà jó.,,,"Hey you, wait!",,,,,xwpZPQ,5239,"¡Espérate, tú!"
 11080,jzd,"Gudá' xà jó, guyuu, guri.",,,"Hey, come on, come inside, sit down.",,,,,YiAXLW,5239,"Ven pues, entra, siéntate."
@@ -7454,8 +7454,8 @@ monte."
 11111,jzd,Cádi (g)acá' purádióu'.,,,Don't rush.,,,,,bDt5xm,5264,No te apures.
 11112,jzd,Cádi gacá' purádí' Reyna.,,,Reyna need not rush.,,,,,haDOp3,5264,Que no se apure Reyna.
 11113,jzd,Cádi cuàgudiou' iquebe.,,,Don't give her/him noogies.,,,,,DGIiK0,5264,No le des de coscorrones.
-11115,jzd,Cá'ru guicháganà' Fán nè Fàna.; Ca'ru' guichagá'nà' Fán nè Fàna.,,,Juan and Juana still haven't been married.,,,,,kPX3XE,5267,Todavía no se ha casado Juan y Juana.
-11116,jzd,Cá'ru' (gu)icá.; Cá'ru' gàpà.,,,He still doesn't have any.,,,,,CP3IUN,5267,Todavía no tiene.
+11115,jzd,Cá'ru guicháganà' Fán nè Fàna; Ca'ru' guichagá'nà' Fán nè Fàna.,,,Juan and Juana still haven't been married.,,,,,kPX3XE,5267,Todavía no se ha casado Juan y Juana.
+11116,jzd,Cá'ru' (gu)icá; Cá'ru' gàpà.,,,He still doesn't have any.,,,,,CP3IUN,5267,Todavía no tiene.
 11117,jzd,Cá'ru' mà'dí'.,,,Not yet.,,,,,6OJ0iH,5267,Todavía no.
 11118,jzd,Cá'ru' (gu)ica.,,,S/he has yet to grab any.,,,,,ulqsd4,5267,Apenas va a agarrar.
 11122,jzd,Cá'ru sicà.,,,Not yet.,,,,,eI+emF,5267,Todavía no.
@@ -7517,7 +7517,7 @@ monte."
 11220,jzd,Ndaani' canuá.,,,Inside of the canoe.,,,,,bTtsPg,5334,Interior del cayuco.
 11221,jzd,Ique canuá.,,,Ends of the canoe.,,,,,0w2qZQ,5334,Extremos del cayuco.
 11222,jzd,Xa'na' canuá.,,,Under the canoe.,,,,,5+Zga1,5334,Abajo del cayuco.
-11229,jzd,Ca'ru'licà.,,,Not yet.,,,,,ux/p2s,5343,Todavía no.; Aún no.
+11229,jzd,Ca'ru'licà.,,,Not yet.,,,,,ux/p2s,5343,Todavía no; Aún no.
 11231,jzd,Ca' ngà.,,,Those.,,,,JLC;RLC,g2q/Gd,5345,Esos.
 11232,jzd,Má beedà'cabe.,,,They are here now.,,,,JLC;RLC,wsivfc,5345,Ya vinieron ellos.
 11239,jzd,De ra rì'cà'.,,,From there.,,,,,dxaqv4,5345,De allá.
@@ -7540,7 +7540,7 @@ monte."
 11290,jzd,Racaditi lu carretèra purtí' nandá'.,,,The surface of the road seems to shake due to the heat.,,,,,qUPuNg,5394,Parece que se mueve la carretera por el calor.
 11294,jzd,"Casì bi'ya' Fán Fàna, guni'nèbe laa.",,,When Juan saw Juana he spoke to her.,,,,EJG;RLC,bSVaOi,5401,Cuando vió Juan a Juana le habló.
 11295,jzd,Casì bira gueela'.,,,Dawn (lit. when the night is almost over).,,,,EJG;RLC,gAsNeC,5401,El amanecer.(lit. como al consumirse la noche.).
-11302,jzd,Scasi ca lii nga naa.; Casìcà lii ngà naa.,,,I'm the same as you.,,,,,gR+hbJ,5401,Igual que tú soy yo.
+11302,jzd,Scasi ca lii nga naa; Casìcà lii ngà naa.,,,I'm the same as you.,,,,,gR+hbJ,5401,Igual que tú soy yo.
 11304,jzd,Binnìgòla gueèdà' gacà casì ba'du'.,,,The old man is essentially like a child.,,,,,vmOFuQ,5401,El viejito viene siendo como el niño.
 11305,jzd,"Casìpe' yéndà, bizulu nisaguie.",,,He had just arrived when it started raining.,,,,,PHPJTd,5401,"Apenas había llegado, y empezó a llover."
 11306,jzd,Casìpe' xcàrrulu'cà xtinné'.,,,Your car is identical to mine.,,,,,meWT3z,5401,Tu carro es igualito al mío.
@@ -7557,7 +7557,7 @@ monte."
 11338,jzd,Quésubidxi.,,,Dry cheese.,,,,,DwZieg,5410,Queso seco.
 11346,jzd,Xquijàda maní'.,,,A horse's mandibule.,,,,,yI77X4,5420,Quijada de un caballo.
 11348,jzd,Quí xadxidi' biiyá' laabè lade guidxi.,,,It isn't long since I saw him in town.,,,,,FYeFB9,5422,No hace mucho días que lo vi a él en el pueblo.
-11352,jzd,Quí (gu)igana.; Qué (gu)igana.,,,It's not difficult.,,,,EJG;JLC;RGL;RLC,zPq+Lh,5422,No está difícil.
+11352,jzd,Quí (gu)igana; Qué (gu)igana.,,,It's not difficult.,,,,EJG;JLC;RGL;RLC,zPq+Lh,5422,No está difícil.
 11356,jzd,Quí zandàdí' guàlu' ngà.,,,You can't carry that.,,,,,eGSKk2,5422,Eso no lo puedes cargar.
 11357,jzd,Quí riuula'dxé' diá' ndì'. Xtóbi racaladxé'.,,,I don't like this. I want another one.,,,,,1VE41j,5422,No me gusta esto. Quiero otro.
 11365,jzd,Naa biiyá' canazabe ladè guidxi.,,,I saw him walking in the town.,,,,,OehIdk,5422,Yo lo vi caminando en el pueblo.
@@ -7614,7 +7614,7 @@ monte."
 11491,jzd,Zàndà (gu)icou'ni cuaana'.,,,It's good for enemas (ex. the medicinal plant known as gordoncillo).,,,,,Uj8/PY,5584 ; 5585,Es bueno para lavativas (ej. el gordoncillo).
 11492,jzd,Zàndà (gu)icaàbeni cuaana'.,,,It's good for enemas.,,,,,PWU43R,5584 ; 5585,Es bueno para lavativas.
 11502,jzd,Ti cuartíu xubá'.,,,Four liters of corn.,,,,JLC,wFQkBG,5598,Cuartillo de maíz (4 litros).
-11503,jzd,Cuarènta diá.; Cuerènta diá.,,,Forty days (during which a woman who has just given birth must be taken care of).,,,,,BCVFd3,5599,Cuarenta días (durante los cuales se tiene que cuidar la mujer recién parida).
+11503,jzd,Cuarènta diá; Cuerènta diá.,,,Forty days (during which a woman who has just given birth must be taken care of).,,,,,BCVFd3,5599,Cuarenta días (durante los cuales se tiene que cuidar la mujer recién parida).
 11506,jzd,Hueva benda.,,,Fish eggs.,,,,,DQ0595,5602,Hueva de pescado.
 11507,jzd,Cuèba xtì' bindxabá'.,,,The devil's cave.,,,,,4pn5xM,5602,Cueva del diablo.
 11508,jzd,Cádi xcuèntadióu'.,,,You don't care.,,,,,Un6eer,5603,No te interesa.
@@ -7626,7 +7626,7 @@ monte."
 11535,jzd,Cue' lude.,,,Oven wall.,,,,,a4zouV,5615 ; 5865,Pared del horno.
 11537,jzd,Cue' taburète.,,,Lateral edge of the back of a chair.,,,,,ViWrjc,5615,Borde lateral del respaldo de la silla.
 11543,jzd,Cue' guíigu' nabeza Fán.,,,Juan lives by the river.,,,,EJG;RLC,r4BQ3I,5616,A la orilla del río vive Juan.
-11552,jzd,Neza lasé'.,,,Narrow path.,,,,,bnXNFF,5633,Camino angosto.; Vereda.
+11552,jzd,Neza lasé'.,,,Narrow path.,,,,,bnXNFF,5633,Camino angosto; Vereda.
 11557,jzd,Tù labe.,,,What's her/his name?,,,,,dggVzL,5634,¿Cuál es su nombre?
 11559,jzd,"Naa lá, la'yá' Fán.",,,My name is Juan.,,,,,wIUZc+,5634,Me llamo Juan.
 11560,jzd,Gudxi naa la ba'du'huaniisi' xtilu'.,,,Tell me the name of your first born.,,,,,zCAw62,5634,Dime el nombre de tu hijo mayor.
@@ -7693,7 +7693,7 @@ terreno será buena)."
 11680,jzd,Laacàxá ziécabe.,,,Is it the case that they too are going?,,,,,50swLz,5683,A poco van a ir ellos.
 11681,jzd,Laacàxà.,,,Really?,,,,,attPea,5683,¿A poco?
 11682,jzd,Laacà laa.,,,Himself.,,,,,gcZiku,5684,Él mismo.
-11683,jzd,Laca lii lá.; Laacà lii lá.,,,You again?,,,,,naahHT,5684,¿Otra vez tu?
+11683,jzd,Laca lii lá; Laacà lii lá.,,,You again?,,,,,naahHT,5684,¿Otra vez tu?
 11684,jzd,Cádi la'dxa' zá'bi' diidxa' nexhé'nabe lá.,,,Don't they say s/he is very smart?,,,,JLC,296wU9,5687,¿No que se dice que ella/el muy lista/o?
 11685,jzd,"La'dxa' nou' zielu' ra xi xtì'lu' yanna dxi, dxandì' ni nou'càlá.",,,"I thought you said you would go to your field today, is it true what you said?",,,,EJG;JLC,bwYkHT,5687,"Parece que dijiste que irás hoy a tu parcela, ¿es verdad lo que dices?"
 11687,jzd,Cádi laadxa' neegue' ñélu' là.,,,Weren't you supposed to leave yesterday?,,,,JLC;RLC,mLyu25,5687,¿No que ayer te ibas a ir?
@@ -7707,8 +7707,8 @@ terreno será buena)."
 11699,jzd,Ladè nà' maní'.,,,In between the front legs of the horse.,,,,,wIYkhK,5691,Entre las patas delanteras del caballo.
 11700,jzd,Ladè co're' maní'.,,,Horse crotch.,,,,,uSsSk8,5695,Entre las patas traseras de caballo.
 11703,jzd,Nadà ladilu'.,,,Your skin is sensitive.,,,,RLC,qf4SUj,5700,Tu piel es delicada.
-11704,jzd,Ladé'.,,,My skin.; My body.,,,,RLC,+qazf1,5700,Mi piel; Mi cuerpo.
-11705,jzd,La'du'.; Ladilu'.,,,Your skin / body.,,,,,wNR78S,5700,Tu piel / cuerpo.
+11704,jzd,Ladé'.,,,My skin; My body.,,,,RLC,+qazf1,5700,Mi piel; Mi cuerpo.
+11705,jzd,La'du'; Ladilu'.,,,Your skin / body.,,,,,wNR78S,5700,Tu piel / cuerpo.
 11706,jzd,Ti binnì ladiraxi.,,,A hairy person.,,,,,rhKxiy,5701,Una persona peluda.
 11707,jzd,Nanda nisa laga lu.,,,Water is pouring from his eyes.,,,,RLC,iLNwRO,5702,Va brotando agua en sus ojos.
 11709,jzd,Guichalaga.,,,Eyelashes.,,,,RLC,qvBjX1,5702,Las pestañas.
@@ -7766,7 +7766,7 @@ terreno será buena)."
 11816,jzd,Liipióu'.,,,"Yes, you.",,,,,rOH+xU,5789,Tú mero.
 11817,jzd,Gupà lii na.,,,Take care of yourself!,,,,,Q5+1eY,5789,¡Cuídate!
 11820,jzd,Lii co'.,,,Not you.,,,,VC,VqcSJR,5789,Tú no.
-11821,jzd,Lii xa.,,,That's up to you.; That's your problem.,,,,VC,N1e4nH,5789,Allá tú.
+11821,jzd,Lii xa.,,,That's up to you; That's your problem.,,,,VC,N1e4nH,5789,Allá tú.
 11822,jzd,Nè laacà' lii (gu)ixí'.,,,"And you too, tomorrow.",,,,VC,WKdX5Z,5789,Y tú también mañana.
 11823,jzd,Binnì liìbì' ndaani' bicutí' guiiba'.,,,Full of people in the subway.,,,,,JugjVj,5790,Lleno de gente en el metro.
 11825,jzd,Liìbì' doo daa.,,,The mat is tied with twine.,,,,,dOL+sU,5790,Está amarrado con mecate el petate.
@@ -7785,7 +7785,7 @@ terreno será buena)."
 11858,jzd,Guribe nezalua'.,,,S/he sat towards me.,,,,,zZaw7R,5812,Se sentó hacia mí.
 11863,jzd,Nuùni frènte de lu carretera.,,,He's in front of the highway.,,,,JLC,nTo3SE,5813,Está enfrente de la carretera.
 11883,jzd,Nexhé' gueta lu mexá'.,,,The tortillas are on the table.,,,,,l07DYo,5813,Las tortillas están sobre la mesa.
-11886,jzd,Nuù ti guie' lu nà' Mine.; Naàzè' Mìne ti guie' lunà'.,,,There is a flower in Mine's hand.; Mine is holding a flower in her hand.,,,,RGL;RLC,Y5ooPC,5813,Hay una flor en la mano de Mine.
+11886,jzd,Nuù ti guie' lu nà' Mine; Naàzè' Mìne ti guie' lunà'.,,,There is a flower in Mine's hand; Mine is holding a flower in her hand.,,,,RGL;RLC,Y5ooPC,5813,Hay una flor en la mano de Mine.
 11888,jzd,Xì lu xi lu.,,,"On top of this, on top of that",,,,EJG;RGL;RLC,tKwPRf,5813,"Sobre qué, encima de qué."
 11892,jzd,Zúhuaabe ra luá'.,,,It is standing in front of me.,,,,,0Qakpq,5813,Está parado en frente de mí.
 11898,jzd,(G)uleeni lu huècu yoocà.,,,Throw it out the window!,,,,,vz03BQ,5813,¡Tíralo por la ventana!
@@ -7929,7 +7929,7 @@ B: ¡A poco!"
 12143,jzd,Mixtú' barràcu.,,,Male cat.,,,,RLC,rzAnZD,6108,Gato macho.
 12148,jzd,Mòdo rini'.,,,The way s/he speaks.,,,,,IdmWzw,6121,El modo en que habla.
 12149,jzd,Mòdu guza.,,,The way that s/he walked.,,,,,F411xy,6121,Forma como andaba.
-12150,jzd,Tobisì mòdu.,,,In the same way.; With the same shape.,,,,,kz0sin,6121 ; 7920,De la misma forma.
+12150,jzd,Tobisì mòdu.,,,In the same way; With the same shape.,,,,,kz0sin,6121 ; 7920,De la misma forma.
 12151,jzd,Xì mòdu nuùlu'.,,,How are you?,,,,,ScpcKn,6121,¿Cómo estás?
 12152,jzd,Mòlde blo.,,,Cinder block mold.,,,,,oIiI97,6122,Molde para tabique.
 12153,jzd,Mòlde de yaga.,,,Wooden mold.,,,,,/x/f9V,6122,Molde hecho de madera.
@@ -7968,7 +7968,7 @@ B: ¡A poco!"
 12196,jzd,Xì nacà.,,,What is it like?,,,,,pkt0PX,6166,¿Cómo es?
 12197,jzd,Nacà Fán.,,,Juan is.,,,,,hD3aUE,6166,Juan sí es.
 12198,jzd,Fán nacà.,,,Juan is.,,,,,ziUBjq,6166,Juan es.
-12199,jzd,Nàcà la'dxu'.; Ñàcà la'dxu' co' de que laani cayúuyu.,,,Know this for sure. (expression used when someone in our esteem suffers an affront from a third party that they later reprimand).,,,,,DDj7h1,6168,Haz de cuenta.; Ten por seguro. (expresión usada cuando alguien de nuestra estima sufre un agravio por un tercero a quien luego se reprende)
+12199,jzd,Nàcà la'dxu'; Ñàcà la'dxu' co' de que laani cayúuyu.,,,Know this for sure. (expression used when someone in our esteem suffers an affront from a third party that they later reprimand).,,,,,DDj7h1,6168,Haz de cuenta; Ten por seguro. (expresión usada cuando alguien de nuestra estima sufre un agravio por un tercero a quien luego se reprende)
 12200,jzd,"Ñàcalá'dxu' naa ngà bí'nu'nì, bínunì láabè.",,,It's as if you did to me what you did to him.,,,,,iMK0UB,6168,Haz de cuenta que a mí me hiciste lo que a él le has hecho.
 12201,jzd,Runixiiñi' Fán Fàna.,,,Juan makes Juana pregnant.,,,,JLC;RLC,uOkwZD,6169,Juan embaraza a Juana.
 12202,jzd,Nacàxiiñi' gunaa.,,,The woman is pregnant.,,,,EJG;JLC;ND;RLC,vZagQT,6169,Está embarazada la mujer.
@@ -8076,7 +8076,7 @@ B: ¡A poco!"
 12368,jzd,Nabe deque cádi laadí'be bi'ni'beni.,,,He's saying that he didn't do it.,,,,,hf30pm,6234,Está diciendo que él no lo hizo.
 12369,jzd,Na ché ra lidxi.,,,S/he says that s/he is going home.,,,,,70k/6J,6234,Dice que se va a casa.
 12370,jzd,Nabe.,,,(S/he) says.,,,,,9O06Dw,6234,Dice (la persona).
-12372,jzd,Nalu'.; Nou'.,,,You say.,,,,,NFIDG9,6234,Dices.
+12372,jzd,Nalu'; Nou'.,,,You say.,,,,,NFIDG9,6234,Dices.
 12376,jzd,Nacabe.,,,They say.,,,,,EU1bQs,6234,Dicen.
 12384,jzd,Zeedà' ti ná'di'.,,,There goes an unkempt person.,,,,RLC,bRbyyj,6242,Ahí viene un mugroso.
 12385,jzd,Nà Tina.,,,Aunt Tina.,,,,,QZjyIL,6249,Tía Tina.
@@ -8088,11 +8088,11 @@ B: ¡A poco!"
 12394,jzd,Xñaagolabe.,,,His grandmother.,,,,,VHohQr,6250,Su abuela (él).
 12395,jzd,Jñaà golalu'.,,,Your grandmother.,,,,,wahLKl,6250,Tu abuela.
 12396,jzd,Xñaabíida'lu'.,,,Your grandmother.,,,,,J9opNs,6250,Tu abuela.
-12402,jzd,Nà' xhuuni'.; Nà' xhú'ni'.,,,Arm that cannot be stretched. / Hand with six fingers (polydactyl).,,,,,gwKopv,6252,Brazo engarrotado. / Mano con seis dedos (polidáctil).
+12402,jzd,Nà' xhuuni'; Nà' xhú'ni'.,,,Arm that cannot be stretched. / Hand with six fingers (polydactyl).,,,,,gwKopv,6252,Brazo engarrotado. / Mano con seis dedos (polidáctil).
 12405,jzd,Òra guiababe lu nà'be.,,,When one falls on one's arm.,,,,,rycbHv,6252,Cuando se cae uno en el brazo.
 12406,jzd,Nà' maní' chuga.,,,The front legs of a beetle.,,,,,ba8RwX,6252,Patas delanteras del escarabajo.
 12416,jzd,Lu nà'ni para (gu)inaazú'.,,,Handle to grab it (ex. a wrench).,,,,,89LSrQ,6252 ; 7051,Mango para que la agarres (ej. la llave de tuercas).
-12419,jzd,Na'lu'.; Nou'.,,,Your hand.,,,,,TAWsFP,6252,Tu mano.
+12419,jzd,Na'lu'; Nou'.,,,Your hand.,,,,,TAWsFP,6252,Tu mano.
 12420,jzd,Gupa nà'lu' sicàsicà ruaalu'.,,,Watch your hand like you watch your mouth.,,,,,xc0Re5,6252,Cuida tu mano como a tu boca.
 12426,jzd,Zuba nana ndaani' guixhe.,,,The grandma is sitting in the hammock.,,,,JLC;RGL;RLC,EYXH1M,6253,La abuela está sentada en la hamaca.
 12430,jzd,Má nabezànè.,,,They live together (in cohabitation).,,,,EJG,PT5FpO,6259,Viven juntos (en concubinato).
@@ -8269,7 +8269,7 @@ B: ¡A poco!"
 12660,jzd,Ti naaba'sì guuni'na' laabe' xcaadxi'.,,,Just lean on (pressure) him a little more.,,,,,De3PC1,6495,Recárgate sobre él  (presiónalo) un poquito más.
 12661,jzd,Ti naaba'sì.,,,Only one piece.,,,,,ZBg0bH,6495,Un pedazo nomás.
 12663,jzd,Naaba huiini'sì.,,,Just a little graze.,,,,,ieWJPn,6495,Un rozoncito nomás.
-12665,jzd,Naba huiini'sì.; Stí naaba'sì.,,,A tiny bit; Just a tiny bit more.,,,,,ho5E1Y,6495,Tantito nada más.; Otro tantito nada más.
+12665,jzd,Naba huiini'sì; Stí naaba'sì.,,,A tiny bit; Just a tiny bit more.,,,,,ho5E1Y,6495,Tantito nada más; Otro tantito nada más.
 12667,jzd,Naaba' huiini'sì.,,,Just a little.,,,,,H75aIm,6495,Tantito nomás.
 12668,jzd,Ti binnì naadi'.,,,A fat and sticky person.,,,,,9PBwi1,6496,Una persona gorda y pegajosa.
 12669,jzd,Naadi' guichaique Ròsa.,,,Rosa's hair is matted.,,,,,VR32CA,6496,Trae pegosteoso el cabello Rosa.
@@ -8338,11 +8338,11 @@ B: ¡A poco!"
 12842,jzd,Zí zabè neza ndaani' guidxi  neza.,,,He was headed into town.,,,,,fBhqiI,6609,Caminaba rumbo al pueblo.
 12850,jzd,Neza (famìlia) bixhozé'.,,,My father's family.,,,,,z6CnoR,6609,Familia de mi papá.
 12851,jzd,Neza (famìlia) jñaà'.,,,My mother's side of the family.,,,,,8tcOgj,6609,Del lado de la familia de mi mamá.
-12855,jzd,Ti neza guendare'.; Ti neza guendaró.,,,A round of drinks.; A serving of food (served at traditional celebrations).,,,,,huXuJI,6609,Una tanda de bebidas.; Una tanda de botanas.
+12855,jzd,Ti neza guendare'; Ti neza guendaró.,,,A round of drinks; A serving of food (served at traditional celebrations).,,,,,huXuJI,6609,Una tanda de bebidas; Una tanda de botanas.
 12859,jzd,(X)neza bixhozé' racà laabe.,,,He's my family by way of my father (ex. half brother).,,,,,LwpwEh,6610,Por mi papá ya es mi familia (ej. medio hermano).
 12860,jzd,"Rugani neza luni lá, ne neza decheni.",,,Cut in the front and in the back.,,,,,WGBI1S,6611 ; 6616,Corta por el derecho y por el revés.
 12866,jzd,Neza lu yoocà/què.,,,In front of the house.,,,,,btHuLE,6616,En frente de la casa.
-12867,jzd,Neza lu yoocà.; Neza lu yooquè.,,,In front of the house.,,,,,9XY1Nl,6616,En frente de la casa.
+12867,jzd,Neza lu yoocà; Neza lu yooquè.,,,In front of the house.,,,,,9XY1Nl,6616,En frente de la casa.
 12868,jzd,Bitiee nezalu gui'chi'di'.,,,Draw on the front of this paper.,,,,,HXmbwR,6616,Pinta en el anverso de este papel.
 12870,jzd,Neza lu sierra.,,,One of the sides of a saw (the one seen by the user).,,,,,uWPeJz,6616,Un lado del serrucho (el que está viendo uno).
 12871,jzd,Guridxi nezalu jñoou'.,,,Sit still in the presence of your mother.,,,,EJG;JLC;RLC,fmAMaB,6616,Siéntate quieto en presencia de tu madre.
@@ -8401,14 +8401,14 @@ B: ¡A poco!"
 12956,jzd,"Quí rinabá' diá' gacá' neú' naa lii lá, nin bi'chi'lu'.",,,I am not asking you or your brother to help me.,,,,,oeGcum,6749,"No te pido que me ayudes, ni tampoco a tu hermano."
 12957,jzd,"Nin nè nguè ni bizaacà'lu Fàn, qué ñúu xpiaani'.",,,Not even after what happened to him did Juan learn his lesson.,,,,,pfif+B,6749,Ni con eso que le sucedió a Juan aprende.
 12958,jzd,"Quí rinabá'diá' mànu, nin lii, nin bi'chi'lu'.",,,"I am not asking to lend me a hand, not to you, not to your brother.",,,,JLC;RGL;RLC,dK5aSw,6749,"No les pido que me den la mano, ni a tí ni a tu hermano."
-12959,jzd,Nin chìxte.; Nin chìste.,,,Nothing special.,,,,EJG;JLC;ND;RGL;RLC,gcuO1b,6749,Sin chiste.
+12959,jzd,Nin chìxte; Nin chìste.,,,Nothing special.,,,,EJG;JLC;ND;RGL;RLC,gcuO1b,6749,Sin chiste.
 12961,jzd,Nin laabe nin naa.,,,Neither he nor I.,,,,EJG;RLC,XwRdOX,6749,Ni él ni yo.
 12975,jzd,Nisa rindani.,,,Spring water.,,,,,d/O9Za,6763,Agua que nace (ej. de un manantial).
 12976,jzd,Nisa lagùna.,,,Lagoon water.,,,,,2Fa5I3,6763,Agua de laguna.
 12977,jzd,Nisa canèla.,,,Water infused with cinnamon.,,,,,aM9brg,6763,Agua de canela.
 12978,jzd,Nisa guiigu'.,,,River water.,,,,,gLrXLZ,6763,Agua de río.
 12980,jzd,Nisa bizè.,,,Well water.,,,,,0+HEGY,6763,Agua de pozo.
-12981,jzd,Cùzú nisa.; Cuzínisa.,,,He is sweating.,,,,RGL,kAMXm6,6763,Está sudando.
+12981,jzd,Cùzú nisa; Cuzínisa.,,,He is sweating.,,,,RGL,kAMXm6,6763,Está sudando.
 12984,jzd,De cà nisabacaanda' ruaa.,,,He has drool around the mouth (because he fell asleep).,,,,,e3ihai,6768,Tiene baba en la boca (porque se quedó dormido).
 12989,jzd,Cuìbe ndaani' nisadxaà.,,,Let her (the woman recovering from giving birth) sit in warm water.,,,,,lpTqMf,6780,Que se siente en agua tibia (la señora recién parida).
 12990,jzd,Nanìxè biree nisaguiiña'bichooxhè' xtinné'.,,,My tomato salsa came out good.,,,,,3wab4c,6787,Salió buena mi salsa de jitomate.
@@ -8641,7 +8641,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 13417,jzd,Puènte de guie.,,,Stone bridge.,,,,,dBPAjx,7205,Puente de piedra.
 13418,jzd,Puènte de concrètu.,,,Concrete bridge.,,,,,s4klzR,7205,Puente de concreto.
 13419,jzd,Puente de cemèntu.,,,Cement bridge.,,,,,U/ZeX6,7205,Puente de cemento.
-13420,jzd,Puènte de yaga.; Cuènte de yaga.,,,Wooden bridge.,,,,,A/8FV5,7205,Puente de madera.
+13420,jzd,Puènte de yaga; Cuènte de yaga.,,,Wooden bridge.,,,,,A/8FV5,7205,Puente de madera.
 13421,jzd,Puertá' de guiiba'.,,,Metal door.,,,,,uKT1So,7206,Puerta de metal.
 13422,jzd,Puertá' de yaga.,,,Wooden door.,,,,,yd8SmQ,7206,Puerta de madera.
 13423,jzd,Puertá' de chupà ndaga.,,,Two-leaf door.,,,,,tUfTLm,7206,Puerta de dos hojas.
@@ -8665,7 +8665,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 13453,jzd,Rietecà riete huèra (gu)irà' dxi.,,,She's been talking and talking about the blond one all day.,,,,,JEzAOD,7225,Está hable y hable de la güera todo el día.
 13464,jzd,Ra ricaàca'.,,,Where they get (something).,,,,,jXyMQX,7226,Donde agarran.
 13465,jzd,Ra ricaàquè.,,,Where one grabs it.,,,,,1NnFNv,7226,Donde lo agarra uno.
-13469,jzd,Ra laa.; Na nalaa.,,,Where it's broken.,,,,,9gumJv,7226,Donde está roto.
+13469,jzd,Ra laa; Na nalaa.,,,Where it's broken.,,,,,9gumJv,7226,Donde está roto.
 13471,jzd,Racàcà.,,,Just there.,,,,,wSnZhN,7226,Ahí nomás.
 13472,jzd,Raquècà.,,,There.,,,,,cxoM0p,7226,Allá mismo.
 13474,jzd,Ra ti lugár.,,,In a place.,,,,,ZZH8GS,7226,En un lugar.
@@ -8688,7 +8688,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 13520,jzd,Ràza bi'cu' huala'dxi'.,,,Mixed breed dog.,,,,,VMDvfU,7327,Perro mestizo.
 13524,jzd,Ti ràtu huiini'sì.,,,Just a little while.,,,,,UMIJHT,7330,Un ratito nomás.
 13525,jzd,Ti ràtu.,,,A while.,,,,,nRDGXW,7330,Un rato.
-13526,jzd,Xtí ràtu.; Stí ràtu.,,,In a bit.,,,,,z7rpZp,7330,Al rato.
+13526,jzd,Xtí ràtu; Stí ràtu.,,,In a bit.,,,,,z7rpZp,7330,Al rato.
 13527,jzd,ràu' ràu' ruutu' mulìnu xuba'.,,,ràu' ràu' the mill grinds the corn.,,,,,O6RnIC,7331,ràu' ràu' muele el molino maíz.
 13528,jzd,Ràu' ràu' rixidxi mulìnu òra má cayúutu xubá'.,,,Ràu' ràu' goes the mill when grinding corn.,,,,,9hCzc0,7331,Ràu' ràu' suena el molino cuando se muele el maíz.
 13529,jzd,ràu' ràu' rixidxi mulìnu gueta òra má cayúutu' cùba.,,,ràu' ràu' goes the tortilla mill when it crushes the nixtamal.,,,,,P3DrhV,7331,ràu' ràu' suena el molino para tortilla cuando está moliendo el nixtamal.
@@ -8745,8 +8745,8 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 13616,jzd,Má quí riete ndaani'be.,,,She doesn't get (her period) anymore (i.e. she's in menopause).,,,,,x8BEER,7396,Ya no le baja (i.e. ya está en la menopausia).
 13618,jzd,Xcòla ripi.,,,Docked tail (of a dog).,,,,,cYqKwD,7397,Rabo cortado (de perro).
 13620,jzd,Narirí' ba'du' nguiiucà.,,,That young man is untamed/wild.,,,,,u6IMyu,7398 ; 7399,Ese muchacho es cimarrón.
-13623,jzd,Yoo ró'.,,,Depot.; Large house.,,,,,RfXRF4,7401,Bodega.; Casa grande.
-13624,jzd,Nisa ró'.,,,A lot of water.; Abundant water.,,,,,NL56bD,7401,Mucha agua.; Agua abundante.
+13623,jzd,Yoo ró'.,,,Depot; Large house.,,,,,RfXRF4,7401,Bodega; Casa grande.
+13624,jzd,Nisa ró'.,,,A lot of water; Abundant water.,,,,,NL56bD,7401,Mucha agua; Agua abundante.
 13625,jzd,Bicuini ró'.,,,Thumb.,,,,,RrFOGk,7401,Dedo pulgar.
 13626,jzd,Ti binnìró'.,,,A big person.,,,,,9FHCoS,7401,Una persona grande.
 13633,jzd,Bata ròncha naca.,,,A big wheal appeared.,,,,,Dtt0tq,7404,Se hizo una roncha grande.
@@ -8765,10 +8765,10 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 13664,jzd,Gui'chi' òra (g)ireza sicarì' rré' rré'.,,,"When paper rips, it goes rré' rré'.",,,,,ZFyIHO,7439,El papel cuando se rompe hace rré' rré'.
 13666,jzd,rré' rré' (g)urezani.,,,It tore with a rré' rré'.,,,,,QwoVFJ,7439,"ré' rré', se desgarró."
 13667,jzd,rré' rré' (g)ureza lari.,,,The clothes ripped with a rré' rré'.,,,,,mnzc4d,7439,rré' rré' se desgarró la ropa.
-13670,jzd,Ñee rìreempà'.; Ñeexhondà.,,,With a crooked foot.,,,,,DRmBfS,7441,De pie chueco.
+13670,jzd,Ñee rìreempà'; Ñeexhondà.,,,With a crooked foot.,,,,,DRmBfS,7441,De pie chueco.
 13673,jzd,"Má bidié' jmá reènquè', quí guidxelá' dia'ni.",,,"I've already run around many times, I don't find it.",,,,,L4jE1n,7442,"Ya dí más vueltas, no le encuentro."
 13674,jzd,Chígudié' ti reènquè' chérì'.,,,I'm going to go take a stroll around here.,,,,,DEBl9O,7442,Voy a dar una vuelta por aquí.
-13675,jzd,Xtalè reènquè'.; xtalè rieènquè'.,,,S/he is running around (because s/he's busy),,,,,/pQnBs,7442,Da mucha vuelta (por estar atareada).
+13675,jzd,Xtalè reènquè'; xtalè rieènquè'.,,,S/he is running around (because s/he's busy),,,,,/pQnBs,7442,Da mucha vuelta (por estar atareada).
 13676,jzd,Bigarii ribidxi'a rínːː.,,,The cicada goes rínːː.,,,,,MXs/oZ,7446,La chicharra grita rínːː.
 13677,jzd,Cadxá rii de nisa.,,,The pitcher is filling with water.,,,,,DhAFgz,7448,Se está llenando el ánfora de agua.
 13678,jzd,Rrr rixidxi raca dxà' rii xtì Fán de nisa.,,,When Juan fills the clay pot with water it sounds rrr.,,,,EJG,AY0cw+,7448,Cuando Juan llena la ánfora de agua suena rrr.
@@ -8823,7 +8823,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 13792,jzd,Ribisa.,,,S/he steps back,,,,,t/ZMY1,7544,Retrocede.
 13794,jzd,Ribisa.,,,He walks backwards.,,,,,xQrZKq,7544,Camina hacia atrás.
 13795,jzd,Ra'ta'sa.,,,S/he leans back.,,,,,yItB0o,7544,Se inclina hacia atrás.
-13796,jzd,Ruxidxìsa.; Ruxidxì sa.,,,S/he laughs boisterously.; He laughs with a loose jaw (i.e. opens mouth very wide).,,,,,eRuCaB,7544,Se ríe a mandíbula batiente.; Se ríe a mandíbula batiente.
+13796,jzd,Ruxidxìsa; Ruxidxì sa.,,,S/he laughs boisterously; He laughs with a loose jaw (i.e. opens mouth very wide).,,,,,eRuCaB,7544,Se ríe a mandíbula batiente; Se ríe a mandíbula batiente.
 13797,jzd,Sa binnìhuatìbe.,,,"He's stupid, same as him.",,,,,MnVAUT,7545,El tonto igual que él.
 13798,jzd,Sa bindxabá'be.,,,A devil just like him.,,,,,2fTzYd,7545,Un diablo igual que él.
 13799,jzd,Sa binnìgüe'.,,,His drinking equal.,,,,,uC6fN7,7545,Su compinche ebrio.
@@ -8918,7 +8918,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 13954,jzd,Siádo' guie'rú'.,,,Early at dawn.,,,,,jKCN3G,7708,En la mañanita. / Al amanecer.
 13955,jzd,Siádo'ro'.,,,Very early.,,,,,2TRQYA,7708,Tempranito.
 13956,jzd,Guè'lu' laa siádo' guie' rú'.,,,Take it early at dawn.,,,,,g8ISOi,7710,Te lo tomas tempranito en la madrugada.
-13957,jzd,Laya sièrra.; Laya sièrra.,,,Saw teeth.; Teeth on a saw.,,,,,YyvBvK,5725 ; 7711,Dientes del serrucho.; Dientes del serrucho.
+13957,jzd,Laya sièrra; Laya sièrra.,,,Saw teeth; Teeth on a saw.,,,,,YyvBvK,5725 ; 7711,Dientes del serrucho; Dientes del serrucho.
 13958,jzd,Ruaa sierra.,,,Sharp edge of a saw.,,,,,s9KJ4Y,7711,Filo de la sierra.
 13959,jzd,Neza lu.,,,On the side of the saw with which one works.,,,,,uxU8OI,7711,Por el lado del serrucho con el que se trabaja.
 13961,jzd,Neza deche sierra.,,,The back of the saw.,,,,EJG;JLC;ND;RGL;RLC,AW1g5p,7711,El dorso de la sierra.
@@ -8971,7 +8971,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14045,jzd,Gandè.,,,Twenty (20).,,,,,h5yIYH,7792,Veinte (20).
 14047,jzd,Tapàdu de benda.,,,Fish stew.,,,,,p13OZo,7798,Tapado de pescado.
 14048,jzd,Tapàdu de bere.,,,"Chicken stew (made with garlic, salt, onions, tomato, potatoes, oregano and clove).",,,,,3vCNIP,7798,"Tapado de pollo (guisado con ajo, sal, cebolla, tomate, papas, orégano y clavo)."
-14052,jzd,Raca te.; Cà be.,,,It already has mold.,,,,,Nlwxtm,7807,Ya tiene moho.
+14052,jzd,Raca te; Cà be.,,,It already has mold.,,,,,Nlwxtm,7807,Ya tiene moho.
 14053,jzd,Cà xte'.,,,Mold has set in (and that's why it has become grayish).,,,,,ZjfYew,7807,Se pegó el moho (y por eso está grisáceo).
 14057,jzd,Iqueyoo de tèja.,,,Tiled roof.,,,,,vb02DL,7811,Techo de teja.
 14063,jzd,Nànnà pà raa guiaànà' tèla nde ngà ya'.,,,Who knows where you're going to leave your virginity (scolding from mother to daughter).,,,,,l/TF0p,7820,Quién sabe a dónde vas a ir a dejar la virginidad (regaño de madre a hija).
@@ -9012,7 +9012,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14139,jzd,"De tiicà naga, de tiicà naga, pà quitú' naa, gunnàga.",,,"See you later, see you soon, take care, this isn't a joke!",,,,,I3+pE2,7869,"Hasta luego, hasta pronto, ¡que te cuides, que no es juego!"
 14150,jzd,"Pà guzíguendaneú' naa, zuné' (gu)in tiicàsì guinabá'lu'.",,,If you accept me I'll do anything you ask of me.,,,,,IScQOO,7869,Si tú me aceptas haré cualquier cosa que me pidas.
 14151,jzd,Tù tiicà zandà guiní' didxazá pà gacá'la'dxi'.,,,"Anyone could speak didxazá, if they put their mind to it.",,,,,vM5Nub,7869,"Cualquiera podrá hablar didxazá, si se lo propone."
-14152,jzd,Bia'tiicà'.; Bia'tiisì'.,,,Whichever. / However much.,,,,,xknPMh,7870,Lo que sea. / Cuanto sea.
+14152,jzd,Bia'tiicà'; Bia'tiisì'.,,,Whichever. / However much.,,,,,xknPMh,7870,Lo que sea. / Cuanto sea.
 14156,jzd,Dxàtiìcù.,,,Full to the brim.,,,,,tzOEHw,7872 ; 8284,Lleno hasta el copete.
 14157,jzd,Ticà ra què (gu)idú'ya' nuù.,,,See you then.,,,,,lFgDsI,7873,Hasta entonces nos vemos.
 14160,jzd,tilin tilin ruxhidxi Fán yaga le' xtì'.,,,Juan makes the wooden fence go tilin tilin.,,,,,3kTLPu,7875,tilin tilin hace sonar Juan su cerca de madera.
@@ -9037,7 +9037,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14198,jzd,Tobisì racaca'.,,,"They are one and the same (expression used to criticize two or more people who have joined forces to oppose someone, usually unfairly).",,,,,80HhK+,7920,Son igualitos (adversativa que indica que dos o más personas se unen en contra de otra).
 14199,jzd,Tobisì nuù ca' binnìcà.,,,These people are united.,,,,,jpeSCE,7920,Está unida esta gente.
 14200,jzd,Nuùca' tobisì.,,,They're united.,,,,,wE0bOw,7920,Están unidos.
-14207,jzd,Racaca' tobisì.; Nuùca' tobisì.,,,They are united.,,,,,rVDi8i,7920,Están unidos.
+14207,jzd,Racaca' tobisì; Nuùca' tobisì.,,,They are united.,,,,,rVDi8i,7920,Están unidos.
 14208,jzd,Má nuùca'be tobisì.,,,They're together now.,,,,,Jut1r2,7920,Ya están juntos.
 14210,jzd,Tobilusì yaga.,,,Flat piece of wood.,,,,,OD4ypg,7922,Madera plana.
 14211,jzd,Tobilucha xiiñi' Gabi.,,,"Gaby's one and only child (with no possibility of there being any other children, ex. outside of the marriage).",,,,,4ov/eK,7929,"La única hija de Gaby (no hay posibilidad de más, ej. no hay más hijos fuera del matrimonio)."
@@ -9074,7 +9074,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14264,jzd,Tùtiicà maní' riuula'dxi' gabrièla.,,,Gabriela likes any animal.,,,,,rXIoxW,7978,Cualquier animal le gusta a Gabriela.
 14274,jzd,Tù laa chí(g)udíu'ni.,,,To whom are you giving them to.,,,,,/aP82+,7978,A quién se lo vas a dar.
 14275,jzd,Naa guuyá' tù gudi'é'ni.,,,I'll see who I'll give it to.,,,,,/1rK3C,7978,Yo veré a quién se lo doy.
-14280,jzd,Tù ndí'.; Tuù ndì'.,,,Who is it?,,,,,w5/t93,7978,¿Quién es?
+14280,jzd,Tù ndí'; Tuù ndì'.,,,Who is it?,,,,,w5/t93,7978,¿Quién es?
 14291,jzd,"Tù tiìsì' riguiidxì' lá, tù tiìsì' rudii bixidú'.",,,"He hugs anyone, he kisses anyone.",,,,EJG,kY35Qb,7982,"A cualquiera abraza, a cualquiera le da beso."
 14292,jzd,Bi'cu' tùbi.,,,Dog with a single testicle.,,,,,u2XRhV,7983,Perro de un solo testículo.
 14293,jzd,Nguiiu tùbi.,,,A man with only one testicle.,,,,,+R6AP/,7983,Hombre de un solo testículo.
@@ -9082,7 +9082,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14295,jzd,Tùbu guie.,,,Concrete water pipe (for public water systems).,,,,RLC,QzX3a9,7984,Tubo de concreto (para conducción de agua pública).
 14296,jzd,(Na)tùncube de nà'be nachucu.,,,"She is maimed in one hand, it is (cut) short.",,,,,cnBeaB,7987,"Está manca de una mano, la tiene corta."
 14297,jzd,Xtúbiza.,,,Next year.,,,,,tsuncf,7994,Al otro año.
-14299,jzd,Tubi.; Tobi.,,,One.,,,,,Ii8KQp,7994,"Un, uno."
+14299,jzd,Tubi; Tobi.,,,One.,,,,,Ii8KQp,7994,"Un, uno."
 14301,jzd,Má gu'gui' nisa òra candáabi nisanda': tucu tucu tucu.,,,When the water is hot it goes tuku tuku tuku.,,,,,tuhryR,7995,"Cuando está caliente el agua: tuku tuku tuku""."
 14302,jzd,Candábidutu lá tucu tucu tucu nuùni.,,,"The water is boiling, tucu tucu tucu.",,,,,JPXOLI,7995,"Está hirviendo el agua, tucu tucu tucu."
 14304,jzd,Tambór rixidxi tum tum.,,,The drum goes tum tum.,,,,,VPEI4i,7997,El tambor suena tum tum.
@@ -9109,7 +9109,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14342,jzd,Òra gudíi hipu úp úp úp.,,,When getting the hiccups (one goes) úp úp úp.,,,,,E9QgQo,8033,Cuando dió hipo úp úp úp.
 14343,jzd,Úp úp úp na Fán tí má caxùdxi.,,,Úp úp úp says John who is getting drunk.,,,,,KwiHrR,8033,Úp úp úp dice Juan porque se está emborrachando.
 14345,jzd,Ùlsera ruaa ladxido'be.,,,Ulcer in the mouth of her stomach.,,,,,Iqhlt+,8037,Úlcera en la boca de su estómago.
-14346,jzd,Para gaxhá'ni clàvu.; Para gaxhá'ni clàvu.,,,(The hammer claw) for removing nails.; (The claw of the hammer) for removing nails.,,,,,qg0+Hy,3477 ; 8038,(La uña del martillo) para sacar el clavo.; (La uña del martillo) para sacar el clavo.
+14346,jzd,Para gaxhá'ni clàvu; Para gaxhá'ni clàvu.,,,(The hammer claw) for removing nails; (The claw of the hammer) for removing nails.,,,,,qg0+Hy,3477 ; 8038,(La uña del martillo) para sacar el clavo; (La uña del martillo) para sacar el clavo.
 14355,jzd,Dxàhuaahua' xuba luguiaa.,,,There is abundant corn in the market.,,,,,bAOmyQ,8056,Abunda (hay mucho) el maíz en el mercado.
 14357,jzd,Huáu huáu riduxhu bi'cu' Fán ra lidxi Fàna.,,,Huáu huáu barks Juan's dog in Juana's house.,,,,RLC,ObuHW2,8059,Huáu huáu ladra el perro de Juan en casa de Juana.
 14358,jzd,Ca' huàbi.,,,The Huave people.,,,,,55EPMT,8060,Los huaves.
@@ -9125,8 +9125,8 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14371,jzd,Má huadxi beedà'.,,,It was already late when s/he arrived.,,,,,F1mVSD,8067,Ya tarde llegó.
 14372,jzd,Bi'ni' dxiiña' de huadxi.,,,He worked until late.,,,,,3VQgh1,8067,Trabajó hasta tarde.
 14373,jzd,Binnì hualá'dxi'.,,,A person who is native to a given place.,,,,,CDx/62,8068,Persona originaria de un lugar.
-14374,jzd,Binnihuala'dxi'.; Binnì gulasá'.,,,"Indigenous, Native peoples; Inhabitants of our hometowns.",,,,ND,izGcMe,8068,Indígena; Gente nativa; Habitantes de nuestros pueblos originarios.
-14376,jzd,Huandì'pe'.,,,Truly.,,,,,93M7LL,8070,Ciertamente.; Verdaderamente.
+14374,jzd,Binnihuala'dxi'; Binnì gulasá'.,,,"Indigenous, Native peoples; Inhabitants of our hometowns.",,,,ND,izGcMe,8068,Indígena; Gente nativa; Habitantes de nuestros pueblos originarios.
+14376,jzd,Huandì'pe'.,,,Truly.,,,,,93M7LL,8070,Ciertamente; Verdaderamente.
 14377,jzd,Binnì huaniìsì'.,,,Elderly person.,,,,,ssZTGj,8071,Gente mayor.
 14378,jzd,Nguiiu huaniìsì'.,,,An elderly man.,,,,,0ZK5Fm,8071,Un señor mayor.
 14379,jzd,Gunaa huaniìsì'.,,,A elderly woman.,,,,,xmu396,8071,Una señora mayor.
@@ -9220,7 +9220,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14499,jzd,Biree yaandè' xquipí'be fuèra.,,,Her belly button popped out (due topregnancy).,,,,,BlukB3,8189,Se le salió el ombligo (ex. por embarazo).
 14501,jzd,Cayána xquixhí'.,,,Urinating hurts.,,,,,ME4eNO,8195,Le arde al orinar.
 14502,jzd,Xcòla novia.,,,Train of the bride('s dress).,,,,JLC;RGL;RLC,KWRbZH,8197,Cola (del vestido) de la novia.
-14503,jzd,Xcòla maní'.,,,Horse tail.; Pony tail.,,,,EJG,CsIjER,8197,Cola de caballo.
+14503,jzd,Xcòla maní'.,,,Horse tail; Pony tail.,,,,EJG,CsIjER,8197,Cola de caballo.
 14504,jzd,Xcòla beenda'.,,,Snake tail.,,,,EJG;RGL,N6uxCK,8197,Cola de serpiente.
 14505,jzd,Xcòla bendabuaa.,,,Shrimp tail.,,,,,4Xc8YT,8197,Cola de camarón.
 14506,jzd,Nuù xcooco'.,,,The hen is broody.,,,,,q+lUFC,8198,Está culeca la gallina.
@@ -9238,7 +9238,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14532,jzd,Xprìmuca'(be).,,,His (male) cousins.,,,,,erteGp,8250,Primos suyos.
 14533,jzd,Biaa xpia' ngà.,,,Look how s/he is.,,,,,NrodTt,8252,Mira su forma de ser.
 14534,jzd,Gudi'di' stalè dxi.,,,Many days went by.,,,,,+tQxJu,8253,Pasaron muchos días.
-14535,jzd,Xtalè dxi.,,,Many days.; A long time.,,,,,WZkv5Y,8253,Muchos días.; Mucho tiempo.
+14535,jzd,Xtalè dxi.,,,Many days; A long time.,,,,,WZkv5Y,8253,Muchos días; Mucho tiempo.
 14536,jzd,Xtalè binnì.,,,Crowd.,,,,,/O7Z3p,8253,Gentío.
 14537,jzd,Má xtalè.,,,Much more.,,,,,P27CuD,8253,Mucho más.
 14539,jzd,Xtalè reènquè'.,,,S/he's running around.,,,,ND,Bk2rsn,8253,Da mucha vuelta (por estar atareada).
@@ -9246,10 +9246,10 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14544,jzd,Xtí beeù(cà).,,,The other (next) month.,,,,,nnHFZg,8255,El otro (próximo) mes.
 14547,jzd,Xtí gunaa.,,,Another woman.,,,,,hT+cAl,8255,Otra mujer.
 14549,jzd,Xtí nguiiu.,,,Another man.,,,,EJG,2tn8Yn,8255,Otro hombre.
-14551,jzd,Xtí viáje.,,,Again.; Another time.,,,,,k41eQ8,8255,Otra vez.
+14551,jzd,Xtí viáje.,,,Again; Another time.,,,,,k41eQ8,8255,Otra vez.
 14552,jzd,Xtí ràtu.,,,Later.,,,,,w/9Pui,8255,Al rato.
-14580,jzd,Xtì'(ca)nu.; Stì'(ca)nu.,,,It's ours.,,,,,VyLns/,8257,(Es) de nosotros.
-14592,jzd,Xtica'.; Xticabe.,,,Theirs.,,,,EJG;JLC;ND,t7oZcx,8257,De ellos/as.
+14580,jzd,Xtì'(ca)nu; Stì'(ca)nu.,,,It's ours.,,,,,VyLns/,8257,(Es) de nosotros.
+14592,jzd,Xtica'; Xticabe.,,,Theirs.,,,,EJG;JLC;ND,t7oZcx,8257,De ellos/as.
 14594,jzd,"--Ñee xti' Màna laridi' lá
 --Ya, xti'ni.",,,"--Are these clothes Mana's? 
 --Yes, they're hers.",,,,EJG,42x2yp,8257,"--¿Es de Mana esta ropa? 
@@ -9276,7 +9276,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14624,jzd,Xhaba ladi beenda'.,,,Fish scale.,,,,,vIMDcV,8300,Escama de pescado.
 14625,jzd,Xhagapuupu'.,,,Plump-cheeked.,,,,JLC;RGL;RLC,FLNm9Z,8302,Cachetón.
 14626,jzd,Xhagateedè'.,,,Wrinkles around the cheeks.,,,,,eqRNEu,8302,Arrugas en los cachetes.
-14627,jzd,Xhiaga huiini'.,,,Nephew.; Young grandchild.,,,,,+CYTSP,8306,Sobrinito.; Nieto chiquito.
+14627,jzd,Xhiaga huiini'.,,,Nephew; Young grandchild.,,,,,+CYTSP,8306,Sobrinito; Nieto chiquito.
 14628,jzd,"Hector lá, xhiaga ta Toño laa.",,,Hector is Mr. Toño's grandchild.,,,,,B09ZbO,8306,"Héctor, es el nieto del señor Toño."
 14629,jzd,Cayátixhie' ba'du' huiini'.,,,The child is suffocating (because s/he can't breath properly).,,,,,aynD9D,8307,Se está ahogando el niñito (porque no puede respirar bien).
 14630,jzd,Ratixhie' ba'du'.,,,The child suffocates (ex. from so much crying).,,,,,PhsiTy,8307,Se asfixia el niño (ej. de tanto llorar).
@@ -9347,14 +9347,14 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14718,jzd,Bendayaagui'.,,,Oven-cooked fish.,,,,,nDurLs,8388,Pescado horneado.
 14721,jzd,Ra riaapa' biaani'.,,,Where the wake is held.,,,,,LgeR+9,8390,Donde se lleva a cabo la velación.
 14722,jzd,Yannadxi nuù chonnà yaapa'huiì xtì' binnì gupà dèngue.,,,"Today, there are three vigils for people that had dengue.",,,,,xBbnUz,8391,Hoy hay tres velorios de gente que tuvo dengue.
-14723,jzd,Chuùdu ra yapa huiì (xtì Fán).; Chuùdu ti yapa huiì (xtì Fán).,,,We're going to the wake (of Juan).,,,,,hjDeAU,8391,Nos vamos al velorio (de Juan).
+14723,jzd,Chuùdu ra yapa huiì (xtì Fán); Chuùdu ti yapa huiì (xtì Fán).,,,We're going to the wake (of Juan).,,,,,hjDeAU,8391,Nos vamos al velorio (de Juan).
 14724,jzd,Yaca do'sì nindá Fán Fàna nè Pèdru.,,,Juan was very close to getting to Pedro and Juana.,,,,,D1GSoQ,8393,Muy cerquita estuvo Juan de llegar a Pedro y a Juana.
 14725,jzd,Má yacado' guilúxe dxiiña'dí'.,,,Work is almost over.,,,,,EcL8oe,8393,Ya mero acaba el trabajo.
 14726,jzd,Má yaca guiuùnù.,,,Soon we will meet again.,,,,,6goxKU,8393,Ya mero nos volvemos a reunir.
 14727,jzd,Yaca do' niábabe.,,,He very nearly fell.,,,,,uNQRSC,8393,Por poco y se cae él.
 14728,jzd,Ye'chu' ti manguèra lu ti birungù.,,,There is a hose coiled on top of a trunk.,,,,,jjB+KO,8394,Está enrollada una manguera sobre un tronco.
 14738,jzd,Mòdu ribidxiaa tìgre sicarì': yá̰a̰á̰̀u.,,,A tiger roars like this yá̰a̰á̰̀u.,,,,,3NLxUw,8406,Un tigre grita como así yá̰a̰á̰̀u.
-14745,jzd,"Yà' ziaba, yà' qué  ziaba.; Yà' ziaba, yà' quí ziaba.",,,He's about to fall (but trying not to).,,,,,RVPXZ1,8410,Como que se cae y no se cae.
+14745,jzd,"Yà' ziaba, yà' qué  ziaba; Yà' ziaba, yà' quí ziaba.",,,He's about to fall (but trying not to).,,,,,RVPXZ1,8410,Como que se cae y no se cae.
 14746,jzd,Yà' laa lá biniti guirà' xpuèltu.,,,How did he manage to lose all his money?,,,,,qYHs1q,8411,Cómo fue a perder todo su dinero.
 14747,jzd,Da nè nà' ti yàbe gacá'ni tobi sì medìda.,,,Give a wrench with a fixed setting.,,,,,tss0lR,8412,Dame una llave de una sola medida.
 14748,jzd,Lu nà'.,,,Handle (of a wrench).,,,,,dTQvxN,8413,Mango (de la llave de tuercas).
@@ -9401,7 +9401,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14818,jzd,Yébié' yoo.,,,I went to (and came back from) Juchitán.,,,,JLC;RLC,4ol3cw,8493,Ya fuí a (y regreso de) Juchitán.
 14819,jzd,Chaá' ra yoo.,,,I'm going home.,,,,EJG;JLC;ND;RLC,0Vkl9t,8493,Voy a casa.
 14820,jzd,Yoo de làmina.,,,Tin roof.,,,,JLC;ND;RLC,Jq7MQm,8493,Techo de lámina.
-14821,jzd,Chaá' yoo.,,,I'm going to my homeland.; I'm going home.,,,,,OmdedP,8493,Voy al terruño.; Voy a casa.
+14821,jzd,Chaá' yoo.,,,I'm going to my homeland; I'm going home.,,,,,OmdedP,8493,Voy al terruño; Voy a casa.
 14823,jzd,Padér yóo.,,,Wall of a house.,,,,,0YKfJE,8493,Pared de la casa.
 14829,jzd,Ra yoola'hui'.,,,Municipal building.,,,,,m9Ikza,8503,Palacio municipal.
 14831,jzd,(G)uyaà ra yoo escuèla.,,,I went by the school (ex. to drop of lunch for my child).,,,,,hBq0DR,8506,Fui a la escuela (ej. a dejar la comida del niño).
@@ -9415,8 +9415,8 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14846,jzd,Yùzè yó'xho'.,,,Old cattle.,,,,,yLzKIV,8536,Ganado viejo.
 14848,jzd,Bi'cu yu'ba'.,,,Rabid dog.,,,,,UK8Nra,8543,Perro con rabia.
 14849,jzd,Bi'cu'yu'ba'.,,,Rabid dog.,,,,,naCSQd,8543,Perro rabioso.
-14851,jzd,Candá' yù'.; Candá' yù'.,,,It smells like urine.; It smells like urine.,,,,,y7LMK6,1217 ; 8554,Huele a meados.; Huele a meados.
-14852,jzd,Riuuba' laa de laabe.; Riuuba' Fán de Pèdru.,,,He hurts for him.; What happens to Pedro hurts Juan.,,,,,e1sg2z,8555,Le duele lo de él.; Le duele a Juan lo que le pasa a Pedro.
+14851,jzd,Candá' yù'; Candá' yù'.,,,It smells like urine; It smells like urine.,,,,,y7LMK6,1217 ; 8554,Huele a meados; Huele a meados.
+14852,jzd,Riuuba' laa de laabe; Riuuba' Fán de Pèdru.,,,He hurts for him; What happens to Pedro hurts Juan.,,,,,e1sg2z,8555,Le duele lo de él; Le duele a Juan lo que le pasa a Pedro.
 14853,jzd,Gucuame yuuba'.,,,The animal caught rabies.,,,,,b29dlI,8555,Le dio rabia al animal.
 14854,jzd,Nagá' ti yuuba' deché'.,,,I have pain wedged into my back.,,,,,BPEt/9,8555,Se me metió un dolor en la espalda.
 14855,jzd,Xquendahuara xñaaá' ngà ngà yuuba' xtinné'.,,,"My mother's illness, that's what worries me.",,,,,jaD6+w,8555,"La enfermedad de mi madre, ésa es mi preocupación."
@@ -9426,7 +9426,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14868,jzd,Yuuba' ndaani'be chíguiéte.,,,Abdominal pain because she's about to get (her period).,,,,,VM366Q,8563,Dolor abdominal porque le va a bajar (la regla).
 14869,jzd,Ti yuuba' ndaani'.,,,Colic.,,,,,4x9DDp,8563,Cólico.
 14871,jzd,Bi'ni' yuba ndaani' lii café güéu'.,,,The coffee gave you diarhea.,,,,,lRw1w1,8563,Te dio diarrea el café.
-14872,jzd,Cayúni yuuba' ndaani'.; Cayúni yuuba' ndaani'.,,,S/he has diarrhea.; S/he has diarrhea.,,,,,pVy5z8,8563,Tiene diarrea.; Tiene diarrea.
+14872,jzd,Cayúni yuuba' ndaani'; Cayúni yuuba' ndaani'.,,,S/he has diarrhea; S/he has diarrhea.,,,,,pVy5z8,8563,Tiene diarrea; Tiene diarrea.
 14874,jzd,Yuuba' ovàriu xtì'be.,,,Pain in her ovaries.,,,,,doATvW,8565,Dolor en sus ovarios (por la regla).
 14875,jzd,Gucua yuuba' yaa bidxí'ñee.,,,She got a cramp on her calf muscle.,,,,,sjmCCp,8566,Se le acalambró el camote de la canilla.
 14882,jzd,Zapalu' laacame.,,,You'll take care of the animals.,,,,,9NYZmq,8577,Cuidarás a los animales.
@@ -9437,7 +9437,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14887,jzd,Arádu ziuula'.,,,Long plow.,,,,,y2WPih,8579,Arado largo.
 14888,jzd,Ayúbu ziuula'.,,,A long yoke.,,,,,RPVz1e,8579,Yugo largo.
 14892,jzd,Bi rèsiu zˤmˤ.,,,Strong wind zˤmˤ.,,,,,qBFpg8,8583,Viento fuerte zˤmˤ.
-14894,jzd,Xá za.; Ti za xa.,,,That cloud.; A cloud.,,,,,3j+MB6,8585,Aquella nube.; Una nube.
+14894,jzd,Xá za; Ti za xa.,,,That cloud; A cloud.,,,,,3j+MB6,8585,Aquella nube; Una nube.
 14895,jzd,Gusiguie dxi gueela' cà za guiba'.,,,"During the rainy season, the sky is full of clouds day and night.",,,,,LROU81,8585,"En epoca de lluvias, día y noche está lleno de nube el cielo."
 14896,jzd,Za bihui.,,,Lard.,,,,VC,MYn3lg,8586,Manteca.
 14897,jzd,Chìca zè' sì' za guidxuuni'nè (g)(e)nda ro.,,,Chica went to buy the lard (the oil) to fry the food.,,,,,uSA08H,8586,Chica se fue a comprar la manteca (el aceite) para freír la comida.
@@ -9495,7 +9495,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14962,jzd,Guyé xa.,,,"Leave, it doesn't matter!",,,,JLC,+gEacW,8628,"¡Vete, qué importa!"
 14966,jzd,Maní' xa.,,,What a beast!,,,,,3q3a2Y,8628,¡Qué bestia!
 14968,jzd,Gaxtí' xa.,,,Nothing indeed.,,,,,k+rxtN,8628,"Nada, pues."
-14969,jzd,Xa ba'du'dxaapa' què.; Dxa ba'du' dxaapa' què.,,,That young woman.,,,,,VZRLv9,8628,Aquella muchacha.
+14969,jzd,Xa ba'du'dxaapa' què; Dxa ba'du' dxaapa' què.,,,That young woman.,,,,,VZRLv9,8628,Aquella muchacha.
 14972,jzd,Xá nguiiu'què .,,,So-and-so (to refer to someone whose name is not mentioned).,,,,,V25mOT,8632,Fulano de tal.
 14974,jzd,Xá le'.,,,That fence.,,,,,EPDmne,8632,Aquella cerca.
 14975,jzd,Beedà'nèbe xá guchachí'què.,,,He brought that iguana.,,,,,FGfpFG,8632,Trajo aquella iguana.
@@ -9506,7 +9506,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 14986,jzd,xáhu' xáhu' rixubi deche cue' yaga.,,,xáhu' xáhu' sounds his back on the stick/tree trunk.,,,,,d388yl,8636,xáhu' xáhu' suena la espalda (frotándose) contra el árbol.
 14987,jzd,Cabába xadxita xquie.,,,It itches under the testicles.,,,,EJG;ND,P7JhuD,8641,Le está dando comezón abajo de los testículos.
 14996,jzd,Xadxi.,,,A long time.,,,,,rzir1J,8641,Mucho tiempo.
-15001,jzd,Xalu.; Xalaga.,,,Under the eye.,,,,,glVHXl,8641,Bajo el ojo.
+15001,jzd,Xalu; Xalaga.,,,Under the eye.,,,,,glVHXl,8641,Bajo el ojo.
 15002,jzd,Biaanà' beelà' xa' la'yu'.,,,You have meat stuck between your teeth.,,,,,qcqriR,8641,Se te quedó carne entre los dientes.
 15007,jzd,"Xa guiba' biiya', mòdo nuù xa (gu)iba' de nacahuì.",,,"In the sky, look how the sky is dark.",,,,,TNRERk,8641,"En el cielo, mira como el cielo está obscuro."
 15012,jzd,Xacòdonà'.,,,The elbow.,,,,EJG;RLC,sp79ln,8641,El codo.
@@ -9538,7 +9538,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 15064,jzd,Xa'na' xpìcu.,,,The base of a (bird's) beak.,,,,,Q8nIOO,8671,La base del pico (de un pájaro).
 15066,jzd,Xa'na' xiá.,,,The cantle on a saddle.,,,,,iK+Hy/,8671,Debajo de la silla de montar.
 15067,jzd,Xa'na' mexá'.,,,Under the table.,,,,,HEm6eB,8671,Debajo de la mesa.
-15071,jzd,Xa'na' bixugàñee.,,,The base of the toenails.; Underneath the toenails.,,,,,Zg4vy4,8674,Raíz de las uñas de los pies.; Debajo de las uñas de los pies.
+15071,jzd,Xa'na' bixugàñee.,,,The base of the toenails; Underneath the toenails.,,,,,Zg4vy4,8674,Raíz de las uñas de los pies; Debajo de las uñas de los pies.
 15075,jzd,Nguiiu xataata'.,,,A man whose buttocks wiggle.,,,,,ncBmq+,8681,Hombre al que se le sangolotean las nalgas.
 15077,jzd,xaa xaa rixidxi nisa guiigu' òra gacá' zia'.,,,The water in the river goes xaa xaa when it becomes abundant.,,,,,d3aO8+,8684,El agua del río suena xaa xaa cuando corre (lit. se hace) bastante.
 15078,jzd,Xaa xaa rixidxi nisa guiigu' òra cà zia'.,,,Xaa xaa goes the water in the river when it overflows.,,,,,1EWOH2,8684,Xaa xaa suena el agua del río cuando se desborda.
@@ -9615,7 +9615,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 15173,jzd,Nuùcabe xizaa pur laa.,,,They're worried about him/her/it.,,,,,TapPc5,8754,Están ellos preocupados por él/ella/eso.
 15174,jzd,Nuù Fán xizaa de Pèdru .,,,Juan is worried for/about Pedro.,,,,,oUjeJ2,8754,Juan tiene una preocupación por Pedro.
 15177,jzd,Xiqué'.,,,My shoulder.,,,,,a7Cy36,8755,Mi hombro.
-15178,jzd,Xi'cu'.; Xi'que'lu'.,,,Your shoulder.,,,,,XKvHoi,8755,Tu hombro.
+15178,jzd,Xi'cu'; Xi'que'lu'.,,,Your shoulder.,,,,,XKvHoi,8755,Tu hombro.
 15179,jzd,Zíza xibi.,,,He's crawling on his knees.,,,,,ytgnzO,8756,Va de rodillas.
 15180,jzd,Cayúuba (lu) xibibe.,,,His/her knee hurts.,,,,,ibxKoR,8756,Le duele la rodilla.
 15181,jzd,Xibi maní'.,,,Horse knee.,,,,,/oeo/F,8756,Rodilla del caballo.
@@ -9623,8 +9623,8 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 15186,jzd,Má chí gúunabe cayúnibe ruaabe casì xiga be.,,,"He's about to cry, he's pouting his lips (making a spoon shape with his bottom lip).",,,,,rXV7eW,8762,"Ya va a llorar, está haciendo la boca como cuchara."
 15187,jzd,Má chí gúunabe má cayáca xigabe ruaabe.,,,"He's about to cry, he's making his mouth pout like a gourd spoon.",,,,,UMDw3V,8762,"Ya va a llorar, se le está haciendo la boca como cuchara de jícara."
 15191,jzd,Xhigui.,,,Her/his chin.,,,,,9KBQBQ,8773,Su barbilla.
-15192,jzd,Guichaxigui.,,,Beard.; Mustache.,,,,,ePRDm+,8773,Barba.; Bigote.
-15193,jzd,Guixhe xiguí'.; Bixiguí'.,,,Fishing net with tassels.,,,,,XiK/Sd,8774,Red que tiene flecos que le cuelgan.
+15192,jzd,Guichaxigui.,,,Beard; Mustache.,,,,,ePRDm+,8773,Barba; Bigote.
+15193,jzd,Guixhe xiguí'; Bixiguí'.,,,Fishing net with tassels.,,,,,XiK/Sd,8774,Red que tiene flecos que le cuelgan.
 15194,jzd,Xiiu'.,,,Your nose.,,,,,uBhOCe,8775,Tu nariz.
 15196,jzd,Xiduubi' xiduubi' zè'cabe.,,,They left in a single-file line.,,,,EJG;VC,Td8og9,8776,En filita se fueron.
 15197,jzd,Nuù Fán xiiroo.,,,Big-nosed Juan is here.,,,,,DqY+fn,8779,Está Juan el narizón.
@@ -9636,13 +9636,13 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 15208,jzd,Xiiñé'.,,,My son.,,,,JLC,XhcxUf,8787,Mi hijo.
 15209,jzd,Gudá' xiiñé'.,,,Come (my) child!,,,,EJG;JLC;ND,y+R1wY,8787,¡Ven (mi) hijo/a!
 15210,jzd,Ca' xiiñi' ca' xiiñé'.,,,Sons of my sons.,,,,JLC,4Cmh6i,8787,Hijos de mis hijos.
-15211,jzd,Xiiñé' dxaapá'.,,,My brother's daughter.; My niece.,,,,,QGO0+/,8789,Hija de mi hermano.; Mi sobrina.
+15211,jzd,Xiiñé' dxaapá'.,,,My brother's daughter; My niece.,,,,,QGO0+/,8789,Hija de mi hermano; Mi sobrina.
 15212,jzd,Xiiñé'gaaná'.,,,My brother's son (i.e. my nephew).,,,,,82rWQb,8791,Hijo de mi hermano (i.e. mi sobrino).
 15213,jzd,Xiiñé'gaaná'.,,,My child.,,,,,om49OU,8791,Mi hijo/a.
 15214,jzd,Xiiñi' nadxiìbe.,,,Child of the (adulterous) lover.,,,,EJG,tEHHP3,8794,Hijo de su amante.
 15215,jzd,Xiiñé' lu gòla.,,,My eldest child.,,,,,l0JfbN,8795,Mi hijo mayor.
 15216,jzd,Ca' xiiñé' huiiné'.,,,My children.,,,,,JIgWCE,8796,Mis hijos / hijas.
-15218,jzd,Xiiñé' yu'duá'.; Xiiñé' yu'dá'.,,,My godson.,,,,,ckmVWs,8798,Mi ahijado.
+15218,jzd,Xiiñé' yu'duá'; Xiiñé' yu'dá'.,,,My godson.,,,,,ckmVWs,8798,Mi ahijado.
 15219,jzd,Xiiñé'yu'dá'.,,,My godchild.,,,,,DuQ2sk,8798,Mi ahijada/o.
 15220,jzd,Xiiñi' gui'xhi' fulàno.,,,Child of an unknown father. (lit. someone's child of the bush),,,,,JtM2cW,8800,Hijo de un padre desconocido. (lit. hijo del monte de fulano).
 15221,jzd,Xiqué' nahuatìlu' ya'.,,,How stupid of you!,,,,,mEo9N7,8802,¡Qué tonto fuiste!
@@ -9685,7 +9685,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 15275,jzd,Zì' huiini'.,,,Tiny.,,,,,+J7WDk,8856,Chiquito.
 15276,jzd,Rìlu rizi' ti què gànnà gàpà xpidxichi.,,,Rilo falls into poverty because he doesn't know how to save his money.,,,,,jeW+dr,8856,Rilo se empobrece porque no sabe guardar su dinero.
 15277,jzd,Zì' zì'.,,,Dressed in rags.,,,,,vn0Diw,8856,Andrajoso.
-15279,jzd,Ziríqui siáca.; Ziríqui siàca.,,,Death.,,,,,7latP6,8857,La muerte.
+15279,jzd,Ziríqui siáca; Ziríqui siàca.,,,Death.,,,,,7latP6,8857,La muerte.
 15281,jzd,Nuaà' zidi jmá que zidi.,,,I'm saltier (lit. more cursed) than salt.,,,,,4r+DUM,8858,Estoy más salado que la sal.
 15282,jzd,Binnì Xadanì ribeè zidi lu nisado'.,,,The people of Xadani extract salt from the sea.,,,,,nenAOv,8858,La gente de Xadani sacan sal del mar.
 15283,jzd,"Biaba zidi luguià'̀ya', qué gapá' dxiiña'.",,,"I got hit with bad luck, I'm out of a job.",,,,,uA4yod,8858,"Me cayó la mala suerte, no tengo trabajo."
@@ -9725,7 +9725,7 @@ No way, for real?",,,,,/FvIUg,6853,"Dicen que ayer Tin recibió un balazo en el
 15331,jzd,Zubàbe.,,,S/he's seated.,,,,,4Pfo6T,8891,Está sentado.
 15332,jzd,Zubà lu bangú'.,,,He's sitting on the bench.,,,,,JPXa1y,8891,Está sentado en el banco.
 15333,jzd,Zubá'.,,,I'm sitting.,,,,EJG,Rbsx1B,8891,Estoy sentado.
-15334,jzd,Zubú'.; Zubàlu'.,,,You're sitting/seated.,,,,,iEHCZy,8891,Estás sentado.
+15334,jzd,Zubú'; Zubàlu'.,,,You're sitting/seated.,,,,,iEHCZy,8891,Estás sentado.
 15335,jzd,Zubà laya.,,,A tooth (i.e. dental prosthesis) is set.,,,,,3QCMPE,8891,Se pone un diente postizo.
 15336,jzd,Má zubà agente municipal.,,,The municipal agent is already in office.,,,,,wbg8mA,8891,Ya está gobernando el agente municipal.
 15337,jzd,Zubà Fán lu xtiidxa' nè ni na Fàna.,,,Juan isn't satisfied with what Juana says.,,,,,03U1Dd,8892,No está conforme Juan con lo que dice Juana.

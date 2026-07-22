@@ -3094,6 +3094,7 @@ barrotakarreta,jzd,barròta carrèta,s,RGL,,barro*ta karre*ta
 barrote,jzd,barròte,s,RGL,,barro*te
 baryable,jzd,bariàble,a,RLC;VC,,barya*ble
 bata,jzd,bata,a,EJG;JLC;ND;RGL;VC;VP,,bata
+batana7,jzd,bata nà',s,EJG;JLC;ND;RGL;RLC;VP,"s, q:med",bata na*7
 batanyee,jzd,bata ñee,s,EJG;JLC;ND;RGL;RLC;VP,,bata nyee
 baterya1,jzd,bateriá,s,JLC;RGL,,bate-rya!
 baterya2,jzd,bateriá,s,JLC;RGL,,bate-rya!
@@ -6640,7 +6641,18 @@ ndagu,jzd,ndagu,s,EJG;ND;VC,,ndagu
 ndanndanndanndan,jzd,ndan ndan ndan ndan,smb,RGL,,ndan ndan ndan ndan
 ndapi7-2,jzd,ndapí',s,EJG;ND;VC,,ndapi!7
 nde,jzd,nde,s,EJG;JLC;ND;RLC,,nde
+ndechuga,jzd,nde chuga,s,RLC,"s, xpl",nde chuga
+ndekuuxu,jzd,nde cuuxhu',s,RLC,"s, xpl",nde kuuxu
+ndenaadi,jzd,nde naadi',s,RLC,"s, xpl",nde naadi
+ndengola,jzd,nde ngola,s,RLC,"s, xpl",nde ngola
+ndepaaxu,jzd,nde paaxhù',s,RLC,"s, xpl",nde paaxu*
+nderigi7,jzd,nde rí gui',s,RLC,"s, xpl",nde ri! gi7
+ndeteede,jzd,nde teedè',s,RLC,"s, xpl",nde teede*
+ndeyi7,jzd,nde yì',s,RLC,"s, xpl",nde yi*7
 ndeyu,jzd,nde yu,s,VC,,nde yu
+ndeyu7,jzd,nde yù',s,RLC,"s, xpl",nde yu*7
+ndezhi,jzd,nde xi,s,RLC,"s, xpl",nde zhi
+ndezhubi,jzd,nde xúbi,s,RLC,"s, xpl",nde zhu!bi
 ndinndinndin,jzd,ndín ndín ndín,smb,RGL;RLC,,ndi!n ndi!n ndi!n
 ndin,jzd,ndínˤ,smb,RGL,,ndi!n:
 ndiga7,jzd,ndigá',a,EJG;VC,,ndiga!7
@@ -8643,6 +8655,7 @@ yuzegeenda,jzd,yùzè gueèndà',s,JLC,,yu*ze* gee*nda*
 yuzeri7ni,jzd,yùzè rí'ni',s,RGL,,yu*ze* ri!7ni
 yuzewiini,jzd,yùzè huiini',s,JLC;VP,,yu*ze* wiini
 yu7du,jzd,yu'du',s,EJG;JLC;ND;RGL;RLC;VP,,yu7.du
+yu7duro7,jzd,yu'du' ró',s,RLC,,yu7.du ro!7
 yu7ba,jzd,yu'ba',s,JLC;ND;VP,,yu7ba
 yu7chi-2,jzd,yu'chi',s,JLC,,yu7chi
 yuzhi,jzd,yuxi,s,EJG;JLC;ND;RLC;VP,,yu=zhi
