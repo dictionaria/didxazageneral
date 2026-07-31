@@ -71,7 +71,7 @@ proyecto era documentar el léxico de lenguas cuyas culturas habían desarrollad
 un sistema de epigrafía. Más de 30 lenguas fueron documentadas con el propósito
 de llevar a cabo un análisis comparativo y de reconstrucción de las
 proto-lenguas correspondientes que pudieran facilitar el desciframiento de los
-sistemas de epígrafía. Terence Kaufman† inició la documentación del léxico del
+sistemas de epígrafía. Terrence Kaufman† inició la documentación del léxico del
 didxazá con Javier López Cartas en 1995 y 1996 apoyándose en trabajos de
 elicitación y de recolección de textos. Marilyn Feke se encargó de la
 elicitación con Rosalino Gallegos Luis en 2000, consiguiendo el material para la
@@ -646,11 +646,11 @@ corrección de estilo de los ejemplos tanto en didxazá como en castellano.
 Este diccionario desarrollado mayormente en formato digital evolucionó al mismo
 tiempo que las herramientas digitales para la documentación de lenguas de
 principios del siglo XXI. Consecuentemente, es testigo y reflejo de los
-innumerables y rápidos cambios en los últimos 30 años. El Dr. Christopher
-Brendel trabajó incansablemente para superar los innumerables retos que nos
-representó el legado de datos producto de la larga historia de este proyecto. El
-Dr. Brendel ha sido un colega dedicado en el proceso de abrir el diccionario al
-mundo a través de su manejo experto de los datos.
+innumerables y rápidos cambios en los últimos 30 años. Christian Brendel trabajó
+incansablemente para superar los innumerables retos que nos representó el legado
+de datos producto de la larga historia de este proyecto y ha sido un colega
+dedicado en el proceso de abrir el diccionario al mundo a través de su manejo
+cuidadoso de los datos.
 
 Numerosos miembros de la comunidad de lengua del didxazá han compartido sus
 conocimientos sobre la lengua y cultura para este diccionario. Entre ellos,

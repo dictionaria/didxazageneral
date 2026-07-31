@@ -29,6 +29,9 @@ Spanish and US English.  Among other categories, the dictionary includes:
    derivational patterns in addition to other grammatical categories as well as
    demonyms, toponyms, proper names, and sound symbolic forms.
 
+To optimize your searches within the dictionary, please consult the
+recommendations at <https://dictionaria.clld.org/help>.
+
 Many of the entries have example phrases illustrating use.  It should be noted,
 however, that the bulk of the example phrases were chosen from a larger corpus
 to reflect phonological, morphological, syntactic and/or lexical tests needed
@@ -64,7 +67,7 @@ Documentation of the Languages of Mesoamerica (PDLMA).  Its aim was to document
 the lexicon of languages whose cultures developed an epigraphic system.
 Over 30 languages were documented for the purposes of comparative analysis and
 reconstruction of proto-languages that would facilitate the decipherment of
-epigraphic systems.  Terence Kaufman† began the Didxazá lexical documentation
+epigraphic systems.  Terrence Kaufman† began the Didxazá lexical documentation
 with Javier López Cartas in 1995 and 1996 relying on elicitation tasks and text
 collection.  Marilyn Feke carried out elicitation with Rosalino Gallegos Luis
 in 2000 yielding most of the sound symbolic entries.  Data from published
@@ -610,10 +613,10 @@ made it possible to proofread most of the examples in both Didxazá and Spanish.
 
 This mostly digital borne dictionary was developed alongside the evolution of
 digital tools for language documentation.  As a result, it is witness and
-a reflection of innumerable and rapid changes over the course of 30 years.  Dr.
-Christopher Brendel worked tirelessly to overcome the countless data legacy
-issues stemming from this long history.  He has been a dedicated partner in
-bringing this dictionary to light through expert data management.
+a reflection of innumerable and rapid changes over the course of 30 years.
+Christian Brendel worked tirelessly to overcome the countless data legacy issues
+stemming from this long history.  He has been a dedicated partner in bringing
+this dictionary to light through expert data management.
 
 Numerous members of the Didxazá community have shared knowledge of their
 language and culture for this dictionary.  Special acknowledgement is due to
