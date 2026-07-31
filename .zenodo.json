@@ -1,0 +1,49 @@
+{
+    "title": "Didxaz\u00e1\u2013Spanish\u2013English Dictionary",
+    "access_right": "open",
+    "keywords": [
+        "cldf:Dictionary",
+        "linguistics"
+    ],
+    "upload_type": "dataset",
+    "license": {
+        "id": "CC-BY-4.0"
+    },
+    "communities": [
+        {
+            "identifier": "cldf-datasets"
+        },
+        {
+            "identifier": "dictionaria"
+        }
+    ],
+    "creators": [
+        {
+            "name": "Gabriela P\u00e9rez B\u00e1ez"
+        },
+        {
+            "name": "Terrence Kaufman"
+        },
+        {
+            "name": "Christian Brendel"
+        }
+    ],
+    "contributors": [
+        {
+            "name": "Johannes Englisch",
+            "type": "Other"
+        },
+        {
+            "name": "Iren Hartmann",
+            "type": "Other"
+        },
+        {
+            "name": "Barbara Stiebels",
+            "type": "Other"
+        },
+        {
+            "name": "Martin Haspelmath",
+            "type": "Other"
+        }
+    ]
+}
