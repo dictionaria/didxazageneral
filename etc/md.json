@@ -19,6 +19,18 @@
         "custom_fields": ["Spanish"],
         "second_tab": [ "Additional Information", "PDLMA"],
         "custom_example_fields": ["Spanish"],
-        "example_custom_order": ["Attribution"]
+        "example_custom_order": ["Attribution"],
+        "sense_custom_order": [
+            "Attribution",
+            "Etymology",
+            "Potential",
+            "Habitual",
+            "Completive",
+            "Future",
+            "Progressive",
+            "Counterfactual",
+            "Andative",
+            "Perfect"
+        ]
     }
 }
