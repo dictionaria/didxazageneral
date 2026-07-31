@@ -1,6 +1,6 @@
 <a name="ds-cldfmetadatajson"> </a>
 
-# Dictionary Diidxazá–Spanish–English Dictionary
+# Dictionary Didxazá–Spanish–English Dictionary
 
 **CLDF Metadata**: [cldf-metadata.json](./cldf-metadata.json)
 
@@ -8,12 +8,12 @@ property | value
  --- | ---
 [dc:conformsTo](http://purl.org/dc/terms/conformsTo) | [CLDF Dictionary](http://cldf.clld.org/v1.0/terms.rdf#Dictionary)
 [dc:creator](http://purl.org/dc/terms/creator) | Gabriela Pérez Báez and Terrence Kaufman and Christian Brendel
-[dc:identifier](http://purl.org/dc/terms/identifier) | https://dictionaria.clld.org/contributions/juchitanzapotec
+[dc:identifier](http://purl.org/dc/terms/identifier) | https://dictionaria.clld.org/contributions/didxazageneral
 [dc:license](http://purl.org/dc/terms/license) | https://creativecommons.org/licenses/by/4.0/
-[dcat:accessURL](http://www.w3.org/ns/dcat#accessURL) | https://github.com/dictionaria/juchitanzapotec
-[prov:wasDerivedFrom](http://www.w3.org/ns/prov#wasDerivedFrom) | <ol><li><a href="https://github.com/dictionaria/juchitanzapotec/tree/f8b1f92">dictionaria/juchitanzapotec f8b1f92</a></li><li><a href="https://github.com/glottolog/glottolog/tree/v5.1">Glottolog v5.1</a></li></ol>
-[prov:wasGeneratedBy](http://www.w3.org/ns/prov#wasGeneratedBy) | <ol><li><strong>python</strong>: 3.8.19</li><li><strong>python-packages</strong>: <a href="./requirements.txt">requirements.txt</a></li></ol>
-[rdf:ID](http://www.w3.org/1999/02/22-rdf-syntax-ns#ID) | juchitanzapotec
+[dcat:accessURL](http://www.w3.org/ns/dcat#accessURL) | https://github.com/dictionaria/didxazageneral
+[prov:wasDerivedFrom](http://www.w3.org/ns/prov#wasDerivedFrom) | <ol><li><a href="https://github.com/dictionaria/didxazageneral/tree/8af4586">dictionaria/didxazageneral  8af4586</a></li><li><a href="https://github.com/glottolog/glottolog/tree/v5.3">Glottolog  v5.3</a></li></ol>
+[prov:wasGeneratedBy](http://www.w3.org/ns/prov#wasGeneratedBy) | <ol><li><strong>python</strong>: 3.10.20</li><li><strong>python-packages</strong>: <a href="./requirements.txt">requirements.txt</a></li></ol>
+[rdf:ID](http://www.w3.org/1999/02/22-rdf-syntax-ns#ID) | didxazageneral
 [rdf:type](http://www.w3.org/1999/02/22-rdf-syntax-ns#type) | http://www.w3.org/ns/dcat#Distribution
 
 
@@ -22,7 +22,7 @@ property | value
 property | value
  --- | ---
 [dc:conformsTo](http://purl.org/dc/terms/conformsTo) | [CLDF EntryTable](http://cldf.clld.org/v1.0/terms.rdf#EntryTable)
-[dc:extent](http://purl.org/dc/terms/extent) | 1077
+[dc:extent](http://purl.org/dc/terms/extent) | 9012
 
 
 ### Columns
@@ -34,15 +34,15 @@ Name/Property | Datatype | Description
 [Headword](http://cldf.clld.org/v1.0/terms.rdf#headword) | `string` | 
 [Part_Of_Speech](http://cldf.clld.org/v1.0/terms.rdf#partOfSpeech) | `string` | 
 `Attribution` | list of `string` (separated by `;`) | References [contributors.csv::ID](#table-contributorscsv)
+`Additional_Information` | `string` | 
 `PDLMA` | `string` | 
-`PoS_Narrow` | `string` | 
 
 ## <a name="table-sensescsv"></a>Table [senses.csv](./senses.csv)
 
 property | value
  --- | ---
 [dc:conformsTo](http://purl.org/dc/terms/conformsTo) | [CLDF SenseTable](http://cldf.clld.org/v1.0/terms.rdf#SenseTable)
-[dc:extent](http://purl.org/dc/terms/extent) | 1077
+[dc:extent](http://purl.org/dc/terms/extent) | 9046
 
 
 ### Columns
@@ -54,25 +54,15 @@ Name/Property | Datatype | Description
 [Entry_ID](http://cldf.clld.org/v1.0/terms.rdf#entryReference) | `string` | References [entries.csv::ID](#table-entriescsv)
 `Attribution` | list of `string` (separated by `;`) | References [contributors.csv::ID](#table-contributorscsv)
 `Andative` | `string` | 
-`Causative` | `string` | 
 `Completive` | `string` | 
-`Conversive` | `string` | 
 `Counterfactual` | `string` | 
-`Cultural_Notes` | `string` | 
 `Etymology` | `string` | 
 `Future` | `string` | 
 `Habitual` | `string` | 
-`Less_Active` | `string` | 
-`More_Active` | `string` | 
-`Participle` | `string` | 
 `Perfect` | `string` | 
-`Phonetic` | `string` | 
 `Potential` | `string` | 
 `Progressive` | `string` | 
-`Pseudo_Participle` | `string` | 
 `Semantic_Domain` | `string` | 
-`Similative` | `string` | 
-`Versive` | `string` | 
 `alt_translation1` | `string` | 
 
 ## <a name="table-examplescsv"></a>Table [examples.csv](./examples.csv)
@@ -80,7 +70,7 @@ Name/Property | Datatype | Description
 property | value
  --- | ---
 [dc:conformsTo](http://purl.org/dc/terms/conformsTo) | [CLDF ExampleTable](http://cldf.clld.org/v1.0/terms.rdf#ExampleTable)
-[dc:extent](http://purl.org/dc/terms/extent) | 484
+[dc:extent](http://purl.org/dc/terms/extent) | 9686
 
 
 ### Columns
@@ -97,9 +87,8 @@ Name/Property | Datatype | Description
 [LGR_Conformance](http://cldf.clld.org/v1.0/terms.rdf#lgrConformance) | `string`<br>Valid choices:<br> `WORD_ALIGNED` `MORPHEME_ALIGNED` | The level of conformance of the example with the Leipzig Glossing Rules
 [Comment](http://cldf.clld.org/v1.0/terms.rdf#comment) | `string` | 
 `Attribution` | list of `string` (separated by `;`) | 
-`PDLMA` | `string` | 
+`PID` | `string` | 
 `Sense_IDs` | list of `string` (separated by ` ; `) | References [senses.csv::ID](#table-sensescsv)
-`Surface_Form_PDLMA` | `string` | 
 `alt_translation1` | `string` | 
 
 ## <a name="table-mediacsv"></a>Table [media.csv](./media.csv)
@@ -146,7 +135,7 @@ Name/Property | Datatype | Description
 
 property | value
  --- | ---
-[dc:extent](http://purl.org/dc/terms/extent) | 9
+[dc:extent](http://purl.org/dc/terms/extent) | 12
 
 
 ### Columns
@@ -156,4 +145,3 @@ Name/Property | Datatype | Description
 [ID](http://cldf.clld.org/v1.0/terms.rdf#id) | `string`<br>Regex: `[a-zA-Z0-9_\-]+` | Primary key
 [Name](http://cldf.clld.org/v1.0/terms.rdf#name) | `string` | 
 `Location` | `string` | 
-

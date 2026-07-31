@@ -7,15 +7,15 @@
     ],
     "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#Dictionary",
     "dc:creator": "Gabriela P\u00e9rez B\u00e1ez and Terrence Kaufman and Christian Brendel",
-    "dc:identifier": "https://dictionaria.clld.org/contributions/juchitanzapotec",
+    "dc:identifier": "https://dictionaria.clld.org/contributions/didxazageneral",
     "dc:license": "https://creativecommons.org/licenses/by/4.0/",
     "dc:title": "Didxaz\u00e1\u2013Spanish\u2013English Dictionary",
-    "dcat:accessURL": "https://github.com/dictionaria/juchitanzapotec",
+    "dcat:accessURL": "https://github.com/dictionaria/didxazageneral",
     "prov:wasDerivedFrom": [
         {
-            "rdf:about": "https://github.com/dictionaria/juchitanzapotec",
+            "rdf:about": "https://github.com/dictionaria/didxazageneral",
             "rdf:type": "prov:Entity",
-            "dc:created": "4d8aca6",
+            "dc:created": "8af4586",
             "dc:title": "Repository"
         },
         {
@@ -35,12 +35,12 @@
             "dc:relation": "requirements.txt"
         }
     ],
-    "rdf:ID": "juchitanzapotec",
+    "rdf:ID": "didxazageneral",
     "rdf:type": "http://www.w3.org/ns/dcat#Distribution",
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#EntryTable",
-            "dc:extent": 9014,
+            "dc:extent": 9012,
             "tableSchema": {
                 "columns": [
                     {
@@ -120,7 +120,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#SenseTable",
-            "dc:extent": 9048,
+            "dc:extent": 9046,
             "tableSchema": {
                 "columns": [
                     {

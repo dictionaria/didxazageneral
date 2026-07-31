@@ -20,10 +20,10 @@ didxazá) aims to provide the most extensive documentation of the lexicon of
 Didxazá to date.  This dictionary is the result of efforts over decades to
 document Didxazá as spoken in the communities of La Ventosa, Santa María Xadani
 and Juchitán de Zaragoza in the Isthmus of Tehuantepec, Oaxaca, Mexico.  The
-dictionary has 9014 lexical entries with meaning descriptions in Mexican
+dictionary has 9012 lexical entries with meaning descriptions in Mexican
 Spanish and US English.  Among other categories, the dictionary includes:
 
- * **4050** nouns
+ * **4049** nouns
  * **2385** verbs, most with at least three inflectional forms in the
    habitual, potential and completive which are used to code each verb for one
    of four verb classes recognized for Zapotec languages (cf. Pérez Báez
@@ -32,6 +32,9 @@ Spanish and US English.  Among other categories, the dictionary includes:
  * **692** derived adjectives, each coded for any one of four
    derivational patterns in addition to other grammatical categories as well as
    demonyms, toponyms, proper names, and sound symbolic forms.
+
+To optimize your searches within the dictionary, please consult the
+recommendations at <https://dictionaria.clld.org/help>.
 
 Many of the entries have example phrases illustrating use.  It should be noted,
 however, that the bulk of the example phrases were chosen from a larger corpus
@@ -68,7 +71,7 @@ Documentation of the Languages of Mesoamerica (PDLMA).  Its aim was to document
 the lexicon of languages whose cultures developed an epigraphic system.
 Over 30 languages were documented for the purposes of comparative analysis and
 reconstruction of proto-languages that would facilitate the decipherment of
-epigraphic systems.  Terence Kaufman† began the Didxazá lexical documentation
+epigraphic systems.  Terrence Kaufman† began the Didxazá lexical documentation
 with Javier López Cartas in 1995 and 1996 relying on elicitation tasks and text
 collection.  Marilyn Feke carried out elicitation with Rosalino Gallegos Luis
 in 2000 yielding most of the sound symbolic entries.  Data from published
@@ -832,10 +835,10 @@ made it possible to proofread most of the examples in both Didxazá and Spanish.
 
 This mostly digital borne dictionary was developed alongside the evolution of
 digital tools for language documentation.  As a result, it is witness and
-a reflection of innumerable and rapid changes over the course of 30 years.  Dr.
-Christopher Brendel worked tirelessly to overcome the countless data legacy
-issues stemming from this long history.  He has been a dedicated partner in
-bringing this dictionary to light through expert data management.
+a reflection of innumerable and rapid changes over the course of 30 years.
+Christian Brendel worked tirelessly to overcome the countless data legacy issues
+stemming from this long history.  He has been a dedicated partner in bringing
+this dictionary to light through expert data management.
 
 Numerous members of the Didxazá community have shared knowledge of their
 language and culture for this dictionary.  Special acknowledgement is due to
@@ -946,7 +949,7 @@ Oaxaca, México. El diccionario tiene entradas léxicas con descripciones de
 significado en castellano de México e inglés estadounidense. Entre otras
 categorías, el diccionario incluye:
 
- * **4050** sustantivos
+ * **4049** sustantivos
  * **2385** verbos, la mayor parte teniendo por lo menos tres formas
    inflexionales en el habitual, potential y completivo que son utilizados para
    codificar cada verbo en una de las cuatro clases verbales reconocidas para las
@@ -997,7 +1000,7 @@ proyecto era documentar el léxico de lenguas cuyas culturas habían desarrollad
 un sistema de epigrafía. Más de 30 lenguas fueron documentadas con el propósito
 de llevar a cabo un análisis comparativo y de reconstrucción de las
 proto-lenguas correspondientes que pudieran facilitar el desciframiento de los
-sistemas de epígrafía. Terence Kaufman† inició la documentación del léxico del
+sistemas de epígrafía. Terrence Kaufman† inició la documentación del léxico del
 didxazá con Javier López Cartas en 1995 y 1996 apoyándose en trabajos de
 elicitación y de recolección de textos. Marilyn Feke se encargó de la
 elicitación con Rosalino Gallegos Luis en 2000, consiguiendo el material para la
@@ -1790,11 +1793,11 @@ corrección de estilo de los ejemplos tanto en didxazá como en castellano.
 Este diccionario desarrollado mayormente en formato digital evolucionó al mismo
 tiempo que las herramientas digitales para la documentación de lenguas de
 principios del siglo XXI. Consecuentemente, es testigo y reflejo de los
-innumerables y rápidos cambios en los últimos 30 años. El Dr. Christopher
-Brendel trabajó incansablemente para superar los innumerables retos que nos
-representó el legado de datos producto de la larga historia de este proyecto. El
-Dr. Brendel ha sido un colega dedicado en el proceso de abrir el diccionario al
-mundo a través de su manejo experto de los datos.
+innumerables y rápidos cambios en los últimos 30 años. Christian Brendel trabajó
+incansablemente para superar los innumerables retos que nos representó el legado
+de datos producto de la larga historia de este proyecto y ha sido un colega
+dedicado en el proceso de abrir el diccionario al mundo a través de su manejo
+cuidadoso de los datos.
 
 Numerosos miembros de la comunidad de lengua del didxazá han compartido sus
 conocimientos sobre la lengua y cultura para este diccionario. Entre ellos,
