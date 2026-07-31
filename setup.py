@@ -2,13 +2,13 @@ from setuptools import setup
 
 
 setup(
-    name='cldfbench_juchitanzapotec',
-    py_modules=['cldfbench_juchitanzapotec'],
+    name='cldfbench_didxazageneral',
+    py_modules=['cldfbench_didxazageneral'],
     include_package_data=True,
     zip_safe=False,
     entry_points={
         'cldfbench.dataset': [
-            'juchitanzapotec=cldfbench_juchitanzapotec:Dataset',
+            'didxazageneral=cldfbench_didxazageneral:Dataset',
         ]
     },
     install_requires=[

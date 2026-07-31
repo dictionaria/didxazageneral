@@ -568,7 +568,7 @@ def get_parameters_for_intro_template(
 
 class Dataset(BaseDataset):
     dir = pathlib.Path(__file__).parent
-    id = "juchitanzapotec"
+    id = "didxazageneral"
 
     def cldf_specs(self):  # A dataset must declare all CLDF sets it creates.
         return CLDFSpec(
