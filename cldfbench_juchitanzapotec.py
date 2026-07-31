@@ -384,6 +384,16 @@ def collect_examples(
         if (textvalues := text.get(text_id)))
     return list(filter(_valid_example, examples))
 
+def example_order(example):
+    primary = example['Primary_Text']
+    translation = example['Translated_Text']
+    if '"\'ay\'" said Juan' in translation:
+        # tuck potentially awkward example away under q so I doesn't show up
+        # on page 1
+        return f'q{slug(primary)}'
+    else:
+        return slug(primary)
+
 
 def collect_contributors(sql_contributors, entries, senses, examples):
     referenced_contributors = {
@@ -680,6 +690,7 @@ class Dataset(BaseDataset):
             'SELECT example_id, example_pid, text_id FROM example')
         examples = collect_examples(
             sql_examples, sql_example_assocs, text, text_attribution, args.log)
+        examples.sort(key=example_order)
 
         sql_contributors = self.query(
             'SELECT contributor_id, full_name'
