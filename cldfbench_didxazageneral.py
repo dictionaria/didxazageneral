@@ -6,9 +6,9 @@ from functools import partial
 from itertools import groupby, islice
 from string import Template
 
-from cldfbench import CLDFSpec, Dataset as BaseDataset
-from csvw.utils import slug
 from pydictionaria import sfm2cldf
+from pydictionaria.dataset import Dataset as BaseDataset
+from csvw.utils import slug
 
 
 def collect_text_values(sql_textvalues):
@@ -570,12 +570,6 @@ class Dataset(BaseDataset):
     dir = pathlib.Path(__file__).parent
     id = "didxazageneral"
 
-    def cldf_specs(self):  # A dataset must declare all CLDF sets it creates.
-        return CLDFSpec(
-            dir=self.cldf_dir,
-            module='Dictionary',
-            metadata_fname='cldf-metadata.json')
-
     def cmd_download(self, _args):
         """Download files to the raw/ directory. You can use helpers methods of `self.raw_dir`, e.g.
 
@@ -592,24 +586,8 @@ class Dataset(BaseDataset):
             db.close()
 
     def cmd_makecldf(self, args):
-        """Convert the raw data to a CLDF dataset.
-
-        >>> args.writer.objects['LanguageTable'].append(...)
-        """
         # read data
-
-        md = self.etc_dir.read_json('md.json')
-        properties = md.get('properties') or {}
-        language_name = md['language']['name']
-        language_id = 'jzd'
-        isocode = md['language']['isocode']
-        glottocode = md['language']['glottocode']
-
-        # # reenable should we get media files
-        # if (self.etc_dir / 'cdstar.json').exists():
-        #     media_catalog = self.etc_dir.read_json('cdstar.json')
-        # else:
-        #     media_catalog = {}
+        language_id = self.md.language.id
 
         intro_template_en = Template(
             self.etc_dir.joinpath('intro-template-en.md')
@@ -726,11 +704,8 @@ class Dataset(BaseDataset):
              'dc:extent': 'multivalued',
              'separator': ';'})
 
-        sfm2cldf.make_cldf_schema(
-            args.writer.cldf, properties,
-            entries, senses, examples, media)
-
-        sfm2cldf.attach_column_titles(args.writer.cldf, properties)
+        tables = sfm2cldf.Tables(entries, senses, examples, media)
+        self.make_schema(args.writer.cldf, tables)
 
         # XXX: Add column for the role (e.g. 'Knowledge Contributor')?
         args.writer.cldf.add_table(
@@ -743,17 +718,8 @@ class Dataset(BaseDataset):
         args.writer.cldf.add_foreign_key(
             'SenseTable', 'Attribution', 'contributors.csv', 'ID')
 
-        entries = sfm2cldf.ensure_required_columns(
-            args.writer.cldf, 'EntryTable', entries, args.log)
-        senses = sfm2cldf.ensure_required_columns(
-            args.writer.cldf, 'SenseTable', senses, args.log)
-        examples = sfm2cldf.ensure_required_columns(
-            args.writer.cldf, 'ExampleTable', examples, args.log)
-        media = sfm2cldf.ensure_required_columns(
-            args.writer.cldf, 'MediaTable', media, args.log)
-
-        entries = sfm2cldf.remove_senseless_entries(
-            senses, entries, args.log)
+        tables.ensure_required_columns(args.writer.cldf, args.log)
+        tables.remove_senseless_entries(args.log)
 
         # Drop references to senses that have been tossed out.
         sense_ids = {s['ID'] for s in senses}
@@ -789,19 +755,7 @@ class Dataset(BaseDataset):
             f.write(intro_template_sp.substitute(
                 ChainMap(intro_params_sp, default_params)))
 
-        args.writer.cldf.properties['dc:creator'] = sfm2cldf.format_authors(
-            md.get('authors') or ())
-
-        language = {
-            'ID': language_id,
-            'Name': language_name,
-            'ISO639P3code': isocode,
-            'Glottocode': glottocode,
-        }
-        args.writer.objects['LanguageTable'] = [language]
-
-        args.writer.objects['EntryTable'] = entries
-        args.writer.objects['SenseTable'] = senses
-        args.writer.objects['ExampleTable'] = examples
-        args.writer.objects['MediaTable'] = media
+        self.add_properties(args.writer.cldf)
+        args.writer.objects['LanguageTable'] = [self.md.language_row()]
+        tables.write(args.writer)
         args.writer.objects['contributors.csv'] = contributors

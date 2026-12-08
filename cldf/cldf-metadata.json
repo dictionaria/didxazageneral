@@ -15,20 +15,20 @@
         {
             "rdf:about": "https://github.com/dictionaria/didxazageneral",
             "rdf:type": "prov:Entity",
-            "dc:created": "8af4586",
+            "dc:created": "v1.0",
             "dc:title": "Repository"
         },
         {
             "rdf:about": "https://github.com/glottolog/glottolog",
             "rdf:type": "prov:Entity",
-            "dc:created": "v5.3",
+            "dc:created": "v5.4-7-g0ba8d387753",
             "dc:title": "Glottolog"
         }
     ],
     "prov:wasGeneratedBy": [
         {
             "dc:title": "python",
-            "dc:description": "3.10.20"
+            "dc:description": "3.12.3"
         },
         {
             "dc:title": "python-packages",
@@ -421,11 +421,26 @@
                         "name": "Language_ID"
                     },
                     {
+                        "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#mediaReference",
+                        "name": "Main_Entry"
+                    },
+                    {
                         "datatype": "integer",
                         "name": "size"
                     }
                 ],
                 "foreignKeys": [
+                    {
+                        "columnReference": [
+                            "Main_Entry"
+                        ],
+                        "reference": {
+                            "resource": "media.csv",
+                            "columnReference": [
+                                "ID"
+                            ]
+                        }
+                    },
                     {
                         "columnReference": [
                             "Language_ID"
